@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>所有可请求参数 - 身高生成器</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #0a0a0a;
+            color: #e0e0e0;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        h1 {
+            text-align: center;
+            color: #fff;
+            margin-bottom: 10px;
+            font-size: 2.5rem;
+            font-weight: 300;
+        }
+        .subtitle {
+            text-align: center;
+            color: #888;
+            margin-bottom: 30px;
+            font-size: 1rem;
+        }
+        .subtitle code {
+            background: #1a1a1a;
+            padding: 2px 8px;
+            border-radius: 4px;
+            color: #4fc3f7;
+        }
+        .section {
+            background: #1a1a1a;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+            border: 1px solid #2a2a2a;
+        }
+        .section h2 {
+            color: #4fc3f7;
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #2a2a2a;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .section h2 .badge {
+            font-size: 0.7rem;
+            background: #2a2a2a;
+            padding: 2px 10px;
+            border-radius: 12px;
+            color: #888;
+        }
+        .param-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 12px;
+        }
+        .param-item {
+            background: #222;
+            border-radius: 8px;
+            padding: 12px 15px;
+            border-left: 3px solid #4fc3f7;
+            transition: all 0.3s;
+        }
+        .param-item:hover {
+            background: #2a2a2a;
+            transform: translateX(4px);
+        }
+        .param-name {
+            font-weight: 600;
+            color: #fff;
+            font-size: 0.95rem;
+            font-family: 'Courier New', monospace;
+        }
+        .param-default {
+            color: #81c784;
+            font-size: 0.8rem;
+            margin-top: 4px;
+        }
+        .param-default span {
+            color: #aaa;
+        }
+        .param-range {
+            color: #ffb74d;
+            font-size: 0.8rem;
+            margin-top: 2px;
+        }
+        .param-range span {
+            color: #aaa;
+        }
+        .param-desc {
+            color: #bbb;
+            font-size: 0.85rem;
+            margin-top: 4px;
+        }
+        .resource-section {
+            margin-top: 10px;
+        }
+        .resource-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .resource-tag {
+            background: #2a2a2a;
+            padding: 4px 12px;
+            border-radius: 16px;
+            font-size: 0.8rem;
+            color: #ccc;
+            border: 1px solid #333;
+        }
+        .resource-tag.highlight {
+            background: #1a3a2a;
+            border-color: #4caf50;
+            color: #81c784;
+        }
+        .resource-label {
+            color: #aaa;
+            font-size: 0.9rem;
+            margin-top: 10px;
+            margin-bottom: 6px;
+        }
+        .resource-label:first-of-type {
+            margin-top: 0;
+        }
+        .item-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px 12px;
+            margin: 8px 0 4px 0;
+        }
+        .item-tag {
+            background: #1a2a3a;
+            padding: 2px 10px;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            color: #4fc3f7;
+            border: 1px solid #2a3a4a;
+        }
+        .note-box {
+            background: #1a1a2a;
+            border: 1px solid #2a2a4a;
+            border-radius: 8px;
+            padding: 12px 16px;
+            margin-top: 12px;
+            color: #ccc;
+            font-size: 0.9rem;
+        }
+        .note-box strong {
+            color: #ffb74d;
+        }
+        @media (max-width: 768px) {
+            .param-grid {
+                grid-template-columns: 1fr;
+            }
+            h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎨 身高生成器 - 参数列表</h1>
+        <p class="subtitle">
+            所有可请求参数及其说明 | 访问 <code>/img?参数=值</code> 生成壁纸
+            <br>示例：<code>/img?bg=sky.jpg&title_txt=我的档案&user_name=青柠</code>
+        </p>
+
+        <!-- 可用资源 -->
+        <div class="section">
+            <h2>📁 可用资源</h2>
+            <div class="resource-section">
+                <div class="resource-label">🖼️ 壁纸文件 (bg/)：</div>
+                <div class="resource-tags" style="margin: 4px 0 10px 0;">
+                    {% for bg in bgs %}
+                    <span class="resource-tag">{{ bg }}</span>
+                    {% else %}
+                    <span class="resource-tag" style="color:#888;">暂无壁纸文件</span>
+                    {% endfor %}
+                </div>
+                
+                <div class="resource-label">🖼️ Logo文件 (logo/)：</div>
+                <div class="resource-tags" style="margin: 4px 0 10px 0;">
+                    {% for logo in logos %}
+                    <span class="resource-tag highlight">{{ logo }}</span>
+                    {% else %}
+                    <span class="resource-tag" style="color:#888;">暂无Logo文件</span>
+                    {% endfor %}
+                </div>
+                
+                <div class="resource-label">🖼️ LastImage文件 (lastimage/)：</div>
+                <div class="resource-tags" style="margin: 4px 0 10px 0;">
+                    {% for img in lastimages %}
+                    <span class="resource-tag">{{ img }}</span>
+                    {% else %}
+                    <span class="resource-tag" style="color:#888;">暂无LastImage文件</span>
+                    {% endfor %}
+                </div>
+                
+                <div class="resource-label">🔤 字体文件 (ttf/)：</div>
+                <div class="resource-tags" style="margin: 4px 0 0 0;">
+                    {% for font in fonts %}
+                    <span class="resource-tag highlight">{{ font }}</span>
+                    {% else %}
+                    <span class="resource-tag" style="color:#888;">暂无字体文件</span>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+
+        <!-- 装备列表 -->
+        <div class="section">
+            <h2>🎯 装备项列表</h2>
+            <div class="item-list">
+                {% for item in ITEM_NAMES %}
+                <span class="item-tag">{{ item }} ({{ ITEM_TXT_DEFAULT.get(item, item) }})</span>
+                {% endfor %}
+            </div>
+            <div class="note-box">
+                <strong>💡 提示：</strong>
+                每个装备项都支持以下参数：<br>
+                <code>装备名_name</code> - 图片名称（ID数字或文字名）<br>
+                <code>装备名_x</code> / <code>装备名_y</code> - 位置坐标<br>
+                <code>装备名_w</code> / <code>装备名_h</code> - 图片尺寸<br>
+                <code>装备名_mumber</code> - 显示顺序（1-9）<br>
+                <code>装备名_bg_op</code> - 背景透明度<br>
+                <code>装备名_bg_cr</code> - 背景圆角<br>
+                <code>装备名_bg_square</code> - 背景是否方形<br>
+                <code>装备名-txt_name</code> - <strong>true</strong>显示完整信息（基础名称:具体名称），<strong>false/未设置</strong>只显示基础名称<br>
+                <code>装备名-txt_txt</code> - 自定义基础名称<br>
+                <code>装备名-txt_color</code> - 文字颜色<br>
+                <code>装备名-txt_size</code> - 文字字号<br>
+                <code>装备名-txt_font</code> - 文字字体
+            </div>
+        </div>
+
+        <!-- 参数列表 -->
+        {% for category, items in params.items() %}
+        <div class="section">
+            <h2>
+                {{ category }}
+                <span class="badge">{{ items|length }} 个参数</span>
+            </h2>
+            <div class="param-grid">
+                {% for param_name, param_info in items.items() %}
+                <div class="param-item">
+                    <div class="param-name">{{ param_name }}</div>
+                    <div class="param-default"><span>默认：</span>{{ param_info.default }}</div>
+                    <div class="param-range"><span>范围：</span>{{ param_info.range }}</div>
+                    <div class="param-desc">{{ param_info.desc }}</div>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</body>
+</html>

@@ -1,0 +1,37 @@
+# Normalize normal project text files.
+* text=auto
+
+# Keep source, docs, and config files as LF across platforms.
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.json text eol=lf
+*.html text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+templates/**/*.html text eol=lf
+
+# Treat resource payloads as binary so Git never rewrites bytes.
+assets/** -text
+assets/**/*.json text eol=lf
+assets/**/*.html text eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.bmp binary
+*.webp binary
+*.ico binary
+*.zip binary
+*.7z binary
+*.rar binary
+
+# Font files are binary. Do not let line-ending filters touch them.
+*.ttf binary
+*.otf binary
+*.ttc binary
+*.woff binary
+*.woff2 binary

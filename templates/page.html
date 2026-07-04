@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>壁纸</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            width: {{ width }}px;
+            height: {{ height }}px;
+            overflow: hidden;
+            background: #000;
+        }
+        img {
+            width: {{ width }}px;
+            height: {{ height }}px;
+            display: block;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+    <img src="{{ wallpaper }}" alt="wallpaper">
+</body>
+</html>

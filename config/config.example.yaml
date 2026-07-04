@@ -1,0 +1,58 @@
+# 🚀 服务设置：uvicorn 启动时使用的默认监听地址和端口
+server:
+  # 🏠 监听所有网卡，局域网内也可以访问；只允许本机访问时改成 127.0.0.1
+  host: "0.0.0.0"
+  # 🔌 默认 API 端口
+  port: 60704
+
+# 🖼️ 出图画布：控制最终图片尺寸、半透明信息面板和背景模糊
+render:
+  # 📐 最终输出图片尺寸
+  width: 1920
+  height: 1080
+  # 🪟 中间半透明面板的位置和大小
+  panel_x: 125
+  panel_y: 85
+  panel_width: 1670
+  panel_height: 900
+  # ✨ 面板圆角、透明度和背景模糊强度
+  panel_radius: 60
+  panel_opacity: 40
+  blur_radius: 30
+
+# 🏷️ 品牌信息：顶部 logo、标题和用户名
+# 📁 logo 路径相对 assets/logo
+#    例：selected/LOGO.光遇.png => assets/logo/selected/LOGO.光遇.png
+brand:
+  logo: "selected/LOGO.光遇.png"
+  # 📏 logo 显示尺寸和相对面板左上角的偏移
+  logo_width: 120
+  logo_height: 120
+  logo_offset: 50
+  # 📝 标题和默认用户名
+  title: "光崽档案"
+  user_name: "青柠"
+
+# 🌟 selected 展示图：原 lastimage 资源，现在放在 assets/logo/selected
+# 📁 image1/image2 路径相对 assets/logo/selected
+#    例：LOGO.光遇.png => assets/logo/selected/LOGO.光遇.png
+selected:
+  image1: "LOGO.光遇.png"
+  image2: "SLOGEN.光是遇见，就很美好.png"
+
+# 🎨 默认字体和字号：没有通过 URL 参数覆盖时使用
+# 📁 font 路径相对 assets/fonts
+#    例：LXGWWenKaiMono-Regular.ttf => assets/fonts/LXGWWenKaiMono-Regular.ttf
+style:
+  # 🔤 默认字体，用来替代上游 sg-img/ttf 里的字体
+  font: "LXGWWenKaiMono-Regular.ttf"
+  # 🔤 顶部标题和用户名
+  title_size: 80
+  user_size: 24
+  # 📊 身高、s值、h值等数值和标签
+  metric_value_size: 50
+  current_height_size: 120
+  label_size: 30
+  # 🧢 装扮图标和装扮文字标签
+  item_size: 150
+  item_label_size: 24

@@ -1,0 +1,19 @@
+# ⚙️ Local runtime config. Copy config/config.example.yaml to config/config.yaml when deploying.
+config.yaml
+config/config.yaml
+
+# 🐍 Python bytecode and test caches.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 📦 Local virtual environments and uv cache.
+.venv/
+.uv-cache/
+venv/
+
+# 🧹 Build/package output and local runtime logs.
+dist/
+build/
+*.egg-info/
+logs/
