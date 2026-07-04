@@ -1,19 +1,23 @@
-# ⚙️ Local runtime config. Copy config/config.example.yaml to config/config.yaml when deploying.
+# ⚙️ 本地运行配置，部署时从 config/config.example.yaml 复制。
 config.yaml
 config/config.yaml
 
-# 🐍 Python bytecode and test caches.
+# 🐍 Python 字节码和测试缓存。
 __pycache__/
 *.py[cod]
 .pytest_cache/
 
-# 📦 Local virtual environments and uv cache.
+# 📦 本地虚拟环境和 uv 缓存。
 .venv/
 .uv-cache/
 venv/
 
-# 🧹 Build/package output and local runtime logs.
+# 🧹 构建产物和本地运行日志。
 dist/
 build/
 *.egg-info/
 logs/
+
+# 🧊 临时目录，不提交到 git。
+tmp/
+temp/

@@ -83,8 +83,8 @@ def _param_docs() -> dict:
             "logo": {"default": "selected/LOGO.光遇.png", "range": "文件名或URL", "desc": "Logo 图片，来自 assets/logo"},
             "logo_x": {"default": "自动", "range": "数字", "desc": "Logo X 坐标"},
             "logo_y": {"default": "自动", "range": "数字", "desc": "Logo Y 坐标"},
-            "logo_w": {"default": "120", "range": "1-500", "desc": "Logo 宽度"},
-            "logo_h": {"default": "120", "range": "1-500", "desc": "Logo 高度"},
+            "logo_w": {"default": "120", "range": "1-500", "desc": "Logo 最大宽度，实际等比缩放"},
+            "logo_h": {"default": "120", "range": "1-500", "desc": "Logo 最大高度，实际等比缩放"},
         },
         "文字参数": {
             "title_txt": {"default": "光崽档案", "range": "文字", "desc": "标题文字"},

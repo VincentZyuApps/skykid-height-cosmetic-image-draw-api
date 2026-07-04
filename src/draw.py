@@ -15,6 +15,19 @@ def paste_rgba(base: Image.Image, overlay: Image.Image, xy: tuple[int, int], siz
     base.paste(image, xy, image)
 
 
+def paste_rgba_contain(base: Image.Image, overlay: Image.Image, box: tuple[int, int, int, int]) -> tuple[int, int, int, int]:
+    x, y, width, height = box
+    if width <= 0 or height <= 0:
+        return (x, y, x, y)
+    ratio = min(width / overlay.width, height / overlay.height)
+    resized_size = (max(1, int(overlay.width * ratio)), max(1, int(overlay.height * ratio)))
+    image = overlay.resize(resized_size, Image.Resampling.LANCZOS)
+    paste_x = x + (width - resized_size[0]) // 2
+    paste_y = y + (height - resized_size[1]) // 2
+    base.paste(image, (paste_x, paste_y), image)
+    return (paste_x, paste_y, paste_x + resized_size[0], paste_y + resized_size[1])
+
+
 def draw_text_pair(
     draw: ImageDraw.ImageDraw,
     label: TextSpec,

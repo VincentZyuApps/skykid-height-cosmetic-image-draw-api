@@ -3,271 +3,627 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>所有可请求参数 - 身高生成器</title>
+    <title>身高装扮出图 API 参数台</title>
     <style>
         * {
+            box-sizing: border-box;
             margin: 0;
             padding: 0;
-            box-sizing: border-box;
         }
+
+        :root {
+            --page-bg-1: #bdf3ff;
+            --page-bg-2: #eefbff;
+            --page-bg-3: #dcecff;
+            --panel: rgba(255, 255, 255, 0.68);
+            --border: rgba(255, 255, 255, 0.58);
+            --line: rgba(92, 212, 249, 0.34);
+            --line-strong: rgba(21, 156, 196, 0.45);
+            --primary: #148fbd;
+            --primary-dark: #0f4254;
+            --muted: #5c7e8a;
+            --accent: #a96516;
+            --green: #278357;
+            --shadow: 0 8px 32px rgba(31, 132, 173, 0.24);
+            --soft-shadow: 0 4px 16px rgba(31, 132, 173, 0.14);
+            --halo: -1px -1px 0 rgba(255, 255, 255, 0.92),
+                    1px -1px 0 rgba(255, 255, 255, 0.92),
+                    -1px 1px 0 rgba(255, 255, 255, 0.92),
+                    1px 1px 0 rgba(255, 255, 255, 0.92),
+                    0 0 8px rgba(255, 255, 255, 0.76);
+        }
+
+        html {
+            min-height: 100%;
+            background: linear-gradient(135deg, var(--page-bg-1) 0%, var(--page-bg-2) 48%, var(--page-bg-3) 100%);
+        }
+
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: #0a0a0a;
-            color: #e0e0e0;
-            padding: 20px;
             min-height: 100vh;
+            color: var(--primary-dark);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+            line-height: 1.45;
+            background: linear-gradient(135deg, rgba(156, 236, 255, 0.7), rgba(255, 255, 255, 0.18) 52%, rgba(143, 185, 255, 0.38));
         }
-        .container {
-            max-width: 1400px;
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        code {
+            font-family: "Cascadia Mono", "Consolas", "SFMono-Regular", monospace;
+        }
+
+        .shell {
+            width: min(1480px, calc(100% - 32px));
             margin: 0 auto;
+            padding: 24px 0 36px;
         }
-        h1 {
-            text-align: center;
-            color: #fff;
-            margin-bottom: 10px;
-            font-size: 2.5rem;
-            font-weight: 300;
-        }
-        .subtitle {
-            text-align: center;
-            color: #888;
-            margin-bottom: 30px;
-            font-size: 1rem;
-        }
-        .subtitle code {
-            background: #1a1a1a;
-            padding: 2px 8px;
-            border-radius: 4px;
-            color: #4fc3f7;
-        }
-        .section {
-            background: #1a1a1a;
-            border-radius: 12px;
+
+        .hero {
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.65fr);
+            gap: 16px;
+            margin-bottom: 16px;
             padding: 20px;
-            margin-bottom: 20px;
-            border: 1px solid #2a2a2a;
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            background: var(--panel);
+            box-shadow: var(--shadow);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
         }
-        .section h2 {
-            color: #4fc3f7;
-            font-size: 1.4rem;
-            margin-bottom: 15px;
-            padding-bottom: 10px;
-            border-bottom: 1px solid #2a2a2a;
-            display: flex;
+
+        .hero-main {
+            min-width: 0;
+            padding: 18px 18px 16px;
+            border: 1px solid rgba(255, 255, 255, 0.48);
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.24);
+            box-shadow: var(--soft-shadow);
+        }
+
+        .kicker {
+            display: inline-flex;
             align-items: center;
+            gap: 8px;
+            min-height: 34px;
+            padding: 5px 13px;
+            border: 1px solid rgba(92, 212, 249, 0.38);
+            border-radius: 999px;
+            color: #127ea4;
+            background: rgba(92, 212, 249, 0.18);
+            font-size: 18px;
+            font-weight: 850;
+            text-shadow: var(--halo);
+        }
+
+        h1 {
+            margin-top: 14px;
+            color: var(--primary);
+            font-size: 64px;
+            line-height: 1.04;
+            font-weight: 900;
+            letter-spacing: 0;
+            text-shadow:
+                -2px -2px 0 #fff,
+                2px -2px 0 #fff,
+                -2px 2px 0 #fff,
+                2px 2px 0 #fff,
+                0 0 16px rgba(255, 255, 255, 0.9),
+                0 4px 20px rgba(92, 212, 249, 0.62);
+            filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.16));
+        }
+
+        .subtitle {
+            max-width: 900px;
+            margin-top: 12px;
+            color: #2c5f76;
+            font-size: 17px;
+            font-weight: 760;
+            text-shadow: var(--halo);
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 16px;
+        }
+
+        .action-link {
+            display: inline-flex;
+            align-items: center;
+            min-height: 38px;
+            padding: 8px 13px;
+            border: 1px solid rgba(92, 212, 249, 0.38);
+            border-radius: 8px;
+            color: var(--primary);
+            background: linear-gradient(135deg, rgba(92, 212, 249, 0.18), rgba(143, 185, 255, 0.16));
+            font-size: 14px;
+            font-weight: 850;
+            box-shadow: 0 2px 10px rgba(31, 132, 173, 0.12);
+        }
+
+        .action-link:hover,
+        .param-card:hover,
+        .resource-tag:hover,
+        .item-tag:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 7px 20px rgba(31, 132, 173, 0.2);
+        }
+
+        .hero-side {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 10px;
         }
-        .section h2 .badge {
-            font-size: 0.7rem;
-            background: #2a2a2a;
-            padding: 2px 10px;
-            border-radius: 12px;
-            color: #888;
+
+        .stat-card {
+            min-height: 118px;
+            padding: 14px;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: linear-gradient(135deg, rgba(92, 212, 249, 0.16), rgba(255, 255, 255, 0.42));
+            box-shadow: var(--soft-shadow);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
         }
-        .param-grid {
+
+        .stat-label {
+            color: #2c5f76;
+            font-size: 14px;
+            font-weight: 820;
+            text-shadow: var(--halo);
+        }
+
+        .stat-value {
+            margin-top: 6px;
+            color: var(--primary);
+            font-size: 36px;
+            line-height: 1;
+            font-weight: 900;
+            text-shadow:
+                -2px -2px 0 #fff,
+                2px -2px 0 #fff,
+                -2px 2px 0 #fff,
+                2px 2px 0 #fff,
+                0 3px 14px rgba(92, 212, 249, 0.42);
+        }
+
+        .section {
+            margin-top: 16px;
+            padding: 18px;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            background: var(--panel);
+            box-shadow: var(--shadow);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+        }
+
+        .section-head {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 14px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid rgba(92, 212, 249, 0.28);
+        }
+
+        h2 {
+            color: var(--primary);
+            font-size: 28px;
+            line-height: 1.1;
+            font-weight: 900;
+            letter-spacing: 0;
+            text-shadow:
+                -2px -2px 0 #fff,
+                2px -2px 0 #fff,
+                -2px 2px 0 #fff,
+                2px 2px 0 #fff,
+                0 0 12px rgba(255, 255, 255, 0.86),
+                0 3px 14px rgba(92, 212, 249, 0.38);
+        }
+
+        .badge {
+            flex: 0 0 auto;
+            padding: 5px 11px;
+            border: 1px solid rgba(92, 212, 249, 0.34);
+            border-radius: 999px;
+            color: #2c5f76;
+            background: rgba(255, 255, 255, 0.32);
+            font-size: 13px;
+            font-weight: 850;
+        }
+
+        .resource-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 12px;
         }
-        .param-item {
-            background: #222;
+
+        .resource-panel,
+        .note-box {
+            padding: 14px;
+            border: 1px solid rgba(92, 212, 249, 0.3);
             border-radius: 8px;
-            padding: 12px 15px;
-            border-left: 3px solid #4fc3f7;
-            transition: all 0.3s;
+            background: rgba(255, 255, 255, 0.34);
+            box-shadow: var(--soft-shadow);
         }
-        .param-item:hover {
-            background: #2a2a2a;
-            transform: translateX(4px);
+
+        .resource-label {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            margin-bottom: 10px;
+            color: #2c5f76;
+            font-size: 15px;
+            font-weight: 900;
+            text-shadow: var(--halo);
         }
-        .param-name {
-            font-weight: 600;
-            color: #fff;
-            font-size: 0.95rem;
-            font-family: 'Courier New', monospace;
+
+        .resource-path {
+            min-width: 0;
+            color: var(--muted);
+            font-size: 12px;
+            font-weight: 760;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
         }
-        .param-default {
-            color: #81c784;
-            font-size: 0.8rem;
-            margin-top: 4px;
-        }
-        .param-default span {
-            color: #aaa;
-        }
-        .param-range {
-            color: #ffb74d;
-            font-size: 0.8rem;
-            margin-top: 2px;
-        }
-        .param-range span {
-            color: #aaa;
-        }
-        .param-desc {
-            color: #bbb;
-            font-size: 0.85rem;
-            margin-top: 4px;
-        }
-        .resource-section {
-            margin-top: 10px;
-        }
-        .resource-tags {
+
+        .resource-tags,
+        .item-list {
             display: flex;
             flex-wrap: wrap;
             gap: 8px;
         }
-        .resource-tag {
-            background: #2a2a2a;
-            padding: 4px 12px;
-            border-radius: 16px;
-            font-size: 0.8rem;
-            color: #ccc;
-            border: 1px solid #333;
-        }
-        .resource-tag.highlight {
-            background: #1a3a2a;
-            border-color: #4caf50;
-            color: #81c784;
-        }
-        .resource-label {
-            color: #aaa;
-            font-size: 0.9rem;
-            margin-top: 10px;
-            margin-bottom: 6px;
-        }
-        .resource-label:first-of-type {
-            margin-top: 0;
-        }
-        .item-list {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 6px 12px;
-            margin: 8px 0 4px 0;
-        }
+
+        .resource-tag,
         .item-tag {
-            background: #1a2a3a;
-            padding: 2px 10px;
-            border-radius: 12px;
-            font-size: 0.8rem;
-            color: #4fc3f7;
-            border: 1px solid #2a3a4a;
-        }
-        .note-box {
-            background: #1a1a2a;
-            border: 1px solid #2a2a4a;
+            max-width: 100%;
+            padding: 6px 10px;
+            border: 1px solid rgba(92, 212, 249, 0.28);
             border-radius: 8px;
-            padding: 12px 16px;
+            color: var(--primary-dark);
+            background: rgba(255, 255, 255, 0.46);
+            font-size: 13px;
+            font-weight: 760;
+            overflow-wrap: anywhere;
+            transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+        }
+
+        .resource-tag.highlight {
+            color: var(--green);
+            border-color: rgba(39, 131, 87, 0.35);
+            background: rgba(235, 255, 246, 0.6);
+        }
+
+        .empty-tag {
+            color: var(--muted);
+            border-style: dashed;
+        }
+
+        .item-tag {
+            color: var(--primary);
+            background: linear-gradient(135deg, rgba(92, 212, 249, 0.16), rgba(255, 255, 255, 0.42));
+            font-weight: 850;
+        }
+
+        .note-box {
             margin-top: 12px;
-            color: #ccc;
-            font-size: 0.9rem;
+            color: #2c5f76;
+            font-size: 14px;
+            font-weight: 720;
         }
+
         .note-box strong {
-            color: #ffb74d;
+            color: var(--accent);
+            font-weight: 900;
         }
-        @media (max-width: 768px) {
-            .param-grid {
+
+        .note-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .note-grid code {
+            display: block;
+            padding: 8px 9px;
+            border: 1px solid rgba(92, 212, 249, 0.24);
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.46);
+            color: var(--primary-dark);
+            font-size: 12px;
+            overflow-wrap: anywhere;
+        }
+
+        .param-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(285px, 1fr));
+            gap: 10px;
+        }
+
+        .param-card {
+            min-height: 138px;
+            padding: 13px;
+            border: 1px solid rgba(92, 212, 249, 0.27);
+            border-left: 4px solid var(--line-strong);
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.42);
+            box-shadow: 0 2px 10px rgba(31, 132, 173, 0.1);
+            transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+        }
+
+        .param-card:hover {
+            background: rgba(255, 255, 255, 0.62);
+        }
+
+        .param-name {
+            color: var(--primary);
+            font-family: "Cascadia Mono", "Consolas", "SFMono-Regular", monospace;
+            font-size: 16px;
+            font-weight: 900;
+            overflow-wrap: anywhere;
+            text-shadow: var(--halo);
+        }
+
+        .param-meta {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 6px;
+            margin-top: 9px;
+        }
+
+        .param-line {
+            display: flex;
+            gap: 7px;
+            min-width: 0;
+            color: var(--primary-dark);
+            font-size: 13px;
+            font-weight: 740;
+        }
+
+        .param-key {
+            flex: 0 0 auto;
+            color: var(--muted);
+            font-weight: 850;
+        }
+
+        .param-default .param-value {
+            color: var(--green);
+        }
+
+        .param-range .param-value {
+            color: var(--accent);
+        }
+
+        .param-value {
+            min-width: 0;
+            overflow-wrap: anywhere;
+        }
+
+        .param-desc {
+            margin-top: 8px;
+            color: #2c5f76;
+            font-size: 13px;
+            font-weight: 700;
+            overflow-wrap: anywhere;
+        }
+
+        @media (max-width: 980px) {
+            .hero,
+            .resource-grid {
                 grid-template-columns: 1fr;
             }
+
+            .hero-side {
+                grid-template-columns: repeat(4, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 720px) {
+            .shell {
+                width: min(100% - 20px, 1480px);
+                padding-top: 10px;
+            }
+
+            .hero,
+            .section {
+                padding: 12px;
+                border-radius: 10px;
+            }
+
+            .hero-main {
+                padding: 14px;
+            }
+
+            .hero-side {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .stat-card {
+                min-height: 92px;
+                padding: 10px;
+            }
+
+            .stat-value {
+                font-size: 28px;
+            }
+
+            .section-head {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            h2 {
+                font-size: 23px;
+            }
+
             h1 {
-                font-size: 1.8rem;
+                font-size: 42px;
+            }
+
+            .param-grid {
+                grid-template-columns: 1fr;
             }
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>🎨 身高生成器 - 参数列表</h1>
-        <p class="subtitle">
-            所有可请求参数及其说明 | 访问 <code>/img?参数=值</code> 生成壁纸
-            <br>示例：<code>/img?bg=sky.jpg&title_txt=我的档案&user_name=青柠</code>
-        </p>
-
-        <!-- 可用资源 -->
-        <div class="section">
-            <h2>📁 可用资源</h2>
-            <div class="resource-section">
-                <div class="resource-label">🖼️ 壁纸文件 (bg/)：</div>
-                <div class="resource-tags" style="margin: 4px 0 10px 0;">
-                    {% for bg in bgs %}
-                    <span class="resource-tag">{{ bg }}</span>
-                    {% else %}
-                    <span class="resource-tag" style="color:#888;">暂无壁纸文件</span>
-                    {% endfor %}
-                </div>
-                
-                <div class="resource-label">🖼️ Logo文件 (logo/)：</div>
-                <div class="resource-tags" style="margin: 4px 0 10px 0;">
-                    {% for logo in logos %}
-                    <span class="resource-tag highlight">{{ logo }}</span>
-                    {% else %}
-                    <span class="resource-tag" style="color:#888;">暂无Logo文件</span>
-                    {% endfor %}
-                </div>
-                
-                <div class="resource-label">🖼️ LastImage文件 (lastimage/)：</div>
-                <div class="resource-tags" style="margin: 4px 0 10px 0;">
-                    {% for img in lastimages %}
-                    <span class="resource-tag">{{ img }}</span>
-                    {% else %}
-                    <span class="resource-tag" style="color:#888;">暂无LastImage文件</span>
-                    {% endfor %}
-                </div>
-                
-                <div class="resource-label">🔤 字体文件 (ttf/)：</div>
-                <div class="resource-tags" style="margin: 4px 0 0 0;">
-                    {% for font in fonts %}
-                    <span class="resource-tag highlight">{{ font }}</span>
-                    {% else %}
-                    <span class="resource-tag" style="color:#888;">暂无字体文件</span>
-                    {% endfor %}
+    <main class="shell">
+        <section class="hero">
+            <div class="hero-main">
+                <div class="kicker">✨ Skykid Draw API</div>
+                <h1>身高装扮出图参数台</h1>
+                <p class="subtitle">
+                    查看可用资源、装扮字段和所有 URL 参数。生成页面用 <code>/img</code>，直接返回图片文件用 <code>/img/file</code>。
+                </p>
+                <div class="hero-actions">
+                    <a class="action-link" href="/img" target="_blank">打开默认预览</a>
+                    <a class="action-link" href="/img/file" target="_blank">打开默认图片</a>
+                    <a class="action-link" href="/img?bg_x=1280&bg_y=720&title_txt=光崽档案" target="_blank">1280x720 示例</a>
                 </div>
             </div>
-        </div>
+            <div class="hero-side" aria-label="资源概览">
+                <div class="stat-card">
+                    <div class="stat-label">背景图</div>
+                    <div class="stat-value">{{ bgs|length }}</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">装扮项</div>
+                    <div class="stat-value">{{ ITEM_NAMES|length }}</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">Logo</div>
+                    <div class="stat-value">{{ logos|length }}</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">字体</div>
+                    <div class="stat-value">{{ fonts|length }}</div>
+                </div>
+            </div>
+        </section>
 
-        <!-- 装备列表 -->
-        <div class="section">
-            <h2>🎯 装备项列表</h2>
+        <section class="section">
+            <div class="section-head">
+                <h2>📁 可用资源</h2>
+                <span class="badge">assets 目录</span>
+            </div>
+            <div class="resource-grid">
+                <div class="resource-panel">
+                    <div class="resource-label">
+                        <span>🖼️ 背景图</span>
+                        <code class="resource-path">assets/background</code>
+                    </div>
+                    <div class="resource-tags">
+                        {% for bg in bgs %}
+                        <span class="resource-tag">{{ bg }}</span>
+                        {% else %}
+                        <span class="resource-tag empty-tag">暂无背景图</span>
+                        {% endfor %}
+                    </div>
+                </div>
+
+                <div class="resource-panel">
+                    <div class="resource-label">
+                        <span>🏷️ Logo</span>
+                        <code class="resource-path">assets/logo</code>
+                    </div>
+                    <div class="resource-tags">
+                        {% for logo in logos %}
+                        <span class="resource-tag highlight">{{ logo }}</span>
+                        {% else %}
+                        <span class="resource-tag empty-tag">暂无 Logo</span>
+                        {% endfor %}
+                    </div>
+                </div>
+
+                <div class="resource-panel">
+                    <div class="resource-label">
+                        <span>🌟 Selected</span>
+                        <code class="resource-path">assets/logo/selected</code>
+                    </div>
+                    <div class="resource-tags">
+                        {% for img in lastimages %}
+                        <span class="resource-tag">{{ img }}</span>
+                        {% else %}
+                        <span class="resource-tag empty-tag">暂无 selected 图片</span>
+                        {% endfor %}
+                    </div>
+                </div>
+
+                <div class="resource-panel">
+                    <div class="resource-label">
+                        <span>🔤 字体</span>
+                        <code class="resource-path">assets/fonts</code>
+                    </div>
+                    <div class="resource-tags">
+                        {% for font in fonts %}
+                        <span class="resource-tag highlight">{{ font }}</span>
+                        {% else %}
+                        <span class="resource-tag empty-tag">暂无字体文件</span>
+                        {% endfor %}
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-head">
+                <h2>🎯 装扮项列表</h2>
+                <span class="badge">{{ ITEM_NAMES|length }} 项</span>
+            </div>
             <div class="item-list">
                 {% for item in ITEM_NAMES %}
-                <span class="item-tag">{{ item }} ({{ ITEM_TXT_DEFAULT.get(item, item) }})</span>
+                <span class="item-tag">{{ item }} · {{ ITEM_TXT_DEFAULT.get(item, item) }}</span>
                 {% endfor %}
             </div>
             <div class="note-box">
-                <strong>💡 提示：</strong>
-                每个装备项都支持以下参数：<br>
-                <code>装备名_name</code> - 图片名称（ID数字或文字名）<br>
-                <code>装备名_x</code> / <code>装备名_y</code> - 位置坐标<br>
-                <code>装备名_w</code> / <code>装备名_h</code> - 图片尺寸<br>
-                <code>装备名_mumber</code> - 显示顺序（1-9）<br>
-                <code>装备名_bg_op</code> - 背景透明度<br>
-                <code>装备名_bg_cr</code> - 背景圆角<br>
-                <code>装备名_bg_square</code> - 背景是否方形<br>
-                <code>装备名-txt_name</code> - <strong>true</strong>显示完整信息（基础名称:具体名称），<strong>false/未设置</strong>只显示基础名称<br>
-                <code>装备名-txt_txt</code> - 自定义基础名称<br>
-                <code>装备名-txt_color</code> - 文字颜色<br>
-                <code>装备名-txt_size</code> - 文字字号<br>
-                <code>装备名-txt_font</code> - 文字字体
+                <strong>💡 参数规则：</strong>每个装扮项都支持图片、位置、尺寸、背景和标签参数。
+                <div class="note-grid">
+                    <code>body_name / hair_name / mask_name</code>
+                    <code>body_x / body_y / body_w / body_h</code>
+                    <code>body_bg_op / body_bg_cr / body_bg_square</code>
+                    <code>body-txt_name / body-txt_txt / body-txt_color</code>
+                </div>
             </div>
-        </div>
+        </section>
 
-        <!-- 参数列表 -->
         {% for category, items in params.items() %}
-        <div class="section">
-            <h2>
-                {{ category }}
+        <section class="section">
+            <div class="section-head">
+                <h2>{{ category }}</h2>
                 <span class="badge">{{ items|length }} 个参数</span>
-            </h2>
+            </div>
             <div class="param-grid">
                 {% for param_name, param_info in items.items() %}
-                <div class="param-item">
+                <article class="param-card">
                     <div class="param-name">{{ param_name }}</div>
-                    <div class="param-default"><span>默认：</span>{{ param_info.default }}</div>
-                    <div class="param-range"><span>范围：</span>{{ param_info.range }}</div>
+                    <div class="param-meta">
+                        <div class="param-line param-default">
+                            <span class="param-key">默认</span>
+                            <span class="param-value">{{ param_info.default }}</span>
+                        </div>
+                        <div class="param-line param-range">
+                            <span class="param-key">范围</span>
+                            <span class="param-value">{{ param_info.range }}</span>
+                        </div>
+                    </div>
                     <div class="param-desc">{{ param_info.desc }}</div>
-                </div>
+                </article>
                 {% endfor %}
             </div>
-        </div>
+        </section>
         {% endfor %}
-    </div>
+    </main>
 </body>
 </html>

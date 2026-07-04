@@ -25,7 +25,7 @@ render:
 #    例：selected/LOGO.光遇.png => assets/logo/selected/LOGO.光遇.png
 brand:
   logo: "selected/LOGO.光遇.png"
-  # 📏 logo 显示尺寸和相对面板左上角的偏移
+  # 📏 logo 最大显示盒子，实际会等比缩放并居中，避免横向/竖向 logo 被压扁
   logo_width: 120
   logo_height: 120
   logo_offset: 50

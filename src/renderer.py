@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw, ImageFilter
 
 from .assets import load_background, load_logo, load_selected
 from .config import cfg
-from .draw import draw_cosmetic, draw_gradient_line, draw_text_pair, paste_rgba
+from .draw import draw_cosmetic, draw_gradient_line, draw_text_pair, paste_rgba, paste_rgba_contain
 from .image import image_to_jpeg_bytes
 from .schemas import RenderParams, TextSpec
 from .text import current_timestamp, get_font, gray, parse_color, truncate_text
@@ -59,7 +59,7 @@ def _draw_logo(canvas: Image.Image, params: RenderParams) -> None:
     offset = cfg("brand", "logo_offset", 50)
     x = params.logo.x if params.logo.x is not None else params.panel.x - offset
     y = params.logo.y if params.logo.y is not None else params.panel.y - offset
-    paste_rgba(canvas, logo, (x, y), (params.logo.width, params.logo.height))
+    paste_rgba_contain(canvas, logo, (x, y, params.logo.width, params.logo.height))
 
 
 def _draw_header(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
