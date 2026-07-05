@@ -48,6 +48,8 @@ cp ./config/config.example.yaml ./config/config.yaml
 
 ```bash
 uv run python -m uvicorn src.main:app --host 0.0.0.0 --port 60704
+# 如果需要watch文件自动重启：
+uv run python -m uvicorn src.main:app --host 0.0.0.0 --port 60704 --reload
 ```
 
 启动后访问：

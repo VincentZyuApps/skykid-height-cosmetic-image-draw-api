@@ -16,6 +16,7 @@ templates/**/*.html text eol=lf
 
 # Treat resource payloads as binary so Git never rewrites bytes.
 assets/** -text
+assets/json/outfit_data.json text eol=lf linguist-language=JSON linguist-detectable=true
 assets/**/*.json text eol=lf
 assets/**/*.html text eol=lf
 
