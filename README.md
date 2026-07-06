@@ -108,11 +108,11 @@ uv run python -m compileall ./src
 │   ├── background/          # 背景图，原 bg
 │   ├── cosmetic/            # 装扮资源，原 image
 │   │   ├── image-id/
-│   │   └── image-txt/
+│   │   ├── image-txt/
+│   │   └── json/
+│   │       └── cosmetic_data.json
 │   ├── fonts/
 │   │   └── LXGWWenKaiMono-Regular.ttf
-│   ├── json/
-│   │   └── outfit_data.json
 │   └── logo/
 │       └── selected/        # 原 lastimage，现在叫 selected
 ├── config/

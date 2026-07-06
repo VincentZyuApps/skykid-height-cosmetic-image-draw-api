@@ -106,7 +106,7 @@ def _draw_metrics(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
         (params.max_height_label, params.max_height),
     ]
     start_x = p.x + int(p.width * 0.08)
-    start_y = p.y + int(p.height * 0.62)
+    start_y = p.y + int(p.height * 0.66)
     gap = max(210, int(p.width * 0.18))
     for index, (label, value) in enumerate(metrics):
         x = value.x if value.x is not None else start_x + index * gap

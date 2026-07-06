@@ -15,6 +15,14 @@ app.mount("/assets", StaticFiles(directory=str(ASSETS_DIR)), name="assets")
 templates = Jinja2Templates(directory=str(TEMPLATES_DIR))
 
 
+@app.middleware("http")
+async def cache_font_assets(request: Request, call_next):
+    response = await call_next(request)
+    if request.url.path.startswith("/assets/fonts/"):
+        response.headers["Cache-Control"] = "public, max-age=31536000, immutable"
+    return response
+
+
 @app.get("/", response_class=HTMLResponse)
 def index(request: Request):
     return templates.TemplateResponse(request, "all.html", _all_context(request))

@@ -10,13 +10,13 @@ from PIL import Image
 
 from .config import (
     BACKGROUND_DIR,
+    COSMETIC_DATA_FILE,
     COSMETIC_ID_DIR,
     COSMETIC_TEXT_DIR,
     FONT_DIR,
     IMAGE_EXTENSIONS,
     LOGO_DIR,
     NO_IMAGE_FILE,
-    OUTFIT_DATA_FILE,
     SELECTED_DIR,
 )
 from .image import ensure_rgba, load_local_image, load_url_image, resize_and_crop
@@ -126,10 +126,10 @@ def load_cosmetic(item: str, name: str | None) -> Image.Image | None:
 
 @lru_cache(maxsize=1)
 def outfit_data() -> dict:
-    if not OUTFIT_DATA_FILE.exists():
+    if not COSMETIC_DATA_FILE.exists():
         return {}
     try:
-        with OUTFIT_DATA_FILE.open("r", encoding="utf-8") as fp:
+        with COSMETIC_DATA_FILE.open("r", encoding="utf-8") as fp:
             data = json.load(fp)
         return data if isinstance(data, dict) else {}
     except (OSError, json.JSONDecodeError):

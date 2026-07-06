@@ -1,7 +1,7 @@
-# Normalize normal project text files.
+# 📄 全局文本文件自动检测换行符
 * text=auto
 
-# Keep source, docs, and config files as LF across platforms.
+# 💻 源码、文档、配置文件统一 LF 换行
 *.py text eol=lf
 *.md text eol=lf
 *.txt text eol=lf
@@ -12,14 +12,18 @@
 *.html text eol=lf
 .gitattributes text eol=lf
 .gitignore text eol=lf
-templates/**/*.html text eol=lf
 
-# Treat resource payloads as binary so Git never rewrites bytes.
+# 🎨 资源文件默认按二进制处理，防止字节被改写
 assets/** -text
-assets/json/outfit_data.json text eol=lf linguist-language=JSON linguist-detectable=true
-assets/**/*.json text eol=lf
-assets/**/*.html text eol=lf
 
+# 📊 资源目录下的 JSON / HTML 恢复为文本并加入语言统计
+assets/**/*.json text eol=lf linguist-detectable=true
+assets/**/*.html text eol=lf linguist-detectable=true
+
+# 🚫 JSON 备份文件排除语言统计
+assets/**/*.bak.*.json -text linguist-detectable=false
+
+# 🖼️ 图片文件按二进制处理
 *.png binary
 *.jpg binary
 *.jpeg binary
@@ -27,11 +31,13 @@ assets/**/*.html text eol=lf
 *.bmp binary
 *.webp binary
 *.ico binary
+
+# 📦 压缩包按二进制处理
 *.zip binary
 *.7z binary
 *.rar binary
 
-# Font files are binary. Do not let line-ending filters touch them.
+# 🔤 字体文件按二进制处理，不要让换行符过滤器碰它们
 *.ttf binary
 *.otf binary
 *.ttc binary
