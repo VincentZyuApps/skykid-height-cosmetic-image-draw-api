@@ -55,39 +55,51 @@ uv run python -m uvicorn src.main:app --host 0.0.0.0 --port 60704 --reload
 启动后访问：
 
 ```bash
-http://127.0.0.1:60704/all
+http://127.0.0.1:60704/
 ```
 
 ## 🔌 API
 
-参数说明页：
+文档入口：
 
 ```bash
-GET /all
+GET /
 ```
 
-HTML 图片页，兼容旧版查询参数：
+完整 API 参数索引：
 
 ```bash
-GET /img
+GET /params-doc
+```
+
+Koishi 插件 `imageApiExtraQueryParams` 填写手册：
+
+```bash
+GET /koishi-query-doc
+```
+
+HTML 预览页：
+
+```bash
+GET /preview-html
 ```
 
 直接返回 JPEG 图片，推荐给机器人调用：
 
 ```bash
-GET /img/file
+GET /img/render
 ```
 
 随机返回一张背景原图：
 
 ```bash
-GET /img/raw
+GET /img/background
 ```
 
 示例：
 
 ```bash
-http://127.0.0.1:60704/img/file?bg_x=640&bg_y=360&body_name=9501707&body-txt_name=true
+http://127.0.0.1:60704/img/render?bg_x=640&bg_y=360&body_name=9501707&body-txt_name=true
 ```
 
 ## ✅ 开发验证
@@ -119,14 +131,17 @@ uv run python -m compileall ./src
 │   ├── config.example.yaml  # 示例配置，提交到 git
 │   └── config.yaml          # 本地配置，不提交
 ├── templates/
-│   ├── all.html
-│   └── page.html
+│   ├── index.html
+│   ├── koishi_query_doc.html
+│   ├── params_doc.html
+│   └── preview.html
 └── src/
     ├── assets.py
     ├── config.py
     ├── draw.py
     ├── image.py
     ├── main.py
+    ├── param_docs.py
     ├── params.py
     ├── renderer.py
     ├── schemas.py

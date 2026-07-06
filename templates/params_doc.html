@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>身高装扮出图 API 参数台</title>
+    <title>API 参数索引</title>
     <style>
         * {
             box-sizing: border-box;
@@ -155,31 +155,6 @@
             font-size: 14px;
             font-weight: 850;
             box-shadow: 0 2px 10px rgba(31, 132, 173, 0.12);
-        }
-
-        .font-toggle {
-            position: fixed;
-            right: 18px;
-            bottom: 18px;
-            z-index: 20;
-            min-height: 38px;
-            padding: 8px 13px;
-            border: 1px solid rgba(92, 212, 249, 0.44);
-            border-radius: 8px;
-            color: var(--primary);
-            background: rgba(255, 255, 255, 0.78);
-            font-family: var(--page-font);
-            font-size: 14px;
-            font-weight: 850;
-            box-shadow: 0 6px 18px rgba(31, 132, 173, 0.2);
-            cursor: pointer;
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-        }
-
-        .font-toggle:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 9px 24px rgba(31, 132, 173, 0.26);
         }
 
         .action-link:hover,
@@ -515,28 +490,24 @@
             .param-grid {
                 grid-template-columns: 1fr;
             }
-
-            .font-toggle {
-                right: 10px;
-                bottom: 10px;
-            }
         }
     </style>
 </head>
 <body>
-    <button class="font-toggle" id="fontToggle" type="button" aria-pressed="false">使用字体</button>
     <main class="shell">
         <section class="hero">
             <div class="hero-main">
                 <div class="kicker">✨ Skykid Draw API</div>
-                <h1>身高装扮出图参数台</h1>
+                <h1>API 参数索引</h1>
                 <p class="subtitle">
-                    查看可用资源、装扮字段和所有 URL 参数。生成页面用 <code>/img</code>，直接返回图片文件用 <code>/img/file</code>。
+                    查看可用资源、装扮字段和所有 URL 查询参数。Koishi 插件用户建议先看 <code>/koishi-query-doc</code>，完整参数索引用当前页面。
                 </p>
                 <div class="hero-actions">
-                    <a class="action-link" href="/img" target="_blank">打开默认预览</a>
-                    <a class="action-link" href="/img/file" target="_blank">打开默认图片</a>
-                    <a class="action-link" href="/img?bg_x=1280&bg_y=720&title_txt=光崽档案" target="_blank">1280x720 示例</a>
+                    <a class="action-link" href="/koishi-query-doc" target="_blank">Koishi 填写手册</a>
+                    <a class="action-link" href="/preview-html" target="_blank">打开 HTML 预览</a>
+                    <a class="action-link" href="/img/render" target="_blank">打开渲染图片</a>
+                    <a class="action-link" href="/img/background" target="_blank">打开随机背景</a>
+                    <a class="action-link" href="/preview-html?bg_x=1280&bg_y=720&title_txt=光崽档案" target="_blank">1280x720 示例</a>
                 </div>
             </div>
             <div class="hero-side" aria-label="资源概览">
@@ -671,45 +642,6 @@
         </section>
         {% endfor %}
     </main>
-    <script>
-        (() => {
-            const button = document.getElementById("fontToggle");
-            if (!button) {
-                return;
-            }
-
-            const applyMode = (mode) => {
-                const useFont = mode === "font";
-                document.body.dataset.fontMode = useFont ? "font" : "system";
-                button.textContent = useFont ? "使用系统默认" : "使用字体";
-                button.setAttribute("aria-pressed", String(useFont));
-            };
-
-            const ensureFontLoaded = () => {
-                if (document.getElementById("customPageFont")) {
-                    return;
-                }
-                const style = document.createElement("style");
-                style.id = "customPageFont";
-                style.textContent = `
-                    @font-face {
-                        font-family: "LXGWWenKaiMono";
-                        src: url("/assets/fonts/LXGWWenKaiMono-Regular.ttf") format("truetype");
-                        font-display: swap;
-                    }
-                `;
-                document.head.appendChild(style);
-            };
-
-            applyMode("system");
-            button.addEventListener("click", () => {
-                const nextMode = document.body.dataset.fontMode === "font" ? "system" : "font";
-                if (nextMode === "font") {
-                    ensureFontLoaded();
-                }
-                applyMode(nextMode);
-            });
-        })();
-    </script>
+    {% include "partials/font_toggle.html" %}
 </body>
 </html>
