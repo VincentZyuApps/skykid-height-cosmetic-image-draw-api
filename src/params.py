@@ -7,10 +7,12 @@ from .schemas import CosmeticSpec, LineSpec, LogoSpec, Rect, RenderParams, Selec
 
 
 def _raw(query: QueryParams, key: str, default=None):
+    """🧾 从 query 中读取原始字符串参数。"""
     return query.get(key, default)
 
 
 def _int(query: QueryParams, key: str, default: int | None, min_value: int | None = None, max_value: int | None = None) -> int | None:
+    """🔢 从 query 中读取整数参数，并按范围裁剪。"""
     value = query.get(key)
     if value is None or value == "":
         result = default
@@ -29,6 +31,7 @@ def _int(query: QueryParams, key: str, default: int | None, min_value: int | Non
 
 
 def _bool(query: QueryParams, key: str, default: bool = False) -> bool:
+    """✅ 从 query 中读取布尔参数。"""
     value = query.get(key)
     if value is None:
         return default
@@ -46,6 +49,7 @@ def _metric(
     color: str = "(255,255,255)",
     long_default: int = 150,
 ) -> tuple[TextSpec, TextSpec]:
+    """📊 解析一组身高数值和对应标签文本参数。"""
     value = TextSpec(
         text=_raw(query, f"{prefix}_txt", default_text),
         font=_raw(query, f"{prefix}_font", None),
@@ -68,6 +72,7 @@ def _metric(
 
 
 def _cosmetics(query: QueryParams) -> dict[str, CosmeticSpec]:
+    """🧢 解析所有装扮图片和装扮文字参数。"""
     result: dict[str, CosmeticSpec] = {}
     for item in ITEM_NAMES:
         name = _raw(query, f"{item}_name", None)
@@ -101,6 +106,7 @@ def _cosmetics(query: QueryParams) -> dict[str, CosmeticSpec]:
 
 
 def parse_params(query: QueryParams) -> RenderParams:
+    """🧭 把 URL query 统一解析成渲染参数对象。"""
     width = _int(query, "bg_x", cfg("render", "width", 1920), 1, 3840) or 1920
     height = _int(query, "bg_y", cfg("render", "height", 1080), 1, 2160) or 1080
     panel_x = _int(query, "x", cfg("render", "panel_x", 125), 0, width - 1) or 0

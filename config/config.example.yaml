@@ -19,6 +19,8 @@ render:
   panel_radius: 60
   panel_opacity: 40
   blur_radius: 30
+  # 🏷️ 未知装扮是否显示完整 ID；false 时 未知装扮(123456) 显示为 未知装扮(123...)
+  show_full_unknown_outfit_id: false
 
 # 🏷️ 品牌信息：顶部 logo、标题和用户名
 # 📁 logo 路径相对 assets/logo

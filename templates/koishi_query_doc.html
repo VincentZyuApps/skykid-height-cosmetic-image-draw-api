@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Koishi ExtraQueryParams 填写手册</title>
+    {% include "partials/favicon.html" %}
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         :root {
@@ -103,14 +104,174 @@
             font-size: 13px;
             font-weight: 760;
         }
+        .builder-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1.18fr) minmax(320px, 0.82fr);
+            gap: 14px;
+            align-items: start;
+        }
+        .builder-panel {
+            padding: 14px;
+            border: 1px solid rgba(92,212,249,0.28);
+            border-radius: 8px;
+            background: rgba(255,255,255,0.42);
+        }
+        .builder-block + .builder-block { margin-top: 16px; }
+        .builder-title {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 9px;
+            color: #0f4254;
+            font-size: 15px;
+            font-weight: 900;
+        }
+        .builder-title small {
+            color: #527a8b;
+            font-size: 12px;
+            font-weight: 750;
+        }
+        .field-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+        }
+        .field > label {
+            display: block;
+            color: #2c5f76;
+            font-size: 13px;
+            font-weight: 850;
+        }
+        .field > label code {
+            display: block;
+            margin-top: 1px;
+            color: #148fbd;
+            font-size: 12px;
+            font-weight: 800;
+        }
+        .field input,
+        .import-box,
+        .output-box {
+            width: 100%;
+            border: 1px solid rgba(92,212,249,0.34);
+            border-radius: 8px;
+            color: #0f4254;
+            background: rgba(255,255,255,0.62);
+            font-family: var(--code-font);
+            font-size: 13px;
+            outline: none;
+        }
+        .field input {
+            min-height: 38px;
+            margin-top: 5px;
+            padding: 8px 9px;
+        }
+        .field input:focus,
+        .import-box:focus,
+        .output-box:focus {
+            border-color: rgba(20,143,189,0.72);
+            box-shadow: 0 0 0 3px rgba(20,143,189,0.12);
+        }
+        .import-box,
+        .output-box {
+            min-height: 76px;
+            padding: 10px;
+            resize: vertical;
+        }
+        .output-box {
+            min-height: 68px;
+            background: rgba(255,255,255,0.72);
+        }
+        .check-list {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 8px;
+        }
+        .check-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            min-height: 36px;
+            padding: 7px 9px;
+            border: 1px solid rgba(92,212,249,0.26);
+            border-radius: 8px;
+            background: rgba(255,255,255,0.46);
+            color: #0f4254;
+            font-size: 13px;
+            font-weight: 820;
+        }
+        .check-item input { width: 16px; height: 16px; }
+        .custom-row {
+            display: grid;
+            grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.2fr) auto;
+            gap: 8px;
+            margin-top: 8px;
+        }
+        .custom-row input {
+            width: 100%;
+            min-height: 36px;
+            padding: 8px 9px;
+            border: 1px solid rgba(92,212,249,0.34);
+            border-radius: 8px;
+            color: #0f4254;
+            background: rgba(255,255,255,0.62);
+            font-family: var(--code-font);
+            font-size: 13px;
+        }
+        .mini-button,
+        .copy-button {
+            min-height: 34px;
+            padding: 7px 10px;
+            border: 1px solid rgba(92,212,249,0.38);
+            border-radius: 8px;
+            color: #0f6f93;
+            background: rgba(255,255,255,0.58);
+            font-family: var(--page-font);
+            font-size: 13px;
+            font-weight: 850;
+            cursor: pointer;
+        }
+        .mini-button:hover,
+        .copy-button:hover { background: rgba(235,250,255,0.82); }
+        .builder-actions,
+        .output-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 9px;
+        }
+        .output-group + .output-group { margin-top: 13px; }
+        .output-label {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin-bottom: 5px;
+            color: #0f4254;
+            font-size: 13px;
+            font-weight: 900;
+        }
+        .builder-status {
+            min-height: 20px;
+            margin-top: 8px;
+            color: #527a8b;
+            font-size: 13px;
+            font-weight: 760;
+        }
         @media (max-width: 760px) {
             .shell { width: min(100% - 20px, 1180px); padding-top: 10px; }
             .hero, .section { padding: 15px; }
             .grid { grid-template-columns: 1fr; }
+            .builder-layout,
+            .field-grid,
+            .check-list,
+            .custom-row { grid-template-columns: 1fr; }
         }
     </style>
 </head>
 <body>
+    {% include "partials/home_link.html" %}
     <main class="shell">
         <section class="hero">
             <div class="kicker">🌐 Koishi imageApiExtraQueryParams</div>
@@ -124,6 +285,203 @@
                 <a class="button" href="/preview-html" target="_blank">HTML 预览</a>
                 <a class="button" href="/img/render" target="_blank">渲染图片</a>
                 <a class="button" href="/docs" target="_blank">FastAPI Docs</a>
+            </div>
+        </section>
+
+        <section class="section" id="query-builder">
+            <h2>参数生成器</h2>
+            <p>只输出你填过或勾选过的字段。这里不会读取或列出背景、Logo、装扮 JSON、装扮图片等服务端资源。</p>
+            <div class="builder-layout" style="margin-top: 12px;">
+                <div class="builder-panel">
+                    <div class="builder-block">
+                        <div class="builder-title">
+                            <span>导入已有参数</span>
+                            <small>支持 query 片段、?query、完整 URL</small>
+                        </div>
+                        <textarea class="import-box" id="importInput" placeholder="gm=20&title_txt=光崽档案 或 http://localhost:60704/img/render?gm=20"></textarea>
+                        <div class="builder-actions">
+                            <button class="mini-button" type="button" id="parseImport">解析并回填</button>
+                            <button class="mini-button" type="button" id="resetBuilder">清空</button>
+                        </div>
+                    </div>
+
+                    <div class="builder-block">
+                        <div class="builder-title">
+                            <span>常用文字</span>
+                            <small>留空则不输出</small>
+                        </div>
+                        <div class="field-grid">
+                            <div class="field">
+                                <label>标题文字 <code>title_txt</code></label>
+                                <input data-param="title_txt" type="text" placeholder="光崽档案">
+                            </div>
+                            <div class="field">
+                                <label>用户名 <code>user_name</code></label>
+                                <input data-param="user_name" type="text" placeholder="青柠">
+                            </div>
+                            <div class="field">
+                                <label>标题颜色 <code>title_color</code></label>
+                                <input data-param="title_color" type="text" placeholder="gold / #ffd64c / (254,216,76)">
+                            </div>
+                            <div class="field">
+                                <label>用户名颜色 <code>user_color</code></label>
+                                <input data-param="user_color" type="text" placeholder="#ffffff">
+                            </div>
+                            <div class="field">
+                                <label>标题字号 <code>title_size</code></label>
+                                <input data-param="title_size" type="number" min="8" max="200" placeholder="80">
+                            </div>
+                            <div class="field">
+                                <label>用户名字号 <code>user_size</code></label>
+                                <input data-param="user_size" type="number" min="8" max="200" placeholder="24">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="builder-block">
+                        <div class="builder-title">
+                            <span>画面和面板</span>
+                            <small>这些字段会覆盖 Koishi 自动值</small>
+                        </div>
+                        <div class="field-grid">
+                            <div class="field">
+                                <label>输出宽度 <code>bg_x</code></label>
+                                <input data-param="bg_x" type="number" min="1" max="3840" placeholder="1920">
+                            </div>
+                            <div class="field">
+                                <label>输出高度 <code>bg_y</code></label>
+                                <input data-param="bg_y" type="number" min="1" max="2160" placeholder="1080">
+                            </div>
+                            <div class="field">
+                                <label>背景模糊 <code>gm</code></label>
+                                <input data-param="gm" type="number" min="0" max="100" placeholder="30">
+                            </div>
+                            <div class="field">
+                                <label>面板透明度 <code>op</code></label>
+                                <input data-param="op" type="number" min="0" max="100" placeholder="40">
+                            </div>
+                            <div class="field">
+                                <label>面板圆角 <code>cr</code></label>
+                                <input data-param="cr" type="number" min="0" max="200" placeholder="60">
+                            </div>
+                            <div class="field">
+                                <label>面板宽度 <code>w</code></label>
+                                <input data-param="w" type="number" min="1" placeholder="1670">
+                            </div>
+                            <div class="field">
+                                <label>面板 X <code>x</code></label>
+                                <input data-param="x" type="number" min="0" placeholder="125">
+                            </div>
+                            <div class="field">
+                                <label>面板 Y <code>y</code></label>
+                                <input data-param="y" type="number" min="0" placeholder="85">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="builder-block">
+                        <div class="builder-title">
+                            <span>身高数值样式</span>
+                            <small>只改显示样式，不改查询结果</small>
+                        </div>
+                        <div class="field-grid">
+                            <div class="field">
+                                <label>当前身高颜色 <code>currentHeight_color</code></label>
+                                <input data-param="currentHeight_color" type="text" placeholder="gold">
+                            </div>
+                            <div class="field">
+                                <label>当前身高字号 <code>currentHeight_size</code></label>
+                                <input data-param="currentHeight_size" type="number" min="8" max="200" placeholder="120">
+                            </div>
+                            <div class="field">
+                                <label>当前身高小数 <code>currentHeight_dp</code></label>
+                                <input data-param="currentHeight_dp" type="number" min="0" max="20" placeholder="5">
+                            </div>
+                            <div class="field">
+                                <label>s 值小数 <code>scale_dp</code></label>
+                                <input data-param="scale_dp" type="number" min="0" max="20" placeholder="10">
+                            </div>
+                            <div class="field">
+                                <label>h 值小数 <code>height_dp</code></label>
+                                <input data-param="height_dp" type="number" min="0" max="20" placeholder="10">
+                            </div>
+                            <div class="field">
+                                <label>隐藏 Logo <code>logo=</code></label>
+                                <label class="check-item">
+                                    <input data-param="logo" data-value="" type="checkbox">
+                                    输出空 logo 参数
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="builder-block">
+                        <div class="builder-title">
+                            <span>装扮标签显示具体名称</span>
+                            <small>不会覆盖装扮图片</small>
+                        </div>
+                        <div class="check-list">
+                            {% for item in ITEM_NAMES %}
+                            <label class="check-item">
+                                <input data-param="{{ item }}-txt_name" data-value="true" type="checkbox">
+                                {{ item }} · {{ ITEM_TXT_DEFAULT.get(item, item) }}
+                            </label>
+                            {% endfor %}
+                        </div>
+                    </div>
+
+                    <div class="builder-block">
+                        <div class="builder-title">
+                            <span>自定义参数</span>
+                            <small>可手动填写未列出的字段</small>
+                        </div>
+                        <div id="customRows"></div>
+                        <div class="builder-actions">
+                            <button class="mini-button" type="button" id="addCustom">新增一行</button>
+                        </div>
+                    </div>
+                </div>
+
+                <aside class="builder-panel">
+                    <div class="output-group">
+                        <div class="output-label">
+                            <span>Koishi 配置值 <small>已 URL 编码</small></span>
+                            <button class="copy-button" type="button" data-copy-target="koishiOutput">复制</button>
+                        </div>
+                        <textarea class="output-box" id="koishiOutput" readonly placeholder="填了参数后自动生成"></textarea>
+                    </div>
+
+                    <div class="output-group">
+                        <div class="output-label">
+                            <span>URL 后缀</span>
+                            <button class="copy-button" type="button" data-copy-target="suffixOutput">复制</button>
+                        </div>
+                        <textarea class="output-box" id="suffixOutput" readonly placeholder="?gm=20&title_txt=..."></textarea>
+                    </div>
+
+                    <div class="output-group">
+                        <div class="output-label">
+                            <span>完整渲染 URL</span>
+                            <button class="copy-button" type="button" data-copy-target="renderOutput">复制</button>
+                        </div>
+                        <textarea class="output-box" id="renderOutput" readonly></textarea>
+                        <div class="output-actions">
+                            <button class="mini-button" type="button" data-open-target="renderOutput">打开渲染图</button>
+                        </div>
+                    </div>
+
+                    <div class="output-group">
+                        <div class="output-label">
+                            <span>完整预览 URL</span>
+                            <button class="copy-button" type="button" data-copy-target="previewOutput">复制</button>
+                        </div>
+                        <textarea class="output-box" id="previewOutput" readonly></textarea>
+                        <div class="output-actions">
+                            <button class="mini-button" type="button" data-open-target="previewOutput">打开预览页</button>
+                        </div>
+                    </div>
+                    <div class="builder-status" id="builderStatus"></div>
+                </aside>
             </div>
         </section>
 
@@ -170,8 +528,8 @@
                     <pre>body_bg_square=true&body_bg_op=35&body_bg_w=180&body_bg_h=180</pre>
                 </div>
                 <div class="card">
-                    <div class="card-title">隐藏 Logo 或更换 selected 图</div>
-                    <pre>logo=&lastimage2=SLOGEN.光是遇见，就很美好.png</pre>
+                    <div class="card-title">隐藏 Logo 或外部图片</div>
+                    <pre>logo=&lastimage2=https://example.com/banner.png</pre>
                 </div>
             </div>
         </section>
@@ -215,11 +573,12 @@
         <section class="section">
             <h2>更多字段</h2>
             <p>
-                这页只放常用写法。完整参数、默认值、范围、资源文件名和每个字段说明都在
+                这页只放常用写法。完整参数、默认值、范围和每个字段说明都在
                 <a href="/params-doc">/params-doc</a>。
             </p>
         </section>
     </main>
+    <script src="/static/js/koishi-query-builder.js" defer></script>
     {% include "partials/font_toggle.html" %}
 </body>
 </html>

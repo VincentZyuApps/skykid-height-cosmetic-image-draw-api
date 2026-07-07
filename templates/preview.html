@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <title>HTML 出图预览</title>
+    {% include "partials/favicon.html" %}
     <style>
         * {
             margin: 0;
@@ -23,6 +24,7 @@
     </style>
 </head>
 <body>
+    {% include "partials/home_link.html" %}
     <img src="{{ wallpaper }}" alt="wallpaper">
 </body>
 </html>

@@ -20,6 +20,7 @@ LOGO_DIR = ASSETS_DIR / "logo"
 SELECTED_DIR = LOGO_DIR / "selected"
 COSMETIC_JSON_DIR = ASSETS_DIR / "cosmetic" / "json"
 TEMPLATES_DIR = ROOT_DIR / "templates"
+STATIC_DIR = ROOT_DIR / "static"
 FONT_DIR = ASSETS_DIR / "fonts"
 COSMETIC_DATA_FILE = COSMETIC_JSON_DIR / "cosmetic_data.json"
 NO_IMAGE_FILE = COSMETIC_DIR / "no.png"
@@ -53,6 +54,7 @@ DEFAULT_CONFIG: dict[str, Any] = {
         "panel_radius": 60,
         "panel_opacity": 40,
         "blur_radius": 30,
+        "show_full_unknown_outfit_id": False,
     },
     "brand": {
         "logo": "selected/LOGO.光遇.png",
@@ -80,6 +82,7 @@ DEFAULT_CONFIG: dict[str, Any] = {
 
 
 def _deep_merge(base: dict[str, Any], override: dict[str, Any]) -> dict[str, Any]:
+    """🧬 递归合并默认配置和用户配置。"""
     merged = deepcopy(base)
     for key, value in override.items():
         if isinstance(value, dict) and isinstance(merged.get(key), dict):
@@ -90,6 +93,7 @@ def _deep_merge(base: dict[str, Any], override: dict[str, Any]) -> dict[str, Any
 
 
 def load_config() -> dict[str, Any]:
+    """⚙️ 加载 config.yaml，不存在时使用默认配置。"""
     if not CONFIG_FILE.exists() or yaml is None:
         return deepcopy(DEFAULT_CONFIG)
     with CONFIG_FILE.open("r", encoding="utf-8") as fp:
@@ -103,6 +107,7 @@ CONFIG = load_config()
 
 
 def cfg(section: str, key: str, default: Any = None) -> Any:
+    """🔑 从全局配置里读取一个具体配置项。"""
     value = CONFIG.get(section, {})
     if not isinstance(value, dict):
         return default

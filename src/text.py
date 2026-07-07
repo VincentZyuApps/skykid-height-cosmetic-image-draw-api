@@ -18,6 +18,7 @@ SYSTEM_FONT_CANDIDATES = [
 
 
 def get_font(font_name: str | None, size: int, fallback: str | None = None) -> ImageFont.ImageFont:
+    """🔤 按配置、备用字体和系统字体顺序加载字体。"""
     candidates: list[Path] = []
     for name in (font_name, fallback, cfg("style", "font", "LXGWWenKaiMono-Regular.ttf")):
         if name:
@@ -33,6 +34,7 @@ def get_font(font_name: str | None, size: int, fallback: str | None = None) -> I
 
 
 def parse_color(value: str | None, default: tuple[int, int, int] = (255, 255, 255)) -> tuple[int, int, int]:
+    """🎨 解析 RGB、HEX 或颜色名。"""
     if not value:
         return default
     text = value.strip()
@@ -72,11 +74,13 @@ def parse_color(value: str | None, default: tuple[int, int, int] = (255, 255, 25
 
 
 def gray(percent: int) -> tuple[int, int, int]:
+    """⚪ 把百分比灰度转换成 RGB 元组。"""
     value = max(0, min(255, int(percent * 255 / 100)))
     return (value, value, value)
 
 
 def truncate_text(text: str | None, max_length: int = 10) -> str:
+    """✂️ 解码并截断过长文本。"""
     if not text:
         return ""
     decoded = unquote(text)
@@ -86,6 +90,7 @@ def truncate_text(text: str | None, max_length: int = 10) -> str:
 
 
 def format_number(text: str | None, decimals: int | None) -> str:
+    """🔢 按指定小数位格式化数字文本。"""
     if text is None:
         return ""
     if decimals is None:
@@ -97,6 +102,7 @@ def format_number(text: str | None, decimals: int | None) -> str:
 
 
 def fit_font(draw: ImageDraw.ImageDraw, text: str, font: ImageFont.ImageFont, max_width: int) -> ImageFont.ImageFont:
+    """📐 文本过宽时自动缩小字体。"""
     try:
         bbox = draw.textbbox((0, 0), text, font=font)
         width = bbox[2] - bbox[0]
@@ -112,6 +118,7 @@ def fit_font(draw: ImageDraw.ImageDraw, text: str, font: ImageFont.ImageFont, ma
 
 
 def current_timestamp(format_text: str) -> str:
+    """🕒 按自定义模板生成当前时间文本。"""
     now = datetime.now()
     converted = format_text
     converted = converted.replace("2026", "%Y").replace("2000", "%Y")

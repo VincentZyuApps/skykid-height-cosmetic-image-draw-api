@@ -13,6 +13,7 @@ from .text import current_timestamp, get_font, gray, parse_color, truncate_text
 
 
 def render_image(params: RenderParams) -> Image.Image | None:
+    """🎨 根据完整参数渲染最终图片对象。"""
     background = load_background(params.background, params.width, params.height)
     if background is None:
         return None
@@ -36,6 +37,7 @@ def render_image(params: RenderParams) -> Image.Image | None:
 
 
 def render_data_uri(params: RenderParams) -> str | None:
+    """🧬 把渲染图片编码成浏览器可直接显示的 data URI。"""
     image = render_image(params)
     if image is None:
         return None
@@ -44,6 +46,7 @@ def render_data_uri(params: RenderParams) -> str | None:
 
 
 def render_jpeg(params: RenderParams) -> bytes | None:
+    """📦 把渲染图片编码成 JPEG bytes。"""
     image = render_image(params)
     if image is None:
         return None
@@ -51,6 +54,7 @@ def render_jpeg(params: RenderParams) -> bytes | None:
 
 
 def _draw_logo(canvas: Image.Image, params: RenderParams) -> None:
+    """🏷️ 绘制左上角 Logo。"""
     if not params.logo.name:
         return
     logo = load_logo(params.logo.name)
@@ -63,6 +67,7 @@ def _draw_logo(canvas: Image.Image, params: RenderParams) -> None:
 
 
 def _draw_header(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
+    """📝 绘制标题和用户名。"""
     p = params.panel
     title = truncate_text(params.title.text, 10)
     title_x = params.title.x if params.title.x is not None else p.x + int(p.width * 0.05)
@@ -81,6 +86,7 @@ def _draw_header(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
 
 
 def _draw_metrics(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
+    """📏 绘制当前身高、体型值和身高范围等数值。"""
     p = params.panel
     current_x = params.current_height.x if params.current_height.x is not None else p.x + int(p.width * 0.08)
     current_y = params.current_height.y if params.current_height.y is not None else p.y + int(p.height * 0.28)
@@ -119,6 +125,7 @@ def _draw_metrics(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
 
 
 def _draw_selected(canvas: Image.Image, draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
+    """🌟 绘制底部 selected 展示图和分割线。"""
     p = params.panel
     image1 = load_selected(params.selected.image1)
     image2 = load_selected(params.selected.image2)
@@ -157,6 +164,7 @@ def _draw_selected(canvas: Image.Image, draw: ImageDraw.ImageDraw, params: Rende
 
 
 def _draw_cosmetics(canvas: Image.Image, params: RenderParams) -> None:
+    """🧢 按网格布局绘制所有装扮卡片。"""
     if not params.cosmetics:
         return
     p = params.panel
@@ -175,6 +183,7 @@ def _draw_cosmetics(canvas: Image.Image, params: RenderParams) -> None:
 
 
 def _draw_timestamp(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
+    """🕒 绘制右下角时间戳。"""
     p = params.panel
     text = current_timestamp(params.timestamp_format)
     font = get_font(params.timestamp.font, params.timestamp.size)

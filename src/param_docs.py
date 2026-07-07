@@ -4,6 +4,7 @@ from .config import ITEM_LABELS, ITEM_NAMES
 
 
 def param_docs() -> dict[str, dict[str, dict[str, str]]]:
+    """📚 生成参数文档页面使用的分组字段说明。"""
     docs: dict[str, dict[str, dict[str, str]]] = {
         "基础参数": {
             "bg": {"default": "随机", "range": "文件名或 URL", "desc": "背景图片，来自 assets/background；也可以填 http(s) 图片 URL"},
@@ -18,7 +19,7 @@ def param_docs() -> dict[str, dict[str, dict[str, str]]]:
             "h": {"default": "900", "range": "1+", "desc": "面板高度"},
         },
         "Logo 参数": {
-            "logo": {"default": "selected/LOGO.光遇.png", "range": "文件名或 URL", "desc": "Logo 图片，来自 assets/logo；也可以填 http(s) 图片 URL"},
+            "logo": {"default": "配置默认 Logo", "range": "文件名或 URL", "desc": "Logo 图片，来自服务端本地资源；也可以填 http(s) 图片 URL"},
             "logo_x": {"default": "自动", "range": "数字", "desc": "Logo X 坐标"},
             "logo_y": {"default": "自动", "range": "数字", "desc": "Logo Y 坐标"},
             "logo_w": {"default": "120", "range": "1-500", "desc": "Logo 最大宽度，实际等比缩放"},
@@ -49,10 +50,10 @@ def param_docs() -> dict[str, dict[str, dict[str, str]]]:
         "身高数值参数": {},
         "身高标签参数": {},
         "Selected 参数": {
-            "lastimage1": {"default": "LOGO.光遇.png", "range": "文件名或 URL", "desc": "selected 左图，来自 assets/logo/selected；也可以填 http(s) 图片 URL"},
+            "lastimage1": {"default": "配置默认左图", "range": "文件名或 URL", "desc": "selected 左图，来自服务端本地资源；也可以填 http(s) 图片 URL"},
             "lastimage1_x": {"default": "自动", "range": "数字", "desc": "左图 X 坐标"},
             "lastimage1_y": {"default": "自动", "range": "数字", "desc": "左图 Y 坐标"},
-            "lastimage2": {"default": "SLOGEN.光是遇见，就很美好.png", "range": "文件名或 URL", "desc": "selected 右图，来自 assets/logo/selected；也可以填 http(s) 图片 URL"},
+            "lastimage2": {"default": "配置默认右图", "range": "文件名或 URL", "desc": "selected 右图，来自服务端本地资源；也可以填 http(s) 图片 URL"},
             "lastimage2_x": {"default": "自动", "range": "数字", "desc": "右图 X 坐标"},
             "lastimage2_y": {"default": "自动", "range": "数字", "desc": "右图 Y 坐标"},
             "lastimage2_w": {"default": "自动", "range": "1-2000", "desc": "右图宽度"},
@@ -110,7 +111,7 @@ def param_docs() -> dict[str, dict[str, dict[str, str]]]:
         item_docs[f"{item}_bg_y"] = {"default": "自动", "range": "数字", "desc": f"{label}背景 Y 坐标"}
         item_docs[f"{item}_bg_w"] = {"default": "160", "range": "1-600", "desc": f"{label}背景宽度"}
         item_docs[f"{item}_bg_h"] = {"default": "160", "range": "1-600", "desc": f"{label}背景高度"}
-        item_docs[f"{item}-txt_name"] = {"default": "false", "range": "true / false", "desc": f"是否显示{label}具体名称"}
+        item_docs[f"{item}-txt_name"] = {"default": "false", "range": "true / false", "desc": f"是否显示[{label}]:具体名称；未知装扮 ID 默认显示前三位加 ...，可在配置中开启完整显示"}
         item_docs[f"{item}-txt_txt"] = {"default": label, "range": "文字", "desc": f"{label}标签文字"}
         item_docs[f"{item}-txt_color"] = {"default": "自动", "range": "RGB / HEX / 颜色名", "desc": f"{label}标签颜色"}
         item_docs[f"{item}-txt_size"] = {"default": "24", "range": "8-200", "desc": f"{label}标签字号"}

@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>API 参数索引</title>
+    {% include "partials/favicon.html" %}
     <style>
         * {
             box-sizing: border-box;
@@ -494,34 +495,34 @@
     </style>
 </head>
 <body>
+    {% include "partials/home_link.html" %}
     <main class="shell">
         <section class="hero">
             <div class="hero-main">
                 <div class="kicker">✨ Skykid Draw API</div>
                 <h1>API 参数索引</h1>
                 <p class="subtitle">
-                    查看可用资源、装扮字段和所有 URL 查询参数。Koishi 插件用户建议先看 <code>/koishi-query-doc</code>，完整参数索引用当前页面。
+                    查看装扮字段和所有 URL 查询参数。Koishi 插件用户建议先看 <code>/koishi-query-doc</code>，完整参数索引用当前页面。
                 </p>
                 <div class="hero-actions">
                     <a class="action-link" href="/koishi-query-doc" target="_blank">Koishi 填写手册</a>
                     <a class="action-link" href="/preview-html" target="_blank">打开 HTML 预览</a>
                     <a class="action-link" href="/img/render" target="_blank">打开渲染图片</a>
-                    <a class="action-link" href="/img/background" target="_blank">打开随机背景</a>
                     <a class="action-link" href="/preview-html?bg_x=1280&bg_y=720&title_txt=光崽档案" target="_blank">1280x720 示例</a>
                 </div>
             </div>
             <div class="hero-side" aria-label="资源概览">
                 <div class="stat-card">
-                    <div class="stat-label">背景图</div>
-                    <div class="stat-value">{{ bgs|length }}</div>
+                    <div class="stat-label">资源文件</div>
+                    <div class="stat-value">服务端</div>
                 </div>
                 <div class="stat-card">
                     <div class="stat-label">装扮项</div>
                     <div class="stat-value">{{ ITEM_NAMES|length }}</div>
                 </div>
                 <div class="stat-card">
-                    <div class="stat-label">Logo</div>
-                    <div class="stat-value">{{ logos|length }}</div>
+                    <div class="stat-label">原始素材</div>
+                    <div class="stat-value">不公开</div>
                 </div>
                 <div class="stat-card">
                     <div class="stat-label">字体</div>
@@ -532,8 +533,8 @@
 
         <section class="section">
             <div class="section-head">
-                <h2>📁 可用资源</h2>
-                <span class="badge">assets 目录</span>
+                <h2>📁 资源访问</h2>
+                <span class="badge">仅公开字体</span>
             </div>
             <div class="resource-grid">
                 <div class="resource-panel wide">
@@ -541,13 +542,7 @@
                         <span>🖼️ 背景图</span>
                         <code class="resource-path">assets/background</code>
                     </div>
-                    <div class="resource-tags">
-                        {% for bg in bgs %}
-                        <span class="resource-tag">{{ bg }}</span>
-                        {% else %}
-                        <span class="resource-tag empty-tag">暂无背景图</span>
-                        {% endfor %}
-                    </div>
+                    <p>背景文件只由服务端渲染流程读取，网页不公开列出文件名，也不提供静态下载入口。</p>
                 </div>
 
                 <div class="resource-panel wide">
@@ -555,27 +550,15 @@
                         <span>🏷️ Logo</span>
                         <code class="resource-path">assets/logo</code>
                     </div>
-                    <div class="resource-tags">
-                        {% for logo in logos %}
-                        <span class="resource-tag highlight">{{ logo }}</span>
-                        {% else %}
-                        <span class="resource-tag empty-tag">暂无 Logo</span>
-                        {% endfor %}
-                    </div>
+                    <p>Logo 和 selected 图片只在服务器内部使用。需要指定时请填写后端已有文件名或可访问 URL。</p>
                 </div>
 
                 <div class="resource-panel">
                     <div class="resource-label">
-                        <span>🌟 Selected</span>
-                        <code class="resource-path">assets/logo/selected</code>
+                        <span>🧩 装扮素材</span>
+                        <code class="resource-path">assets/cosmetic</code>
                     </div>
-                    <div class="resource-tags">
-                        {% for img in lastimages %}
-                        <span class="resource-tag">{{ img }}</span>
-                        {% else %}
-                        <span class="resource-tag empty-tag">暂无 selected 图片</span>
-                        {% endfor %}
-                    </div>
+                    <p>装扮 JSON 和图片不在文档页公开。Koishi 会自动传入装扮信息，服务端只返回合成后的图片。</p>
                 </div>
 
                 <div class="resource-panel">

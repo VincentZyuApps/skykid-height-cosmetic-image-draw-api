@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Skykid Draw API 文档入口</title>
+    {% include "partials/favicon.html" %}
     <style>
         * { box-sizing: border-box; }
         :root {
@@ -68,11 +69,27 @@
             text-decoration: none;
             box-shadow: 0 4px 18px rgba(31,132,173,0.12);
         }
+        a.featured {
+            grid-column: 1 / -1;
+            min-height: 86px;
+        }
         a strong {
             display: block;
             color: #148fbd;
             font-size: 18px;
             font-weight: 900;
+        }
+        a code {
+            display: block;
+            width: fit-content;
+            margin-top: 7px;
+            padding: 3px 7px;
+            border-radius: 6px;
+            color: #146782;
+            background: rgba(20,143,189,0.1);
+            font-size: 12px;
+            font-weight: 800;
+            line-height: 1.35;
         }
         a span {
             display: block;
@@ -92,29 +109,30 @@
         <h1>Skykid Draw API</h1>
         <p>选择需要查看的文档。Koishi 插件用户优先看填写手册；开发调试和完整字段查阅看参数索引。</p>
         <div class="actions">
+            <a class="featured" href="/docs">
+                <strong>FastAPI Docs</strong>
+                <code>/docs</code>
+                <span>接口路径和返回类型的自动文档。</span>
+            </a>
             <a href="/koishi-query-doc">
                 <strong>Koishi 填写手册</strong>
+                <code>/koishi-query-doc</code>
                 <span>面向 imageApiExtraQueryParams 的示例、规则和常用片段。</span>
             </a>
             <a href="/params-doc">
                 <strong>API 参数索引</strong>
-                <span>完整 URL query 参数、资源列表和装扮项字段。</span>
-            </a>
-            <a href="/docs">
-                <strong>FastAPI Docs</strong>
-                <span>接口路径和返回类型的自动文档。</span>
+                <code>/params-doc</code>
+                <span>完整 URL query 参数、默认值和装扮项字段。</span>
             </a>
             <a href="/preview-html">
                 <strong>HTML 预览页</strong>
+                <code>/preview-html</code>
                 <span>打开一次默认渲染，快速确认服务可用。</span>
             </a>
             <a href="/img/render">
                 <strong>JPEG 渲染图</strong>
+                <code>/img/render</code>
                 <span>直接返回机器人使用的渲染结果。</span>
-            </a>
-            <a href="/img/background">
-                <strong>随机背景原图</strong>
-                <span>从背景资源目录随机返回一张原图。</span>
             </a>
         </div>
     </main>
