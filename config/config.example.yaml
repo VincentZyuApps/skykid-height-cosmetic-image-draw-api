@@ -5,6 +5,22 @@ server:
   # 🔌 默认 API 端口
   port: 60704
 
+# 🧾 日志设置：服务启动时会在 logs/ 下创建一个带秒级时间戳的新日志文件
+# 📁 logs 目录和 src 同级，文件名示例：app-20260708-153012.log
+logging:
+  # 🔇 可选值：silent, error, warn, info, debug, trace
+  #    silent: 不写日志
+  #    error: 只记录错误
+  #    warn: 记录警告和错误
+  #    info: 记录请求摘要和基础运行状态
+  #    debug: 额外记录解析后的装扮详细参数
+  #    trace: 额外记录完整 URL query 和完整渲染参数
+  level: "info"
+  # 🧹 最多保留多少个 .log 文件，超过后启动时删除最旧的日志
+  max_files: 100
+  # 🏷️ 日志文件名前缀，只保留字母、数字、下划线和短横线
+  filename_prefix: "app"
+
 # 🖼️ 出图画布：控制最终图片尺寸、半透明信息面板和背景模糊
 render:
   # 📐 最终输出图片尺寸

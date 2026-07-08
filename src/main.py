@@ -1,16 +1,20 @@
 from __future__ import annotations
 
+from time import perf_counter
+
 from fastapi import FastAPI, Request
 from fastapi.responses import FileResponse, HTMLResponse, PlainTextResponse, Response
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
 from .assets import list_fonts, random_background
+from .app_logger import configure_logging, logger, serialize_for_log
 from .config import BACKGROUND_DIR, CONFIG, FONT_DIR, ITEM_LABELS, ITEM_NAMES, STATIC_DIR, TEMPLATES_DIR
 from .param_docs import param_docs
 from .params import parse_params
 from .renderer import render_data_uri, render_jpeg
 
+configure_logging()
 app = FastAPI(title="Skykid Height Cosmetic Image Draw API")
 app.mount("/assets/fonts", StaticFiles(directory=str(FONT_DIR)), name="fonts")
 app.mount("/static", StaticFiles(directory=str(STATIC_DIR)), name="static")
@@ -22,9 +26,19 @@ LOCAL_REQUEST_HOSTS = {"127.0.0.1", "::1", "localhost"}
 @app.middleware("http")
 async def cache_font_assets(request: Request, call_next):
     """🔤 给公开字体资源追加长期缓存响应头。"""
+    started = perf_counter()
     response = await call_next(request)
     if request.url.path.startswith("/assets/fonts/"):
         response.headers["Cache-Control"] = "public, max-age=31536000, immutable"
+    elapsed_ms = (perf_counter() - started) * 1000
+    logger.info(
+        "request method=%s path=%s status=%s elapsed_ms=%.2f client=%s",
+        request.method,
+        request.url.path,
+        response.status_code,
+        elapsed_ms,
+        request.client.host if request.client else "",
+    )
     return response
 
 
@@ -55,9 +69,10 @@ def koishi_query_doc(request: Request):
 )
 def preview_html(request: Request):
     """👀 返回带 data URI 图片的 HTML 预览页。"""
-    params = parse_params(request.query_params)
+    params = _parse_render_params(request)
     data_uri = render_data_uri(params)
     if data_uri is None:
+        logger.warning("render failed route=/preview-html reason=no_background background=%s", params.background)
         return PlainTextResponse("没有找到背景图片，请检查 assets/background 或 bg 参数", status_code=404)
     return templates.TemplateResponse(request, "preview.html", {"wallpaper": data_uri, "width": params.width, "height": params.height})
 
@@ -70,10 +85,12 @@ def preview_html(request: Request):
 )
 def image_render(request: Request):
     """🖼️ 渲染并直接返回 JPEG 图片。"""
-    params = parse_params(request.query_params)
+    params = _parse_render_params(request)
     data = render_jpeg(params)
     if data is None:
+        logger.warning("render failed route=/img/render reason=no_background background=%s", params.background)
         return PlainTextResponse("没有找到背景图片，请检查 assets/background 或 bg 参数", status_code=404)
+    logger.debug("render success route=/img/render bytes=%s cosmetics_count=%s", len(data), len(params.cosmetics))
     return Response(content=data, media_type="image/jpeg")
 
 
@@ -94,6 +111,11 @@ def _is_local_request(request: Request) -> bool:
 def image_background(request: Request):
     """🌄 仅本机调试时随机返回一张背景原图。"""
     if not _is_local_request(request):
+        logger.warning(
+            "blocked background request client=%s host=%s",
+            request.client.host if request.client else "",
+            request.url.hostname or "",
+        )
         return PlainTextResponse("Not Found", status_code=404)
     name = random_background()
     if not name:
@@ -111,3 +133,14 @@ def _doc_context(request: Request) -> dict:
         "CONFIG": CONFIG,
         "params": param_docs(),
     }
+
+
+def _parse_render_params(request: Request):
+    logger.trace("raw query path=%s query=%s", request.url.path, dict(request.query_params.multi_items()))
+    params = parse_params(request.query_params)
+    if params.cosmetics:
+        logger.debug("cosmetics parsed path=%s cosmetics=%s", request.url.path, serialize_for_log(params.cosmetics))
+    else:
+        logger.debug("cosmetics parsed path=%s cosmetics={}", request.url.path)
+    logger.trace("render params path=%s params=%s", request.url.path, serialize_for_log(params))
+    return params

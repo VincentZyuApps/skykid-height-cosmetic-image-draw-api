@@ -44,6 +44,11 @@ ITEM_LABELS = {
 
 DEFAULT_CONFIG: dict[str, Any] = {
     "server": {"host": "0.0.0.0", "port": 60704},
+    "logging": {
+        "level": "info",
+        "max_files": 100,
+        "filename_prefix": "app",
+    },
     "render": {
         "width": 1920,
         "height": 1080,

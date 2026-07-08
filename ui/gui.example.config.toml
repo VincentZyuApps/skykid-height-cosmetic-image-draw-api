@@ -1,0 +1,4 @@
+[paths]
+sky_dir = ""
+cosmetic_json = "../assets/cosmetic/json/cosmetic_data.json"
+preview_json = "./output/cosmetic_data.preview.json"

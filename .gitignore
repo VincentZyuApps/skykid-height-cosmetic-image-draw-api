@@ -1,6 +1,6 @@
 # ⚙️ 本地运行配置，部署时从 config/config.example.yaml 复制。
-config.yaml
 config/config.yaml
+ui/gui.config.toml
 
 # 🐍 Python 字节码和测试缓存。
 __pycache__/

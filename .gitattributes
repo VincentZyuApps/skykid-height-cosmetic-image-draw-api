@@ -5,9 +5,9 @@
 *.py text eol=lf
 *.md text eol=lf
 *.txt text eol=lf
-*.yaml text eol=lf
-*.yml text eol=lf
-*.toml text eol=lf
+*.yaml text eol=lf linguist-detectable=true
+*.yml text eol=lf linguist-detectable=true
+*.toml text eol=lf linguist-detectable=true
 *.json text eol=lf
 *.html text eol=lf
 .gitattributes text eol=lf
