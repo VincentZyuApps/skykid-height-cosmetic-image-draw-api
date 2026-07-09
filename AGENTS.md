@@ -34,7 +34,7 @@
 - `/assets/logo/...`
 - `/assets/cosmetic/json/cosmetic_data.json`
 
-如果前端需要公开 JS/CSS 文件，应放在独立的 `static/` 目录，不要放进 `assets/`，也不要公开 `templates/`。
+如果前端需要公开 JS/CSS 文件，应放在 `server/static/` 目录，不要放进 `assets/`，也不要公开 `server/templates/`。
 
 ## 文档和前端规则
 

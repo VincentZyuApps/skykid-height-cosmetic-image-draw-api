@@ -1,661 +1,661 @@
 {
   "body": [
     {
-      "id": 9501707,
+      "id": "9501707",
       "name_cn": "经典短裙",
       "name_en": "CharSkyKidBodyClassicDress",
       "internal_name": "CharSkyKid_Body_ClassicDress"
     },
     {
-      "id": 19011829,
+      "id": "19011829",
       "name_cn": "武士裤",
       "name_en": "CharSkyKidBodyAP08BaggyPants01",
       "internal_name": "CharSkyKid_Body_AP08BaggyPants_01"
     },
     {
-      "id": 36993010,
+      "id": "36993010",
       "name_cn": "园丁裤子",
       "name_en": "CharSkyKidBodyGardener",
       "internal_name": "CharSkyKid_Body_Gardener"
     },
     {
-      "id": 62686802,
+      "id": "62686802",
       "name_cn": "绷带布衫",
       "name_en": "UnknownOutfit62686802",
       "internal_name": ""
     },
     {
-      "id": 152229566,
+      "id": "152229566",
       "name_cn": "迁徙季果冻短裤",
       "name_en": "UnknownOutfit152229566",
       "internal_name": ""
     },
     {
-      "id": 197626319,
+      "id": "197626319",
       "name_cn": "花憩节葵花花瓣裙",
       "name_en": "UnknownOutfit197626319",
       "internal_name": ""
     },
     {
-      "id": 204906579,
+      "id": "204906579",
       "name_cn": "长围裙",
       "name_en": "UnknownOutfit204906579",
       "internal_name": ""
     },
     {
-      "id": 251066039,
+      "id": "251066039",
       "name_cn": "迁徙季白色束腿裤",
       "name_en": "CharSkyKidBodyAP28MantaWhisperer",
       "internal_name": "CharSkyKid_Body_AP28MantaWhisperer"
     },
     {
-      "id": 268095236,
+      "id": "268095236",
       "name_cn": "白棉裤",
       "name_en": "CharSkyKidBodyAP04CozyPants",
       "internal_name": "CharSkyKid_Body_AP04CozyPants"
     },
     {
-      "id": 283405912,
+      "id": "283405912",
       "name_cn": "流苏舞服",
       "name_en": "UnknownOutfit283405912",
       "internal_name": ""
     },
     {
-      "id": 354061063,
+      "id": "354061063",
       "name_cn": "周年庆水母礼服",
       "name_en": "UnknownOutfit354061063",
       "internal_name": ""
     },
     {
-      "id": 556395364,
+      "id": "556395364",
       "name_cn": "超短裤",
       "name_en": "CharSkyKidBodyShortPants",
       "internal_name": "CharSkyKid_Body_ShortPants"
     },
     {
-      "id": 565657098,
+      "id": "565657098",
       "name_cn": "祥云瑞气服饰",
       "name_en": "UnknownOutfit565657098",
       "internal_name": ""
     },
     {
-      "id": 570621080,
+      "id": "570621080",
       "name_cn": "绒边棉裤",
       "name_en": "UnknownOutfit570621080",
       "internal_name": ""
     },
     {
-      "id": 687599756,
+      "id": "687599756",
       "name_cn": "系腰宽松裤",
       "name_en": "UnknownOutfit687599756",
       "internal_name": ""
     },
     {
-      "id": 689212828,
+      "id": "689212828",
       "name_cn": "钢琴家基础装束",
       "name_en": "CharSkyKidBodyAP23PianistBasic",
       "internal_name": "CharSkyKid_Body_AP23PianistBasic"
     },
     {
-      "id": 717260699,
+      "id": "717260699",
       "name_cn": "钢琴家礼服",
       "name_en": "CharSkyKidBodyAP23PianistSuit",
       "internal_name": "CharSkyKid_Body_AP23PianistSuit"
     },
     {
-      "id": 739857211,
+      "id": "739857211",
       "name_cn": "收腿短裤",
       "name_en": "CharSkyKidBodyMonkPants",
       "internal_name": "CharSkyKid_Body_MonkPants"
     },
     {
-      "id": 762330186,
+      "id": "762330186",
       "name_cn": "奔离远行服",
       "name_en": "CharSkyKidBodyAP16SlateRunaway",
       "internal_name": "CharSkyKid_Body_AP16SlateRunaway"
     },
     {
-      "id": 785182973,
+      "id": "785182973",
       "name_cn": "深蓝长袍",
       "name_en": "CharSkyKidBodyAP12DarkTunic01",
       "internal_name": "CharSkyKid_Body_AP12DarkTunic_01"
     },
     {
-      "id": 956064331,
+      "id": "956064331",
       "name_cn": "迁徙季蓝色裙袍",
       "name_en": "CharSkyKidBodyAP28BirdTunic",
       "internal_name": "CharSkyKid_Body_AP28BirdTunic"
     },
     {
-      "id": 968780178,
+      "id": "968780178",
       "name_cn": "飘带长袍",
       "name_en": "CharSkyKidBodyAP19MonkRobe",
       "internal_name": "CharSkyKid_Body_AP19MonkRobe"
     },
     {
-      "id": 971855908,
+      "id": "971855908",
       "name_cn": "灯笼短裤",
       "name_en": "UnknownOutfit971855908",
       "internal_name": ""
     },
     {
-      "id": 985276781,
+      "id": "985276781",
       "name_cn": "青鸟季伐木服",
       "name_en": "CharSkyKidBodyAP26Lumberjack",
       "internal_name": "CharSkyKid_Body_AP26Lumberjack"
     },
     {
-      "id": 1003584869,
+      "id": "1003584869",
       "name_cn": "夏之日连衣裙",
       "name_en": "CharSkyKidBodySunlightDress",
       "internal_name": "CharSkyKid_Body_SunlightDress"
     },
     {
-      "id": 1016529682,
+      "id": "1016529682",
       "name_cn": "民族裤",
       "name_en": "UnknownOutfit1016529682",
       "internal_name": ""
     },
     {
-      "id": 1067168961,
+      "id": "1067168961",
       "name_cn": "姆明宝宝裤",
       "name_en": "CharSkyKidBodyAP24Classic",
       "internal_name": "CharSkyKid_Body_AP24Classic"
     },
     {
-      "id": 1078336693,
+      "id": "1078336693",
       "name_cn": "自然日海灵长裙",
       "name_en": "CharSkyKidBodyNatureFlowyDress",
       "internal_name": "CharSkyKid_Body_NatureFlowyDress"
     },
     {
-      "id": 1147049062,
+      "id": "1147049062",
       "name_cn": "姆明透明裤子",
       "name_en": "CharSkyKidBodyAP24Invisible",
       "internal_name": "CharSkyKid_Body_AP24Invisible"
     },
     {
-      "id": 1220898723,
+      "id": "1220898723",
       "name_cn": "泳裤",
       "name_en": "CharSkyKidBodySwimTrunks",
       "internal_name": "CharSkyKid_Body_SwimTrunks"
     },
     {
-      "id": 1283702485,
+      "id": "1283702485",
       "name_cn": "狂欢季马甲灯笼裤",
       "name_en": "UnknownOutfit1283702485",
       "internal_name": ""
     },
     {
-      "id": 1299699518,
+      "id": "1299699518",
       "name_cn": "双星季管理员服饰",
       "name_en": "CharSkyKidBodyAP27Caretaker",
       "internal_name": "CharSkyKid_Body_AP27Caretaker"
     },
     {
-      "id": 1340942800,
+      "id": "1340942800",
       "name_cn": "设计师长袍",
       "name_en": "CharSkyKidBodyAP22Designer",
       "internal_name": "CharSkyKid_Body_AP22Designer"
     },
     {
-      "id": 1394323104,
+      "id": "1394323104",
       "name_cn": "工装裤",
       "name_en": "CharSkyKidBodyAP07CargoPants01",
       "internal_name": "CharSkyKid_Body_AP07CargoPants_01"
     },
     {
-      "id": 1474644064,
+      "id": "1474644064",
       "name_cn": "系带短打",
       "name_en": "UnknownOutfit1474644064",
       "internal_name": ""
     },
     {
-      "id": 1506189699,
+      "id": "1506189699",
       "name_cn": "肯德基套装",
       "name_en": "UnknownOutfit1506189699",
       "internal_name": ""
     },
     {
-      "id": 1556320811,
+      "id": "1556320811",
       "name_cn": "高领舞服",
       "name_en": "UnknownOutfit1556320811",
       "internal_name": ""
     },
     {
-      "id": 1570724646,
+      "id": "1570724646",
       "name_cn": "紫色棉质长袍",
       "name_en": "CharSkyKidBodyAP18DarkRobe",
       "internal_name": "CharSkyKid_Body_AP18DarkRobe"
     },
     {
-      "id": 1599550012,
+      "id": "1599550012",
       "name_cn": "舞者连体衣",
       "name_en": "UnknownOutfit1599550012",
       "internal_name": ""
     },
     {
-      "id": 1609195382,
+      "id": "1609195382",
       "name_cn": "姆明红色童裙",
       "name_en": "CharSkyKidBodyAP24Bell",
       "internal_name": "CharSkyKid_Body_AP24Bell"
     },
     {
-      "id": 1689650369,
+      "id": "1689650369",
       "name_cn": "橙黄长袍",
       "name_en": "UnknownOutfit1689650369",
       "internal_name": ""
     },
     {
-      "id": 1699034072,
+      "id": "1699034072",
       "name_cn": "织光季夹克长裙",
       "name_en": "CharSkyKidBodyAP29ShortJacket",
       "internal_name": "CharSkyKid_Body_AP29ShortJacket"
     },
     {
-      "id": 1796000040,
+      "id": "1796000040",
       "name_cn": "连体紧身衣",
       "name_en": "CharSkyKidBodyAP07Jumpsuits01",
       "internal_name": "CharSkyKid_Body_AP07Jumpsuits_01"
     },
     {
-      "id": 1840544846,
+      "id": "1840544846",
       "name_cn": "暗彩裤子",
       "name_en": "UnknownOutfit1840544846",
       "internal_name": ""
     },
     {
-      "id": 1943608572,
+      "id": "1943608572",
       "name_cn": "海浪纹长裤",
       "name_en": "CharSkyKidBodyOceanWaves",
       "internal_name": "CharSkyKid_Body_OceanWaves"
     },
     {
-      "id": 1957181695,
+      "id": "1957181695",
       "name_cn": "休闲牛仔裤",
       "name_en": "CharSkyKidBodyFashionJeans",
       "internal_name": "CharSkyKid_Body_FashionJeans"
     },
     {
-      "id": 1996382026,
+      "id": "1996382026",
       "name_cn": "渔夫长袍",
       "name_en": "CharSkyKidBodyAP13Tunic01",
       "internal_name": "CharSkyKid_Body_AP13Tunic_01"
     },
     {
-      "id": 2037585691,
+      "id": "2037585691",
       "name_cn": "白毛绒裤",
       "name_en": "CharSkyKidBodyAP09Yeti01",
       "internal_name": "CharSkyKid_Body_AP09Yeti_01"
     },
     {
-      "id": 2119378818,
+      "id": "2119378818",
       "name_cn": "灯笼棉裤",
       "name_en": "CharSkyKidBodyAPDancerPants01",
       "internal_name": "CharSkyKid_Body_APDancerPants_01"
     },
     {
-      "id": 2121941988,
+      "id": "2121941988",
       "name_cn": "绊爱彩带连衣裙",
       "name_en": "UnknownOutfit2121941988",
       "internal_name": ""
     },
     {
-      "id": 2160307077,
+      "id": "2160307077",
       "name_cn": "小丑睡衣",
       "name_en": "CharSkyKidBodyAP14JesterPants01",
       "internal_name": "CharSkyKid_Body_AP14JesterPants_01"
     },
     {
-      "id": 2173561040,
+      "id": "2173561040",
       "name_cn": "青鸟季皇家礼服",
       "name_en": "CharSkyKidBodyAP26Royal",
       "internal_name": "CharSkyKid_Body_AP26Royal"
     },
     {
-      "id": 2243774867,
+      "id": "2243774867",
       "name_cn": "必胜客连衣裙",
       "name_en": "UnknownOutfit2243774867",
       "internal_name": ""
     },
     {
-      "id": 2283367548,
+      "id": "2283367548",
       "name_cn": "运动会滑冰服",
       "name_en": "UnknownOutfit2283367548",
       "internal_name": ""
     },
     {
-      "id": 2329174634,
+      "id": "2329174634",
       "name_cn": "佩剑骑士服",
       "name_en": "CharSkyKidBodyAP11Sword01",
       "internal_name": "CharSkyKid_Body_AP11Sword_01"
     },
     {
-      "id": 2394803704,
+      "id": "2394803704",
       "name_cn": "宴会节毛绒短裙",
       "name_en": "CharSkyKidBodyFeastCoat",
       "internal_name": "CharSkyKid_Body_FeastCoat"
     },
     {
-      "id": 2399570789,
+      "id": "2399570789",
       "name_cn": "羽袖长袍",
       "name_en": "CharSkyKidBodyAP12GradientTunic01",
       "internal_name": "CharSkyKid_Body_AP12GradientTunic_01"
     },
     {
-      "id": 2432891829,
+      "id": "2432891829",
       "name_cn": "阔腿长裤",
       "name_en": "CharSkyKidBodyLongDancePants",
       "internal_name": "CharSkyKid_Body_LongDancePants"
     },
     {
-      "id": 2471203139,
+      "id": "2471203139",
       "name_cn": "史力奇裤子",
       "name_en": "UnknownOutfit2471203139",
       "internal_name": ""
     },
     {
-      "id": 2505735620,
+      "id": "2505735620",
       "name_cn": "绑带舞服",
       "name_en": "CharSkyKidBodyAP16WhiteCropTop",
       "internal_name": "CharSkyKid_Body_AP16WhiteCropTop"
     },
     {
-      "id": 2644324022,
+      "id": "2644324022",
       "name_cn": "希腊长袍",
       "name_en": "CharSkyKidBodyGreekRobe",
       "internal_name": "CharSkyKid_Body_GreekRobe"
     },
     {
-      "id": 2738611896,
+      "id": "2738611896",
       "name_cn": "宽松长袍",
       "name_en": "UnknownOutfit2738611896",
       "internal_name": ""
     },
     {
-      "id": 2739718932,
+      "id": "2739718932",
       "name_cn": "织光季紫色锦衣",
       "name_en": "CharSkyKidBodyAP29Layered",
       "internal_name": "CharSkyKid_Body_AP29Layered"
     },
     {
-      "id": 2757535836,
+      "id": "2757535836",
       "name_cn": "修身连体衣",
       "name_en": "CharSkyKidBodyAP09Uniform01",
       "internal_name": "CharSkyKid_Body_AP09Uniform_01"
     },
     {
-      "id": 2757660764,
+      "id": "2757660764",
       "name_cn": "黄色围裙式连衣裙",
       "name_en": "CharSkyKidBodyYellowPinafore",
       "internal_name": "CharSkyKid_Body_YellowPinafore"
     },
     {
-      "id": 2853496425,
+      "id": "2853496425",
       "name_cn": "周年纪念米色套装",
       "name_en": "UnknownOutfit2853496425",
       "internal_name": ""
     },
     {
-      "id": 2882619199,
+      "id": "2882619199",
       "name_cn": "周年纪念衫",
       "name_en": "CharSkyKidBodyBirthdayShirt05",
       "internal_name": "CharSkyKid_Body_BirthdayShirt_05"
     },
     {
-      "id": 2919054549,
+      "id": "2919054549",
       "name_cn": "水晶裙",
       "name_en": "CharSkyKidBodyCrystalDress",
       "internal_name": "CharSkyKid_Body_CrystalDress"
     },
     {
-      "id": 3044674135,
+      "id": "3044674135",
       "name_cn": "献瑞长蛇裤",
       "name_en": "CharSkyKidBodyFortuneSnake",
       "internal_name": "CharSkyKid_Body_FortuneSnake"
     },
     {
-      "id": 3091075289,
+      "id": "3091075289",
       "name_cn": "毛靴棉裤",
       "name_en": "UnknownOutfit3091075289",
       "internal_name": ""
     },
     {
-      "id": 3094687844,
+      "id": "3094687844",
       "name_cn": "七夕礼服",
       "name_en": "UnknownOutfit3094687844",
       "internal_name": ""
     },
     {
-      "id": 3114889986,
+      "id": "3114889986",
       "name_cn": "紧身棉裤",
       "name_en": "CharSkyKidBodyAPActorPants01",
       "internal_name": "CharSkyKid_Body_APActorPants_01"
     },
     {
-      "id": 3172558216,
+      "id": "3172558216",
       "name_cn": "迁徙季毛绒短裤",
       "name_en": "CharSkyKidBodyAP28FurTrim",
       "internal_name": "CharSkyKid_Body_AP28FurTrim"
     },
     {
-      "id": 3209394519,
+      "id": "3209394519",
       "name_cn": "狩猎长袍",
       "name_en": "CharSkyKidBodyAP21Coat",
       "internal_name": "CharSkyKid_Body_AP21Coat"
     },
     {
-      "id": 3235919336,
+      "id": "3235919336",
       "name_cn": "龙鳞束身长袍",
       "name_en": "CharSkyKidBodyFortuneDragonRobe",
       "internal_name": "CharSkyKid_Body_FortuneDragonRobe"
     },
     {
-      "id": 3262838982,
+      "id": "3262838982",
       "name_cn": "高领背心裤",
       "name_en": "CharSkyKidBodyAP19CargoShorts",
       "internal_name": "CharSkyKid_Body_AP19CargoShorts"
     },
     {
-      "id": 3263857791,
+      "id": "3263857791",
       "name_cn": "水晶套装",
       "name_en": "CharSkyKidBodyCrystalSuit",
       "internal_name": "CharSkyKid_Body_CrystalSuit"
     },
     {
-      "id": 3273901261,
+      "id": "3273901261",
       "name_cn": "寻宝节探索裤子",
       "name_en": "CharSkyKidBodyTreasurePants",
       "internal_name": "CharSkyKid_Body_TreasurePants"
     },
     {
-      "id": 3300338401,
+      "id": "3300338401",
       "name_cn": "浅蓝长袍",
       "name_en": "CharSkyKidBodyAP12BlueTunic01",
       "internal_name": "CharSkyKid_Body_AP12BlueTunic_01"
     },
     {
-      "id": 3340820959,
+      "id": "3340820959",
       "name_cn": "宽松外衣短袍",
       "name_en": "CharSkyKidBodyAP25Tunic",
       "internal_name": "CharSkyKid_Body_AP25Tunic"
     },
     {
-      "id": 3359163064,
+      "id": "3359163064",
       "name_cn": "过膝长袍",
       "name_en": "UnknownOutfit3359163064",
       "internal_name": ""
     },
     {
-      "id": 3365769672,
+      "id": "3365769672",
       "name_cn": "大提琴家基础装束",
       "name_en": "CharSkyKidBodyAP23CellistBasic",
       "internal_name": "CharSkyKid_Body_AP23CellistBasic"
     },
     {
-      "id": 3366656732,
+      "id": "3366656732",
       "name_cn": "双星季牧牛人服饰",
       "name_en": "CharSkyKidBodyAP27Herder",
       "internal_name": "CharSkyKid_Body_AP27Herder"
     },
     {
-      "id": 3368825743,
+      "id": "3368825743",
       "name_cn": "织光季紫色裤袍",
       "name_en": "CharSkyKidBodyAP29Pleated",
       "internal_name": "CharSkyKid_Body_AP29Pleated"
     },
     {
-      "id": 3524022789,
+      "id": "3524022789",
       "name_cn": "大提琴家礼服",
       "name_en": "CharSkyKidBodyAP23CellistDress",
       "internal_name": "CharSkyKid_Body_AP23CellistDress"
     },
     {
-      "id": 3566532901,
+      "id": "3566532901",
       "name_cn": "无袖长袍",
       "name_en": "CharSkyKidBodyAP20Robe",
       "internal_name": "CharSkyKid_Body_AP20Robe"
     },
     {
-      "id": 3593293058,
+      "id": "3593293058",
       "name_cn": "哥特长袍",
       "name_en": "CharSkyKidBodyGoth",
       "internal_name": "CharSkyKid_Body_Goth"
     },
     {
-      "id": 3613616928,
+      "id": "3613616928",
       "name_cn": "小王子连体裤",
       "name_en": "UnknownOutfit3613616928",
       "internal_name": ""
     },
     {
-      "id": 3684928532,
+      "id": "3684928532",
       "name_cn": "躲猫猫流苏星长袍",
       "name_en": "UnknownOutfit3684928532",
       "internal_name": ""
     },
     {
-      "id": 3691343236,
+      "id": "3691343236",
       "name_cn": "初始裤子",
       "name_en": "CharSkyKidBodyClassicShortPants",
       "internal_name": "CharSkyKid_Body_ClassicShortPants"
     },
     {
-      "id": 3701136390,
+      "id": "3701136390",
       "name_cn": "月光礼裙",
       "name_en": "CharSkyKidBodyMoonlightDress",
       "internal_name": "CharSkyKid_Body_MoonlightDress"
     },
     {
-      "id": 3751864662,
+      "id": "3751864662",
       "name_cn": "褴褛长衫",
       "name_en": "CharSkyKidBodyAP17RaggedTunic",
       "internal_name": "CharSkyKid_Body_AP17RaggedTunic"
     },
     {
-      "id": 3812795131,
+      "id": "3812795131",
       "name_cn": "双星季士兵佩剑服",
       "name_en": "CharSkyKidBodyAP27Guard",
       "internal_name": "CharSkyKid_Body_AP27Guard"
     },
     {
-      "id": 3833103417,
+      "id": "3833103417",
       "name_cn": "乐队制服",
       "name_en": "UnknownOutfit3833103417",
       "internal_name": ""
     },
     {
-      "id": 3855001923,
+      "id": "3855001923",
       "name_cn": "女巫长裙",
       "name_en": "CharSkyKidBodyWitch",
       "internal_name": "CharSkyKid_Body_Witch"
     },
     {
-      "id": 3876903238,
+      "id": "3876903238",
       "name_cn": "遥鲲长袍",
       "name_en": "CharSkyKidBodyAP15LightCreature01",
       "internal_name": "CharSkyKid_Body_AP15LightCreature_01"
     },
     {
-      "id": 3890107548,
+      "id": "3890107548",
       "name_cn": "彩虹链带裤",
       "name_en": "UnknownOutfit3890107548",
       "internal_name": ""
     },
     {
-      "id": 3907395193,
+      "id": "3907395193",
       "name_cn": "花憩节绿叶短衫",
       "name_en": "UnknownOutfit3907395193",
       "internal_name": ""
     },
     {
-      "id": 4004011364,
+      "id": "4004011364",
       "name_cn": "致爱套装",
       "name_en": "CharSkyKidBodyAP16OrangeLove",
       "internal_name": "CharSkyKid_Body_AP16OrangeLove"
     },
     {
-      "id": 4070169080,
+      "id": "4070169080",
       "name_cn": "平角短裤",
       "name_en": "CharSkyKidBodyLongPants",
       "internal_name": "CharSkyKid_Body_LongPants"
     },
     {
-      "id": 4086661700,
+      "id": "4086661700",
       "name_cn": "紧身裤",
       "name_en": "CharSkyKidBodyLongSkinnyPants",
       "internal_name": "CharSkyKid_Body_LongSkinnyPants"
     },
     {
-      "id": 4100650486,
+      "id": "4100650486",
       "name_cn": "红色长袍",
       "name_en": "UnknownOutfit4100650486",
       "internal_name": ""
     },
     {
-      "id": 4142790102,
+      "id": "4142790102",
       "name_cn": "卷轴长裤",
       "name_en": "UnknownOutfit4142790102",
       "internal_name": ""
     },
     {
-      "id": 4145832489,
+      "id": "4145832489",
       "name_cn": "宽松收腿裤",
       "name_en": "CharSkyKidBodyLongMonkPants",
       "internal_name": "CharSkyKid_Body_LongMonkPants"
     },
     {
-      "id": 4152353681,
+      "id": "4152353681",
       "name_cn": "双星季年迈长裤",
       "name_en": "CharSkyKidBodyAP27OldMan",
       "internal_name": "CharSkyKid_Body_AP27OldMan"
     },
     {
-      "id": 4167389358,
+      "id": "4167389358",
       "name_cn": "青鸟季红色礼裙",
       "name_en": "UnknownOutfit4167389358",
       "internal_name": ""
     },
     {
-      "id": 4195187952,
+      "id": "4195187952",
       "name_cn": "向日葵裙",
       "name_en": "UnknownOutfit4195187952",
       "internal_name": ""
     },
     {
-      "id": 4208380331,
+      "id": "4208380331",
       "name_cn": "奔月长袍",
       "name_en": "CharSkyKidBodyAP21SilkRaiment",
       "internal_name": "CharSkyKid_Body_AP21SilkRaiment"
     },
     {
-      "id": 4235588648,
+      "id": "4235588648",
       "name_cn": "背带裤",
       "name_en": "CharSkyKidBodyAP10Overalls01",
       "internal_name": "CharSkyKid_Body_AP10Overalls_01"
     },
     {
-      "id": 4274946012,
+      "id": "4274946012",
       "name_cn": "财富日马面裙",
       "name_en": "CharSkyKidBodyFortunePanelDress",
       "internal_name": "CharSkyKid_Body_FortunePanelDress"
@@ -663,205 +663,205 @@
   ],
   "face": [
     {
-      "id": 252652358,
+      "id": "252652358",
       "name_cn": "菱形头盔",
       "name_en": "CharSkyKidMaskElderRain",
       "internal_name": "CharSkyKid_Mask_ElderRain"
     },
     {
-      "id": 367726874,
+      "id": "367726874",
       "name_cn": "单片眼镜",
       "name_en": "CharSkyKidFaceMonocle",
       "internal_name": "CharSkyKid_Face_Monocle"
     },
     {
-      "id": 497608138,
+      "id": "497608138",
       "name_cn": "太阳镜",
       "name_en": "CharSkyKidMaskAP07Sunglasses",
       "internal_name": "CharSkyKid_Mask_AP07Sunglasses"
     },
     {
-      "id": 522657778,
+      "id": "522657778",
       "name_cn": "太阳镜",
       "name_en": "CharSkyKidMaskBlueSunglasses",
       "internal_name": "CharSkyKid_Mask_BlueSunglasses"
     },
     {
-      "id": 679644723,
+      "id": "679644723",
       "name_cn": "青鸟季羽冠面饰",
       "name_en": "CharSkyKidFaceAP26Plume",
       "internal_name": "CharSkyKid_Face_AP26Plume"
     },
     {
-      "id": 776944197,
+      "id": "776944197",
       "name_cn": "云野毕业面具",
       "name_en": "CharSkyKidMaskElderDay02",
       "internal_name": "CharSkyKid_Mask_ElderDay_02"
     },
     {
-      "id": 850155893,
+      "id": "850155893",
       "name_cn": "晨岛毕业面具",
       "name_en": "UnknownOutfit850155893",
       "internal_name": ""
     },
     {
-      "id": 870333428,
+      "id": "870333428",
       "name_cn": "周年庆3D眼镜",
       "name_en": "UnknownOutfit870333428",
       "internal_name": ""
     },
     {
-      "id": 895433144,
+      "id": "895433144",
       "name_cn": "迁徙季圆框眼镜",
       "name_en": "CharSkyKidFaceAP28RoundGlasses",
       "internal_name": "CharSkyKid_Face_AP28RoundGlasses"
     },
     {
-      "id": 1312732709,
+      "id": "1312732709",
       "name_cn": "MBTI爱心单边眼镜",
       "name_en": "CharSkyKidFacePersonalityFLove",
       "internal_name": "CharSkyKid_Face_PersonalityFLove"
     },
     {
-      "id": 1417208065,
+      "id": "1417208065",
       "name_cn": "星星眼镜",
       "name_en": "CharSkyKidHornStarSunglasses",
       "internal_name": "CharSkyKid_Horn_StarSunglasses"
     },
     {
-      "id": 1505448625,
+      "id": "1505448625",
       "name_cn": "MBTI紫色方框眼镜",
       "name_en": "CharSkyKidFacePersonalityPurpleGlasses",
       "internal_name": "CharSkyKid_Face_PersonalityPurpleGlasses"
     },
     {
-      "id": 1600525874,
+      "id": "1600525874",
       "name_cn": "船饰面具",
       "name_en": "CharSkyKidMaskElderDawn",
       "internal_name": "CharSkyKid_Mask_ElderDawn"
     },
     {
-      "id": 1620195144,
+      "id": "1620195144",
       "name_cn": "迁徙季鹿角头盔",
       "name_en": "CharSkyKidFaceAP28AntlerHelm",
       "internal_name": "CharSkyKid_Face_AP28AntlerHelm"
     },
     {
-      "id": 1627709855,
+      "id": "1627709855",
       "name_cn": "滑雪护目镜",
       "name_en": "UnknownOutfit1627709855",
       "internal_name": ""
     },
     {
-      "id": 1769778398,
+      "id": "1769778398",
       "name_cn": "青鸟季蓝色羽饰",
       "name_en": "UnknownOutfit1769778398",
       "internal_name": ""
     },
     {
-      "id": 1929978494,
+      "id": "1929978494",
       "name_cn": "复古面具",
       "name_en": "CharSkyKidMaskElderNight",
       "internal_name": "CharSkyKid_Mask_ElderNight"
     },
     {
-      "id": 2141120111,
+      "id": "2141120111",
       "name_cn": "麦穗",
       "name_en": "CharSkyKidHornAP19Straw",
       "internal_name": "CharSkyKid_Horn_AP19Straw"
     },
     {
-      "id": 2169410144,
+      "id": "2169410144",
       "name_cn": "财富日老钱风眼镜",
       "name_en": "CharSkyKidHornFortuneGlasses",
       "internal_name": "CharSkyKid_Horn_FortuneGlasses"
     },
     {
-      "id": 2359499304,
+      "id": "2359499304",
       "name_cn": "火焰眼镜",
       "name_en": "UnknownOutfit2359499304",
       "internal_name": ""
     },
     {
-      "id": 2839033349,
+      "id": "2839033349",
       "name_cn": "拾光季胡子",
       "name_en": "CharSkyKidHornAP19SkullJaw",
       "internal_name": "CharSkyKid_Horn_AP19SkullJaw"
     },
     {
-      "id": 3066704308,
+      "id": "3066704308",
       "name_cn": "战士面具",
       "name_en": "CharSkyKidMaskElderSunsetB",
       "internal_name": "CharSkyKid_Mask_ElderSunsetB"
     },
     {
-      "id": 3089919808,
+      "id": "3089919808",
       "name_cn": "粗框眼镜",
       "name_en": "CharSkyKidHornAP19Glasses",
       "internal_name": "CharSkyKid_Horn_AP19Glasses"
     },
     {
-      "id": 3117037165,
+      "id": "3117037165",
       "name_cn": "高达面具",
       "name_en": "CharSkyKidMaskElderSunsetA",
       "internal_name": "CharSkyKid_Mask_ElderSunsetA"
     },
     {
-      "id": 3207378178,
+      "id": "3207378178",
       "name_cn": "头盔面具",
       "name_en": "CharSkyKidMaskElderDay",
       "internal_name": "CharSkyKid_Mask_ElderDay"
     },
     {
-      "id": 3345521846,
+      "id": "3345521846",
       "name_cn": "黄纸面饰",
       "name_en": "UnknownOutfit3345521846",
       "internal_name": ""
     },
     {
-      "id": 3406101908,
+      "id": "3406101908",
       "name_cn": "必胜客披萨面饰",
       "name_en": "UnknownOutfit3406101908",
       "internal_name": ""
     },
     {
-      "id": 3415277744,
+      "id": "3415277744",
       "name_cn": "镂空面饰",
       "name_en": "CharSkyKidFaceAP23Filigree",
       "internal_name": "CharSkyKid_Face_AP23Filigree"
     },
     {
-      "id": 3599986885,
+      "id": "3599986885",
       "name_cn": "未穿戴",
       "name_en": "UnknownOutfit3599986885",
       "internal_name": ""
     },
     {
-      "id": 3659135953,
+      "id": "3659135953",
       "name_cn": "圣斗士面具",
       "name_en": "CharSkyKidMaskElderDusk",
       "internal_name": "CharSkyKid_Mask_ElderDusk"
     },
     {
-      "id": 3746116036,
+      "id": "3746116036",
       "name_cn": "MBTI机器齿轮眼镜",
       "name_en": "UnknownOutfit3746116036",
       "internal_name": ""
     },
     {
-      "id": 4037336099,
+      "id": "4037336099",
       "name_cn": "爱心眼镜",
       "name_en": "CharSkyKidHornHeartSunglasses",
       "internal_name": "CharSkyKid_Horn_HeartSunglasses"
     },
     {
-      "id": 4247878009,
+      "id": "4247878009",
       "name_cn": "雨林毕业面具",
       "name_en": "UnknownOutfit4247878009",
       "internal_name": ""
     },
     {
-      "id": 4273954144,
+      "id": "4273954144",
       "name_cn": "单框眼镜",
       "name_en": "UnknownOutfit4273954144",
       "internal_name": ""
@@ -869,193 +869,193 @@
   ],
   "feet": [
     {
-      "id": 74506959,
+      "id": "74506959",
       "name_cn": "绊爱彩带平底鞋",
       "name_en": "UnknownOutfit74506959",
       "internal_name": ""
     },
     {
-      "id": 88286199,
+      "id": "88286199",
       "name_cn": "黑皮鞋",
       "name_en": "UnknownOutfit88286199",
       "internal_name": ""
     },
     {
-      "id": 136350340,
+      "id": "136350340",
       "name_cn": "短绑带凉鞋",
       "name_en": "CharSkyKidFeetAP20ShortStraps",
       "internal_name": "CharSkyKid_Feet_AP20ShortStraps"
     },
     {
-      "id": 294393894,
+      "id": "294393894",
       "name_cn": "青鸟季伐木靴",
       "name_en": "CharSkyKidFeetAP26LumberjackBoots",
       "internal_name": "CharSkyKid_Feet_AP26LumberjackBoots"
     },
     {
-      "id": 423244060,
+      "id": "423244060",
       "name_cn": "跃动跑鞋",
       "name_en": "CharSkyKidFeetAuroraSneakers",
       "internal_name": "CharSkyKid_Feet_AuroraSneakers"
     },
     {
-      "id": 537125579,
+      "id": "537125579",
       "name_cn": "七夕平底鞋",
       "name_en": "UnknownOutfit537125579",
       "internal_name": ""
     },
     {
-      "id": 630821616,
+      "id": "630821616",
       "name_cn": "红色芭蕾舞鞋",
       "name_en": "UnknownOutfit630821616",
       "internal_name": ""
     },
     {
-      "id": 820007464,
+      "id": "820007464",
       "name_cn": "双星季士兵长靴",
       "name_en": "CharSkyKidFeetAP27GuardBoots",
       "internal_name": "CharSkyKid_Feet_AP27GuardBoots"
     },
     {
-      "id": 884373594,
+      "id": "884373594",
       "name_cn": "绑带凉鞋",
       "name_en": "CharSkyKidFeetAP23WrapSandals",
       "internal_name": "CharSkyKid_Feet_AP23WrapSandals"
     },
     {
-      "id": 1188947706,
+      "id": "1188947706",
       "name_cn": "海沫长靴",
       "name_en": "CharSkyKidFeetSeaFoam",
       "internal_name": "CharSkyKid_Feet_SeaFoam"
     },
     {
-      "id": 1206191412,
+      "id": "1206191412",
       "name_cn": "芭蕾舞鞋",
       "name_en": "CharSkyKidFeetBalletFlats",
       "internal_name": "CharSkyKid_Feet_BalletFlats"
     },
     {
-      "id": 1333301937,
+      "id": "1333301937",
       "name_cn": "运动会滑冰鞋",
       "name_en": "CharSkyKidFeetTriumphIceSkates",
       "internal_name": "CharSkyKid_Feet_TriumphIceSkates"
     },
     {
-      "id": 1401690627,
+      "id": "1401690627",
       "name_cn": "制服鞋子",
       "name_en": "CharSkyKidFeetAP09UniformBoots",
       "internal_name": "CharSkyKid_Feet_AP09UniformBoots"
     },
     {
-      "id": 1532093990,
+      "id": "1532093990",
       "name_cn": "未穿戴",
       "name_en": "UnknownOutfit1532093990",
       "internal_name": ""
     },
     {
-      "id": 1616682074,
+      "id": "1616682074",
       "name_cn": "夏日凉鞋",
       "name_en": "CharSkyKidFeetSunlightSandals",
       "internal_name": "CharSkyKid_Feet_SunlightSandals"
     },
     {
-      "id": 1905437419,
+      "id": "1905437419",
       "name_cn": "人字拖",
       "name_en": "CharSkyKidFeetAP20RobeSandals",
       "internal_name": "CharSkyKid_Feet_AP20RobeSandals"
     },
     {
-      "id": 1924654939,
+      "id": "1924654939",
       "name_cn": "哥特长靴",
       "name_en": "CharSkyKidFeetGothBoots",
       "internal_name": "CharSkyKid_Feet_GothBoots"
     },
     {
-      "id": 2157116232,
+      "id": "2157116232",
       "name_cn": "宴会节堆堆袜",
       "name_en": "CharSkyKidFeetFeastLegWarmers",
       "internal_name": "CharSkyKid_Feet_FeastLegWarmers"
     },
     {
-      "id": 2228162224,
+      "id": "2228162224",
       "name_cn": "迁徙季毛绒短靴",
       "name_en": "CharSkyKidFeetAP28FluffyBoots",
       "internal_name": "CharSkyKid_Feet_AP28FluffyBoots"
     },
     {
-      "id": 2446385866,
+      "id": "2446385866",
       "name_cn": "毛靴",
       "name_en": "CharSkyKidFeetAP10Overalls",
       "internal_name": "CharSkyKid_Feet_AP10Overalls"
     },
     {
-      "id": 2472875823,
+      "id": "2472875823",
       "name_cn": "女巫鞋",
       "name_en": "CharSkyKidFeetWitch",
       "internal_name": "CharSkyKid_Feet_Witch"
     },
     {
-      "id": 3008909143,
+      "id": "3008909143",
       "name_cn": "彩染季高筒靴",
       "name_en": "CharSkyKidFeetAP25BootTall",
       "internal_name": "CharSkyKid_Feet_AP25BootTall"
     },
     {
-      "id": 3239360482,
+      "id": "3239360482",
       "name_cn": "登山短靴",
       "name_en": "CharSkyKidFeetAP19CargoShorts",
       "internal_name": "CharSkyKid_Feet_AP19CargoShorts"
     },
     {
-      "id": 3249713966,
+      "id": "3249713966",
       "name_cn": "兔子拖鞋",
       "name_en": "CharSkyKidFeetBunnySlippers",
       "internal_name": "CharSkyKid_Feet_BunnySlippers"
     },
     {
-      "id": 3295997258,
+      "id": "3295997258",
       "name_cn": "寻宝节探索靴",
       "name_en": "CharSkyKidFeetTreasureBoots",
       "internal_name": "CharSkyKid_Feet_TreasureBoots"
     },
     {
-      "id": 3414313367,
+      "id": "3414313367",
       "name_cn": "周年庆蝴蝶鞋",
       "name_en": "CharSkyKidFeetAnnivButterfly",
       "internal_name": "CharSkyKid_Feet_AnnivButterfly"
     },
     {
-      "id": 3665959930,
+      "id": "3665959930",
       "name_cn": "雪人鞋",
       "name_en": "CharSkyKidFeetYetiBoots",
       "internal_name": "CharSkyKid_Feet_YetiBoots"
     },
     {
-      "id": 4036039271,
+      "id": "4036039271",
       "name_cn": "小黄鸭雨鞋",
       "name_en": "UnknownOutfit4036039271",
       "internal_name": ""
     },
     {
-      "id": 4039366130,
+      "id": "4039366130",
       "name_cn": "长绑带凉鞋",
       "name_en": "CharSkyKidFeetAP20LongStraps",
       "internal_name": "CharSkyKid_Feet_AP20LongStraps"
     },
     {
-      "id": 4079587922,
+      "id": "4079587922",
       "name_cn": "姆明毛绒靴",
       "name_en": "CharSkyKidFeetAP24BellShoes",
       "internal_name": "CharSkyKid_Feet_AP24BellShoes"
     },
     {
-      "id": 4235697122,
+      "id": "4235697122",
       "name_cn": "彩染季短靴",
       "name_en": "UnknownOutfit4235697122",
       "internal_name": ""
     },
     {
-      "id": 4272659714,
+      "id": "4272659714",
       "name_cn": "小布鞋",
       "name_en": "CharSkyKidFeetAP17RaggedTunic",
       "internal_name": "CharSkyKid_Feet_AP17RaggedTunic"
@@ -1063,1081 +1063,1081 @@
   ],
   "hair": [
     {
-      "id": 8842536,
+      "id": "8842536",
       "name_cn": "凌乱卷发",
       "name_en": "CharSkyKidHairAP11Messy01",
       "internal_name": "CharSkyKid_Hair_AP11Messy_01"
     },
     {
-      "id": 12035514,
+      "id": "12035514",
       "name_cn": "羊绒帽",
       "name_en": "UnknownOutfit12035514",
       "internal_name": ""
     },
     {
-      "id": 21382025,
+      "id": "21382025",
       "name_cn": "偏分长发",
       "name_en": "CharSkyKidHairLongBob",
       "internal_name": "CharSkyKid_Hair_LongBob"
     },
     {
-      "id": 94314115,
+      "id": "94314115",
       "name_cn": "花憩节葵花头巾发",
       "name_en": "CharSkyKidHairBloomSunflowerBandana",
       "internal_name": "CharSkyKid_Hair_BloomSunflowerBandana"
     },
     {
-      "id": 104243961,
+      "id": "104243961",
       "name_cn": "迁徙季绒卷辫发",
       "name_en": "CharSkyKidHairAP28Father",
       "internal_name": "CharSkyKid_Hair_AP28Father"
     },
     {
-      "id": 124583663,
+      "id": "124583663",
       "name_cn": "流星双马尾",
       "name_en": "CharSkyKidHairMeteorPigtails",
       "internal_name": "CharSkyKid_Hair_MeteorPigtails"
     },
     {
-      "id": 158418233,
+      "id": "158418233",
       "name_cn": "短发",
       "name_en": "CharSkyKidHairTopSharp",
       "internal_name": "CharSkyKid_Hair_TopSharp"
     },
     {
-      "id": 168028151,
+      "id": "168028151",
       "name_cn": "知性短发",
       "name_en": "CharSkyKidHairAP04WavyBob01",
       "internal_name": "CharSkyKid_Hair_AP04WavyBob_01"
     },
     {
-      "id": 185578776,
+      "id": "185578776",
       "name_cn": "书虫发型",
       "name_en": "CharSkyKidHairAP07Braid01",
       "internal_name": "CharSkyKid_Hair_AP07Braid_01"
     },
     {
-      "id": 189805609,
+      "id": "189805609",
       "name_cn": "小啾啾",
       "name_en": "CharSkyKidHairTopTwoKnot",
       "internal_name": "CharSkyKid_Hair_TopTwoKnot"
     },
     {
-      "id": 191656498,
+      "id": "191656498",
       "name_cn": "福娃发型",
       "name_en": "CharSkyKidHairDoubleBun",
       "internal_name": "CharSkyKid_Hair_DoubleBun"
     },
     {
-      "id": 265421366,
+      "id": "265421366",
       "name_cn": "绊爱发型",
       "name_en": "CharSkyKidHairKizunaAiRed",
       "internal_name": "CharSkyKid_Hair_KizunaAi_Red"
     },
     {
-      "id": 280230718,
+      "id": "280230718",
       "name_cn": "鸟羽双辫",
       "name_en": "CharSkyKidHairAP16Fire",
       "internal_name": "CharSkyKid_Hair_AP16Fire"
     },
     {
-      "id": 298050356,
+      "id": "298050356",
       "name_cn": "白鸟发型",
       "name_en": "CharSkyKidHairAP05Director01",
       "internal_name": "CharSkyKid_Hair_AP05Director_01"
     },
     {
-      "id": 302731041,
+      "id": "302731041",
       "name_cn": "织光季飘逸长发",
       "name_en": "CharSkyKidHairAP29Highlights",
       "internal_name": "CharSkyKid_Hair_AP29Highlights"
     },
     {
-      "id": 310226317,
+      "id": "310226317",
       "name_cn": "翘菇短发",
       "name_en": "CharSkyKidHairShortBob",
       "internal_name": "CharSkyKid_Hair_ShortBob"
     },
     {
-      "id": 335244637,
+      "id": "335244637",
       "name_cn": "双环髻",
       "name_en": "CharSkyKidHairAP08DoubleBun01",
       "internal_name": "CharSkyKid_Hair_AP08DoubleBun_01"
     },
     {
-      "id": 340088294,
+      "id": "340088294",
       "name_cn": "渔夫帽",
       "name_en": "CharSkyKidHairAP13BucketHat01",
       "internal_name": "CharSkyKid_Hair_AP13BucketHat_01"
     },
     {
-      "id": 351601302,
+      "id": "351601302",
       "name_cn": "大丸子头",
       "name_en": "CharSkyKidHairBallCurly",
       "internal_name": "CharSkyKid_Hair_BallCurly"
     },
     {
-      "id": 392918653,
+      "id": "392918653",
       "name_cn": "羊角辫",
       "name_en": "CharSkyKidHairTopTwoKnotBig",
       "internal_name": "CharSkyKid_Hair_TopTwoKnotBig"
     },
     {
-      "id": 396709100,
+      "id": "396709100",
       "name_cn": "万圣节黑色羽毛帽",
       "name_en": "CharSkyKidHairMischiefFeatherHat",
       "internal_name": "CharSkyKid_Hair_MischiefFeatherHat"
     },
     {
-      "id": 411325058,
+      "id": "411325058",
       "name_cn": "海蓝波浪发",
       "name_en": "CharSkyKidHairNatureWater",
       "internal_name": "CharSkyKid_Hair_NatureWater"
     },
     {
-      "id": 416680174,
+      "id": "416680174",
       "name_cn": "长胡子发型",
       "name_en": "CharSkyKidHairElderDawn",
       "internal_name": "CharSkyKid_Hair_ElderDawn"
     },
     {
-      "id": 439176151,
+      "id": "439176151",
       "name_cn": "刘海波波头",
       "name_en": "CharSkyKidHairAP25Bob",
       "internal_name": "CharSkyKid_Hair_AP25Bob"
     },
     {
-      "id": 467964467,
+      "id": "467964467",
       "name_cn": "三角刘海发型",
       "name_en": "CharSkyKidHairAP24Triangle",
       "internal_name": "CharSkyKid_Hair_AP24Triangle"
     },
     {
-      "id": 499685406,
+      "id": "499685406",
       "name_cn": "锥形小帽",
       "name_en": "CharSkyKidHairAP02Cone01",
       "internal_name": "CharSkyKid_Hair_AP02Cone_01"
     },
     {
-      "id": 512277997,
+      "id": "512277997",
       "name_cn": "蜘蛛朋克头",
       "name_en": "CharSkyKidHairSpider01",
       "internal_name": "CharSkyKid_Hair_Spider_01"
     },
     {
-      "id": 563247171,
+      "id": "563247171",
       "name_cn": "不羁头巾",
       "name_en": "CharSkyKidHairAP10Bandana01",
       "internal_name": "CharSkyKid_Hair_AP10Bandana_01"
     },
     {
-      "id": 579079763,
+      "id": "579079763",
       "name_cn": "地中海发型",
       "name_en": "CharSkyKidHairAP07Balding01",
       "internal_name": "CharSkyKid_Hair_AP07Balding_01"
     },
     {
-      "id": 581019533,
+      "id": "581019533",
       "name_cn": "冥龙发型",
       "name_en": "UnknownOutfit581019533",
       "internal_name": ""
     },
     {
-      "id": 589320403,
+      "id": "589320403",
       "name_cn": "超短刘海",
       "name_en": "CharSkyKidHairTopOneSideS",
       "internal_name": "CharSkyKid_Hair_TopOneSideS"
     },
     {
-      "id": 605141665,
+      "id": "605141665",
       "name_cn": "散状长辫发",
       "name_en": "CharSkyKidHairPurpleBraids",
       "internal_name": "CharSkyKid_Hair_PurpleBraids"
     },
     {
-      "id": 640785264,
+      "id": "640785264",
       "name_cn": "舞蹈家发",
       "name_en": "CharSkyKidHairAPDancer01",
       "internal_name": "CharSkyKid_Hair_APDancer_01"
     },
     {
-      "id": 651777506,
+      "id": "651777506",
       "name_cn": "狮子发型",
       "name_en": "CharSkyKidHairLion",
       "internal_name": "CharSkyKid_Hair_Lion"
     },
     {
-      "id": 667804750,
+      "id": "667804750",
       "name_cn": "帝企鹅发",
       "name_en": "CharSkyKidHairAP14TuftedDirector01",
       "internal_name": "CharSkyKid_Hair_AP14TuftedDirector_01"
     },
     {
-      "id": 695266768,
+      "id": "695266768",
       "name_cn": "毛绒帽子",
       "name_en": "CharSkyKidHairAP12FeatherHat01",
       "internal_name": "CharSkyKid_Hair_AP12FeatherHat_01"
     },
     {
-      "id": 752338700,
+      "id": "752338700",
       "name_cn": "遥鲲发型",
       "name_en": "UnknownOutfit752338700",
       "internal_name": ""
     },
     {
-      "id": 766797080,
+      "id": "766797080",
       "name_cn": "侧辫中长发",
       "name_en": "CharSkyKidHairShoulderLongTie",
       "internal_name": "CharSkyKid_Hair_ShoulderLongTie"
     },
     {
-      "id": 772774119,
+      "id": "772774119",
       "name_cn": "献瑞高尾蛇发",
       "name_en": "UnknownOutfit772774119",
       "internal_name": ""
     },
     {
-      "id": 777066155,
+      "id": "777066155",
       "name_cn": "唐僧帽",
       "name_en": "CharSkyKidHairAP02Bhutan01",
       "internal_name": "CharSkyKid_Hair_AP02Bhutan_01"
     },
     {
-      "id": 777821397,
+      "id": "777821397",
       "name_cn": "卡卡发型",
       "name_en": "CharSkyKidHairElderBro",
       "internal_name": "CharSkyKid_Hair_ElderBro"
     },
     {
-      "id": 834381284,
+      "id": "834381284",
       "name_cn": "奔离远行发型",
       "name_en": "CharSkyKidHairAP16RunawayBob",
       "internal_name": "CharSkyKid_Hair_AP16RunawayBob"
     },
     {
-      "id": 847985255,
+      "id": "847985255",
       "name_cn": "老君发型",
       "name_en": "CharSkyKidHairAP21HunterBun",
       "internal_name": "CharSkyKid_Hair_AP21HunterBun"
     },
     {
-      "id": 862984657,
+      "id": "862984657",
       "name_cn": "魔法垂帽",
       "name_en": "CharSkyKidHairAP06WizardHat01",
       "internal_name": "CharSkyKid_Hair_AP06WizardHat_01"
     },
     {
-      "id": 894646226,
+      "id": "894646226",
       "name_cn": "布巾发型",
       "name_en": "CharSkyKidHairAP17BandanaBraid",
       "internal_name": "CharSkyKid_Hair_AP17BandanaBraid"
     },
     {
-      "id": 900398132,
+      "id": "900398132",
       "name_cn": "半扎马尾",
       "name_en": "CharSkyKidHairAP12RuffledLong01",
       "internal_name": "CharSkyKid_Hair_AP12RuffledLong_01"
     },
     {
-      "id": 947901990,
+      "id": "947901990",
       "name_cn": "留辫蘑菇头",
       "name_en": "UnknownOutfit947901990",
       "internal_name": ""
     },
     {
-      "id": 962984138,
+      "id": "962984138",
       "name_cn": "刺猬头带",
       "name_en": "CharSkyKidHairAP18Spiky",
       "internal_name": "CharSkyKid_Hair_AP18Spiky"
     },
     {
-      "id": 966853540,
+      "id": "966853540",
       "name_cn": "双星季士兵马尾发",
       "name_en": "CharSkyKidHairAP27HelmetPlumed",
       "internal_name": "CharSkyKid_Hair_AP27HelmetPlumed"
     },
     {
-      "id": 970149675,
+      "id": "970149675",
       "name_cn": "财富日宝骏马尾发",
       "name_en": "CharSkyKidHairFortunePonytail",
       "internal_name": "CharSkyKid_Hair_FortunePonytail"
     },
     {
-      "id": 985301559,
+      "id": "985301559",
       "name_cn": "脏辫束发",
       "name_en": "CharSkyKidHairAP10PonytailDreads01",
       "internal_name": "CharSkyKid_Hair_AP10PonytailDreads_01"
     },
     {
-      "id": 998517415,
+      "id": "998517415",
       "name_cn": "风旅发型",
       "name_en": "CharSkyKidHairTraveler01",
       "internal_name": "CharSkyKid_Hair_Traveler_01"
     },
     {
-      "id": 1001062354,
+      "id": "1001062354",
       "name_cn": "游牧连帽",
       "name_en": "CharSkyKidHairAP06ScoutHat01",
       "internal_name": "CharSkyKid_Hair_AP06ScoutHat_01"
     },
     {
-      "id": 1015295034,
+      "id": "1015295034",
       "name_cn": "超凡风旅发型",
       "name_en": "CharSkyKidHairTraveler02",
       "internal_name": "CharSkyKid_Hair_Traveler_02"
     },
     {
-      "id": 1054319781,
+      "id": "1054319781",
       "name_cn": "行政官帽",
       "name_en": "CharSkyKidHairAP11ConeHat01",
       "internal_name": "CharSkyKid_Hair_AP11ConeHat_01"
     },
     {
-      "id": 1075871354,
+      "id": "1075871354",
       "name_cn": "单片刘海",
       "name_en": "CharSkyKidHairTopOneSideL",
       "internal_name": "CharSkyKid_Hair_TopOneSideL"
     },
     {
-      "id": 1078517906,
+      "id": "1078517906",
       "name_cn": "雨妈发型",
       "name_en": "UnknownOutfit1078517906",
       "internal_name": ""
     },
     {
-      "id": 1091766677,
+      "id": "1091766677",
       "name_cn": "火苗发型",
       "name_en": "CharSkyKidHairBun",
       "internal_name": "CharSkyKid_Hair_Bun"
     },
     {
-      "id": 1092648973,
+      "id": "1092648973",
       "name_cn": "中长刘海",
       "name_en": "CharSkyKidHairTopOneSideM",
       "internal_name": "CharSkyKid_Hair_TopOneSideM"
     },
     {
-      "id": 1092928798,
+      "id": "1092928798",
       "name_cn": "脏辫马尾发",
       "name_en": "CharSkyKidHairAP16Earth",
       "internal_name": "CharSkyKid_Hair_AP16Earth"
     },
     {
-      "id": 1137446101,
+      "id": "1137446101",
       "name_cn": "波浪刘海发",
       "name_en": "CharSkyKidHairAP16Water",
       "internal_name": "CharSkyKid_Hair_AP16Water"
     },
     {
-      "id": 1151632134,
+      "id": "1151632134",
       "name_cn": "披肩长发",
       "name_en": "CharSkyKidHairShoulderLong",
       "internal_name": "CharSkyKid_Hair_ShoulderLong"
     },
     {
-      "id": 1171373479,
+      "id": "1171373479",
       "name_cn": "摇滚发型",
       "name_en": "CharSkyKidHairAP14CurlyLong01",
       "internal_name": "CharSkyKid_Hair_AP14CurlyLong_01"
     },
     {
-      "id": 1181948107,
+      "id": "1181948107",
       "name_cn": "雪人头套",
       "name_en": "UnknownOutfit1181948107",
       "internal_name": ""
     },
     {
-      "id": 1182848068,
+      "id": "1182848068",
       "name_cn": "花环长发",
       "name_en": "CharSkyKidHairAP10StrawCrown01",
       "internal_name": "CharSkyKid_Hair_AP10StrawCrown_01"
     },
     {
-      "id": 1216449043,
+      "id": "1216449043",
       "name_cn": "月光发髻",
       "name_en": "CharSkyKidHairMoonlightUpdo",
       "internal_name": "CharSkyKid_Hair_MoonlightUpdo"
     },
     {
-      "id": 1229053584,
+      "id": "1229053584",
       "name_cn": "萌新发型",
       "name_en": "CharSkyKidHairBraidSideSmall",
       "internal_name": "CharSkyKid_Hair_BraidSideSmall"
     },
     {
-      "id": 1292019970,
+      "id": "1292019970",
       "name_cn": "偏分脏辫",
       "name_en": "CharSkyKidHairAP08ShortDreads01",
       "internal_name": "CharSkyKid_Hair_AP08ShortDreads_01"
     },
     {
-      "id": 1333659676,
+      "id": "1333659676",
       "name_cn": "希腊发型",
       "name_en": "CharSkyKidHairGreek",
       "internal_name": "CharSkyKid_Hair_Greek"
     },
     {
-      "id": 1353453524,
+      "id": "1353453524",
       "name_cn": "运动会火苗短发",
       "name_en": "UnknownOutfit1353453524",
       "internal_name": ""
     },
     {
-      "id": 1380982476,
+      "id": "1380982476",
       "name_cn": "织光季紫色长兜帽",
       "name_en": "CharSkyKidHairAP29LongHood",
       "internal_name": "CharSkyKid_Hair_AP29LongHood"
     },
     {
-      "id": 1415190429,
+      "id": "1415190429",
       "name_cn": "双麻花辫",
       "name_en": "CharSkyKidHairTwoTails",
       "internal_name": "CharSkyKid_Hair_TwoTails"
     },
     {
-      "id": 1458373057,
+      "id": "1458373057",
       "name_cn": "扇子发型",
       "name_en": "CharSkyKidHairAPJuggler01",
       "internal_name": "CharSkyKid_Hair_APJuggler_01"
     },
     {
-      "id": 1464537338,
+      "id": "1464537338",
       "name_cn": "五溯羽发",
       "name_en": "CharSkyKidHairAP20MaypoleNoRibbons",
       "internal_name": "CharSkyKid_Hair_AP20MaypoleNoRibbons"
     },
     {
-      "id": 1469931494,
+      "id": "1469931494",
       "name_cn": "紫色魔法帽",
       "name_en": "CharSkyKidHairAP06WizardHair01",
       "internal_name": "CharSkyKid_Hair_AP06WizardHair_01"
     },
     {
-      "id": 1472657881,
+      "id": "1472657881",
       "name_cn": "寸头发型",
       "name_en": "CharSkyKidHairBuzz",
       "internal_name": "CharSkyKid_Hair_Buzz"
     },
     {
-      "id": 1524008359,
+      "id": "1524008359",
       "name_cn": "迁徙季莫西干发型",
       "name_en": "CharSkyKidHairAP28MantaWhisperer",
       "internal_name": "CharSkyKid_Hair_AP28MantaWhisperer"
     },
     {
-      "id": 1547187937,
+      "id": "1547187937",
       "name_cn": "七夕双辫发型",
       "name_en": "UnknownOutfit1547187937",
       "internal_name": ""
     },
     {
-      "id": 1557042466,
+      "id": "1557042466",
       "name_cn": "中长卷发",
       "name_en": "CharSkyKidHairAP11LongWavy01",
       "internal_name": "CharSkyKid_Hair_AP11LongWavy_01"
     },
     {
-      "id": 1608794967,
+      "id": "1608794967",
       "name_cn": "歪斜冲天辫",
       "name_en": "CharSkyKidHairAP19DoubleBraidBack",
       "internal_name": "CharSkyKid_Hair_AP19DoubleBraidBack"
     },
     {
-      "id": 1631935520,
+      "id": "1631935520",
       "name_cn": "国王帽子",
       "name_en": "CharSkyKidHairAP11Crown01",
       "internal_name": "CharSkyKid_Hair_AP11Crown_01"
     },
     {
-      "id": 1636174276,
+      "id": "1636174276",
       "name_cn": "武士头",
       "name_en": "CharSkyKidHairAP03Samurai01",
       "internal_name": "CharSkyKid_Hair_AP03Samurai_01"
     },
     {
-      "id": 1644550510,
+      "id": "1644550510",
       "name_cn": "丝织帽发型",
       "name_en": "UnknownOutfit1644550510",
       "internal_name": ""
     },
     {
-      "id": 1677355248,
+      "id": "1677355248",
       "name_cn": "单辫短发",
       "name_en": "CharSkyKidHairAP12RuffledShort01",
       "internal_name": "CharSkyKid_Hair_AP12RuffledShort_01"
     },
     {
-      "id": 1685967592,
+      "id": "1685967592",
       "name_cn": "凌乱短发",
       "name_en": "CharSkyKidHairAP17Genius",
       "internal_name": "CharSkyKid_Hair_AP17Genius"
     },
     {
-      "id": 1709375144,
+      "id": "1709375144",
       "name_cn": "印记纹理",
       "name_en": "CharSkyKidHairAP19HeadTattoo",
       "internal_name": "CharSkyKid_Hair_AP19HeadTattoo"
     },
     {
-      "id": 1734511916,
+      "id": "1734511916",
       "name_cn": "红色头巾",
       "name_en": "CharSkyKidHairAP14HeadWrap01",
       "internal_name": "CharSkyKid_Hair_AP14HeadWrap_01"
     },
     {
-      "id": 1740771042,
+      "id": "1740771042",
       "name_cn": "光头",
       "name_en": "CharSkyKidHairNone",
       "internal_name": "CharSkyKid_Hair_None"
     },
     {
-      "id": 1747536341,
+      "id": "1747536341",
       "name_cn": "女生长发",
       "name_en": "CharSkyKidHairBackLong",
       "internal_name": "CharSkyKid_Hair_BackLong"
     },
     {
-      "id": 1771957565,
+      "id": "1771957565",
       "name_cn": "飞天盘发",
       "name_en": "CharSkyKidHairAP21FancyUpdo",
       "internal_name": "CharSkyKid_Hair_AP21FancyUpdo"
     },
     {
-      "id": 1779588853,
+      "id": "1779588853",
       "name_cn": "莫霍克发型",
       "name_en": "CharSkyKidHairMohawk",
       "internal_name": "CharSkyKid_Hair_Mohawk"
     },
     {
-      "id": 1809713977,
+      "id": "1809713977",
       "name_cn": "设计师双辫",
       "name_en": "CharSkyKidHairAP22Pigtail",
       "internal_name": "CharSkyKid_Hair_AP22Pigtail"
     },
     {
-      "id": 1833695876,
+      "id": "1833695876",
       "name_cn": "姆明洋葱发型",
       "name_en": "CharSkyKidHairAP24Onion",
       "internal_name": "CharSkyKid_Hair_AP24Onion"
     },
     {
-      "id": 1854693120,
+      "id": "1854693120",
       "name_cn": "宴会绒帽",
       "name_en": "CharSkyKidHairWinterHat01",
       "internal_name": "CharSkyKid_Hair_WinterHat_01"
     },
     {
-      "id": 1859574381,
+      "id": "1859574381",
       "name_cn": "蝴蝶结",
       "name_en": "CharSkyKidHairAP04Ribbon01",
       "internal_name": "CharSkyKid_Hair_AP04Ribbon_01"
     },
     {
-      "id": 1861676609,
+      "id": "1861676609",
       "name_cn": "青春中长发",
       "name_en": "CharSkyKidHairAP10LongBangs01",
       "internal_name": "CharSkyKid_Hair_AP10LongBangs_01"
     },
     {
-      "id": 1881845530,
+      "id": "1881845530",
       "name_cn": "公主头",
       "name_en": "CharSkyKidHairAP06BunRound01",
       "internal_name": "CharSkyKid_Hair_AP06BunRound_01"
     },
     {
-      "id": 1884335548,
+      "id": "1884335548",
       "name_cn": "蓝色长纹图腾",
       "name_en": "UnknownOutfit1884335548",
       "internal_name": ""
     },
     {
-      "id": 1941159163,
+      "id": "1941159163",
       "name_cn": "圣诞帽",
       "name_en": "CharSkyKidHairXmas",
       "internal_name": "CharSkyKid_Hair_Xmas"
     },
     {
-      "id": 1960678833,
+      "id": "1960678833",
       "name_cn": "双丸子头",
       "name_en": "CharSkyKidHairTwoBallsCurly",
       "internal_name": "CharSkyKid_Hair_TwoBallsCurly"
     },
     {
-      "id": 1966947567,
+      "id": "1966947567",
       "name_cn": "朋克发型",
       "name_en": "CharSkyKidHairPunkTall",
       "internal_name": "CharSkyKid_Hair_PunkTall"
     },
     {
-      "id": 1967941939,
+      "id": "1967941939",
       "name_cn": "女巫发型",
       "name_en": "CharSkyKidHairWitch",
       "internal_name": "CharSkyKid_Hair_Witch"
     },
     {
-      "id": 1969205567,
+      "id": "1969205567",
       "name_cn": "多彩绒帽",
       "name_en": "CharSkyKidHairRainbowHat01",
       "internal_name": "CharSkyKid_Hair_RainbowHat_01"
     },
     {
-      "id": 2025123542,
+      "id": "2025123542",
       "name_cn": "乐队帽",
       "name_en": "UnknownOutfit2025123542",
       "internal_name": ""
     },
     {
-      "id": 2140738449,
+      "id": "2140738449",
       "name_cn": "自然日火苗飘逸发",
       "name_en": "CharSkyKidHairNatureFloating",
       "internal_name": "CharSkyKid_Hair_NatureFloating"
     },
     {
-      "id": 2159918060,
+      "id": "2159918060",
       "name_cn": "齐刘海马尾",
       "name_en": "CharSkyKidHairPigtailLow",
       "internal_name": "CharSkyKid_Hair_PigtailLow"
     },
     {
-      "id": 2206820531,
+      "id": "2206820531",
       "name_cn": "大提琴家发髻",
       "name_en": "CharSkyKidHairAP23CellistBun",
       "internal_name": "CharSkyKid_Hair_AP23CellistBun"
     },
     {
-      "id": 2231097150,
+      "id": "2231097150",
       "name_cn": "缀珠斗笠",
       "name_en": "CharSkyKidHairAP03Umbrella01",
       "internal_name": "CharSkyKid_Hair_AP03Umbrella_01"
     },
     {
-      "id": 2330207038,
+      "id": "2330207038",
       "name_cn": "维京发型",
       "name_en": "CharSkyKidHairAP13LongBraids01",
       "internal_name": "CharSkyKid_Hair_AP13LongBraids_01"
     },
     {
-      "id": 2432602294,
+      "id": "2432602294",
       "name_cn": "小飞象发型",
       "name_en": "UnknownOutfit2432602294",
       "internal_name": ""
     },
     {
-      "id": 2494409544,
+      "id": "2494409544",
       "name_cn": "猫耳发型",
       "name_en": "CharSkyKidHairMischiefCat",
       "internal_name": "CharSkyKid_Hair_MischiefCat"
     },
     {
-      "id": 2519946647,
+      "id": "2519946647",
       "name_cn": "织光季珠光束发",
       "name_en": "CharSkyKidHairAP29KnotBun",
       "internal_name": "CharSkyKid_Hair_AP29KnotBun"
     },
     {
-      "id": 2565555477,
+      "id": "2565555477",
       "name_cn": "双星季海牛披肩发",
       "name_en": "UnknownOutfit2565555477",
       "internal_name": ""
     },
     {
-      "id": 2573732532,
+      "id": "2573732532",
       "name_cn": "鲤跃头套",
       "name_en": "UnknownOutfit2573732532",
       "internal_name": ""
     },
     {
-      "id": 2576690543,
+      "id": "2576690543",
       "name_cn": "短卷发",
       "name_en": "UnknownOutfit2576690543",
       "internal_name": ""
     },
     {
-      "id": 2582832281,
+      "id": "2582832281",
       "name_cn": "脏辫发型",
       "name_en": "CharSkyKidHairDreads",
       "internal_name": "CharSkyKid_Hair_Dreads"
     },
     {
-      "id": 2589518446,
+      "id": "2589518446",
       "name_cn": "正太发型",
       "name_en": "CharSkyKidHairAP07BowlCut01",
       "internal_name": "CharSkyKid_Hair_AP07BowlCut_01"
     },
     {
-      "id": 2611730485,
+      "id": "2611730485",
       "name_cn": "舞狮帽",
       "name_en": "CharSkyKidHairLionDance",
       "internal_name": "CharSkyKid_Hair_LionDance"
     },
     {
-      "id": 2666640712,
+      "id": "2666640712",
       "name_cn": "爆炸头",
       "name_en": "CharSkyKidHairAfro",
       "internal_name": "CharSkyKid_Hair_Afro"
     },
     {
-      "id": 2681369749,
+      "id": "2681369749",
       "name_cn": "龙骨发型",
       "name_en": "UnknownOutfit2681369749",
       "internal_name": ""
     },
     {
-      "id": 2704502947,
+      "id": "2704502947",
       "name_cn": "半扎马尾",
       "name_en": "CharSkyKidHairAP18SlickBack",
       "internal_name": "CharSkyKid_Hair_AP18SlickBack"
     },
     {
-      "id": 2708364799,
+      "id": "2708364799",
       "name_cn": "报童帽发",
       "name_en": "CharSkyKidHairAP17PaperboyCap",
       "internal_name": "CharSkyKid_Hair_AP17PaperboyCap"
     },
     {
-      "id": 2720882556,
+      "id": "2720882556",
       "name_cn": "彩色脏辫发",
       "name_en": "CharSkyKidHairAP20Beads",
       "internal_name": "CharSkyKid_Hair_AP20Beads"
     },
     {
-      "id": 2737207737,
+      "id": "2737207737",
       "name_cn": "樱花发型",
       "name_en": "CharSkyKidHairBlossom01",
       "internal_name": "CharSkyKid_Hair_Blossom_01"
     },
     {
-      "id": 2784461785,
+      "id": "2784461785",
       "name_cn": "单马尾",
       "name_en": "CharSkyKidHairBraidSide",
       "internal_name": "CharSkyKid_Hair_BraidSide"
     },
     {
-      "id": 2802448856,
+      "id": "2802448856",
       "name_cn": "双辫发型",
       "name_en": "CharSkyKidHairBraidTwo",
       "internal_name": "CharSkyKid_Hair_BraidTwo"
     },
     {
-      "id": 2809306606,
+      "id": "2809306606",
       "name_cn": "巫师帽",
       "name_en": "CharSkyKidHairWitchHat01",
       "internal_name": "CharSkyKid_Hair_WitchHat_01"
     },
     {
-      "id": 2811958899,
+      "id": "2811958899",
       "name_cn": "尖刺发型",
       "name_en": "CharSkyKidHairBloomSpiky",
       "internal_name": "CharSkyKid_Hair_BloomSpiky"
     },
     {
-      "id": 2907785503,
+      "id": "2907785503",
       "name_cn": "玫瑰绣边辫子",
       "name_en": "UnknownOutfit2907785503",
       "internal_name": ""
     },
     {
-      "id": 2922870804,
+      "id": "2922870804",
       "name_cn": "双星季玩具匠头巾",
       "name_en": "CharSkyKidHairAP27CaretakerHood",
       "internal_name": "CharSkyKid_Hair_AP27CaretakerHood"
     },
     {
-      "id": 2926311387,
+      "id": "2926311387",
       "name_cn": "南瓜头",
       "name_en": "CharSkyKidHairAP04Pumpkin01",
       "internal_name": "CharSkyKid_Hair_AP04Pumpkin_01"
     },
     {
-      "id": 2973360164,
+      "id": "2973360164",
       "name_cn": "小王子发型",
       "name_en": "CharSkyKidHairAP11Prince01",
       "internal_name": "CharSkyKid_Hair_AP11Prince_01"
     },
     {
-      "id": 3027173765,
+      "id": "3027173765",
       "name_cn": "火焰背头",
       "name_en": "CharSkyKidHairAP18SideFade",
       "internal_name": "CharSkyKid_Hair_AP18SideFade"
     },
     {
-      "id": 3066279406,
+      "id": "3066279406",
       "name_cn": "蓝色野兔发型",
       "name_en": "CharSkyKidHairBlueHare",
       "internal_name": "CharSkyKid_Hair_BlueHare"
     },
     {
-      "id": 3071068126,
+      "id": "3071068126",
       "name_cn": "狼尾发型",
       "name_en": "CharSkyKidHairAP18MediumBob",
       "internal_name": "CharSkyKid_Hair_AP18MediumBob"
     },
     {
-      "id": 3074254138,
+      "id": "3074254138",
       "name_cn": "五朔彩羽发",
       "name_en": "CharSkyKidHairAP20Maypole",
       "internal_name": "CharSkyKid_Hair_AP20Maypole"
     },
     {
-      "id": 3074656880,
+      "id": "3074656880",
       "name_cn": "沙地发型",
       "name_en": "CharSkyKidHairAP21Turban",
       "internal_name": "CharSkyKid_Hair_AP21Turban"
     },
     {
-      "id": 3075031305,
+      "id": "3075031305",
       "name_cn": "冲天辫",
       "name_en": "CharSkyKidHairBraidBack",
       "internal_name": "CharSkyKid_Hair_BraidBack"
     },
     {
-      "id": 3079030961,
+      "id": "3079030961",
       "name_cn": "花苞编辫发",
       "name_en": "CharSkyKidHairAP08Braid01",
       "internal_name": "CharSkyKid_Hair_AP08Braid_01"
     },
     {
-      "id": 3106806383,
+      "id": "3106806383",
       "name_cn": "女侠高马尾",
       "name_en": "CharSkyKidHairAP08Ponytail01",
       "internal_name": "CharSkyKid_Hair_AP08Ponytail_01"
     },
     {
-      "id": 3121880340,
+      "id": "3121880340",
       "name_cn": "飞行员头",
       "name_en": "CharSkyKidHairAP12Goggles01",
       "internal_name": "CharSkyKid_Hair_AP12Goggles_01"
     },
     {
-      "id": 3151596915,
+      "id": "3151596915",
       "name_cn": "明制帽",
       "name_en": "CharSkyKidHairAP09Hat01",
       "internal_name": "CharSkyKid_Hair_AP09Hat_01"
     },
     {
-      "id": 3166060424,
+      "id": "3166060424",
       "name_cn": "圆环发辫",
       "name_en": "CharSkyKidHairAP16Wind",
       "internal_name": "CharSkyKid_Hair_AP16Wind"
     },
     {
-      "id": 3176327135,
+      "id": "3176327135",
       "name_cn": "长者蝠鲼发",
       "name_en": "CharSkyKidHairElderManta",
       "internal_name": "CharSkyKid_Hair_ElderManta"
     },
     {
-      "id": 3216257586,
+      "id": "3216257586",
       "name_cn": "艺术家发",
       "name_en": "CharSkyKidHairAPMusician01",
       "internal_name": "CharSkyKid_Hair_APMusician_01"
     },
     {
-      "id": 3225530939,
+      "id": "3225530939",
       "name_cn": "阿拉丁帽",
       "name_en": "CharSkyKidHairAP06Turban01",
       "internal_name": "CharSkyKid_Hair_AP06Turban_01"
     },
     {
-      "id": 3273609261,
+      "id": "3273609261",
       "name_cn": "温婉挽发",
       "name_en": "CharSkyKidHairAP09MultiBuns01",
       "internal_name": "CharSkyKid_Hair_AP09MultiBuns_01"
     },
     {
-      "id": 3297002457,
+      "id": "3297002457",
       "name_cn": "双星季士兵束发",
       "name_en": "UnknownOutfit3297002457",
       "internal_name": ""
     },
     {
-      "id": 3342968869,
+      "id": "3342968869",
       "name_cn": "太阳帽",
       "name_en": "CharSkyKidHairAP03Victorian01",
       "internal_name": "CharSkyKid_Hair_AP03Victorian_01"
     },
     {
-      "id": 3349548343,
+      "id": "3349548343",
       "name_cn": "箬笠",
       "name_en": "UnknownOutfit3349548343",
       "internal_name": ""
     },
     {
-      "id": 3381405437,
+      "id": "3381405437",
       "name_cn": "平菇发型",
       "name_en": "CharSkyKidHairElderSis",
       "internal_name": "CharSkyKid_Hair_ElderSis"
     },
     {
-      "id": 3423843452,
+      "id": "3423843452",
       "name_cn": "背头发型",
       "name_en": "CharSkyKidHairAP07Undercut01",
       "internal_name": "CharSkyKid_Hair_AP07Undercut_01"
     },
     {
-      "id": 3432481452,
+      "id": "3432481452",
       "name_cn": "制服帽子",
       "name_en": "CharSkyKidHairAP11UniformHat01",
       "internal_name": "CharSkyKid_Hair_AP11UniformHat_01"
     },
     {
-      "id": 3437606455,
+      "id": "3437606455",
       "name_cn": "太阳花发型",
       "name_en": "CharSkyKidHairPuff",
       "internal_name": "CharSkyKid_Hair_Puff"
     },
     {
-      "id": 3441194314,
+      "id": "3441194314",
       "name_cn": "宝冠头",
       "name_en": "CharSkyKidHairAP02Stupa01",
       "internal_name": "CharSkyKid_Hair_AP02Stupa_01"
     },
     {
-      "id": 3462129665,
+      "id": "3462129665",
       "name_cn": "大耳狗发型",
       "name_en": "UnknownOutfit3462129665",
       "internal_name": ""
     },
     {
-      "id": 3506415534,
+      "id": "3506415534",
       "name_cn": "青鸟季低顶礼帽",
       "name_en": "CharSkyKidHairAP26LowHat",
       "internal_name": "CharSkyKid_Hair_AP26LowHat"
     },
     {
-      "id": 3509269224,
+      "id": "3509269224",
       "name_cn": "猫耳头套",
       "name_en": "CharSkyKidHairAP14ShadowHood01",
       "internal_name": "CharSkyKid_Hair_AP14ShadowHood_01"
     },
     {
-      "id": 3530481152,
+      "id": "3530481152",
       "name_cn": "钢琴家发髻",
       "name_en": "CharSkyKidHairAP23PianistKnot",
       "internal_name": "CharSkyKid_Hair_AP23PianistKnot"
     },
     {
-      "id": 3559895758,
+      "id": "3559895758",
       "name_cn": "粗辫发型",
       "name_en": "CharSkyKidHairAP06Pigtails01",
       "internal_name": "CharSkyKid_Hair_AP06Pigtails_01"
     },
     {
-      "id": 3595485163,
+      "id": "3595485163",
       "name_cn": "马蹄莲发型",
       "name_en": "CharSkyKidHairCallaLily",
       "internal_name": "CharSkyKid_Hair_CallaLily"
     },
     {
-      "id": 3623892047,
+      "id": "3623892047",
       "name_cn": "王水母发",
       "name_en": "UnknownOutfit3623892047",
       "internal_name": ""
     },
     {
-      "id": 3668577427,
+      "id": "3668577427",
       "name_cn": "学生短发",
       "name_en": "CharSkyKidHairShortBobRound",
       "internal_name": "CharSkyKid_Hair_ShortBobRound"
     },
     {
-      "id": 3701634531,
+      "id": "3701634531",
       "name_cn": "柔顺短发",
       "name_en": "CharSkyKidHairAP20SlickBowlCut",
       "internal_name": "CharSkyKid_Hair_AP20SlickBowlCut"
     },
     {
-      "id": 3711594408,
+      "id": "3711594408",
       "name_cn": "水母头",
       "name_en": "CharSkyKidHairAP07Jellyfish01",
       "internal_name": "CharSkyKid_Hair_AP07Jellyfish_01"
     },
     {
-      "id": 3721236258,
+      "id": "3721236258",
       "name_cn": "指甲盖发型",
       "name_en": "UnknownOutfit3721236258",
       "internal_name": ""
     },
     {
-      "id": 3978184428,
+      "id": "3978184428",
       "name_cn": "国风发簪",
       "name_en": "CharSkyKidHairAP21RoyalBun",
       "internal_name": "CharSkyKid_Hair_AP21RoyalBun"
     },
     {
-      "id": 3995121582,
+      "id": "3995121582",
       "name_cn": "温婉麻花辫",
       "name_en": "CharSkyKidHairAP10FrontBraids01",
       "internal_name": "CharSkyKid_Hair_AP10FrontBraids_01"
     },
     {
-      "id": 4055513070,
+      "id": "4055513070",
       "name_cn": "短胡子发型",
       "name_en": "CharSkyKidHairBeard",
       "internal_name": "CharSkyKid_Hair_Beard"
     },
     {
-      "id": 4087827384,
+      "id": "4087827384",
       "name_cn": "兜帽女巫发",
       "name_en": "UnknownOutfit4087827384",
       "internal_name": ""
     },
     {
-      "id": 4147463881,
+      "id": "4147463881",
       "name_cn": "尖角篷发帽",
       "name_en": "CharSkyKidHairAP06ConeHat01",
       "internal_name": "CharSkyKid_Hair_AP06ConeHat_01"
     },
     {
-      "id": 4152249299,
+      "id": "4152249299",
       "name_cn": "木簪丸子",
       "name_en": "CharSkyKidHairAP03Barrette01",
       "internal_name": "CharSkyKid_Hair_AP03Barrette_01"
     },
     {
-      "id": 4157562857,
+      "id": "4157562857",
       "name_cn": "绘梦节落拓发型",
       "name_en": "UnknownOutfit4157562857",
       "internal_name": ""
     },
     {
-      "id": 4161779120,
+      "id": "4161779120",
       "name_cn": "奶奶头",
       "name_en": "CharSkyKidHairAP03Upstyle01",
       "internal_name": "CharSkyKid_Hair_AP03Upstyle_01"
     },
     {
-      "id": 4166901385,
+      "id": "4166901385",
       "name_cn": "凌乱微卷发型·",
       "name_en": "CharSkyKidHairFrantic",
       "internal_name": "CharSkyKid_Hair_Frantic"
     },
     {
-      "id": 4191758612,
+      "id": "4191758612",
       "name_cn": "兽骨发型",
       "name_en": "CharSkyKidHairAP19Skull",
       "internal_name": "CharSkyKid_Hair_AP19Skull"
     },
     {
-      "id": 4197706078,
+      "id": "4197706078",
       "name_cn": "六边锅帽子",
       "name_en": "CharSkyKidHairAP10PotHat01",
       "internal_name": "CharSkyKid_Hair_AP10PotHat_01"
     },
     {
-      "id": 4275257661,
+      "id": "4275257661",
       "name_cn": "摇滚明星发型",
       "name_en": "UnknownOutfit4275257661",
       "internal_name": ""
     },
     {
-      "id": 4275358862,
+      "id": "4275358862",
       "name_cn": "蜘蛛发髻头",
       "name_en": "CharSkyKidHairSpiderBun",
       "internal_name": "CharSkyKid_Hair_SpiderBun"
     },
     {
-      "id": 4289515375,
+      "id": "4289515375",
       "name_cn": "脏辫绑发",
       "name_en": "CharSkyKidHairAP13TattooBraids01",
       "internal_name": "CharSkyKid_Hair_AP13TattooBraids_01"
@@ -2145,517 +2145,517 @@
   ],
   "hat": [
     {
-      "id": 42895742,
+      "id": "42895742",
       "name_cn": "双星季禁阁星环",
       "name_en": "CharSkyKidHatAP27Constellation",
       "internal_name": "CharSkyKid_Hat_AP27Constellation"
     },
     {
-      "id": 96846842,
+      "id": "96846842",
       "name_cn": "松果发饰",
       "name_en": "CharSkyKidHornPinecone",
       "internal_name": "CharSkyKid_Horn_Pinecone"
     },
     {
-      "id": 216110408,
+      "id": "216110408",
       "name_cn": "小丑生日帽",
       "name_en": "CharSkyKidHornBirthdayHat04",
       "internal_name": "CharSkyKid_Horn_BirthdayHat_04"
     },
     {
-      "id": 232888027,
+      "id": "232888027",
       "name_cn": "生日星星发",
       "name_en": "CharSkyKidHornBirthdayHat05",
       "internal_name": "CharSkyKid_Horn_BirthdayHat_05"
     },
     {
-      "id": 261157329,
+      "id": "261157329",
       "name_cn": "暗花发饰",
       "name_en": "UnknownOutfit261157329",
       "internal_name": ""
     },
     {
-      "id": 299998503,
+      "id": "299998503",
       "name_cn": "一周年帽子",
       "name_en": "CharSkyKidHornBirthdayHat01",
       "internal_name": "CharSkyKid_Horn_BirthdayHat_01"
     },
     {
-      "id": 316776122,
+      "id": "316776122",
       "name_cn": "二周年帽子",
       "name_en": "CharSkyKidHornBirthdayHat02",
       "internal_name": "CharSkyKid_Horn_BirthdayHat_02"
     },
     {
-      "id": 333553741,
+      "id": "333553741",
       "name_cn": "生日王冠",
       "name_en": "CharSkyKidHornBirthdayHat03",
       "internal_name": "CharSkyKid_Horn_BirthdayHat_03"
     },
     {
-      "id": 423685869,
+      "id": "423685869",
       "name_cn": "宴会节雪人头饰",
       "name_en": "CharSkyKidHatFeastSnowman",
       "internal_name": "CharSkyKid_Hat_FeastSnowman"
     },
     {
-      "id": 460877065,
+      "id": "460877065",
       "name_cn": "毕业羽毛",
       "name_en": "CharSkyKidHornAP12DeluxeFeather01",
       "internal_name": "CharSkyKid_Horn_AP12DeluxeFeather_01"
     },
     {
-      "id": 490921073,
+      "id": "490921073",
       "name_cn": "粽子发饰",
       "name_en": "UnknownOutfit490921073",
       "internal_name": ""
     },
     {
-      "id": 518018131,
+      "id": "518018131",
       "name_cn": "蝴蝶发饰",
       "name_en": "CharSkyKidHornAP15Butterfly01",
       "internal_name": "CharSkyKid_Horn_AP15Butterfly_01"
     },
     {
-      "id": 609163907,
+      "id": "609163907",
       "name_cn": "贝壳发饰",
       "name_en": "CharSkyKidHornShell01",
       "internal_name": "CharSkyKid_Horn_Shell_01"
     },
     {
-      "id": 638183642,
+      "id": "638183642",
       "name_cn": "比翼发饰",
       "name_en": "UnknownOutfit638183642",
       "internal_name": ""
     },
     {
-      "id": 755945769,
+      "id": "755945769",
       "name_cn": "夏之日水母帽",
       "name_en": "CharSkyKidHatSunlightJelly",
       "internal_name": "CharSkyKid_Hat_SunlightJelly"
     },
     {
-      "id": 797945263,
+      "id": "797945263",
       "name_cn": "小狗周年头",
       "name_en": "UnknownOutfit797945263",
       "internal_name": ""
     },
     {
-      "id": 805833241,
+      "id": "805833241",
       "name_cn": "青鸟季红蝴蝶结",
       "name_en": "CharSkyKidHatAP26RedBow",
       "internal_name": "CharSkyKid_Hat_AP26RedBow"
     },
     {
-      "id": 823793333,
+      "id": "823793333",
       "name_cn": "双星季小海牛发饰",
       "name_en": "CharSkyKidHatAP27ManateeChibi",
       "internal_name": "CharSkyKid_Hat_AP27ManateeChibi"
     },
     {
-      "id": 828149591,
+      "id": "828149591",
       "name_cn": "南瓜螃蟹发",
       "name_en": "CharSkyKidHornPumpkinCrab",
       "internal_name": "CharSkyKid_Horn_PumpkinCrab"
     },
     {
-      "id": 999368342,
+      "id": "999368342",
       "name_cn": "领主发冠",
       "name_en": "CharSkyKidHornAP21Crown",
       "internal_name": "CharSkyKid_Horn_AP21Crown"
     },
     {
-      "id": 1018554765,
+      "id": "1018554765",
       "name_cn": "纸船发饰",
       "name_en": "CharSkyKidHornAP20MessageBoat",
       "internal_name": "CharSkyKid_Horn_AP20MessageBoat"
     },
     {
-      "id": 1097951337,
+      "id": "1097951337",
       "name_cn": "小鸟头饰",
       "name_en": "CharSkyKidHornAP12Dove01",
       "internal_name": "CharSkyKid_Horn_AP12Dove_01"
     },
     {
-      "id": 1098827945,
+      "id": "1098827945",
       "name_cn": "迁徙季蝴蝶触角",
       "name_en": "CharSkyKidHornAP28ButterflyAntennae",
       "internal_name": "CharSkyKid_Horn_AP28ButterflyAntennae"
     },
     {
-      "id": 1100765809,
+      "id": "1100765809",
       "name_cn": "单边羽毛",
       "name_en": "CharSkyKidHornAP12SideFeather01",
       "internal_name": "CharSkyKid_Horn_AP12SideFeather_01"
     },
     {
-      "id": 1106159439,
+      "id": "1106159439",
       "name_cn": "MBTI黄刷发箍",
       "name_en": "UnknownOutfit1106159439",
       "internal_name": ""
     },
     {
-      "id": 1112272068,
+      "id": "1112272068",
       "name_cn": "双星季蝶恋花发饰",
       "name_en": "CharSkyKidHatAP27MemoryFlowers",
       "internal_name": "CharSkyKid_Hat_AP27MemoryFlowers"
     },
     {
-      "id": 1249084204,
+      "id": "1249084204",
       "name_cn": "鼠标发饰",
       "name_en": "UnknownOutfit1249084204",
       "internal_name": ""
     },
     {
-      "id": 1329825593,
+      "id": "1329825593",
       "name_cn": "向日葵帽",
       "name_en": "UnknownOutfit1329825593",
       "internal_name": ""
     },
     {
-      "id": 1336357503,
+      "id": "1336357503",
       "name_cn": "高顶堆叠帽子",
       "name_en": "CharSkyKidHatStackedHat",
       "internal_name": "CharSkyKid_Hat_StackedHat"
     },
     {
-      "id": 1356773082,
+      "id": "1356773082",
       "name_cn": "织光季珠光遮阳帽",
       "name_en": "CharSkyKidHatAP29SunHat",
       "internal_name": "CharSkyKid_Hat_AP29SunHat"
     },
     {
-      "id": 1448801278,
+      "id": "1448801278",
       "name_cn": "必胜客披萨斜帽",
       "name_en": "UnknownOutfit1448801278",
       "internal_name": ""
     },
     {
-      "id": 1462865130,
+      "id": "1462865130",
       "name_cn": "MBTI小狗耳朵",
       "name_en": "UnknownOutfit1462865130",
       "internal_name": ""
     },
     {
-      "id": 1470462579,
+      "id": "1470462579",
       "name_cn": "未穿戴",
       "name_en": "UnknownOutfit1470462579",
       "internal_name": ""
     },
     {
-      "id": 1490938927,
+      "id": "1490938927",
       "name_cn": "兔耳发饰",
       "name_en": "CharSkyKidHatAP24ClassicEars",
       "internal_name": "CharSkyKid_Hat_AP24ClassicEars"
     },
     {
-      "id": 1491730970,
+      "id": "1491730970",
       "name_cn": "万圣节黑色猫耳",
       "name_en": "CharSkyKidHatMischiefCatEars",
       "internal_name": "CharSkyKid_Hat_MischiefCatEars"
     },
     {
-      "id": 1519286664,
+      "id": "1519286664",
       "name_cn": "六周年生日帽",
       "name_en": "CharSkyKidHatBirthdayHat06",
       "internal_name": "CharSkyKid_Hat_BirthdayHat_06"
     },
     {
-      "id": 1671013067,
+      "id": "1671013067",
       "name_cn": "史力奇帽子",
       "name_en": "UnknownOutfit1671013067",
       "internal_name": ""
     },
     {
-      "id": 1808071775,
+      "id": "1808071775",
       "name_cn": "小红花",
       "name_en": "CharSkyKidHornFlowerPoppy02",
       "internal_name": "CharSkyKid_Horn_FlowerPoppy_02"
     },
     {
-      "id": 1828965424,
+      "id": "1828965424",
       "name_cn": "躲猫猫鎏金魔法帽",
       "name_en": "UnknownOutfit1828965424",
       "internal_name": ""
     },
     {
-      "id": 1953498523,
+      "id": "1953498523",
       "name_cn": "爱心贝雷帽",
       "name_en": "CharSkyKidHornHeartBeret",
       "internal_name": "CharSkyKid_Horn_HeartBeret"
     },
     {
-      "id": 1986529378,
+      "id": "1986529378",
       "name_cn": "月桂角饰",
       "name_en": "CharSkyKidHornLaurel",
       "internal_name": "CharSkyKid_Horn_Laurel"
     },
     {
-      "id": 2103066149,
+      "id": "2103066149",
       "name_cn": "年年有鱼",
       "name_en": "UnknownOutfit2103066149",
       "internal_name": ""
     },
     {
-      "id": 2162765417,
+      "id": "2162765417",
       "name_cn": "三角帽",
       "name_en": "CharSkyKidHornAP19TriangleHat",
       "internal_name": "CharSkyKid_Horn_AP19TriangleHat"
     },
     {
-      "id": 2175662240,
+      "id": "2175662240",
       "name_cn": "蝴蝶结发饰",
       "name_en": "CharSkyKidHornAP20Ribbon",
       "internal_name": "CharSkyKid_Horn_AP20Ribbon"
     },
     {
-      "id": 2206693873,
+      "id": "2206693873",
       "name_cn": "装饰小帽",
       "name_en": "UnknownOutfit2206693873",
       "internal_name": ""
     },
     {
-      "id": 2335418069,
+      "id": "2335418069",
       "name_cn": "青鸟季羽毛发夹",
       "name_en": "CharSkyKidHatAP26FeatherClip",
       "internal_name": "CharSkyKid_Hat_AP26FeatherClip"
     },
     {
-      "id": 2353681667,
+      "id": "2353681667",
       "name_cn": "月光花帽",
       "name_en": "CharSkyKidHatMoonlightFlower",
       "internal_name": "CharSkyKid_Hat_MoonlightFlower"
     },
     {
-      "id": 2426328587,
+      "id": "2426328587",
       "name_cn": "高筒帽",
       "name_en": "UnknownOutfit2426328587",
       "internal_name": ""
     },
     {
-      "id": 2458747781,
+      "id": "2458747781",
       "name_cn": "单片羽毛",
       "name_en": "UnknownOutfit2458747781",
       "internal_name": ""
     },
     {
-      "id": 2526696914,
+      "id": "2526696914",
       "name_cn": "珊瑚头饰",
       "name_en": "CharSkyKidHornCoral01",
       "internal_name": "CharSkyKid_Horn_Coral_01"
     },
     {
-      "id": 2584959970,
+      "id": "2584959970",
       "name_cn": "四叶草发饰",
       "name_en": "UnknownOutfit2584959970",
       "internal_name": ""
     },
     {
-      "id": 2642663739,
+      "id": "2642663739",
       "name_cn": "大耳狗耳饰",
       "name_en": "CharSkyKidHornPastryEars",
       "internal_name": "CharSkyKid_Horn_PastryEars"
     },
     {
-      "id": 2656707950,
+      "id": "2656707950",
       "name_cn": "太阳帽",
       "name_en": "CharSkyKidHairAP07StrawHat01",
       "internal_name": "CharSkyKid_Hair_AP07StrawHat_01"
     },
     {
-      "id": 2681575195,
+      "id": "2681575195",
       "name_cn": "设计师铅笔",
       "name_en": "CharSkyKidHornAP22Pencil",
       "internal_name": "CharSkyKid_Horn_AP22Pencil"
     },
     {
-      "id": 2710957657,
+      "id": "2710957657",
       "name_cn": "迷你鸭发饰",
       "name_en": "UnknownOutfit2710957657",
       "internal_name": ""
     },
     {
-      "id": 2718540272,
+      "id": "2718540272",
       "name_cn": "迁徙季绑带耳罩",
       "name_en": "CharSkyKidHatAP28HairBells",
       "internal_name": "CharSkyKid_Hat_AP28HairBells"
     },
     {
-      "id": 2832286661,
+      "id": "2832286661",
       "name_cn": "向日葵发饰",
       "name_en": "UnknownOutfit2832286661",
       "internal_name": ""
     },
     {
-      "id": 2851189953,
+      "id": "2851189953",
       "name_cn": "MBTI天线星星头饰",
       "name_en": "UnknownOutfit2851189953",
       "internal_name": ""
     },
     {
-      "id": 2852204993,
+      "id": "2852204993",
       "name_cn": "大桔大利",
       "name_en": "CharSkyKidHornOrange",
       "internal_name": "CharSkyKid_Horn_Orange"
     },
     {
-      "id": 2915823949,
+      "id": "2915823949",
       "name_cn": "寻宝节探宝翎羽帽",
       "name_en": "CharSkyKidHatTreasurePirate",
       "internal_name": "CharSkyKid_Hat_TreasurePirate"
     },
     {
-      "id": 2916912976,
+      "id": "2916912976",
       "name_cn": "MBTI螺旋星星头饰",
       "name_en": "CharSkyKidHatPersonalityPCurve",
       "internal_name": "CharSkyKid_Hat_PersonalityPCurve"
     },
     {
-      "id": 3096008923,
+      "id": "3096008923",
       "name_cn": "花环发饰",
       "name_en": "UnknownOutfit3096008923",
       "internal_name": ""
     },
     {
-      "id": 3130864157,
+      "id": "3130864157",
       "name_cn": "雪花发夹",
       "name_en": "UnknownOutfit3130864157",
       "internal_name": ""
     },
     {
-      "id": 3144882392,
+      "id": "3144882392",
       "name_cn": "合服同心发饰",
       "name_en": "UnknownOutfit3144882392",
       "internal_name": ""
     },
     {
-      "id": 3169058899,
+      "id": "3169058899",
       "name_cn": "热心指路帽",
       "name_en": "UnknownOutfit3169058899",
       "internal_name": ""
     },
     {
-      "id": 3187411260,
+      "id": "3187411260",
       "name_cn": "大耳狗茶杯",
       "name_en": "UnknownOutfit3187411260",
       "internal_name": ""
     },
     {
-      "id": 3197147422,
+      "id": "3197147422",
       "name_cn": "飞蛾发饰",
       "name_en": "CharSkyKidHornMothAntenna",
       "internal_name": "CharSkyKid_Horn_MothAntenna"
     },
     {
-      "id": 3217045629,
+      "id": "3217045629",
       "name_cn": "万圣节枫叶发饰",
       "name_en": "UnknownOutfit3217045629",
       "internal_name": ""
     },
     {
-      "id": 3222069277,
+      "id": "3222069277",
       "name_cn": "大耳狗头饰",
       "name_en": "CharSkyKidHornPastryMini",
       "internal_name": "CharSkyKid_Horn_PastryMini"
     },
     {
-      "id": 3250808503,
+      "id": "3250808503",
       "name_cn": "牛仔帽",
       "name_en": "CharSkyKidHornAP19WesternHat",
       "internal_name": "CharSkyKid_Horn_AP19WesternHat"
     },
     {
-      "id": 3296834872,
+      "id": "3296834872",
       "name_cn": "MBTI护士帽",
       "name_en": "UnknownOutfit3296834872",
       "internal_name": ""
     },
     {
-      "id": 3339760965,
+      "id": "3339760965",
       "name_cn": "蓝色音符",
       "name_en": "CharSkyKidHornMusicNote02",
       "internal_name": "CharSkyKid_Horn_MusicNote_02"
     },
     {
-      "id": 3474308057,
+      "id": "3474308057",
       "name_cn": "玉兔发饰",
       "name_en": "CharSkyKidHornBunny01",
       "internal_name": "CharSkyKid_Horn_Bunny_01"
     },
     {
-      "id": 3494701775,
+      "id": "3494701775",
       "name_cn": "遮阳帽",
       "name_en": "CharSkyKidHornSummerHat01",
       "internal_name": "CharSkyKid_Horn_SummerHat_01"
     },
     {
-      "id": 3499444951,
+      "id": "3499444951",
       "name_cn": "双侧羽毛",
       "name_en": "CharSkyKidHornAP12DoubleFeather01",
       "internal_name": "CharSkyKid_Horn_AP12DoubleFeather_01"
     },
     {
-      "id": 3542628390,
+      "id": "3542628390",
       "name_cn": "莲花发饰",
       "name_en": "CharSkyKidHornAP21Lotus",
       "internal_name": "CharSkyKid_Horn_AP21Lotus"
     },
     {
-      "id": 3553474908,
+      "id": "3553474908",
       "name_cn": "露珠叶子",
       "name_en": "CharSkyKidHornAP19Dew",
       "internal_name": "CharSkyKid_Horn_AP19Dew"
     },
     {
-      "id": 3724487321,
+      "id": "3724487321",
       "name_cn": "绊爱发饰",
       "name_en": "CharSkyKidHornKizunaAi",
       "internal_name": "CharSkyKid_Horn_KizunaAi"
     },
     {
-      "id": 3809442297,
+      "id": "3809442297",
       "name_cn": "姆明花环",
       "name_en": "CharSkyKidHatAP24Wreath",
       "internal_name": "CharSkyKid_Hat_AP24Wreath"
     },
     {
-      "id": 3810181932,
+      "id": "3810181932",
       "name_cn": "水晶心形发饰",
       "name_en": "CharSkyKidHatCrystalHearts",
       "internal_name": "CharSkyKid_Hat_CrystalHearts"
     },
     {
-      "id": 3858960511,
+      "id": "3858960511",
       "name_cn": "大号蝴蝶结",
       "name_en": "CharSkyKidHatAP24BellRibbon",
       "internal_name": "CharSkyKid_Hat_AP24BellRibbon"
     },
     {
-      "id": 3894684459,
+      "id": "3894684459",
       "name_cn": "蓝色蝴蝶结",
       "name_en": "CharSkyKidHatBlueBow",
       "internal_name": "CharSkyKid_Hat_BlueBow"
     },
     {
-      "id": 3899522921,
+      "id": "3899522921",
       "name_cn": "侧边绑袜头饰",
       "name_en": "UnknownOutfit3899522921",
       "internal_name": ""
     },
     {
-      "id": 4134419610,
+      "id": "4134419610",
       "name_cn": "宴会节粉色毛绒帽",
       "name_en": "CharSkyKidHatFeastFurHat",
       "internal_name": "CharSkyKid_Hat_FeastFurHat"
     },
     {
-      "id": 4176666281,
+      "id": "4176666281",
       "name_cn": "自然日海浪帷帽",
       "name_en": "UnknownOutfit4176666281",
       "internal_name": ""
     },
     {
-      "id": 4177943566,
+      "id": "4177943566",
       "name_cn": "松果帽子",
       "name_en": "CharSkyKidHornAP13AcornHat01",
       "internal_name": "CharSkyKid_Horn_AP13AcornHat_01"
@@ -2663,157 +2663,157 @@
   ],
   "horn": [
     {
-      "id": 240329801,
+      "id": "240329801",
       "name_cn": "黄色短纹图腾",
       "name_en": "CharSkyKidHornAP25YellowPaint",
       "internal_name": "CharSkyKid_Horn_AP25YellowPaint"
     },
     {
-      "id": 343022577,
+      "id": "343022577",
       "name_cn": "红耳机",
       "name_en": "CharSkyKidHornAP04EarMuffs",
       "internal_name": "CharSkyKid_Horn_AP04EarMuffs"
     },
     {
-      "id": 402481655,
+      "id": "402481655",
       "name_cn": "彩虹耳饰",
       "name_en": "CharSkyKidHornRainbowEarring01",
       "internal_name": "CharSkyKid_Horn_RainbowEarring_01"
     },
     {
-      "id": 415201570,
+      "id": "415201570",
       "name_cn": "织光季光球耳坠",
       "name_en": "CharSkyKidHornAP29OrbEarring",
       "internal_name": "CharSkyKid_Horn_AP29OrbEarring"
     },
     {
-      "id": 465529931,
+      "id": "465529931",
       "name_cn": "圣诞鹿角",
       "name_en": "CharSkyKidHornElk",
       "internal_name": "CharSkyKid_Horn_Elk"
     },
     {
-      "id": 543767647,
+      "id": "543767647",
       "name_cn": "神鹿祝福头",
       "name_en": "CharSkyKidHornAP21Deer",
       "internal_name": "CharSkyKid_Horn_AP21Deer"
     },
     {
-      "id": 632704347,
+      "id": "632704347",
       "name_cn": "双星季冥龙头角",
       "name_en": "CharSkyKidHornAP27KrillHorns",
       "internal_name": "CharSkyKid_Horn_AP27KrillHorns"
     },
     {
-      "id": 1407984050,
+      "id": "1407984050",
       "name_cn": "自然日海灵耳饰",
       "name_en": "CharSkyKidHornNatureFins",
       "internal_name": "CharSkyKid_Horn_NatureFins"
     },
     {
-      "id": 1455441344,
+      "id": "1455441344",
       "name_cn": "月亮耳环",
       "name_en": "CharSkyKidHornMoonEarring",
       "internal_name": "CharSkyKid_Horn_MoonEarring"
     },
     {
-      "id": 1724896208,
+      "id": "1724896208",
       "name_cn": "阳光耳环",
       "name_en": "CharSkyKidHornSunnyEarring",
       "internal_name": "CharSkyKid_Horn_SunnyEarring"
     },
     {
-      "id": 1941670246,
+      "id": "1941670246",
       "name_cn": "金鳞耳坠",
       "name_en": "CharSkyKidHornDragonEarring",
       "internal_name": "CharSkyKid_Horn_DragonEarring"
     },
     {
-      "id": 2066928294,
+      "id": "2066928294",
       "name_cn": "雪人头饰",
       "name_en": "CharSkyKidHornAP09Yeti01",
       "internal_name": "CharSkyKid_Horn_AP09Yeti_01"
     },
     {
-      "id": 2098032228,
+      "id": "2098032228",
       "name_cn": "飘带耳饰",
       "name_en": "CharSkyKidHornAP18FabricStrip",
       "internal_name": "CharSkyKid_Horn_AP18FabricStrip"
     },
     {
-      "id": 2120438208,
+      "id": "2120438208",
       "name_cn": "星月头冠",
       "name_en": "CharSkyKidHornAP16MoonStar",
       "internal_name": "CharSkyKid_Horn_AP16MoonStar"
     },
     {
-      "id": 2239648913,
+      "id": "2239648913",
       "name_cn": "单边小辫",
       "name_en": "CharSkyKidHornAP13Braids01",
       "internal_name": "CharSkyKid_Horn_AP13Braids_01"
     },
     {
-      "id": 2784731062,
+      "id": "2784731062",
       "name_cn": "彩虹耳机",
       "name_en": "CharSkyKidHornRainbowHeadphones01",
       "internal_name": "CharSkyKid_Horn_RainbowHeadphones_01"
     },
     {
-      "id": 2974245021,
+      "id": "2974245021",
       "name_cn": "巫术犄角",
       "name_en": "CharSkyKidHornWithered01",
       "internal_name": "CharSkyKid_Horn_Withered_01"
     },
     {
-      "id": 3163931287,
+      "id": "3163931287",
       "name_cn": "花憩节葵花耳饰",
       "name_en": "CharSkyKidHornBloomSunflowerEarring",
       "internal_name": "CharSkyKid_Horn_BloomSunflowerEarring"
     },
     {
-      "id": 3307772112,
+      "id": "3307772112",
       "name_cn": "烟花节耳坠",
       "name_en": "CharSkyKidHornFireworkEarring",
       "internal_name": "CharSkyKid_Horn_FireworkEarring"
     },
     {
-      "id": 3622638528,
+      "id": "3622638528",
       "name_cn": "网易耳机",
       "name_en": "UnknownOutfit3622638528",
       "internal_name": ""
     },
     {
-      "id": 3680499229,
+      "id": "3680499229",
       "name_cn": "未穿戴",
       "name_en": "CharSkyKidHornNone",
       "internal_name": "CharSkyKid_Horn_None"
     },
     {
-      "id": 3840286276,
+      "id": "3840286276",
       "name_cn": "青鸟季羽毛耳罩",
       "name_en": "CharSkyKidHornAP26EarMuff",
       "internal_name": "CharSkyKid_Horn_AP26EarMuff"
     },
     {
-      "id": 3886634356,
+      "id": "3886634356",
       "name_cn": "魔法季耳坠",
       "name_en": "CharSkyKidHornAP06Tassel",
       "internal_name": "CharSkyKid_Horn_AP06Tassel"
     },
     {
-      "id": 4144878506,
+      "id": "4144878506",
       "name_cn": "双星季海牛双耳",
       "name_en": "CharSkyKidHornAP27ManateeFins",
       "internal_name": "CharSkyKid_Horn_AP27ManateeFins"
     },
     {
-      "id": 4201698142,
+      "id": "4201698142",
       "name_cn": "兽牙耳饰",
       "name_en": "CharSkyKidHornAP18Tusk",
       "internal_name": "CharSkyKid_Horn_AP18Tusk"
     },
     {
-      "id": 4281186011,
+      "id": "4281186011",
       "name_cn": "彩虹耳坠",
       "name_en": "CharSkyKidHornRainbowTassel01",
       "internal_name": "CharSkyKid_Horn_RainbowTassel_01"
@@ -2821,361 +2821,361 @@
   ],
   "mask": [
     {
-      "id": 377387846,
+      "id": "377387846",
       "name_cn": "胡鸟面具",
       "name_en": "CharSkyKidMaskAP09Pigeon01",
       "internal_name": "CharSkyKid_Mask_AP09Pigeon_01"
     },
     {
-      "id": 378937945,
+      "id": "378937945",
       "name_cn": "花钿面具",
       "name_en": "CharSkyKidMaskAP04Child",
       "internal_name": "CharSkyKid_Mask_AP04Child"
     },
     {
-      "id": 570479295,
+      "id": "570479295",
       "name_cn": "扁嘴雀面",
       "name_en": "CharSkyKidMaskAP05Musician01",
       "internal_name": "CharSkyKid_Mask_AP05Musician_01"
     },
     {
-      "id": 576463963,
+      "id": "576463963",
       "name_cn": "白色面罩",
       "name_en": "CharSkyKidMaskBandana",
       "internal_name": "CharSkyKid_Mask_Bandana"
     },
     {
-      "id": 685288461,
+      "id": "685288461",
       "name_cn": "全脸面具",
       "name_en": "CharSkyKidMaskSmoke",
       "internal_name": "CharSkyKid_Mask_Smoke"
     },
     {
-      "id": 829098419,
+      "id": "829098419",
       "name_cn": "氧气面具",
       "name_en": "UnknownOutfit829098419",
       "internal_name": ""
     },
     {
-      "id": 838868770,
+      "id": "838868770",
       "name_cn": "黄眉企鹅面",
       "name_en": "CharSkyKidMaskAP14LongTufts01",
       "internal_name": "CharSkyKid_Mask_AP14LongTufts_01"
     },
     {
-      "id": 863399530,
+      "id": "863399530",
       "name_cn": "竖纹面具",
       "name_en": "CharSkyKidMaskAP10MaskD01",
       "internal_name": "CharSkyKid_Mask_AP10MaskD_01"
     },
     {
-      "id": 874165952,
+      "id": "874165952",
       "name_cn": "狼蛛面具",
       "name_en": "CharSkyKidMaskAP08Spider",
       "internal_name": "CharSkyKid_Mask_AP08Spider"
     },
     {
-      "id": 968949049,
+      "id": "968949049",
       "name_cn": "树枝面具",
       "name_en": "CharSkyKidMaskAP10Sticks01",
       "internal_name": "CharSkyKid_Mask_AP10Sticks_01"
     },
     {
-      "id": 1040588703,
+      "id": "1040588703",
       "name_cn": "峡湾企鹅面",
       "name_en": "CharSkyKidMaskAP14Determined01",
       "internal_name": "CharSkyKid_Mask_AP14Determined_01"
     },
     {
-      "id": 1157549055,
+      "id": "1157549055",
       "name_cn": "氧气面具",
       "name_en": "UnknownOutfit1157549055",
       "internal_name": ""
     },
     {
-      "id": 1227125760,
+      "id": "1227125760",
       "name_cn": "红兔面具",
       "name_en": "CharSkyKidMaskAP09Rabbit01",
       "internal_name": "CharSkyKid_Mask_AP09Rabbit_01"
     },
     {
-      "id": 1304488902,
+      "id": "1304488902",
       "name_cn": "颊纹三角面",
       "name_en": "CharSkyKidMaskAPDefault",
       "internal_name": "CharSkyKid_Mask_APDefault"
     },
     {
-      "id": 1453662570,
+      "id": "1453662570",
       "name_cn": "绑绳胡须",
       "name_en": "CharSkyKidMaskAP06WizardBeard",
       "internal_name": "CharSkyKid_Mask_AP06WizardBeard"
     },
     {
-      "id": 1464727579,
+      "id": "1464727579",
       "name_cn": "鎏金面纱",
       "name_en": "CharSkyKidMaskAP06VeilB",
       "internal_name": "CharSkyKid_Mask_AP06VeilB"
     },
     {
-      "id": 1481505198,
+      "id": "1481505198",
       "name_cn": "流苏面纱",
       "name_en": "CharSkyKidMaskAP06VeilA",
       "internal_name": "CharSkyKid_Mask_AP06VeilA"
     },
     {
-      "id": 1803698272,
+      "id": "1803698272",
       "name_cn": "蝙蝠面具",
       "name_en": "CharSkyKidMaskAP08Bat",
       "internal_name": "CharSkyKid_Mask_AP08Bat"
     },
     {
-      "id": 1804120909,
+      "id": "1804120909",
       "name_cn": "凤凰面具",
       "name_en": "CharSkyKidMaskAP09Phoenix01",
       "internal_name": "CharSkyKid_Mask_AP09Phoenix_01"
     },
     {
-      "id": 1837529177,
+      "id": "1837529177",
       "name_cn": "弯喙面具",
       "name_en": "CharSkyKidMaskAPMerchant01",
       "internal_name": "CharSkyKid_Mask_APMerchant_01"
     },
     {
-      "id": 1841716599,
+      "id": "1841716599",
       "name_cn": "海龟面具",
       "name_en": "CharSkyKidMaskAP08Turtle",
       "internal_name": "CharSkyKid_Mask_AP08Turtle"
     },
     {
-      "id": 1884179272,
+      "id": "1884179272",
       "name_cn": "三角面具",
       "name_en": "CharSkyKidMaskAP03D",
       "internal_name": "CharSkyKid_Mask_AP03D"
     },
     {
-      "id": 1900956891,
+      "id": "1900956891",
       "name_cn": "侠者面具",
       "name_en": "CharSkyKidMaskAP03E",
       "internal_name": "CharSkyKid_Mask_AP03E"
     },
     {
-      "id": 1917305945,
+      "id": "1917305945",
       "name_cn": "泪滴面具",
       "name_en": "CharSkyKidMaskAP10MaskC01",
       "internal_name": "CharSkyKid_Mask_AP10MaskC_01"
     },
     {
-      "id": 1917734510,
+      "id": "1917734510",
       "name_cn": "倒三角面具",
       "name_en": "CharSkyKidMaskAP03F",
       "internal_name": "CharSkyKid_Mask_AP03F"
     },
     {
-      "id": 1968067367,
+      "id": "1968067367",
       "name_cn": "涂鸦面具",
       "name_en": "CharSkyKidMaskAP03A",
       "internal_name": "CharSkyKid_Mask_AP03A"
     },
     {
-      "id": 1975317361,
+      "id": "1975317361",
       "name_cn": "阿努比斯",
       "name_en": "CharSkyKidMaskAP08Wolf",
       "internal_name": "CharSkyKid_Mask_AP08Wolf"
     },
     {
-      "id": 1984844986,
+      "id": "1984844986",
       "name_cn": "条纹白面具",
       "name_en": "CharSkyKidMaskAP03B",
       "internal_name": "CharSkyKid_Mask_AP03B"
     },
     {
-      "id": 2001622605,
+      "id": "2001622605",
       "name_cn": "泪痣白面具",
       "name_en": "CharSkyKidMaskAP03C",
       "internal_name": "CharSkyKid_Mask_AP03C"
     },
     {
-      "id": 2040915884,
+      "id": "2040915884",
       "name_cn": "红鸟脸面具",
       "name_en": "CharSkyKidMaskAP09Quail01",
       "internal_name": "CharSkyKid_Mask_AP09Quail_01"
     },
     {
-      "id": 2228385984,
+      "id": "2228385984",
       "name_cn": "老爷爷面具",
       "name_en": "CharSkyKidMaskAP07ThickBrows",
       "internal_name": "CharSkyKid_Mask_AP07ThickBrows"
     },
     {
-      "id": 2256279494,
+      "id": "2256279494",
       "name_cn": "企鹅小丑面",
       "name_en": "CharSkyKidMaskAP14Sad01",
       "internal_name": "CharSkyKid_Mask_AP14Sad_01"
     },
     {
-      "id": 2479708305,
+      "id": "2479708305",
       "name_cn": "白胡子面具",
       "name_en": "CharSkyKidMaskAP04Beard",
       "internal_name": "CharSkyKid_Mask_AP04Beard"
     },
     {
-      "id": 2535142832,
+      "id": "2535142832",
       "name_cn": "牛头面具",
       "name_en": "CharSkyKidMaskAP02Bull01",
       "internal_name": "CharSkyKid_Mask_AP02Bull_01"
     },
     {
-      "id": 2539746779,
+      "id": "2539746779",
       "name_cn": "队长面具",
       "name_en": "CharSkyKidMaskAP10QuestGiver01",
       "internal_name": "CharSkyKid_Mask_AP10QuestGiver_01"
     },
     {
-      "id": 2580070469,
+      "id": "2580070469",
       "name_cn": "飞鸟面具",
       "name_en": "CharSkyKidMaskAPDirector01",
       "internal_name": "CharSkyKid_Mask_APDirector_01"
     },
     {
-      "id": 2699133379,
+      "id": "2699133379",
       "name_cn": "八字胡子",
       "name_en": "CharSkyKidMaskAP04Mustache",
       "internal_name": "CharSkyKid_Mask_AP04Mustache"
     },
     {
-      "id": 2726619261,
+      "id": "2726619261",
       "name_cn": "螃蟹面具",
       "name_en": "CharSkyKidMaskAP02Crab01",
       "internal_name": "CharSkyKid_Mask_AP02Crab_01"
     },
     {
-      "id": 2810531591,
+      "id": "2810531591",
       "name_cn": "石狮面具",
       "name_en": "CharSkyKidMaskAP08Lion",
       "internal_name": "CharSkyKid_Mask_AP08Lion"
     },
     {
-      "id": 2828771153,
+      "id": "2828771153",
       "name_cn": "帽带企鹅面",
       "name_en": "CharSkyKidMaskAP14Surprised01",
       "internal_name": "CharSkyKid_Mask_AP14Surprised_01"
     },
     {
-      "id": 2954671753,
+      "id": "2954671753",
       "name_cn": "矮人面具",
       "name_en": "CharSkyKidMaskBasicQ",
       "internal_name": "CharSkyKid_Mask_BasicQ"
     },
     {
-      "id": 2971069819,
+      "id": "2971069819",
       "name_cn": "创口贴面",
       "name_en": "CharSkyKidMaskAP10MaskA01",
       "internal_name": "CharSkyKid_Mask_AP10MaskA_01"
     },
     {
-      "id": 3095923099,
+      "id": "3095923099",
       "name_cn": "宝石面具",
       "name_en": "CharSkyKidMaskAP04Adult",
       "internal_name": "CharSkyKid_Mask_AP04Adult"
     },
     {
-      "id": 3107843108,
+      "id": "3107843108",
       "name_cn": "黄鼠狼面具",
       "name_en": "CharSkyKidMaskAP02Weasel01",
       "internal_name": "CharSkyKid_Mask_AP02Weasel_01"
     },
     {
-      "id": 3129801434,
+      "id": "3129801434",
       "name_cn": "直线图腾面",
       "name_en": "CharSkyKidMaskAP16Fire",
       "internal_name": "CharSkyKid_Mask_AP16Fire"
     },
     {
-      "id": 3367308484,
+      "id": "3367308484",
       "name_cn": "三角面具",
       "name_en": "CharSkyKidMaskAP10MaskB01",
       "internal_name": "CharSkyKid_Mask_AP10MaskB_01"
     },
     {
-      "id": 3456549768,
+      "id": "3456549768",
       "name_cn": "蒙面护具",
       "name_en": "CharSkyKidMaskAP06Scarf",
       "internal_name": "CharSkyKid_Mask_AP06Scarf"
     },
     {
-      "id": 3476360592,
+      "id": "3476360592",
       "name_cn": "双辫胡子",
       "name_en": "CharSkyKidMaskAP13BraidedBeard01",
       "internal_name": "CharSkyKid_Mask_AP13BraidedBeard_01"
     },
     {
-      "id": 3555166118,
+      "id": "3555166118",
       "name_cn": "金翅鸟面",
       "name_en": "CharSkyKidMaskAP02Bird01",
       "internal_name": "CharSkyKid_Mask_AP02Bird_01"
     },
     {
-      "id": 3656368045,
+      "id": "3656368045",
       "name_cn": "青蛙面具",
       "name_en": "CharSkyKidMaskAP11Frog01",
       "internal_name": "CharSkyKid_Mask_AP11Frog_01"
     },
     {
-      "id": 3663390882,
+      "id": "3663390882",
       "name_cn": "初始面具",
       "name_en": "CharSkyKidMaskBasic",
       "internal_name": "CharSkyKid_Mask_Basic"
     },
     {
-      "id": 3694334425,
+      "id": "3694334425",
       "name_cn": "独眼面具",
       "name_en": "CharSkyKidMaskAP10Eyepatch01",
       "internal_name": "CharSkyKid_Mask_AP10Eyepatch_01"
     },
     {
-      "id": 3709738516,
+      "id": "3709738516",
       "name_cn": "双痕面具",
       "name_en": "CharSkyKidMaskAP13ScarB01",
       "internal_name": "CharSkyKid_Mask_AP13ScarB_01"
     },
     {
-      "id": 3716657324,
+      "id": "3716657324",
       "name_cn": "长嘴鸟面具",
       "name_en": "CharSkyKidMaskAPActor01",
       "internal_name": "CharSkyKid_Mask_APActor_01"
     },
     {
-      "id": 3749509272,
+      "id": "3749509272",
       "name_cn": "蓝企鹅面",
       "name_en": "CharSkyKidMaskAP14Happy01",
       "internal_name": "CharSkyKid_Mask_AP14Happy_01"
     },
     {
-      "id": 3803802524,
+      "id": "3803802524",
       "name_cn": "络腮胡面具",
       "name_en": "CharSkyKidMaskAP13FullBeard01",
       "internal_name": "CharSkyKid_Mask_AP13FullBeard_01"
     },
     {
-      "id": 3854957370,
+      "id": "3854957370",
       "name_cn": "破碎面具",
       "name_en": "CharSkyKidMaskAP13Cracked01",
       "internal_name": "CharSkyKid_Mask_AP13Cracked_01"
     },
     {
-      "id": 3965413610,
+      "id": "3965413610",
       "name_cn": "暗花面具",
       "name_en": "UnknownOutfit3965413610",
       "internal_name": ""
     },
     {
-      "id": 3979589429,
+      "id": "3979589429",
       "name_cn": "环企鹅面",
       "name_en": "CharSkyKidMaskAP14Focused01",
       "internal_name": "CharSkyKid_Mask_AP14Focused_01"
     },
     {
-      "id": 4228619598,
+      "id": "4228619598",
       "name_cn": "狐狸面具",
       "name_en": "CharSkyKidMaskAP02Fox01",
       "internal_name": "CharSkyKid_Mask_AP02Fox_01"
@@ -3183,355 +3183,355 @@
   ],
   "neck": [
     {
-      "id": 111442902,
+      "id": "111442902",
       "name_cn": "毛绒领子",
       "name_en": "CharSkyKidNeckAP12Scales01",
       "internal_name": "CharSkyKid_Neck_AP12Scales_01"
     },
     {
-      "id": 148607714,
+      "id": "148607714",
       "name_cn": "圣诞领结",
       "name_en": "CharSkyKidNeckXmas",
       "internal_name": "CharSkyKid_Neck_Xmas"
     },
     {
-      "id": 241955936,
+      "id": "241955936",
       "name_cn": "归巢季项链",
       "name_en": "CharSkyKidNeckAP20Pendant",
       "internal_name": "CharSkyKid_Neck_AP20Pendant"
     },
     {
-      "id": 268594609,
+      "id": "268594609",
       "name_cn": "圣岛季项链",
       "name_en": "CharSkyKidNeckAP07Pendant",
       "internal_name": "CharSkyKid_Neck_AP07Pendant"
     },
     {
-      "id": 348351073,
+      "id": "348351073",
       "name_cn": "表演季项链",
       "name_en": "CharSkyKidNeckAP14Pendant",
       "internal_name": "CharSkyKid_Neck_AP14Pendant"
     },
     {
-      "id": 388197051,
+      "id": "388197051",
       "name_cn": "狂欢季项链",
       "name_en": "CharSkyKidNeckAP30Pendant",
       "internal_name": "CharSkyKid_Neck_AP30Pendant"
     },
     {
-      "id": 472119629,
+      "id": "472119629",
       "name_cn": "兔子尾巴",
       "name_en": "CharSkyKidTailMoonlightRabbit",
       "internal_name": "CharSkyKid_Tail_MoonlightRabbit"
     },
     {
-      "id": 508053549,
+      "id": "508053549",
       "name_cn": "幽灵肩饰",
       "name_en": "CharSkyKidNeckAP24Arms",
       "internal_name": "CharSkyKid_Neck_AP24Arms"
     },
     {
-      "id": 543336463,
+      "id": "543336463",
       "name_cn": "粉色大领结",
       "name_en": "CharSkyKidNeckAP24OnionRibbon",
       "internal_name": "CharSkyKid_Neck_AP24OnionRibbon"
     },
     {
-      "id": 549282393,
+      "id": "549282393",
       "name_cn": "九色鹿项链",
       "name_en": "CharSkyKidNeckAP21Pendant",
       "internal_name": "CharSkyKid_Neck_AP21Pendant"
     },
     {
-      "id": 637137758,
+      "id": "637137758",
       "name_cn": "筑巢季项链",
       "name_en": "CharSkyKidNeckAP22Pendant",
       "internal_name": "CharSkyKid_Neck_AP22Pendant"
     },
     {
-      "id": 735408670,
+      "id": "735408670",
       "name_cn": "寻宝节海盗蟹肩饰",
       "name_en": "CharSkyKidNeckCrabBandana",
       "internal_name": "CharSkyKid_Neck_CrabBandana"
     },
     {
-      "id": 746070101,
+      "id": "746070101",
       "name_cn": "夜行季项链",
       "name_en": "CharSkyKidNeckAP18Pendant",
       "internal_name": "CharSkyKid_Neck_AP18Pendant"
     },
     {
-      "id": 801960077,
+      "id": "801960077",
       "name_cn": "集结季项链",
       "name_en": "CharSkyKidNeckAP10Pendant",
       "internal_name": "CharSkyKid_Neck_AP10Pendant"
     },
     {
-      "id": 1031539147,
+      "id": "1031539147",
       "name_cn": "双星季项链",
       "name_en": "CharSkyKidNeckAP27Pendant",
       "internal_name": "CharSkyKid_Neck_AP27Pendant"
     },
     {
-      "id": 1032801203,
+      "id": "1032801203",
       "name_cn": "风行季项链",
       "name_en": "CharSkyKidNeckAP12Pendant",
       "internal_name": "CharSkyKid_Neck_AP12Pendant"
     },
     {
-      "id": 1096380139,
+      "id": "1096380139",
       "name_cn": "梦想季项链",
       "name_en": "CharSkyKidNeckAP09Pendant",
       "internal_name": "CharSkyKid_Neck_AP09Pendant"
     },
     {
-      "id": 1178170170,
+      "id": "1178170170",
       "name_cn": "预言季项链",
       "name_en": "CharSkyKidNeckAP08Pendant",
       "internal_name": "CharSkyKid_Neck_AP08Pendant"
     },
     {
-      "id": 1271596580,
+      "id": "1271596580",
       "name_cn": "狐狸吊坠",
       "name_en": "CharSkyKidNeckAP11Pendant",
       "internal_name": "CharSkyKid_Neck_AP11Pendant"
     },
     {
-      "id": 1274410097,
+      "id": "1274410097",
       "name_cn": "宴会围巾",
       "name_en": "CharSkyKidNeckWinterScarf01",
       "internal_name": "CharSkyKid_Neck_WinterScarf_01"
     },
     {
-      "id": 1387420248,
+      "id": "1387420248",
       "name_cn": "迁徙季项链",
       "name_en": "CharSkyKidNeckAP28Pendant",
       "internal_name": "CharSkyKid_Neck_AP28Pendant"
     },
     {
-      "id": 1508808346,
+      "id": "1508808346",
       "name_cn": "万圣节黑猫尾巴",
       "name_en": "UnknownOutfit1508808346",
       "internal_name": ""
     },
     {
-      "id": 1535462337,
+      "id": "1535462337",
       "name_cn": "双星季海牛尾巴",
       "name_en": "CharSkyKidTailAP27ManateeTail",
       "internal_name": "CharSkyKid_Tail_AP27ManateeTail"
     },
     {
-      "id": 1539087887,
+      "id": "1539087887",
       "name_cn": "黑色领结",
       "name_en": "CharSkyKidNeckAP07BowTie",
       "internal_name": "CharSkyKid_Neck_AP07BowTie"
     },
     {
-      "id": 1557749105,
+      "id": "1557749105",
       "name_cn": "系结围巾",
       "name_en": "CharSkyKidNeckAP17Scarf",
       "internal_name": "CharSkyKid_Neck_AP17Scarf"
     },
     {
-      "id": 1861774843,
+      "id": "1861774843",
       "name_cn": "金灰围脖",
       "name_en": "CharSkyKidNeckAP17Sash",
       "internal_name": "CharSkyKid_Neck_AP17Sash"
     },
     {
-      "id": 1885187190,
+      "id": "1885187190",
       "name_cn": "红色领结",
       "name_en": "UnknownOutfit1885187190",
       "internal_name": ""
     },
     {
-      "id": 1962184054,
+      "id": "1962184054",
       "name_cn": "归属季项链",
       "name_en": "CharSkyKidNeckAP04Pendant",
       "internal_name": "CharSkyKid_Neck_AP04Pendant"
     },
     {
-      "id": 1976641388,
+      "id": "1976641388",
       "name_cn": "拾光季项链",
       "name_en": "CharSkyKidNeckAP19Pendant",
       "internal_name": "CharSkyKid_Neck_AP19Pendant"
     },
     {
-      "id": 2018127955,
+      "id": "2018127955",
       "name_cn": "优雅领巾",
       "name_en": "CharSkyKidNeckBow",
       "internal_name": "CharSkyKid_Neck_Bow"
     },
     {
-      "id": 2049250562,
+      "id": "2049250562",
       "name_cn": "浪花丝巾",
       "name_en": "CharSkyKidNeckOceanScarf",
       "internal_name": "CharSkyKid_Neck_OceanScarf"
     },
     {
-      "id": 2190506520,
+      "id": "2190506520",
       "name_cn": "海龟肩饰",
       "name_en": "CharSkyKidNeckSeaTurtle01",
       "internal_name": "CharSkyKid_Neck_SeaTurtle_01"
     },
     {
-      "id": 2304273623,
+      "id": "2304273623",
       "name_cn": "欧若拉季项链",
       "name_en": "CharSkyKidNeckAP16Pendant",
       "internal_name": "CharSkyKid_Neck_AP16Pendant"
     },
     {
-      "id": 2364036392,
+      "id": "2364036392",
       "name_cn": "破晓季项链",
       "name_en": "CharSkyKidNeckAP15Pendant",
       "internal_name": "CharSkyKid_Neck_AP15Pendant"
     },
     {
-      "id": 2386007621,
+      "id": "2386007621",
       "name_cn": "彩染季项链",
       "name_en": "CharSkyKidNeckAP25Pendant",
       "internal_name": "CharSkyKid_Neck_AP25Pendant"
     },
     {
-      "id": 2407281930,
+      "id": "2407281930",
       "name_cn": "黑色领巾",
       "name_en": "UnknownOutfit2407281930",
       "internal_name": ""
     },
     {
-      "id": 2513756879,
+      "id": "2513756879",
       "name_cn": "二重季项链",
       "name_en": "CharSkyKidNeckAP23Pendant",
       "internal_name": "CharSkyKid_Neck_AP23Pendant"
     },
     {
-      "id": 2521694302,
+      "id": "2521694302",
       "name_cn": "必胜客纪念围巾",
       "name_en": "UnknownOutfit2521694302",
       "internal_name": ""
     },
     {
-      "id": 2822050914,
+      "id": "2822050914",
       "name_cn": "潜海季项链",
       "name_en": "UnknownOutfit2822050914",
       "internal_name": ""
     },
     {
-      "id": 2852268102,
+      "id": "2852268102",
       "name_cn": "绅士领结",
       "name_en": "CharSkyKidNeckAP11Ascot01",
       "internal_name": "CharSkyKid_Neck_AP11Ascot_01"
     },
     {
-      "id": 2862044650,
+      "id": "2862044650",
       "name_cn": "双星季冥龙尾巴",
       "name_en": "CharSkyKidTailAP27KrillTail",
       "internal_name": "CharSkyKid_Tail_AP27KrillTail"
     },
     {
-      "id": 2998588256,
+      "id": "2998588256",
       "name_cn": "毛围领",
       "name_en": "CharSkyKidNeckAP18FluffyRuff",
       "internal_name": "CharSkyKid_Neck_AP18FluffyRuff"
     },
     {
-      "id": 3076646648,
+      "id": "3076646648",
       "name_cn": "魔法季项链",
       "name_en": "CharSkyKidNeckAP06Pendant",
       "internal_name": "CharSkyKid_Neck_AP06Pendant"
     },
     {
-      "id": 3081926749,
+      "id": "3081926749",
       "name_cn": "水母肩饰",
       "name_en": "CharSkyKidNeckJellyfish01",
       "internal_name": "CharSkyKid_Neck_Jellyfish_01"
     },
     {
-      "id": 3097983121,
+      "id": "3097983121",
       "name_cn": "织光季项链",
       "name_en": "CharSkyKidNeckAP29Pendant",
       "internal_name": "CharSkyKid_Neck_AP29Pendant"
     },
     {
-      "id": 3216608471,
+      "id": "3216608471",
       "name_cn": "姆明季铃铛",
       "name_en": "CharSkyKidNeckAP24Bell",
       "internal_name": "CharSkyKid_Neck_AP24Bell"
     },
     {
-      "id": 3335305759,
+      "id": "3335305759",
       "name_cn": "史力奇围巾",
       "name_en": "CharSkyKidNeckAP24TriangleScarf",
       "internal_name": "CharSkyKid_Neck_AP24TriangleScarf"
     },
     {
-      "id": 3366453218,
+      "id": "3366453218",
       "name_cn": "螃蟹肩饰",
       "name_en": "CharSkyKidNeckAP15Crab01",
       "internal_name": "CharSkyKid_Neck_AP15Crab_01"
     },
     {
-      "id": 3424072038,
+      "id": "3424072038",
       "name_cn": "追忆季项链",
       "name_en": "CharSkyKidNeckAP17Pendant",
       "internal_name": "CharSkyKid_Neck_AP17Pendant"
     },
     {
-      "id": 3546169335,
+      "id": "3546169335",
       "name_cn": "姆明尾巴",
       "name_en": "CharSkyKidTailAP24Classic",
       "internal_name": "CharSkyKid_Tail_AP24Classic"
     },
     {
-      "id": 3594119491,
+      "id": "3594119491",
       "name_cn": "音韵季项链",
       "name_en": "CharSkyKidNeckAP01Pendant",
       "internal_name": "CharSkyKid_Neck_AP01Pendant"
     },
     {
-      "id": 3624197084,
+      "id": "3624197084",
       "name_cn": "姆明季项链",
       "name_en": "CharSkyKidNeckAP24Pendant",
       "internal_name": "CharSkyKid_Neck_AP24Pendant"
     },
     {
-      "id": 3759684304,
+      "id": "3759684304",
       "name_cn": "大耳狗领结",
       "name_en": "UnknownOutfit3759684304",
       "internal_name": ""
     },
     {
-      "id": 3800884691,
+      "id": "3800884691",
       "name_cn": "未穿戴",
       "name_en": "CharSkyKidNeckNone",
       "internal_name": "CharSkyKid_Neck_None"
     },
     {
-      "id": 3830947937,
+      "id": "3830947937",
       "name_cn": "姆明季卡围巾",
       "name_en": "CharSkyKidNeckAP24StripesScarf",
       "internal_name": "CharSkyKid_Neck_AP24StripesScarf"
     },
     {
-      "id": 3838528540,
+      "id": "3838528540",
       "name_cn": "向日葵领巾",
       "name_en": "UnknownOutfit3838528540",
       "internal_name": ""
     },
     {
-      "id": 3911363147,
+      "id": "3911363147",
       "name_cn": "克里尔领带",
       "name_en": "CharSkyKidNeckKrillTie",
       "internal_name": "CharSkyKid_Neck_KrillTie"
     },
     {
-      "id": 3991464090,
+      "id": "3991464090",
       "name_cn": "青鸟季项链",
       "name_en": "CharSkyKidNeckAP26Pendant",
       "internal_name": "CharSkyKid_Neck_AP26Pendant"
     },
     {
-      "id": 4243195909,
+      "id": "4243195909",
       "name_cn": "海螺项链",
       "name_en": "CharSkyKidNeckOcean01",
       "internal_name": "CharSkyKid_Neck_Ocean_01"
@@ -3539,1177 +3539,1177 @@
   ],
   "prop": [
     {
-      "id": 15959877,
+      "id": "15959877",
       "name_cn": "宴会节小冰桌子",
       "name_en": "UnknownOutfit15959877",
       "internal_name": ""
     },
     {
-      "id": 31683673,
+      "id": "31683673",
       "name_cn": "台式钢琴",
       "name_en": "UnknownOutfit31683673",
       "internal_name": ""
     },
     {
-      "id": 90660037,
+      "id": "90660037",
       "name_cn": "音韵旗帜",
       "name_en": "UnknownOutfit90660037",
       "internal_name": ""
     },
     {
-      "id": 92994870,
+      "id": "92994870",
       "name_cn": "茶杯",
       "name_en": "CharSkyKidPropTeaBath",
       "internal_name": "CharSkyKid_Prop_TeaBath"
     },
     {
-      "id": 94900427,
+      "id": "94900427",
       "name_cn": "石制蜡烛架",
       "name_en": "UnknownOutfit94900427",
       "internal_name": ""
     },
     {
-      "id": 119790202,
+      "id": "119790202",
       "name_cn": "树枝艺术吊",
       "name_en": "UnknownOutfit119790202",
       "internal_name": ""
     },
     {
-      "id": 120659421,
+      "id": "120659421",
       "name_cn": "猫咪背饰",
       "name_en": "UnknownOutfit120659421",
       "internal_name": ""
     },
     {
-      "id": 134220884,
+      "id": "134220884",
       "name_cn": "万圣节谜题宝箱",
       "name_en": "UnknownOutfit134220884",
       "internal_name": ""
     },
     {
-      "id": 135173365,
+      "id": "135173365",
       "name_cn": "原木茶桌",
       "name_en": "UnknownOutfit135173365",
       "internal_name": ""
     },
     {
-      "id": 174990797,
+      "id": "174990797",
       "name_cn": "茶几长桌",
       "name_en": "UnknownOutfit174990797",
       "internal_name": ""
     },
     {
-      "id": 179847918,
+      "id": "179847918",
       "name_cn": "财富日八音盒",
       "name_en": "CharSkyKidPropFortuneCarousel",
       "internal_name": "CharSkyKid_Prop_FortuneCarousel"
     },
     {
-      "id": 191494937,
+      "id": "191494937",
       "name_cn": "茶几圆桌",
       "name_en": "UnknownOutfit191494937",
       "internal_name": ""
     },
     {
-      "id": 250062849,
+      "id": "250062849",
       "name_cn": "迁徙季铃铛摆具",
       "name_en": "UnknownOutfit250062849",
       "internal_name": ""
     },
     {
-      "id": 313507026,
+      "id": "313507026",
       "name_cn": "火炉",
       "name_en": "UnknownOutfit313507026",
       "internal_name": ""
     },
     {
-      "id": 322796797,
+      "id": "322796797",
       "name_cn": "宴会节冰凳子",
       "name_en": "UnknownOutfit322796797",
       "internal_name": ""
     },
     {
-      "id": 334772634,
+      "id": "334772634",
       "name_cn": "织光季剑笛乐器",
       "name_en": "CharSkyKidPropAP29Piccolo",
       "internal_name": "CharSkyKid_Prop_AP29Piccolo"
     },
     {
-      "id": 349632547,
+      "id": "349632547",
       "name_cn": "Sky放置气球",
       "name_en": "CharSkyKidPropSkyBalloon",
       "internal_name": "CharSkyKid_Prop_SkyBalloon"
     },
     {
-      "id": 396560731,
+      "id": "396560731",
       "name_cn": "长笛",
       "name_en": "CharSkyKidPropAP03Flute01",
       "internal_name": "CharSkyKid_Prop_AP03Flute_01"
     },
     {
-      "id": 399957901,
+      "id": "399957901",
       "name_cn": "木琴",
       "name_en": "CharSkyKidPropAP05Xylophone",
       "internal_name": "CharSkyKid_Prop_AP05Xylophone"
     },
     {
-      "id": 400728495,
+      "id": "400728495",
       "name_cn": "典雅花瓶",
       "name_en": "UnknownOutfit400728495",
       "internal_name": ""
     },
     {
-      "id": 445114499,
+      "id": "445114499",
       "name_cn": "音韵吉他",
       "name_en": "CharSkyKidPropAP04Guitar02",
       "internal_name": "CharSkyKid_Prop_AP04Guitar_02"
     },
     {
-      "id": 448440286,
+      "id": "448440286",
       "name_cn": "萨克斯",
       "name_en": "UnknownOutfit448440286",
       "internal_name": ""
     },
     {
-      "id": 472085675,
+      "id": "472085675",
       "name_cn": "球赛礼包",
       "name_en": "UnknownOutfit472085675",
       "internal_name": ""
     },
     {
-      "id": 478645060,
+      "id": "478645060",
       "name_cn": "宴会节拱形冰块",
       "name_en": "UnknownOutfit478645060",
       "internal_name": ""
     },
     {
-      "id": 492045003,
+      "id": "492045003",
       "name_cn": "运动会冰晶滑雪板",
       "name_en": "UnknownOutfit492045003",
       "internal_name": ""
     },
     {
-      "id": 515565800,
+      "id": "515565800",
       "name_cn": "原木花型吊",
       "name_en": "UnknownOutfit515565800",
       "internal_name": ""
     },
     {
-      "id": 520635031,
+      "id": "520635031",
       "name_cn": "宴会节横向冰块",
       "name_en": "UnknownOutfit520635031",
       "internal_name": ""
     },
     {
-      "id": 617515221,
+      "id": "617515221",
       "name_cn": "原木单人床",
       "name_en": "UnknownOutfit617515221",
       "internal_name": ""
     },
     {
-      "id": 638878223,
+      "id": "638878223",
       "name_cn": "大凳子",
       "name_en": "UnknownOutfit638878223",
       "internal_name": ""
     },
     {
-      "id": 638976622,
+      "id": "638976622",
       "name_cn": "星星灯",
       "name_en": "CharSkyKidPropAP11Star01",
       "internal_name": "CharSkyKid_Prop_AP11Star_01"
     },
     {
-      "id": 660764419,
+      "id": "660764419",
       "name_cn": "圆石火盆",
       "name_en": "UnknownOutfit660764419",
       "internal_name": ""
     },
     {
-      "id": 664718346,
+      "id": "664718346",
       "name_cn": "七夕伞道具",
       "name_en": "UnknownOutfit664718346",
       "internal_name": ""
     },
     {
-      "id": 665447105,
+      "id": "665447105",
       "name_cn": "献瑞折扇",
       "name_en": "CharSkyKidPropFortuneFan",
       "internal_name": "CharSkyKid_Prop_FortuneFan"
     },
     {
-      "id": 691838905,
+      "id": "691838905",
       "name_cn": "梳妆凳",
       "name_en": "UnknownOutfit691838905",
       "internal_name": ""
     },
     {
-      "id": 710288298,
+      "id": "710288298",
       "name_cn": "月光石灯",
       "name_en": "CharSkyKidPropMoonlightLantern",
       "internal_name": "CharSkyKid_Prop_MoonlightLantern"
     },
     {
-      "id": 772545524,
+      "id": "772545524",
       "name_cn": "季卡相机",
       "name_en": "CharSkyKidPropAP19UltimateCamera",
       "internal_name": "CharSkyKid_Prop_AP19UltimateCamera"
     },
     {
-      "id": 817549769,
+      "id": "817549769",
       "name_cn": "留声机",
       "name_en": "UnknownOutfit817549769",
       "internal_name": ""
     },
     {
-      "id": 817681551,
+      "id": "817681551",
       "name_cn": "双星季记忆水晶",
       "name_en": "CharSkyKidPropAP27Projector",
       "internal_name": "CharSkyKid_Prop_AP27Projector"
     },
     {
-      "id": 825787368,
+      "id": "825787368",
       "name_cn": "宴会节冰块梯子",
       "name_en": "UnknownOutfit825787368",
       "internal_name": ""
     },
     {
-      "id": 834342298,
+      "id": "834342298",
       "name_cn": "方沙发",
       "name_en": "UnknownOutfit834342298",
       "internal_name": ""
     },
     {
-      "id": 838310270,
+      "id": "838310270",
       "name_cn": "大耳狗抱枕",
       "name_en": "UnknownOutfit838310270",
       "internal_name": ""
     },
     {
-      "id": 843122153,
+      "id": "843122153",
       "name_cn": "铜钱树盆",
       "name_en": "UnknownOutfit843122153",
       "internal_name": ""
     },
     {
-      "id": 880849997,
+      "id": "880849997",
       "name_cn": "冲浪板",
       "name_en": "CharSkyKidPropSurfboard",
       "internal_name": "CharSkyKid_Prop_Surfboard"
     },
     {
-      "id": 900914909,
+      "id": "900914909",
       "name_cn": "手碟",
       "name_en": "CharSkyKidPropAP07HandPan",
       "internal_name": "CharSkyKid_Prop_AP07HandPan"
     },
     {
-      "id": 940241865,
+      "id": "940241865",
       "name_cn": "双星季三人茶摊",
       "name_en": "UnknownOutfit940241865",
       "internal_name": ""
     },
     {
-      "id": 946432484,
+      "id": "946432484",
       "name_cn": "沙滩伞",
       "name_en": "CharSkyKidPropIslandUmbrella01",
       "internal_name": "CharSkyKid_Prop_IslandUmbrella_01"
     },
     {
-      "id": 992885953,
+      "id": "992885953",
       "name_cn": "靠背座椅",
       "name_en": "CharSkyKidPropTable",
       "internal_name": "CharSkyKid_Prop_Table"
     },
     {
-      "id": 1021011859,
+      "id": "1021011859",
       "name_cn": "号角",
       "name_en": "CharSkyKidPropVoice",
       "internal_name": "CharSkyKid_Prop_Voice"
     },
     {
-      "id": 1049677321,
+      "id": "1049677321",
       "name_cn": "铜钱海报",
       "name_en": "UnknownOutfit1049677321",
       "internal_name": ""
     },
     {
-      "id": 1064146256,
+      "id": "1064146256",
       "name_cn": "圆琴",
       "name_en": "CharSkyKidPropBass",
       "internal_name": "CharSkyKid_Prop_Bass"
     },
     {
-      "id": 1066276511,
+      "id": "1066276511",
       "name_cn": "单人沙发",
       "name_en": "UnknownOutfit1066276511",
       "internal_name": ""
     },
     {
-      "id": 1079120316,
+      "id": "1079120316",
       "name_cn": "木书架",
       "name_en": "UnknownOutfit1079120316",
       "internal_name": ""
     },
     {
-      "id": 1101767308,
+      "id": "1101767308",
       "name_cn": "粽叶吊床",
       "name_en": "UnknownOutfit1101767308",
       "internal_name": ""
     },
     {
-      "id": 1105476656,
+      "id": "1105476656",
       "name_cn": "周年庆打碟机",
       "name_en": "UnknownOutfit1105476656",
       "internal_name": ""
     },
     {
-      "id": 1123438996,
+      "id": "1123438996",
       "name_cn": "滑雪板",
       "name_en": "CharSkyKidPropSnowboard",
       "internal_name": "CharSkyKid_Prop_Snowboard"
     },
     {
-      "id": 1128529984,
+      "id": "1128529984",
       "name_cn": "简约布帘",
       "name_en": "UnknownOutfit1128529984",
       "internal_name": ""
     },
     {
-      "id": 1147334487,
+      "id": "1147334487",
       "name_cn": "周年庆电影记板",
       "name_en": "CharSkyKidPropAnniversaryClapboard",
       "internal_name": "CharSkyKid_Prop_AnniversaryClapboard"
     },
     {
-      "id": 1192794220,
+      "id": "1192794220",
       "name_cn": "管道",
       "name_en": "UnknownOutfit1192794220",
       "internal_name": ""
     },
     {
-      "id": 1222254814,
+      "id": "1222254814",
       "name_cn": "石制厨房抽屉",
       "name_en": "UnknownOutfit1222254814",
       "internal_name": ""
     },
     {
-      "id": 1237767078,
+      "id": "1237767078",
       "name_cn": "排萧",
       "name_en": "CharSkyKidPropAP03PanFlute01",
       "internal_name": "CharSkyKid_Prop_AP03PanFlute_01"
     },
     {
-      "id": 1255087004,
+      "id": "1255087004",
       "name_cn": "茶几方桌",
       "name_en": "UnknownOutfit1255087004",
       "internal_name": ""
     },
     {
-      "id": 1279207725,
+      "id": "1279207725",
       "name_cn": "女巫茶桌",
       "name_en": "CharSkyKidPropMischiefTable",
       "internal_name": "CharSkyKid_Prop_MischiefTable"
     },
     {
-      "id": 1318519644,
+      "id": "1318519644",
       "name_cn": "双星季盾牌",
       "name_en": "UnknownOutfit1318519644",
       "internal_name": ""
     },
     {
-      "id": 1330072768,
+      "id": "1330072768",
       "name_cn": "单人沙发2",
       "name_en": "UnknownOutfit1330072768",
       "internal_name": ""
     },
     {
-      "id": 1335924637,
+      "id": "1335924637",
       "name_cn": "办公桌",
       "name_en": "UnknownOutfit1335924637",
       "internal_name": ""
     },
     {
-      "id": 1365752287,
+      "id": "1365752287",
       "name_cn": "荷叶伞",
       "name_en": "CharSkyKidPropLilyUmbrella",
       "internal_name": "CharSkyKid_Prop_LilyUmbrella"
     },
     {
-      "id": 1415291630,
+      "id": "1415291630",
       "name_cn": "运动会颁奖台",
       "name_en": "UnknownOutfit1415291630",
       "internal_name": ""
     },
     {
-      "id": 1459210234,
+      "id": "1459210234",
       "name_cn": "姆明口琴",
       "name_en": "CharSkyKidPropAP24Harmonica",
       "internal_name": "CharSkyKid_Prop_AP24Harmonica"
     },
     {
-      "id": 1480625729,
+      "id": "1480625729",
       "name_cn": "沙滩躺椅",
       "name_en": "UnknownOutfit1480625729",
       "internal_name": ""
     },
     {
-      "id": 1492361361,
+      "id": "1492361361",
       "name_cn": "冥龙号角",
       "name_en": "CharSkyKidPropAP15DarkHorn01",
       "internal_name": "CharSkyKid_Prop_AP15DarkHorn_01"
     },
     {
-      "id": 1520401291,
+      "id": "1520401291",
       "name_cn": "烛灯",
       "name_en": "UnknownOutfit1520401291",
       "internal_name": ""
     },
     {
-      "id": 1623048596,
+      "id": "1623048596",
       "name_cn": "野餐礼包",
       "name_en": "CharSkyKidPropPicnicBlanket",
       "internal_name": "CharSkyKid_Prop_PicnicBlanket"
     },
     {
-      "id": 1661108877,
+      "id": "1661108877",
       "name_cn": "六边木框",
       "name_en": "CharSkyKidPropAP10Hoop01",
       "internal_name": "CharSkyKid_Prop_AP10Hoop_01"
     },
     {
-      "id": 1690003492,
+      "id": "1690003492",
       "name_cn": "姆明童伞",
       "name_en": "CharSkyKidPropAP24Umbrella",
       "internal_name": "CharSkyKid_Prop_AP24Umbrella"
     },
     {
-      "id": 1725054932,
+      "id": "1725054932",
       "name_cn": "惊喜手杖",
       "name_en": "CharSkyKidPropHeartFirework",
       "internal_name": "CharSkyKid_Prop_HeartFirework"
     },
     {
-      "id": 1742830864,
+      "id": "1742830864",
       "name_cn": "祥云瑞气纸伞",
       "name_en": "CharSkyKidPropFortuneUmbrella",
       "internal_name": "CharSkyKid_Prop_FortuneUmbrella"
     },
     {
-      "id": 1790995566,
+      "id": "1790995566",
       "name_cn": "双星季树枝装饰",
       "name_en": "UnknownOutfit1790995566",
       "internal_name": ""
     },
     {
-      "id": 1792913618,
+      "id": "1792913618",
       "name_cn": "向日葵灯",
       "name_en": "UnknownOutfit1792913618",
       "internal_name": ""
     },
     {
-      "id": 1793801900,
+      "id": "1793801900",
       "name_cn": "石墩火盆",
       "name_en": "UnknownOutfit1793801900",
       "internal_name": ""
     },
     {
-      "id": 1800739927,
+      "id": "1800739927",
       "name_cn": "向日葵花圈",
       "name_en": "UnknownOutfit1800739927",
       "internal_name": ""
     },
     {
-      "id": 1816940630,
+      "id": "1816940630",
       "name_cn": "自然日蔚蓝旗帜",
       "name_en": "UnknownOutfit1816940630",
       "internal_name": ""
     },
     {
-      "id": 1818899794,
+      "id": "1818899794",
       "name_cn": "双星季长矛",
       "name_en": "CharSkyKidPropAP27Spear",
       "internal_name": "CharSkyKid_Prop_AP27Spear"
     },
     {
-      "id": 1859482246,
+      "id": "1859482246",
       "name_cn": "彩染季帷幔",
       "name_en": "UnknownOutfit1859482246",
       "internal_name": ""
     },
     {
-      "id": 1859928985,
+      "id": "1859928985",
       "name_cn": "茶壶",
       "name_en": "CharSkyKidPropAP17Kettle",
       "internal_name": "CharSkyKid_Prop_AP17Kettle"
     },
     {
-      "id": 1866875264,
+      "id": "1866875264",
       "name_cn": "繁花拱门",
       "name_en": "UnknownOutfit1866875264",
       "internal_name": ""
     },
     {
-      "id": 1870200002,
+      "id": "1870200002",
       "name_cn": "莲花浴缸",
       "name_en": "UnknownOutfit1870200002",
       "internal_name": ""
     },
     {
-      "id": 1889256860,
+      "id": "1889256860",
       "name_cn": "钢琴",
       "name_en": "CharSkyKidPropPiano",
       "internal_name": "CharSkyKid_Prop_Piano"
     },
     {
-      "id": 1897925656,
+      "id": "1897925656",
       "name_cn": "万圣节谜题盒子",
       "name_en": "UnknownOutfit1897925656",
       "internal_name": ""
     },
     {
-      "id": 1909194311,
+      "id": "1909194311",
       "name_cn": "万圣节枯树",
       "name_en": "UnknownOutfit1909194311",
       "internal_name": ""
     },
     {
-      "id": 1963462002,
+      "id": "1963462002",
       "name_cn": "石制厨房烤箱",
       "name_en": "UnknownOutfit1963462002",
       "internal_name": ""
     },
     {
-      "id": 1976308516,
+      "id": "1976308516",
       "name_cn": "双人茶点桌",
       "name_en": "UnknownOutfit1976308516",
       "internal_name": ""
     },
     {
-      "id": 1994487329,
+      "id": "1994487329",
       "name_cn": "吊床",
       "name_en": "CharSkyKidPropAP10Hammock01",
       "internal_name": "CharSkyKid_Prop_AP10Hammock_01"
     },
     {
-      "id": 2003040587,
+      "id": "2003040587",
       "name_cn": "小鼓",
       "name_en": "CharSkyKidPropDrum",
       "internal_name": "CharSkyKid_Prop_Drum"
     },
     {
-      "id": 2035109393,
+      "id": "2035109393",
       "name_cn": "未穿戴",
       "name_en": "CharSkyKidPropNone",
       "internal_name": "CharSkyKid_Prop_None"
     },
     {
-      "id": 2078878708,
+      "id": "2078878708",
       "name_cn": "光之子试衣",
       "name_en": "UnknownOutfit2078878708",
       "internal_name": ""
     },
     {
-      "id": 2100673915,
+      "id": "2100673915",
       "name_cn": "单人床",
       "name_en": "UnknownOutfit2100673915",
       "internal_name": ""
     },
     {
-      "id": 2130338881,
+      "id": "2130338881",
       "name_cn": "石制厨房炉灶",
       "name_en": "UnknownOutfit2130338881",
       "internal_name": ""
     },
     {
-      "id": 2152276643,
+      "id": "2152276643",
       "name_cn": "小憩茶桌",
       "name_en": "CharSkyKidPropWisteriaTeaTable",
       "internal_name": "CharSkyKid_Prop_WisteriaTeaTable"
     },
     {
-      "id": 2164056940,
+      "id": "2164056940",
       "name_cn": "舞龙鼓",
       "name_en": "UnknownOutfit2164056940",
       "internal_name": ""
     },
     {
-      "id": 2166729056,
+      "id": "2166729056",
       "name_cn": "盆景",
       "name_en": "UnknownOutfit2166729056",
       "internal_name": ""
     },
     {
-      "id": 2180164522,
+      "id": "2180164522",
       "name_cn": "斜沙发",
       "name_en": "UnknownOutfit2180164522",
       "internal_name": ""
     },
     {
-      "id": 2194864345,
+      "id": "2194864345",
       "name_cn": "单边窗帘",
       "name_en": "UnknownOutfit2194864345",
       "internal_name": ""
     },
     {
-      "id": 2200254997,
+      "id": "2200254997",
       "name_cn": "悬浮吊灯",
       "name_en": "CharSkyKidPropAP10Spotlight01",
       "internal_name": "CharSkyKid_Prop_AP10Spotlight_01"
     },
     {
-      "id": 2236626508,
+      "id": "2236626508",
       "name_cn": "夏日阳伞",
       "name_en": "CharSkyKidPropSummerUmbrella01",
       "internal_name": "CharSkyKid_Prop_SummerUmbrella_01"
     },
     {
-      "id": 2262109314,
+      "id": "2262109314",
       "name_cn": "原木舒适浴",
       "name_en": "UnknownOutfit2262109314",
       "internal_name": ""
     },
     {
-      "id": 2299496947,
+      "id": "2299496947",
       "name_cn": "追忆之书",
       "name_en": "UnknownOutfit2299496947",
       "internal_name": ""
     },
     {
-      "id": 2322000786,
+      "id": "2322000786",
       "name_cn": "青鸟季栖息树枝",
       "name_en": "CharSkyKidPropAP26TreePerch",
       "internal_name": "CharSkyKid_Prop_AP26TreePerch"
     },
     {
-      "id": 2323059536,
+      "id": "2323059536",
       "name_cn": "夏日帐篷",
       "name_en": "CharSkyKidPropTent01",
       "internal_name": "CharSkyKid_Prop_Tent_01"
     },
     {
-      "id": 2336185410,
+      "id": "2336185410",
       "name_cn": "石制高方块",
       "name_en": "UnknownOutfit2336185410",
       "internal_name": ""
     },
     {
-      "id": 2352004821,
+      "id": "2352004821",
       "name_cn": "尤克里里",
       "name_en": "CharSkyKidPropAP04Ukulele",
       "internal_name": "CharSkyKid_Prop_AP04Ukulele"
     },
     {
-      "id": 2363400055,
+      "id": "2363400055",
       "name_cn": "桌子23",
       "name_en": "UnknownOutfit2363400055",
       "internal_name": ""
     },
     {
-      "id": 2383799717,
+      "id": "2383799717",
       "name_cn": "多人沙发",
       "name_en": "UnknownOutfit2383799717",
       "internal_name": ""
     },
     {
-      "id": 2391813810,
+      "id": "2391813810",
       "name_cn": "小凳子",
       "name_en": "UnknownOutfit2391813810",
       "internal_name": ""
     },
     {
-      "id": 2401211033,
+      "id": "2401211033",
       "name_cn": "立式钢琴",
       "name_en": "UnknownOutfit2401211033",
       "internal_name": ""
     },
     {
-      "id": 2426271504,
+      "id": "2426271504",
       "name_cn": "鲲埙",
       "name_en": "CharSkyKidPropAP18Ocarina",
       "internal_name": "CharSkyKid_Prop_AP18Ocarina"
     },
     {
-      "id": 2427867502,
+      "id": "2427867502",
       "name_cn": "小提琴",
       "name_en": "UnknownOutfit2427867502",
       "internal_name": ""
     },
     {
-      "id": 2475350032,
+      "id": "2475350032",
       "name_cn": "必胜客分享披萨",
       "name_en": "UnknownOutfit2475350032",
       "internal_name": ""
     },
     {
-      "id": 2480996679,
+      "id": "2480996679",
       "name_cn": "向日葵小床",
       "name_en": "UnknownOutfit2480996679",
       "internal_name": ""
     },
     {
-      "id": 2483986553,
+      "id": "2483986553",
       "name_cn": "宴会节柱形冰块",
       "name_en": "UnknownOutfit2483986553",
       "internal_name": ""
     },
     {
-      "id": 2506079720,
+      "id": "2506079720",
       "name_cn": "悬挂花盆",
       "name_en": "UnknownOutfit2506079720",
       "internal_name": ""
     },
     {
-      "id": 2532849479,
+      "id": "2532849479",
       "name_cn": "火炬",
       "name_en": "CharSkyKidPropAP10Torch01",
       "internal_name": "CharSkyKid_Prop_AP10Torch_01"
     },
     {
-      "id": 2541154237,
+      "id": "2541154237",
       "name_cn": "欧若拉之声",
       "name_en": "CharSkyKidPropAP16Microphone",
       "internal_name": "CharSkyKid_Prop_AP16Microphone"
     },
     {
-      "id": 2549161743,
+      "id": "2549161743",
       "name_cn": "万圣节谜题笼子",
       "name_en": "UnknownOutfit2549161743",
       "internal_name": ""
     },
     {
-      "id": 2555203639,
+      "id": "2555203639",
       "name_cn": "浴缸",
       "name_en": "UnknownOutfit2555203639",
       "internal_name": ""
     },
     {
-      "id": 2569292673,
+      "id": "2569292673",
       "name_cn": "大号纯色地毯",
       "name_en": "UnknownOutfit2569292673",
       "internal_name": ""
     },
     {
-      "id": 2571086901,
+      "id": "2571086901",
       "name_cn": "小狐狸",
       "name_en": "CharSkyKidPropAP11Fox01",
       "internal_name": "CharSkyKid_Prop_AP11Fox_01"
     },
     {
-      "id": 2574095143,
+      "id": "2574095143",
       "name_cn": "简约雨伞",
       "name_en": "CharSkyKidPropUmbrella",
       "internal_name": "CharSkyKid_Prop_Umbrella"
     },
     {
-      "id": 2580215163,
+      "id": "2580215163",
       "name_cn": "橱窗",
       "name_en": "UnknownOutfit2580215163",
       "internal_name": ""
     },
     {
-      "id": 2643573525,
+      "id": "2643573525",
       "name_cn": "烟花权杖",
       "name_en": "CharSkyKidPropScepterWand",
       "internal_name": "CharSkyKid_Prop_ScepterWand"
     },
     {
-      "id": 2657110838,
+      "id": "2657110838",
       "name_cn": "卡林巴琴",
       "name_en": "CharSkyKidPropAP12Kalimba01",
       "internal_name": "CharSkyKid_Prop_AP12Kalimba_01"
     },
     {
-      "id": 2671000446,
+      "id": "2671000446",
       "name_cn": "竖琴",
       "name_en": "CharSkyKidPropHarp",
       "internal_name": "CharSkyKid_Prop_Harp"
     },
     {
-      "id": 2701016401,
+      "id": "2701016401",
       "name_cn": "灯笼",
       "name_en": "CharSkyKidPropLantern",
       "internal_name": "CharSkyKid_Prop_Lantern"
     },
     {
-      "id": 2710392028,
+      "id": "2710392028",
       "name_cn": "派对礼炮",
       "name_en": "UnknownOutfit2710392028",
       "internal_name": ""
     },
     {
-      "id": 2781793496,
+      "id": "2781793496",
       "name_cn": "遮雨棚",
       "name_en": "UnknownOutfit2781793496",
       "internal_name": ""
     },
     {
-      "id": 2789085020,
+      "id": "2789085020",
       "name_cn": "周年庆爆米花桶",
       "name_en": "CharSkyKidPropAnniversaryPopcorn",
       "internal_name": "CharSkyKid_Prop_AnniversaryPopcorn"
     },
     {
-      "id": 2798263765,
+      "id": "2798263765",
       "name_cn": "周年庆手持",
       "name_en": "UnknownOutfit2798263765",
       "internal_name": ""
     },
     {
-      "id": 2805583371,
+      "id": "2805583371",
       "name_cn": "普通相机",
       "name_en": "CharSkyKidPropAP19Camera",
       "internal_name": "CharSkyKid_Prop_AP19Camera"
     },
     {
-      "id": 2850020126,
+      "id": "2850020126",
       "name_cn": "圣诞椅子",
       "name_en": "CharSkyKidPropTableXmas",
       "internal_name": "CharSkyKid_Prop_TableXmas"
     },
     {
-      "id": 2862066111,
+      "id": "2862066111",
       "name_cn": "洗漱台",
       "name_en": "UnknownOutfit2862066111",
       "internal_name": ""
     },
     {
-      "id": 2863573149,
+      "id": "2863573149",
       "name_cn": "寻宝节铁锹",
       "name_en": "CharSkyKidPropTreasureShovel",
       "internal_name": "CharSkyKid_Prop_TreasureShovel"
     },
     {
-      "id": 2909815194,
+      "id": "2909815194",
       "name_cn": "疯狂兔子传送门",
       "name_en": "UnknownOutfit2909815194",
       "internal_name": ""
     },
     {
-      "id": 2912111789,
+      "id": "2912111789",
       "name_cn": "琵琶乐器",
       "name_en": "CharSkyKidPropAP09Lute01",
       "internal_name": "CharSkyKid_Prop_AP09Lute_01"
     },
     {
-      "id": 2921973017,
+      "id": "2921973017",
       "name_cn": "采药筐",
       "name_en": "CharSkyKidPropAP21Basket",
       "internal_name": "CharSkyKid_Prop_AP21Basket"
     },
     {
-      "id": 2942701550,
+      "id": "2942701550",
       "name_cn": "双人沙滩椅",
       "name_en": "UnknownOutfit2942701550",
       "internal_name": ""
     },
     {
-      "id": 2968439094,
+      "id": "2968439094",
       "name_cn": "石制宽方块",
       "name_en": "UnknownOutfit2968439094",
       "internal_name": ""
     },
     {
-      "id": 3049207033,
+      "id": "3049207033",
       "name_cn": "小座椅",
       "name_en": "UnknownOutfit3049207033",
       "internal_name": ""
     },
     {
-      "id": 3050534175,
+      "id": "3050534175",
       "name_cn": "原木双人沙",
       "name_en": "UnknownOutfit3050534175",
       "internal_name": ""
     },
     {
-      "id": 3082302140,
+      "id": "3082302140",
       "name_cn": "派对围栏灯",
       "name_en": "UnknownOutfit3082302140",
       "internal_name": ""
     },
     {
-      "id": 3102291624,
+      "id": "3102291624",
       "name_cn": "躺椅",
       "name_en": "UnknownOutfit3102291624",
       "internal_name": ""
     },
     {
-      "id": 3166902855,
+      "id": "3166902855",
       "name_cn": "石制花架",
       "name_en": "UnknownOutfit3166902855",
       "internal_name": ""
     },
     {
-      "id": 3186253067,
+      "id": "3186253067",
       "name_cn": "单人沙发木",
       "name_en": "UnknownOutfit3186253067",
       "internal_name": ""
     },
     {
-      "id": 3214955312,
+      "id": "3214955312",
       "name_cn": "凯旋手碟",
       "name_en": "CharSkyKidPropAP07HandPan02",
       "internal_name": "CharSkyKid_Prop_AP07HandPan_02"
     },
     {
-      "id": 3252215039,
+      "id": "3252215039",
       "name_cn": "水桶",
       "name_en": "UnknownOutfit3252215039",
       "internal_name": ""
     },
     {
-      "id": 3254169352,
+      "id": "3254169352",
       "name_cn": "蜡烛旗",
       "name_en": "UnknownOutfit3254169352",
       "internal_name": ""
     },
     {
-      "id": 3264472211,
+      "id": "3264472211",
       "name_cn": "跷跷板",
       "name_en": "CharSkyKidPropSeesaw",
       "internal_name": "CharSkyKid_Prop_Seesaw"
     },
     {
-      "id": 3269660804,
+      "id": "3269660804",
       "name_cn": "红色吉他",
       "name_en": "CharSkyKidPropAP04Guitar",
       "internal_name": "CharSkyKid_Prop_AP04Guitar"
     },
     {
-      "id": 3275797515,
+      "id": "3275797515",
       "name_cn": "高音钢琴",
       "name_en": "CharSkyKidPropAPPiano01",
       "internal_name": "CharSkyKid_Prop_APPiano_01"
     },
     {
-      "id": 3276984188,
+      "id": "3276984188",
       "name_cn": "经典大提琴",
       "name_en": "UnknownOutfit3276984188",
       "internal_name": ""
     },
     {
-      "id": 3280753494,
+      "id": "3280753494",
       "name_cn": "烟花棒",
       "name_en": "CharSkyKidPropFirework",
       "internal_name": "CharSkyKid_Prop_Firework"
     },
     {
-      "id": 3314486409,
+      "id": "3314486409",
       "name_cn": "茶座",
       "name_en": "CharSkyKidPropTeaTable",
       "internal_name": "CharSkyKid_Prop_TeaTable"
     },
     {
-      "id": 3360525431,
+      "id": "3360525431",
       "name_cn": "夏之日荧光波浪灯",
       "name_en": "CharSkyKidPropSunlightProjector",
       "internal_name": "CharSkyKid_Prop_SunlightProjector"
     },
     {
-      "id": 3398864498,
+      "id": "3398864498",
       "name_cn": "胜利号角",
       "name_en": "CharSkyKidPropAP10Bugle01",
       "internal_name": "CharSkyKid_Prop_AP10Bugle_01"
     },
     {
-      "id": 3419274280,
+      "id": "3419274280",
       "name_cn": "手持火炬",
       "name_en": "UnknownOutfit3419274280",
       "internal_name": ""
     },
     {
-      "id": 3454884039,
+      "id": "3454884039",
       "name_cn": "夜明珠",
       "name_en": "UnknownOutfit3454884039",
       "internal_name": ""
     },
     {
-      "id": 3499881140,
+      "id": "3499881140",
       "name_cn": "手拍鼓",
       "name_en": "CharSkyKidPropAP08Dundun",
       "internal_name": "CharSkyKid_Prop_AP08Dundun"
     },
     {
-      "id": 3507421896,
+      "id": "3507421896",
       "name_cn": "夏日游泳圈",
       "name_en": "CharSkyKidPropMantaFloat",
       "internal_name": "CharSkyKid_Prop_MantaFloat"
     },
     {
-      "id": 3515083879,
+      "id": "3515083879",
       "name_cn": "毕业大提琴",
       "name_en": "UnknownOutfit3515083879",
       "internal_name": ""
     },
     {
-      "id": 3517576809,
+      "id": "3517576809",
       "name_cn": "贝斯",
       "name_en": "CharSkyKidPropAP14Guitar01",
       "internal_name": "CharSkyKid_Prop_AP14Guitar_01"
     },
     {
-      "id": 3580839943,
+      "id": "3580839943",
       "name_cn": "情人秋千",
       "name_en": "UnknownOutfit3580839943",
       "internal_name": ""
     },
     {
-      "id": 3640483204,
+      "id": "3640483204",
       "name_cn": "石制厨房橱柜",
       "name_en": "UnknownOutfit3640483204",
       "internal_name": ""
     },
     {
-      "id": 3732558756,
+      "id": "3732558756",
       "name_cn": "自然之声",
       "name_en": "UnknownOutfit3732558756",
       "internal_name": ""
     },
     {
-      "id": 3746783511,
+      "id": "3746783511",
       "name_cn": "小凳子",
       "name_en": "UnknownOutfit3746783511",
       "internal_name": ""
     },
     {
-      "id": 3779226149,
+      "id": "3779226149",
       "name_cn": "篝火",
       "name_en": "CharSkyKidPropAP04Bonfire",
       "internal_name": "CharSkyKid_Prop_AP04Bonfire"
     },
     {
-      "id": 3813772970,
+      "id": "3813772970",
       "name_cn": "铙钹",
       "name_en": "CharSkyKidPropAP25Cymbals",
       "internal_name": "CharSkyKid_Prop_AP25Cymbals"
     },
     {
-      "id": 3824926188,
+      "id": "3824926188",
       "name_cn": "双星季海牛权杖",
       "name_en": "CharSkyKidPropAP27ShepherdStaff",
       "internal_name": "CharSkyKid_Prop_AP27ShepherdStaff"
     },
     {
-      "id": 3871911060,
+      "id": "3871911060",
       "name_cn": "花憩节缀边木梯",
       "name_en": "UnknownOutfit3871911060",
       "internal_name": ""
     },
     {
-      "id": 3879569417,
+      "id": "3879569417",
       "name_cn": "情人小船",
       "name_en": "UnknownOutfit3879569417",
       "internal_name": ""
     },
     {
-      "id": 3911262457,
+      "id": "3911262457",
       "name_cn": "女巫小锅",
       "name_en": "UnknownOutfit3911262457",
       "internal_name": ""
     },
     {
-      "id": 4008449178,
+      "id": "4008449178",
       "name_cn": "气球拱门",
       "name_en": "UnknownOutfit4008449178",
       "internal_name": ""
     },
     {
-      "id": 4031431925,
+      "id": "4031431925",
       "name_cn": "迪斯科灯",
       "name_en": "UnknownOutfit4031431925",
       "internal_name": ""
     },
     {
-      "id": 4038870504,
+      "id": "4038870504",
       "name_cn": "堆雪桶",
       "name_en": "UnknownOutfit4038870504",
       "internal_name": ""
     },
     {
-      "id": 4070704730,
+      "id": "4070704730",
       "name_cn": "台式季卡钢琴",
       "name_en": "CharSkyKidPropAP23PlaceablePianoFancy",
       "internal_name": "CharSkyKid_Prop_AP23PlaceablePianoFancy"
     },
     {
-      "id": 4094759137,
+      "id": "4094759137",
       "name_cn": "姆明尖顶帐篷",
       "name_en": "UnknownOutfit4094759137",
       "internal_name": ""
     },
     {
-      "id": 4130525092,
+      "id": "4130525092",
       "name_cn": "向日葵屏风",
       "name_en": "UnknownOutfit4130525092",
       "internal_name": ""
     },
     {
-      "id": 4144850092,
+      "id": "4144850092",
       "name_cn": "茶桌",
       "name_en": "UnknownOutfit4144850092",
       "internal_name": ""
     },
     {
-      "id": 4157919669,
+      "id": "4157919669",
       "name_cn": "双星季海牛玩具",
       "name_en": "UnknownOutfit4157919669",
       "internal_name": ""
     },
     {
-      "id": 4167049644,
+      "id": "4167049644",
       "name_cn": "飞天扫帚",
       "name_en": "CharSkyKidPropMischiefBroom",
       "internal_name": "CharSkyKid_Prop_MischiefBroom"
     },
     {
-      "id": 4174653841,
+      "id": "4174653841",
       "name_cn": "雏鸟之琴",
       "name_en": "CharSkyKidPropHarp02",
       "internal_name": "CharSkyKid_Prop_Harp_02"
     },
     {
-      "id": 4181754095,
+      "id": "4181754095",
       "name_cn": "花憩节葵花高脚桌",
       "name_en": "UnknownOutfit4181754095",
       "internal_name": ""
     },
     {
-      "id": 4186114166,
+      "id": "4186114166",
       "name_cn": "姆明时钟",
       "name_en": "UnknownOutfit4186114166",
       "internal_name": ""
     },
     {
-      "id": 4196378836,
+      "id": "4196378836",
       "name_cn": "手敲钟",
       "name_en": "CharSkyKidPropAP02Bell02",
       "internal_name": "CharSkyKid_Prop_AP02Bell_02"
     },
     {
-      "id": 4224515207,
+      "id": "4224515207",
       "name_cn": "花憩节向阳花伞",
       "name_en": "CharSkyKidPropBloomSunflowerUmbrella",
       "internal_name": "CharSkyKid_Prop_BloomSunflowerUmbrella"
     },
     {
-      "id": 4231705121,
+      "id": "4231705121",
       "name_cn": "周年庆双人座椅",
       "name_en": "UnknownOutfit4231705121",
       "internal_name": ""
     },
     {
-      "id": 4246711693,
+      "id": "4246711693",
       "name_cn": "小铃铛",
       "name_en": "CharSkyKidPropAP02Bell01",
       "internal_name": "CharSkyKid_Prop_AP02Bell_01"
     },
     {
-      "id": 4248068234,
+      "id": "4248068234",
       "name_cn": "绊爱大铁头",
       "name_en": "UnknownOutfit4248068234",
       "internal_name": ""
     },
     {
-      "id": 4257679730,
+      "id": "4257679730",
       "name_cn": "梳妆台",
       "name_en": "UnknownOutfit4257679730",
       "internal_name": ""
@@ -4717,1093 +4717,1093 @@
   ],
   "wing": [
     {
-      "id": 11666630,
+      "id": "11666630",
       "name_cn": "鱼鳞半边斗篷",
       "name_en": "CharSkyKidWingAP13Shoulder01",
       "internal_name": "CharSkyKid_Wing_AP13Shoulder_01"
     },
     {
-      "id": 68102609,
+      "id": "68102609",
       "name_cn": "水波斗篷",
       "name_en": "UnknownOutfit68102609",
       "internal_name": ""
     },
     {
-      "id": 69520136,
+      "id": "69520136",
       "name_cn": "冬季缝斗",
       "name_en": "UnknownOutfit69520136",
       "internal_name": ""
     },
     {
-      "id": 92214283,
+      "id": "92214283",
       "name_cn": "鱼纹斗篷",
       "name_en": "UnknownOutfit92214283",
       "internal_name": ""
     },
     {
-      "id": 122710957,
+      "id": "122710957",
       "name_cn": "双层大袖斗篷",
       "name_en": "CharSkyKidWingAP09Robe01",
       "internal_name": "CharSkyKid_Wing_AP09Robe_01"
     },
     {
-      "id": 171834165,
+      "id": "171834165",
       "name_cn": "拇指斗篷",
       "name_en": "CharSkyKidWingAP24Arms",
       "internal_name": "CharSkyKid_Wing_AP24Arms"
     },
     {
-      "id": 177057533,
+      "id": "177057533",
       "name_cn": "奉献斗篷",
       "name_en": "CharSkyKidWingAP16OrangeLove",
       "internal_name": "CharSkyKid_Wing_AP16OrangeLove"
     },
     {
-      "id": 266898341,
+      "id": "266898341",
       "name_cn": "渔夫流苏斗篷",
       "name_en": "CharSkyKidWingAP13Shawl01",
       "internal_name": "CharSkyKid_Wing_AP13Shawl_01"
     },
     {
-      "id": 276925723,
+      "id": "276925723",
       "name_cn": "二重季毕业礼",
       "name_en": "CharSkyKidWingAP23PianistCloak",
       "internal_name": "CharSkyKid_Wing_AP23PianistCloak"
     },
     {
-      "id": 322850602,
+      "id": "322850602",
       "name_cn": "黄色鸭帽斗篷",
       "name_en": "UnknownOutfit322850602",
       "internal_name": ""
     },
     {
-      "id": 338030121,
+      "id": "338030121",
       "name_cn": "白色镶边斗篷",
       "name_en": "UnknownOutfit338030121",
       "internal_name": ""
     },
     {
-      "id": 381927458,
+      "id": "381927458",
       "name_cn": "领链暗红斗篷",
       "name_en": "CharSkyKidWingAP13NobleCloak01",
       "internal_name": "CharSkyKid_Wing_AP13NobleCloak_01"
     },
     {
-      "id": 389333831,
+      "id": "389333831",
       "name_cn": "鲤跃斗篷",
       "name_en": "UnknownOutfit389333831",
       "internal_name": ""
     },
     {
-      "id": 393014201,
+      "id": "393014201",
       "name_cn": "双星季老者道袍",
       "name_en": "UnknownOutfit393014201",
       "internal_name": ""
     },
     {
-      "id": 441553228,
+      "id": "441553228",
       "name_cn": "凤凰斗蓬",
       "name_en": "CharSkyKidWingAP09Phoenix01",
       "internal_name": "CharSkyKid_Wing_AP09Phoenix_01"
     },
     {
-      "id": 465012383,
+      "id": "465012383",
       "name_cn": "水军大衣斗篷",
       "name_en": "CharSkyKidWingAP13Coat01",
       "internal_name": "CharSkyKid_Wing_AP13Coat_01"
     },
     {
-      "id": 475588674,
+      "id": "475588674",
       "name_cn": "镶边潜海斗",
       "name_en": "CharSkyKidWingAP20Abyss",
       "internal_name": "CharSkyKid_Wing_AP20Abyss"
     },
     {
-      "id": 511060416,
+      "id": "511060416",
       "name_cn": "樱花斗篷",
       "name_en": "CharSkyKidWingBlossom01",
       "internal_name": "CharSkyKid_Wing_Blossom_01"
     },
     {
-      "id": 549718023,
+      "id": "549718023",
       "name_cn": "双翼遥鲲斗篷",
       "name_en": "UnknownOutfit549718023",
       "internal_name": ""
     },
     {
-      "id": 585866161,
+      "id": "585866161",
       "name_cn": "异色莲花斗",
       "name_en": "UnknownOutfit585866161",
       "internal_name": ""
     },
     {
-      "id": 654884315,
+      "id": "654884315",
       "name_cn": "青鸟季鸟扇状斗篷",
       "name_en": "UnknownOutfit654884315",
       "internal_name": ""
     },
     {
-      "id": 662395186,
+      "id": "662395186",
       "name_cn": "迁徙季三角叶斗篷",
       "name_en": "CharSkyKidWingAP28MantaWhisperer",
       "internal_name": "CharSkyKid_Wing_AP28MantaWhisperer"
     },
     {
-      "id": 662821395,
+      "id": "662821395",
       "name_cn": "财富日琅骏金织斗",
       "name_en": "CharSkyKidWingFortuneHorse",
       "internal_name": "CharSkyKid_Wing_FortuneHorse"
     },
     {
-      "id": 704153146,
+      "id": "704153146",
       "name_cn": "蓝色毛巾",
       "name_en": "UnknownOutfit704153146",
       "internal_name": ""
     },
     {
-      "id": 705761080,
+      "id": "705761080",
       "name_cn": "镶边紫色斗篷",
       "name_en": "CharSkyKidWingAP06Trim01",
       "internal_name": "CharSkyKid_Wing_AP06Trim_01"
     },
     {
-      "id": 716837019,
+      "id": "716837019",
       "name_cn": "暗花斗篷",
       "name_en": "UnknownOutfit716837019",
       "internal_name": ""
     },
     {
-      "id": 729135671,
+      "id": "729135671",
       "name_cn": "皮皮猫斗篷",
       "name_en": "UnknownOutfit729135671",
       "internal_name": ""
     },
     {
-      "id": 748003864,
+      "id": "748003864",
       "name_cn": "斜边队长斗篷",
       "name_en": "CharSkyKidWingAP10YellowCape01",
       "internal_name": "CharSkyKid_Wing_AP10YellowCape_01"
     },
     {
-      "id": 769730861,
+      "id": "769730861",
       "name_cn": "周年线框斗",
       "name_en": "CharSkyKidWingTGCWireframe",
       "internal_name": "CharSkyKid_Wing_TGCWireframe"
     },
     {
-      "id": 774729659,
+      "id": "774729659",
       "name_cn": "落紫斗篷",
       "name_en": "CharSkyKidWingWisteria01",
       "internal_name": "CharSkyKid_Wing_Wisteria_01"
     },
     {
-      "id": 798847432,
+      "id": "798847432",
       "name_cn": "印花斗篷",
       "name_en": "CharSkyKidWingAP07Aloha01",
       "internal_name": "CharSkyKid_Wing_AP07Aloha_01"
     },
     {
-      "id": 803430286,
+      "id": "803430286",
       "name_cn": "羽翼斗篷",
       "name_en": "CharSkyKidWingAPDirector01",
       "internal_name": "CharSkyKid_Wing_APDirector_01"
     },
     {
-      "id": 832452232,
+      "id": "832452232",
       "name_cn": "蜘蛛斗篷",
       "name_en": "CharSkyKidWingSpiderWeb01",
       "internal_name": "CharSkyKid_Wing_SpiderWeb_01"
     },
     {
-      "id": 839472537,
+      "id": "839472537",
       "name_cn": "紫红垫肩斗篷",
       "name_en": "CharSkyKidWingAP08Spider01",
       "internal_name": "CharSkyKid_Wing_AP08Spider_01"
     },
     {
-      "id": 844189904,
+      "id": "844189904",
       "name_cn": "蔚紫斗篷",
       "name_en": "CharSkyKidWingAPJuggler01",
       "internal_name": "CharSkyKid_Wing_APJuggler_01"
     },
     {
-      "id": 884875389,
+      "id": "884875389",
       "name_cn": "展翼圆环斗篷",
       "name_en": "CharSkyKidWingAP16Wind",
       "internal_name": "CharSkyKid_Wing_AP16Wind"
     },
     {
-      "id": 887471242,
+      "id": "887471242",
       "name_cn": "欧若拉之翼",
       "name_en": "CharSkyKidWingAP16ButterflyYellow",
       "internal_name": "CharSkyKid_Wing_AP16ButterflyYellow"
     },
     {
-      "id": 915389313,
+      "id": "915389313",
       "name_cn": "寻宝节海盗金币斗",
       "name_en": "CharSkyKidWingTreasureCoin",
       "internal_name": "CharSkyKid_Wing_TreasureCoin"
     },
     {
-      "id": 928886892,
+      "id": "928886892",
       "name_cn": "绿色镶边斗篷",
       "name_en": "UnknownOutfit928886892",
       "internal_name": ""
     },
     {
-      "id": 986842510,
+      "id": "986842510",
       "name_cn": "围领丝带斗篷",
       "name_en": "CharSkyKidWingAP25Ribbons",
       "internal_name": "CharSkyKid_Wing_AP25Ribbons"
     },
     {
-      "id": 1022316355,
+      "id": "1022316355",
       "name_cn": "运动会冰晶翼斗篷",
       "name_en": "CharSkyKidWingTriumphIce",
       "internal_name": "CharSkyKid_Wing_TriumphIce"
     },
     {
-      "id": 1023970646,
+      "id": "1023970646",
       "name_cn": "织光季长袍珠光斗",
       "name_en": "CharSkyKidWingAP29Shush",
       "internal_name": "CharSkyKid_Wing_AP29Shush"
     },
     {
-      "id": 1047044186,
+      "id": "1047044186",
       "name_cn": "迁徙季鸟翼斜披斗",
       "name_en": "CharSkyKidWingAP28BirdWhisperer",
       "internal_name": "CharSkyKid_Wing_AP28BirdWhisperer"
     },
     {
-      "id": 1057666324,
+      "id": "1057666324",
       "name_cn": "绘梦节青衫斗篷",
       "name_en": "UnknownOutfit1057666324",
       "internal_name": ""
     },
     {
-      "id": 1079685410,
+      "id": "1079685410",
       "name_cn": "运动会雨林队斗篷",
       "name_en": "UnknownOutfit1079685410",
       "internal_name": ""
     },
     {
-      "id": 1098211010,
+      "id": "1098211010",
       "name_cn": "迁徙季异色毛绒斗",
       "name_en": "CharSkyKidWingAP28GuardianCape",
       "internal_name": "CharSkyKid_Wing_AP28GuardianCape"
     },
     {
-      "id": 1140633536,
+      "id": "1140633536",
       "name_cn": "夏之日珠光披肩斗",
       "name_en": "UnknownOutfit1140633536",
       "internal_name": ""
     },
     {
-      "id": 1140668738,
+      "id": "1140668738",
       "name_cn": "运动会霞谷队斗篷",
       "name_en": "UnknownOutfit1140668738",
       "internal_name": ""
     },
     {
-      "id": 1155951821,
+      "id": "1155951821",
       "name_cn": "垂翼斗翼",
       "name_en": "CharSkyKidWingAP16Earth",
       "internal_name": "CharSkyKid_Wing_AP16Earth"
     },
     {
-      "id": 1164341765,
+      "id": "1164341765",
       "name_cn": "运动会暮土队斗篷",
       "name_en": "UnknownOutfit1164341765",
       "internal_name": ""
     },
     {
-      "id": 1176158362,
+      "id": "1176158362",
       "name_cn": "双色系带斗",
       "name_en": "CharSkyKidWingAP14Jester01",
       "internal_name": "CharSkyKid_Wing_AP14Jester_01"
     },
     {
-      "id": 1186393635,
+      "id": "1186393635",
       "name_cn": "三叉折巾斗篷",
       "name_en": "CharSkyKidWingAP25Detached",
       "internal_name": "CharSkyKid_Wing_AP25Detached"
     },
     {
-      "id": 1205733815,
+      "id": "1205733815",
       "name_cn": "白绒斗篷",
       "name_en": "CharSkyKidWingAP02Fur01",
       "internal_name": "CharSkyKid_Wing_AP02Fur_01"
     },
     {
-      "id": 1239792999,
+      "id": "1239792999",
       "name_cn": "彩色围布斗篷",
       "name_en": "UnknownOutfit1239792999",
       "internal_name": ""
     },
     {
-      "id": 1245852319,
+      "id": "1245852319",
       "name_cn": "绊爱斗篷",
       "name_en": "UnknownOutfit1245852319",
       "internal_name": ""
     },
     {
-      "id": 1254605514,
+      "id": "1254605514",
       "name_cn": "黄色毛巾",
       "name_en": "CharSkyKidWingSunlightTowelYellow",
       "internal_name": "CharSkyKid_Wing_SunlightTowelYellow"
     },
     {
-      "id": 1268605695,
+      "id": "1268605695",
       "name_cn": "透明蛛丝斗",
       "name_en": "UnknownOutfit1268605695",
       "internal_name": ""
     },
     {
-      "id": 1358123056,
+      "id": "1358123056",
       "name_cn": "织光季荧光花瓣斗",
       "name_en": "UnknownOutfit1358123056",
       "internal_name": ""
     },
     {
-      "id": 1395019618,
+      "id": "1395019618",
       "name_cn": "绒边音韵斗",
       "name_en": "CharSkyKidWingAP20Rhythm",
       "internal_name": "CharSkyKid_Wing_AP20Rhythm"
     },
     {
-      "id": 1428342959,
+      "id": "1428342959",
       "name_cn": "黑色镶边斗篷",
       "name_en": "UnknownOutfit1428342959",
       "internal_name": ""
     },
     {
-      "id": 1433045050,
+      "id": "1433045050",
       "name_cn": "圣诞斗篷",
       "name_en": "CharSkyKidWingXmas",
       "internal_name": "CharSkyKid_Wing_Xmas"
     },
     {
-      "id": 1462163205,
+      "id": "1462163205",
       "name_cn": "彩虹斗篷",
       "name_en": "UnknownOutfit1462163205",
       "internal_name": ""
     },
     {
-      "id": 1502325329,
+      "id": "1502325329",
       "name_cn": "单边围巾",
       "name_en": "CharSkyKidWingAP14TatteredScarf01",
       "internal_name": "CharSkyKid_Wing_AP14TatteredScarf_01"
     },
     {
-      "id": 1516488095,
+      "id": "1516488095",
       "name_cn": "花瓣斗篷",
       "name_en": "CharSkyKidWingAP03Petal01",
       "internal_name": "CharSkyKid_Wing_AP03Petal_01"
     },
     {
-      "id": 1528576593,
+      "id": "1528576593",
       "name_cn": "保暖雪人斗",
       "name_en": "UnknownOutfit1528576593",
       "internal_name": ""
     },
     {
-      "id": 1532633237,
+      "id": "1532633237",
       "name_cn": "缤纷飘带斗篷",
       "name_en": "UnknownOutfit1532633237",
       "internal_name": ""
     },
     {
-      "id": 1572741128,
+      "id": "1572741128",
       "name_cn": "制服斗篷",
       "name_en": "CharSkyKidWingAP17UniformCloak",
       "internal_name": "CharSkyKid_Wing_AP17UniformCloak"
     },
     {
-      "id": 1589470987,
+      "id": "1589470987",
       "name_cn": "红色镶边斗篷",
       "name_en": "UnknownOutfit1589470987",
       "internal_name": ""
     },
     {
-      "id": 1607574529,
+      "id": "1607574529",
       "name_cn": "躲猫猫金穗披肩斗",
       "name_en": "UnknownOutfit1607574529",
       "internal_name": ""
     },
     {
-      "id": 1611389272,
+      "id": "1611389272",
       "name_cn": "青色斗篷",
       "name_en": "CharSkyKidWingClassicOneTeal",
       "internal_name": "CharSkyKid_Wing_ClassicOne_Teal"
     },
     {
-      "id": 1619908199,
+      "id": "1619908199",
       "name_cn": "红底女巫斗",
       "name_en": "UnknownOutfit1619908199",
       "internal_name": ""
     },
     {
-      "id": 1632197469,
+      "id": "1632197469",
       "name_cn": "乌鸦斗篷",
       "name_en": "UnknownOutfit1632197469",
       "internal_name": ""
     },
     {
-      "id": 1632614382,
+      "id": "1632614382",
       "name_cn": "鲲瑶斗篷",
       "name_en": "CharSkyKidWingAP07Manta01",
       "internal_name": "CharSkyKid_Wing_AP07Manta_01"
     },
     {
-      "id": 1647992111,
+      "id": "1647992111",
       "name_cn": "万圣节哥特式裙斗",
       "name_en": "CharSkyKidWingMischiefGoth",
       "internal_name": "CharSkyKid_Wing_MischiefGoth"
     },
     {
-      "id": 1676224199,
+      "id": "1676224199",
       "name_cn": "蓝色斗篷",
       "name_en": "CharSkyKidWingClassicOneAncestor",
       "internal_name": "CharSkyKid_Wing_ClassicOne_Ancestor"
     },
     {
-      "id": 1685782319,
+      "id": "1685782319",
       "name_cn": "灰色破洞斗篷",
       "name_en": "CharSkyKidWingAP11Tattered01",
       "internal_name": "CharSkyKid_Wing_AP11Tattered_01"
     },
     {
-      "id": 1691107894,
+      "id": "1691107894",
       "name_cn": "周年纪念燕尾服",
       "name_en": "UnknownOutfit1691107894",
       "internal_name": ""
     },
     {
-      "id": 1707773613,
+      "id": "1707773613",
       "name_cn": "残破斗篷",
       "name_en": "CharSkyKidWingAP17InjuredSoldier",
       "internal_name": "CharSkyKid_Wing_AP17InjuredSoldier"
     },
     {
-      "id": 1740444614,
+      "id": "1740444614",
       "name_cn": "白金斗篷",
       "name_en": "CharSkyKidWingAP04Elder01",
       "internal_name": "CharSkyKid_Wing_AP04Elder_01"
     },
     {
-      "id": 1867773122,
+      "id": "1867773122",
       "name_cn": "水母斗篷",
       "name_en": "UnknownOutfit1867773122",
       "internal_name": ""
     },
     {
-      "id": 1888254859,
+      "id": "1888254859",
       "name_cn": "飘带斗篷",
       "name_en": "CharSkyKidWingAP21SilkSash",
       "internal_name": "CharSkyKid_Wing_AP21SilkSash"
     },
     {
-      "id": 1891246567,
+      "id": "1891246567",
       "name_cn": "披肩斗篷",
       "name_en": "CharSkyKidWingAP17TiedShawl",
       "internal_name": "CharSkyKid_Wing_AP17TiedShawl"
     },
     {
-      "id": 1928253710,
+      "id": "1928253710",
       "name_cn": "献瑞披风",
       "name_en": "UnknownOutfit1928253710",
       "internal_name": ""
     },
     {
-      "id": 1973407668,
+      "id": "1973407668",
       "name_cn": "星球夹克",
       "name_en": "UnknownOutfit1973407668",
       "internal_name": ""
     },
     {
-      "id": 2008076802,
+      "id": "2008076802",
       "name_cn": "肯德基斗篷",
       "name_en": "UnknownOutfit2008076802",
       "internal_name": ""
     },
     {
-      "id": 2036428953,
+      "id": "2036428953",
       "name_cn": "紫色半透明斗",
       "name_en": "UnknownOutfit2036428953",
       "internal_name": ""
     },
     {
-      "id": 2038455273,
+      "id": "2038455273",
       "name_cn": "红色斗篷",
       "name_en": "CharSkyKidWingClassicOneRed",
       "internal_name": "CharSkyKid_Wing_ClassicOne_Red"
     },
     {
-      "id": 2052290045,
+      "id": "2052290045",
       "name_cn": "薄纱斗篷",
       "name_en": "CharSkyKidWingAP21SilkShawl",
       "internal_name": "CharSkyKid_Wing_AP21SilkShawl"
     },
     {
-      "id": 2091421626,
+      "id": "2091421626",
       "name_cn": "蝴蝶斗篷",
       "name_en": "CharSkyKidWingAP07Butterfly01",
       "internal_name": "CharSkyKid_Wing_AP07Butterfly_01"
     },
     {
-      "id": 2096903675,
+      "id": "2096903675",
       "name_cn": "小王子围巾",
       "name_en": "CharSkyKidWingAP11Scarf01",
       "internal_name": "CharSkyKid_Wing_AP11Scarf_01"
     },
     {
-      "id": 2153396257,
+      "id": "2153396257",
       "name_cn": "Rey斗篷",
       "name_en": "CharSkyKidWingClassicRey",
       "internal_name": "CharSkyKid_Wing_ClassicRey"
     },
     {
-      "id": 2181608090,
+      "id": "2181608090",
       "name_cn": "墨绿斗篷",
       "name_en": "CharSkyKidWingAP04Adult01",
       "internal_name": "CharSkyKid_Wing_AP04Adult_01"
     },
     {
-      "id": 2194341542,
+      "id": "2194341542",
       "name_cn": "狂欢季披肩大衣斗",
       "name_en": "CharSkyKidWingAP30LongCoat",
       "internal_name": "CharSkyKid_Wing_AP30LongCoat"
     },
     {
-      "id": 2219120716,
+      "id": "2219120716",
       "name_cn": "TGC黑底",
       "name_en": "CharSkyKidWingClassicOneTGCBlue$",
       "internal_name": "CharSkyKid_Wing_ClassicOne_TGCBlue$"
     },
     {
-      "id": 2226970214,
+      "id": "2226970214",
       "name_cn": "青鸟季沙质肩斗",
       "name_en": "CharSkyKidWingAP26Hourglass",
       "internal_name": "CharSkyKid_Wing_AP26Hourglass"
     },
     {
-      "id": 2230620057,
+      "id": "2230620057",
       "name_cn": "贝壳斗篷",
       "name_en": "CharSkyKidWingAP07Shell01",
       "internal_name": "CharSkyKid_Wing_AP07Shell_01"
     },
     {
-      "id": 2245279351,
+      "id": "2245279351",
       "name_cn": "初始斗篷",
       "name_en": "UnknownOutfit2245279351",
       "internal_name": ""
     },
     {
-      "id": 2276624488,
+      "id": "2276624488",
       "name_cn": "绒毛斗篷",
       "name_en": "CharSkyKidWingAP18FurryGuard",
       "internal_name": "CharSkyKid_Wing_AP18FurryGuard"
     },
     {
-      "id": 2279209769,
+      "id": "2279209769",
       "name_cn": "花憩节向日葵斗篷",
       "name_en": "CharSkyKidWingBloomSunflower",
       "internal_name": "CharSkyKid_Wing_BloomSunflower"
     },
     {
-      "id": 2338894131,
+      "id": "2338894131",
       "name_cn": "花瓣云肩斗",
       "name_en": "CharSkyKidWingAP23CellistCloak",
       "internal_name": "CharSkyKid_Wing_AP23CellistCloak"
     },
     {
-      "id": 2351116071,
+      "id": "2351116071",
       "name_cn": "雪花斗篷",
       "name_en": "CharSkyKidWingSnowflake",
       "internal_name": "CharSkyKid_Wing_Snowflake"
     },
     {
-      "id": 2359398180,
+      "id": "2359398180",
       "name_cn": "乐队夹克斗篷",
       "name_en": "UnknownOutfit2359398180",
       "internal_name": ""
     },
     {
-      "id": 2392447482,
+      "id": "2392447482",
       "name_cn": "透明蝶翼斗篷",
       "name_en": "CharSkyKidWingAP16ButterflyBlue",
       "internal_name": "CharSkyKid_Wing_AP16ButterflyBlue"
     },
     {
-      "id": 2457259628,
+      "id": "2457259628",
       "name_cn": "黄色镶边斗篷",
       "name_en": "UnknownOutfit2457259628",
       "internal_name": ""
     },
     {
-      "id": 2469511883,
+      "id": "2469511883",
       "name_cn": "郁金香斗篷",
       "name_en": "CharSkyKidWingTulip",
       "internal_name": "CharSkyKid_Wing_Tulip"
     },
     {
-      "id": 2473421893,
+      "id": "2473421893",
       "name_cn": "流苏丝绸斗篷",
       "name_en": "CharSkyKidWingAP06Tassel02",
       "internal_name": "CharSkyKid_Wing_AP06Tassel_02"
     },
     {
-      "id": 2496216296,
+      "id": "2496216296",
       "name_cn": "蝙蝠斗篷",
       "name_en": "CharSkyKidWingBat",
       "internal_name": "CharSkyKid_Wing_Bat"
     },
     {
-      "id": 2515602673,
+      "id": "2515602673",
       "name_cn": "吸血伯爵斗",
       "name_en": "UnknownOutfit2515602673",
       "internal_name": ""
     },
     {
-      "id": 2520550531,
+      "id": "2520550531",
       "name_cn": "紫蝠斗篷",
       "name_en": "CharSkyKidWingAP08Bat01",
       "internal_name": "CharSkyKid_Wing_AP08Bat_01"
     },
     {
-      "id": 2529994785,
+      "id": "2529994785",
       "name_cn": "飞蛾斗篷",
       "name_en": "CharSkyKidWingMoth",
       "internal_name": "CharSkyKid_Wing_Moth"
     },
     {
-      "id": 2597776800,
+      "id": "2597776800",
       "name_cn": "莲露斗篷",
       "name_en": "CharSkyKidWingCallaLily",
       "internal_name": "CharSkyKid_Wing_CallaLily"
     },
     {
-      "id": 2605055617,
+      "id": "2605055617",
       "name_cn": "盘龙围巾",
       "name_en": "UnknownOutfit2605055617",
       "internal_name": ""
     },
     {
-      "id": 2635190542,
+      "id": "2635190542",
       "name_cn": "粽叶斗篷",
       "name_en": "UnknownOutfit2635190542",
       "internal_name": ""
     },
     {
-      "id": 2642234311,
+      "id": "2642234311",
       "name_cn": "白色斗篷",
       "name_en": "CharSkyKidWingClassicOneWhite",
       "internal_name": "CharSkyKid_Wing_ClassicOne_White"
     },
     {
-      "id": 2657709608,
+      "id": "2657709608",
       "name_cn": "黑灰绒边斗篷",
       "name_en": "CharSkyKidWingAP11HeavyFur01",
       "internal_name": "CharSkyKid_Wing_AP11HeavyFur_01"
     },
     {
-      "id": 2676410520,
+      "id": "2676410520",
       "name_cn": "运动会云野队斗篷",
       "name_en": "UnknownOutfit2676410520",
       "internal_name": ""
     },
     {
-      "id": 2683191126,
+      "id": "2683191126",
       "name_cn": "必胜客披萨斗篷",
       "name_en": "UnknownOutfit2683191126",
       "internal_name": ""
     },
     {
-      "id": 2698858064,
+      "id": "2698858064",
       "name_cn": "绊爱丝带蝴蝶斗篷",
       "name_en": "UnknownOutfit2698858064",
       "internal_name": ""
     },
     {
-      "id": 2716527852,
+      "id": "2716527852",
       "name_cn": "萤蓝斗篷",
       "name_en": "CharSkyKidWingAP03Biolum02",
       "internal_name": "CharSkyKid_Wing_AP03Biolum_02"
     },
     {
-      "id": 2731242012,
+      "id": "2731242012",
       "name_cn": "绿芽斗篷",
       "name_en": "CharSkyKidWingClassicOneEarthDay",
       "internal_name": "CharSkyKid_Wing_ClassicOne_EarthDay"
     },
     {
-      "id": 2744408674,
+      "id": "2744408674",
       "name_cn": "领主斗篷",
       "name_en": "UnknownOutfit2744408674",
       "internal_name": ""
     },
     {
-      "id": 2766860709,
+      "id": "2766860709",
       "name_cn": "幽蓝斗篷",
       "name_en": "CharSkyKidWingAP03Biolum01",
       "internal_name": "CharSkyKid_Wing_AP03Biolum_01"
     },
     {
-      "id": 2934152045,
+      "id": "2934152045",
       "name_cn": "海洋斗篷",
       "name_en": "CharSkyKidWingOcean01",
       "internal_name": "CharSkyKid_Wing_Ocean_01"
     },
     {
-      "id": 2955255563,
+      "id": "2955255563",
       "name_cn": "双星季士兵披风",
       "name_en": "UnknownOutfit2955255563",
       "internal_name": ""
     },
     {
-      "id": 2958465868,
+      "id": "2958465868",
       "name_cn": "狂欢季披肩卷发斗",
       "name_en": "CharSkyKidWingAP30Curly",
       "internal_name": "CharSkyKid_Wing_AP30Curly"
     },
     {
-      "id": 2960015153,
+      "id": "2960015153",
       "name_cn": "海沫透明斗",
       "name_en": "CharSkyKidWingSeaFoam",
       "internal_name": "CharSkyKid_Wing_SeaFoam"
     },
     {
-      "id": 2963100882,
+      "id": "2963100882",
       "name_cn": "遥鲲棉大衣",
       "name_en": "CharSkyKidWingLinenCover",
       "internal_name": "CharSkyKid_Wing_LinenCover"
     },
     {
-      "id": 2973627634,
+      "id": "2973627634",
       "name_cn": "白雪斗篷",
       "name_en": "UnknownOutfit2973627634",
       "internal_name": ""
     },
     {
-      "id": 3006682068,
+      "id": "3006682068",
       "name_cn": "纤云披帛斗篷",
       "name_en": "CharSkyKidWingMoonlight",
       "internal_name": "CharSkyKid_Wing_Moonlight"
     },
     {
-      "id": 3026076378,
+      "id": "3026076378",
       "name_cn": "黑绒红色绒",
       "name_en": "CharSkyKidWingAP09Fur01",
       "internal_name": "CharSkyKid_Wing_AP09Fur_01"
     },
     {
-      "id": 3045512814,
+      "id": "3045512814",
       "name_cn": "五朔彩带斗",
       "name_en": "CharSkyKidWingAP20MaypoleScarf",
       "internal_name": "CharSkyKid_Wing_AP20MaypoleScarf"
     },
     {
-      "id": 3129769633,
+      "id": "3129769633",
       "name_cn": "庞乔斗篷",
       "name_en": "CharSkyKidWingAP19Poncho",
       "internal_name": "CharSkyKid_Wing_AP19Poncho"
     },
     {
-      "id": 3130294398,
+      "id": "3130294398",
       "name_cn": "红绒斗篷",
       "name_en": "CharSkyKidWingAP02Tail01",
       "internal_name": "CharSkyKid_Wing_AP02Tail_01"
     },
     {
-      "id": 3167707894,
+      "id": "3167707894",
       "name_cn": "绿色斗篷",
       "name_en": "CharSkyKidWingClassicOneBeige",
       "internal_name": "CharSkyKid_Wing_ClassicOne_Beige"
     },
     {
-      "id": 3178513084,
+      "id": "3178513084",
       "name_cn": "猎人斗篷",
       "name_en": "CharSkyKidWingAP21LinenScarf",
       "internal_name": "CharSkyKid_Wing_AP21LinenScarf"
     },
     {
-      "id": 3194775469,
+      "id": "3194775469",
       "name_cn": "波纹感谢斗",
       "name_en": "CharSkyKidWingAP20Gratitude",
       "internal_name": "CharSkyKid_Wing_AP20Gratitude"
     },
     {
-      "id": 3208071230,
+      "id": "3208071230",
       "name_cn": "粉色毛巾",
       "name_en": "UnknownOutfit3208071230",
       "internal_name": ""
     },
     {
-      "id": 3215804208,
+      "id": "3215804208",
       "name_cn": "黑色高领斗篷",
       "name_en": "CharSkyKidWingAP11Uniform01",
       "internal_name": "CharSkyKid_Wing_AP11Uniform_01"
     },
     {
-      "id": 3258520588,
+      "id": "3258520588",
       "name_cn": "小浣熊斗篷",
       "name_en": "CharSkyKidWingAP18RaccoonTail",
       "internal_name": "CharSkyKid_Wing_AP18RaccoonTail"
     },
     {
-      "id": 3292345242,
+      "id": "3292345242",
       "name_cn": "史力奇斗篷",
       "name_en": "CharSkyKidWingAP24Triangle",
       "internal_name": "CharSkyKid_Wing_AP24Triangle"
     },
     {
-      "id": 3295990486,
+      "id": "3295990486",
       "name_cn": "燕尾斗篷",
       "name_en": "CharSkyKidWingAP14Tuxedo01",
       "internal_name": "CharSkyKid_Wing_AP14Tuxedo_01"
     },
     {
-      "id": 3304536471,
+      "id": "3304536471",
       "name_cn": "枯叶斗篷",
       "name_en": "CharSkyKidWingWithered01",
       "internal_name": "CharSkyKid_Wing_Withered_01"
     },
     {
-      "id": 3304670919,
+      "id": "3304670919",
       "name_cn": "展翼立领斗篷",
       "name_en": "CharSkyKidWingAP16Fire",
       "internal_name": "CharSkyKid_Wing_AP16Fire"
     },
     {
-      "id": 3329648148,
+      "id": "3329648148",
       "name_cn": "枫叶斗篷",
       "name_en": "CharSkyKidWingClassicOneOrange",
       "internal_name": "CharSkyKid_Wing_ClassicOne_Orange"
     },
     {
-      "id": 3351362719,
+      "id": "3351362719",
       "name_cn": "翎羽斗篷",
       "name_en": "CharSkyKidWingAP12TwoTone01",
       "internal_name": "CharSkyKid_Wing_AP12TwoTone_01"
     },
     {
-      "id": 3362032500,
+      "id": "3362032500",
       "name_cn": "玫瑰褶边斗篷",
       "name_en": "UnknownOutfit3362032500",
       "internal_name": ""
     },
     {
-      "id": 3370586827,
+      "id": "3370586827",
       "name_cn": "青鸟季月幕斗篷",
       "name_en": "CharSkyKidWingAP26MoonCloak",
       "internal_name": "CharSkyKid_Wing_AP26MoonCloak"
     },
     {
-      "id": 3371872468,
+      "id": "3371872468",
       "name_cn": "织光季飞跃披风斗",
       "name_en": "CharSkyKidWingAP29DoubleFive",
       "internal_name": "CharSkyKid_Wing_AP29DoubleFive"
     },
     {
-      "id": 3420139902,
+      "id": "3420139902",
       "name_cn": "春之日斗篷",
       "name_en": "CharSkyKidWingFortune",
       "internal_name": "CharSkyKid_Wing_Fortune"
     },
     {
-      "id": 3466800656,
+      "id": "3466800656",
       "name_cn": "紫色斗篷",
       "name_en": "CharSkyKidWingClassicOnePurple",
       "internal_name": "CharSkyKid_Wing_ClassicOne_Purple"
     },
     {
-      "id": 3506098500,
+      "id": "3506098500",
       "name_cn": "冥龙斗篷",
       "name_en": "UnknownOutfit3506098500",
       "internal_name": ""
     },
     {
-      "id": 3561435747,
+      "id": "3561435747",
       "name_cn": "红色菱纹斗篷",
       "name_en": "CharSkyKidWingAP09Waves01",
       "internal_name": "CharSkyKid_Wing_AP09Waves_01"
     },
     {
-      "id": 3626103866,
+      "id": "3626103866",
       "name_cn": "花瓣领斗篷",
       "name_en": "CharSkyKidWingAP16Water",
       "internal_name": "CharSkyKid_Wing_AP16Water"
     },
     {
-      "id": 3664427114,
+      "id": "3664427114",
       "name_cn": "青色镶边斗篷",
       "name_en": "CharSkyKidWingClassicTwoTeal",
       "internal_name": "CharSkyKid_Wing_ClassicTwo_Teal"
     },
     {
-      "id": 3680491919,
+      "id": "3680491919",
       "name_cn": "妮妮斗篷",
       "name_en": "UnknownOutfit3680491919",
       "internal_name": ""
     },
     {
-      "id": 3696148119,
+      "id": "3696148119",
       "name_cn": "绿色露珠斗篷",
       "name_en": "CharSkyKidWingAP10GreenCape01",
       "internal_name": "CharSkyKid_Wing_AP10GreenCape_01"
     },
     {
-      "id": 3719316709,
+      "id": "3719316709",
       "name_cn": "大耳狗斗篷",
       "name_en": "CharSkyKidWingPastryCloud",
       "internal_name": "CharSkyKid_Wing_PastryCloud"
     },
     {
-      "id": 3719395356,
+      "id": "3719395356",
       "name_cn": "超凡风之旅人斗篷",
       "name_en": "UnknownOutfit3719395356",
       "internal_name": ""
     },
     {
-      "id": 3725406473,
+      "id": "3725406473",
       "name_cn": "彩虹斗篷",
       "name_en": "UnknownOutfit3725406473",
       "internal_name": ""
     },
     {
-      "id": 3738527580,
+      "id": "3738527580",
       "name_cn": "黑色菱纹斗篷",
       "name_en": "CharSkyKidWingAP11Wrinkled01",
       "internal_name": "CharSkyKid_Wing_AP11Wrinkled_01"
     },
     {
-      "id": 3740388568,
+      "id": "3740388568",
       "name_cn": "红金斗篷",
       "name_en": "CharSkyKidWingAP04Child01",
       "internal_name": "CharSkyKid_Wing_AP04Child_01"
     },
     {
-      "id": 3769728213,
+      "id": "3769728213",
       "name_cn": "风之旅人斗篷",
       "name_en": "CharSkyKidWingTraveler02",
       "internal_name": "CharSkyKid_Wing_Traveler_02"
     },
     {
-      "id": 3789929787,
+      "id": "3789929787",
       "name_cn": "文雀斗篷",
       "name_en": "CharSkyKidWingSparrow",
       "internal_name": "CharSkyKid_Wing_Sparrow"
     },
     {
-      "id": 3896224849,
+      "id": "3896224849",
       "name_cn": "宴会节围巾斗篷",
       "name_en": "CharSkyKidWingFeastScarf",
       "internal_name": "CharSkyKid_Wing_FeastScarf"
     },
     {
-      "id": 3952275244,
+      "id": "3952275244",
       "name_cn": "华丽流苏斗篷",
       "name_en": "CharSkyKidWingAP06Layered01",
       "internal_name": "CharSkyKid_Wing_AP06Layered_01"
     },
     {
-      "id": 3958985394,
+      "id": "3958985394",
       "name_cn": "青鸟季侧边红羽斗",
       "name_en": "CharSkyKidWingAP26Heuke",
       "internal_name": "CharSkyKid_Wing_AP26Heuke"
     },
     {
-      "id": 3985580089,
+      "id": "3985580089",
       "name_cn": "迁徙季蝴蝶精灵斗",
       "name_en": "UnknownOutfit3985580089",
       "internal_name": ""
     },
     {
-      "id": 4001331221,
+      "id": "4001331221",
       "name_cn": "蓝色镶边斗篷",
       "name_en": "UnknownOutfit4001331221",
       "internal_name": ""
     },
     {
-      "id": 4002608101,
+      "id": "4002608101",
       "name_cn": "荒原斗篷",
       "name_en": "CharSkyKidWingAP06Layered02",
       "internal_name": "CharSkyKid_Wing_AP06Layered_02"
     },
     {
-      "id": 4009091214,
+      "id": "4009091214",
       "name_cn": "粉色斗篷",
       "name_en": "CharSkyKidWingClassicOnePink",
       "internal_name": "CharSkyKid_Wing_ClassicOne_Pink"
     },
     {
-      "id": 4104507832,
+      "id": "4104507832",
       "name_cn": "双星季暗黑斗篷",
       "name_en": "CharSkyKidWingAP27Darkness",
       "internal_name": "CharSkyKid_Wing_AP27Darkness"
     },
     {
-      "id": 4132414494,
+      "id": "4132414494",
       "name_cn": "飞鸟斗篷",
       "name_en": "CharSkyKidWingAP12BlueWing01",
       "internal_name": "CharSkyKid_Wing_AP12BlueWing_01"
     },
     {
-      "id": 4135571419,
+      "id": "4135571419",
       "name_cn": "流苏魔法斗",
       "name_en": "CharSkyKidWingAP20Enchantment",
       "internal_name": "CharSkyKid_Wing_AP20Enchantment"
     },
     {
-      "id": 4159379134,
+      "id": "4159379134",
       "name_cn": "黑鸦斗篷",
       "name_en": "CharSkyKidWingAP18FauxPelt",
       "internal_name": "CharSkyKid_Wing_AP18FauxPelt"
     },
     {
-      "id": 4174493120,
+      "id": "4174493120",
       "name_cn": "蓝色海龟斗篷",
       "name_en": "CharSkyKidWingAP08Turtle01",
       "internal_name": "CharSkyKid_Wing_AP08Turtle_01"
     },
     {
-      "id": 4175539233,
+      "id": "4175539233",
       "name_cn": "幼鲲斗篷",
       "name_en": "UnknownOutfit4175539233",
       "internal_name": ""
     },
     {
-      "id": 4247134782,
+      "id": "4247134782",
       "name_cn": "紫色镶边斗篷",
       "name_en": "UnknownOutfit4247134782",
       "internal_name": ""
     },
     {
-      "id": 4267976544,
+      "id": "4267976544",
       "name_cn": "粉色镶边斗篷",
       "name_en": "UnknownOutfit4267976544",
       "internal_name": ""
     },
     {
-      "id": 4282852965,
+      "id": "4282852965",
       "name_cn": "黑色斗篷",
       "name_en": "CharSkyKidWingClassicOneBlack",
       "internal_name": "CharSkyKid_Wing_ClassicOne_Black"
     },
     {
-      "id": 4284898649,
+      "id": "4284898649",
       "name_cn": "宴会节毛绒披肩斗",
       "name_en": "CharSkyKidWingFeastFluffyShawl",
       "internal_name": "CharSkyKid_Wing_FeastFluffyShawl"
     },
     {
-      "id": 4290017146,
+      "id": "4290017146",
       "name_cn": "黄色斗篷",
       "name_en": "CharSkyKidWingClassicOneYellow",
       "internal_name": "CharSkyKid_Wing_ClassicOne_Yellow"
     },
     {
-      "id": 4292293040,
+      "id": "4292293040",
       "name_cn": "海龟斗篷",
       "name_en": "CharSkyKidWingSeaTurtle01",
       "internal_name": "CharSkyKid_Wing_SeaTurtle_01"

@@ -1,0 +1,25 @@
+[paths]
+sky_dir = ""
+blender_path = ""
+cosmetic_json = "../assets/cosmetic/json/cosmetic_data.json"
+preview_json = "./output/cosmetic_data.preview.json"
+cosmetic_image_dir = "../assets/cosmetic/image"
+preview_image_dir = "./output/images"
+
+[ui]
+theme_mode = "system"
+
+[cache]
+partial_analysis = true
+full_analysis = true
+mesh_render = true
+
+[log]
+# 日志路径必须是相对 ui/ 的路径。
+path = "logs"
+# 最多保留多少个 .log 文件；<= 0 表示不限制数量。
+max_files = 10
+# false 时完全不创建磁盘日志文件。
+realtime_dump = true
+# 可选项：silent / error / warn / info / debug。
+level = "info"

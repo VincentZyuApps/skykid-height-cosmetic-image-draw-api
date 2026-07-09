@@ -1,18 +1,21 @@
 # 🌌 skykid-height-cosmetic-image-draw-api
 
-光遇身高和装扮查询出图 API。项目已整理为 FastAPI + Uvicorn 结构，资源目录在 `assets/`，运行配置示例在 `config/config.example.yaml`。
+光遇身高和装扮查询出图 API。项目已整理为 FastAPI + Uvicorn 结构，服务端代码在 `server/`，资源目录在 `assets/`，运行配置示例在 `server/config/config.example.yaml`。
 
 ## 🐍 Python 版本
 
 `Python >= 3.11`，推荐 `3.13.x`。
 
-## 🚀 使用步骤
+## 🚀 服务端使用步骤
 
-步骤一：创建虚拟环境
+服务端使用独立虚拟环境，所有命令都在 `server/` 目录下执行。
+
+步骤一：进入服务端目录并创建虚拟环境
 
 推荐使用 `uv` 和 Python 3.13：
 
 ```bash
+cd server
 uv venv --python 3.13
 ```
 
@@ -32,15 +35,15 @@ uv pip install fastapi "uvicorn[standard]" jinja2 pillow requests PyYAML
 
 步骤三：复制配置文件
 
-默认不提交本地运行配置。首次使用时复制示例配置：
+默认不提交本地运行配置。服务端启动时会强制检查 `server/config/config.yaml`，文件名必须完全匹配；缺少这个文件会直接拒绝启动。首次使用时复制示例配置：
 
 ```bash
 cp ./config/config.example.yaml ./config/config.yaml
 ```
 
-`config/config.yaml` 已写入 `.gitignore`，可以按本机环境自由修改。
+`server/config/config.yaml` 已写入 `.gitignore`，可以按本机环境自由修改。
 
-配置项和资源相对路径说明见 [config/config.example.yaml](./config/config.example.yaml) 内注释。
+配置项和资源相对路径说明见 [server/config/config.example.yaml](./server/config/config.example.yaml) 内注释。
 
 步骤四：启动服务
 
@@ -48,7 +51,7 @@ cp ./config/config.example.yaml ./config/config.yaml
 
 ```bash
 uv run python -m uvicorn src.main:app --host 0.0.0.0 --port 60704
-# 如果需要watch文件自动重启：
+# 如果需要 watch 文件自动重启：
 uv run python -m uvicorn src.main:app --host 0.0.0.0 --port 60704 --reload
 ```
 
@@ -102,11 +105,75 @@ GET /img/background
 http://127.0.0.1:60704/img/render?bg_x=640&bg_y=360&body_name=9501707&body-txt_name=true
 ```
 
+## 🧰 PyQt 图形工具
+
+`ui/` 里是一个 PyQt 图形工具，用来扫描 Steam 版《光·遇》国际服客户端资源，对比本项目的 `assets/cosmetic/json/cosmetic_data.json`，编辑缺失装扮名称，预览 `assets/cosmetic/image` 中的装扮图片，导出预览 JSON，并把确认后的差量追加写入正式 JSON。
+
+UI 使用独立虚拟环境，所有命令都在 `ui/` 目录下执行。
+
+步骤一：进入 UI 目录并创建虚拟环境
+
+```bash
+cd ui
+uv venv --python 3.13
+```
+
+步骤二：安装依赖
+
+```bash
+uv pip install -r ./requirements.txt
+```
+
+UI 依赖主要包括 `PyQt6` 和用于 console 彩色日志的 `rich`。
+
+UI 日志配置在 `ui/config/gui.config.toml` 的 `[log]` 块里，只通过配置文件修改，不在界面中提供控件。`level` 可选项为 `silent`、`error`、`warn`、`info`、`debug`；默认 `info`。`realtime_dump = false` 时不会创建磁盘日志文件。
+
+步骤三：复制配置文件
+
+默认不提交本地运行配置。UI 启动时会强制检查 `ui/config/gui.config.toml`，文件名必须完全匹配；缺少这个文件会直接拒绝启动。首次使用时复制示例配置：
+
+```bash
+cp ./config/gui.example.config.toml ./config/gui.config.toml
+```
+
+步骤四：启动 UI
+
+```bash
+uv run python ./src/main.py
+```
+
+`ui/config/gui.config.toml` 已写入 `.gitignore`，可以按本机环境自由修改。也可以在图形界面里填写 Steam 光遇路径，然后点击“保存配置”，程序会更新 `config/gui.config.toml`。
+
+界面顶部菜单：
+
+| 菜单 | 主要用途 |
+| --- | --- |
+| 文件 | 保存配置，使用 VS Code 或 Notepad 打开配置文件，打开 UI 目录，退出。 |
+| 分析 | 部分分析或全量分析 Steam 客户端资源；完成后会显示耗时。 |
+| JSON | 打开、备份、导出预览和写入正式 JSON。 |
+| 图片 | 打开预览图片目录和正式图片目录；图片导出功能暂时是占位。 |
+
+使用流程：
+
+1. 选择 Steam 版《光·遇》客户端目录，例如 `G:/GGames/Steam/steamapps/common/Sky Children of the Light`。
+2. 点击“部分分析”或“全量分析”。
+3. 使用分页标签查看“全部装扮”“差量待处理”“预览变更”。
+4. 在“差量待处理”表格里编辑 `name_cn` 和 `name_en`。
+5. 选中任意一行后，左下角会优先按 `assets/cosmetic/image/{type}/{id}_*.png` 显示图片预览，找不到时再查 `ui/output/images/{type}/{id}_*.png`。
+6. 点击“导出预览 JSON”，写出 `ui/output/cosmetic_data.preview.json`。
+7. 点击“写入差量到正式 JSON”，程序会先备份当前 JSON，再追加写入差量。
+
+图形工具只会自动追加来自 `NpcDefs.json` 的明确数字 ID 数据。`Localizable.strings` 中提取到的名称候选只作为参考显示，不会自动写入。
+
 ## ✅ 开发验证
 
 检查 Python 文件是否存在语法错误：
 
 ```bash
+cd server
+uv run python -m compileall ./src
+
+cd ../ui
 uv run python -m compileall ./src
 ```
 
@@ -119,31 +186,53 @@ uv run python -m compileall ./src
 ├── assets/
 │   ├── background/          # 背景图，原 bg
 │   ├── cosmetic/            # 装扮资源，原 image
-│   │   ├── image-id/
-│   │   ├── image-txt/
+│   │   ├── image/           # 合并后的装扮图片，按 type 分目录
 │   │   └── json/
 │   │       └── cosmetic_data.json
 │   ├── fonts/
 │   │   └── LXGWWenKaiMono-Regular.ttf
 │   └── logo/
 │       └── selected/        # 原 lastimage，现在叫 selected
-├── config/
-│   ├── config.example.yaml  # 示例配置，提交到 git
-│   └── config.yaml          # 本地配置，不提交
-├── templates/
-│   ├── index.html
-│   ├── koishi_query_doc.html
-│   ├── params_doc.html
-│   └── preview.html
-└── src/
-    ├── assets.py
-    ├── config.py
-    ├── draw.py
-    ├── image.py
-    ├── main.py
-    ├── param_docs.py
-    ├── params.py
-    ├── renderer.py
-    ├── schemas.py
-    └── text.py
+├── server/
+│   ├── config/
+│   │   ├── config.example.yaml  # 示例配置，提交到 git
+│   │   └── config.yaml          # 本地配置，不提交
+│   ├── logs/                    # 服务端运行日志，不提交
+│   ├── requirements.txt
+│   ├── static/                  # FastAPI 公开 JS/CSS 静态文件
+│   ├── templates/               # FastAPI HTML 模板
+│   │   ├── index.html
+│   │   ├── koishi_query_doc.html
+│   │   ├── params_doc.html
+│   │   └── preview.html
+│   └── src/
+│       ├── assets.py
+│       ├── config.py
+│       ├── docs.py
+│       ├── draw.py
+│       ├── image.py
+│       ├── logger.py
+│       ├── main.py
+│       ├── params.py
+│       ├── renderer.py
+│       ├── schemas.py
+│       └── text.py
+└── ui/
+    ├── config/
+    ├── output/
+    └── src/
+        ├── assets/          # 客户端图标和图片资源提取
+        │   └── icon.py
+        ├── config/          # GUI 配置读取和保存
+        │   └── settings.py
+        ├── models/          # 装扮数据模型和客户端元数据解析
+        │   └── cosmetic.py
+        ├── services/        # 后台分析、3D mesh 和异步任务
+        │   ├── analysis.py
+        │   ├── mesh.py
+        │   └── task.py
+        ├── store/           # JSON 持久化和分析缓存
+        │   ├── cache.py
+        │   └── json.py
+        └── main.py          # PyQt GUI 入口
 ```

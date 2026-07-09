@@ -1,6 +1,6 @@
-# ⚙️ 本地运行配置，部署时从 config/config.example.yaml 复制。
-config/config.yaml
-ui/gui.config.toml
+# ⚙️ 本地运行配置，部署时从 server/config/config.example.yaml 或 ui/config/gui.example.config.toml 复制。
+server/config/config.yaml
+ui/config/gui.config.toml
 
 # 🐍 Python 字节码和测试缓存。
 __pycache__/
@@ -16,8 +16,10 @@ venv/
 dist/
 build/
 *.egg-info/
-logs/
+server/logs/
+ui/logs/
 
 # 🧊 临时目录，不提交到 git。
 tmp/
 temp/
+ui/cache/

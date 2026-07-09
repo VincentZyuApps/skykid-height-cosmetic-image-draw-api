@@ -1,0 +1,3887 @@
+# 装扮图片目录合并计划
+
+- 模式：实写 apply
+- overwrite：False
+
+## 路径
+- `cosmetic_json`: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\json\cosmetic_data.json`
+- `image_id_root`: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id`
+- `image_txt_root`: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-txt`
+- `target_root`: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image`
+
+## 总览
+- json_entries: 965
+- copy: 0
+- target_exists: 965
+- missing_source: 0
+- duplicate_target_name: 0
+- source_counts:
+  - image-id unsigned: 965
+
+## 非 copy 项
+- [target_exists] type=body id=9501707 name_cn=经典短裙 target=9501707_经典短裙_CharSkyKidBodyClassicDress.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\9501707.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\9501707_经典短裙_CharSkyKidBodyClassicDress.png`
+- [target_exists] type=body id=19011829 name_cn=武士裤 target=19011829_武士裤_CharSkyKidBodyAP08BaggyPants01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\19011829.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\19011829_武士裤_CharSkyKidBodyAP08BaggyPants01.png`
+- [target_exists] type=body id=36993010 name_cn=园丁裤子 target=36993010_园丁裤子_CharSkyKidBodyGardener.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\36993010.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\36993010_园丁裤子_CharSkyKidBodyGardener.png`
+- [target_exists] type=body id=62686802 name_cn=绷带布衫 target=62686802_绷带布衫_UnknownOutfit62686802.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\62686802.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\62686802_绷带布衫_UnknownOutfit62686802.png`
+- [target_exists] type=body id=152229566 name_cn=迁徙季果冻短裤 target=152229566_迁徙季果冻短裤_UnknownOutfit152229566.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\152229566.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\152229566_迁徙季果冻短裤_UnknownOutfit152229566.png`
+- [target_exists] type=body id=197626319 name_cn=花憩节葵花花瓣裙 target=197626319_花憩节葵花花瓣裙_UnknownOutfit197626319.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\197626319.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\197626319_花憩节葵花花瓣裙_UnknownOutfit197626319.png`
+- [target_exists] type=body id=204906579 name_cn=长围裙 target=204906579_长围裙_UnknownOutfit204906579.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\204906579.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\204906579_长围裙_UnknownOutfit204906579.png`
+- [target_exists] type=body id=251066039 name_cn=迁徙季白色束腿裤 target=251066039_迁徙季白色束腿裤_CharSkyKidBodyAP28MantaWhisperer.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\251066039.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\251066039_迁徙季白色束腿裤_CharSkyKidBodyAP28MantaWhisperer.png`
+- [target_exists] type=body id=268095236 name_cn=白棉裤 target=268095236_白棉裤_CharSkyKidBodyAP04CozyPants.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\268095236.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\268095236_白棉裤_CharSkyKidBodyAP04CozyPants.png`
+- [target_exists] type=body id=283405912 name_cn=流苏舞服 target=283405912_流苏舞服_UnknownOutfit283405912.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\283405912.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\283405912_流苏舞服_UnknownOutfit283405912.png`
+- [target_exists] type=body id=354061063 name_cn=周年庆水母礼服 target=354061063_周年庆水母礼服_UnknownOutfit354061063.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\354061063.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\354061063_周年庆水母礼服_UnknownOutfit354061063.png`
+- [target_exists] type=body id=556395364 name_cn=超短裤 target=556395364_超短裤_CharSkyKidBodyShortPants.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\556395364.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\556395364_超短裤_CharSkyKidBodyShortPants.png`
+- [target_exists] type=body id=565657098 name_cn=祥云瑞气服饰 target=565657098_祥云瑞气服饰_UnknownOutfit565657098.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\565657098.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\565657098_祥云瑞气服饰_UnknownOutfit565657098.png`
+- [target_exists] type=body id=570621080 name_cn=绒边棉裤 target=570621080_绒边棉裤_UnknownOutfit570621080.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\570621080.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\570621080_绒边棉裤_UnknownOutfit570621080.png`
+- [target_exists] type=body id=687599756 name_cn=系腰宽松裤 target=687599756_系腰宽松裤_UnknownOutfit687599756.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\687599756.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\687599756_系腰宽松裤_UnknownOutfit687599756.png`
+- [target_exists] type=body id=689212828 name_cn=钢琴家基础装束 target=689212828_钢琴家基础装束_CharSkyKidBodyAP23PianistBasic.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\689212828.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\689212828_钢琴家基础装束_CharSkyKidBodyAP23PianistBasic.png`
+- [target_exists] type=body id=717260699 name_cn=钢琴家礼服 target=717260699_钢琴家礼服_CharSkyKidBodyAP23PianistSuit.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\717260699.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\717260699_钢琴家礼服_CharSkyKidBodyAP23PianistSuit.png`
+- [target_exists] type=body id=739857211 name_cn=收腿短裤 target=739857211_收腿短裤_CharSkyKidBodyMonkPants.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\739857211.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\739857211_收腿短裤_CharSkyKidBodyMonkPants.png`
+- [target_exists] type=body id=762330186 name_cn=奔离远行服 target=762330186_奔离远行服_CharSkyKidBodyAP16SlateRunaway.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\762330186.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\762330186_奔离远行服_CharSkyKidBodyAP16SlateRunaway.png`
+- [target_exists] type=body id=785182973 name_cn=深蓝长袍 target=785182973_深蓝长袍_CharSkyKidBodyAP12DarkTunic01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\785182973.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\785182973_深蓝长袍_CharSkyKidBodyAP12DarkTunic01.png`
+- [target_exists] type=body id=956064331 name_cn=迁徙季蓝色裙袍 target=956064331_迁徙季蓝色裙袍_CharSkyKidBodyAP28BirdTunic.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\956064331.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\956064331_迁徙季蓝色裙袍_CharSkyKidBodyAP28BirdTunic.png`
+- [target_exists] type=body id=968780178 name_cn=飘带长袍 target=968780178_飘带长袍_CharSkyKidBodyAP19MonkRobe.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\968780178.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\968780178_飘带长袍_CharSkyKidBodyAP19MonkRobe.png`
+- [target_exists] type=body id=971855908 name_cn=灯笼短裤 target=971855908_灯笼短裤_UnknownOutfit971855908.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\971855908.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\971855908_灯笼短裤_UnknownOutfit971855908.png`
+- [target_exists] type=body id=985276781 name_cn=青鸟季伐木服 target=985276781_青鸟季伐木服_CharSkyKidBodyAP26Lumberjack.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\985276781.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\985276781_青鸟季伐木服_CharSkyKidBodyAP26Lumberjack.png`
+- [target_exists] type=body id=1003584869 name_cn=夏之日连衣裙 target=1003584869_夏之日连衣裙_CharSkyKidBodySunlightDress.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\1003584869.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\1003584869_夏之日连衣裙_CharSkyKidBodySunlightDress.png`
+- [target_exists] type=body id=1016529682 name_cn=民族裤 target=1016529682_民族裤_UnknownOutfit1016529682.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\1016529682.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\1016529682_民族裤_UnknownOutfit1016529682.png`
+- [target_exists] type=body id=1067168961 name_cn=姆明宝宝裤 target=1067168961_姆明宝宝裤_CharSkyKidBodyAP24Classic.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\1067168961.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\1067168961_姆明宝宝裤_CharSkyKidBodyAP24Classic.png`
+- [target_exists] type=body id=1078336693 name_cn=自然日海灵长裙 target=1078336693_自然日海灵长裙_CharSkyKidBodyNatureFlowyDress.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\1078336693.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\1078336693_自然日海灵长裙_CharSkyKidBodyNatureFlowyDress.png`
+- [target_exists] type=body id=1147049062 name_cn=姆明透明裤子 target=1147049062_姆明透明裤子_CharSkyKidBodyAP24Invisible.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\1147049062.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\1147049062_姆明透明裤子_CharSkyKidBodyAP24Invisible.png`
+- [target_exists] type=body id=1220898723 name_cn=泳裤 target=1220898723_泳裤_CharSkyKidBodySwimTrunks.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\1220898723.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\1220898723_泳裤_CharSkyKidBodySwimTrunks.png`
+- [target_exists] type=body id=1283702485 name_cn=狂欢季马甲灯笼裤 target=1283702485_狂欢季马甲灯笼裤_UnknownOutfit1283702485.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\1283702485.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\1283702485_狂欢季马甲灯笼裤_UnknownOutfit1283702485.png`
+- [target_exists] type=body id=1299699518 name_cn=双星季管理员服饰 target=1299699518_双星季管理员服饰_CharSkyKidBodyAP27Caretaker.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\1299699518.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\1299699518_双星季管理员服饰_CharSkyKidBodyAP27Caretaker.png`
+- [target_exists] type=body id=1340942800 name_cn=设计师长袍 target=1340942800_设计师长袍_CharSkyKidBodyAP22Designer.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\1340942800.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\1340942800_设计师长袍_CharSkyKidBodyAP22Designer.png`
+- [target_exists] type=body id=1394323104 name_cn=工装裤 target=1394323104_工装裤_CharSkyKidBodyAP07CargoPants01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\1394323104.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\1394323104_工装裤_CharSkyKidBodyAP07CargoPants01.png`
+- [target_exists] type=body id=1474644064 name_cn=系带短打 target=1474644064_系带短打_UnknownOutfit1474644064.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\1474644064.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\1474644064_系带短打_UnknownOutfit1474644064.png`
+- [target_exists] type=body id=1506189699 name_cn=肯德基套装 target=1506189699_肯德基套装_UnknownOutfit1506189699.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\1506189699.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\1506189699_肯德基套装_UnknownOutfit1506189699.png`
+- [target_exists] type=body id=1556320811 name_cn=高领舞服 target=1556320811_高领舞服_UnknownOutfit1556320811.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\1556320811.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\1556320811_高领舞服_UnknownOutfit1556320811.png`
+- [target_exists] type=body id=1570724646 name_cn=紫色棉质长袍 target=1570724646_紫色棉质长袍_CharSkyKidBodyAP18DarkRobe.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\1570724646.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\1570724646_紫色棉质长袍_CharSkyKidBodyAP18DarkRobe.png`
+- [target_exists] type=body id=1599550012 name_cn=舞者连体衣 target=1599550012_舞者连体衣_UnknownOutfit1599550012.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\1599550012.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\1599550012_舞者连体衣_UnknownOutfit1599550012.png`
+- [target_exists] type=body id=1609195382 name_cn=姆明红色童裙 target=1609195382_姆明红色童裙_CharSkyKidBodyAP24Bell.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\1609195382.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\1609195382_姆明红色童裙_CharSkyKidBodyAP24Bell.png`
+- [target_exists] type=body id=1689650369 name_cn=橙黄长袍 target=1689650369_橙黄长袍_UnknownOutfit1689650369.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\1689650369.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\1689650369_橙黄长袍_UnknownOutfit1689650369.png`
+- [target_exists] type=body id=1699034072 name_cn=织光季夹克长裙 target=1699034072_织光季夹克长裙_CharSkyKidBodyAP29ShortJacket.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\1699034072.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\1699034072_织光季夹克长裙_CharSkyKidBodyAP29ShortJacket.png`
+- [target_exists] type=body id=1796000040 name_cn=连体紧身衣 target=1796000040_连体紧身衣_CharSkyKidBodyAP07Jumpsuits01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\1796000040.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\1796000040_连体紧身衣_CharSkyKidBodyAP07Jumpsuits01.png`
+- [target_exists] type=body id=1840544846 name_cn=暗彩裤子 target=1840544846_暗彩裤子_UnknownOutfit1840544846.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\1840544846.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\1840544846_暗彩裤子_UnknownOutfit1840544846.png`
+- [target_exists] type=body id=1943608572 name_cn=海浪纹长裤 target=1943608572_海浪纹长裤_CharSkyKidBodyOceanWaves.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\1943608572.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\1943608572_海浪纹长裤_CharSkyKidBodyOceanWaves.png`
+- [target_exists] type=body id=1957181695 name_cn=休闲牛仔裤 target=1957181695_休闲牛仔裤_CharSkyKidBodyFashionJeans.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\1957181695.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\1957181695_休闲牛仔裤_CharSkyKidBodyFashionJeans.png`
+- [target_exists] type=body id=1996382026 name_cn=渔夫长袍 target=1996382026_渔夫长袍_CharSkyKidBodyAP13Tunic01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\1996382026.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\1996382026_渔夫长袍_CharSkyKidBodyAP13Tunic01.png`
+- [target_exists] type=body id=2037585691 name_cn=白毛绒裤 target=2037585691_白毛绒裤_CharSkyKidBodyAP09Yeti01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\2037585691.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\2037585691_白毛绒裤_CharSkyKidBodyAP09Yeti01.png`
+- [target_exists] type=body id=2119378818 name_cn=灯笼棉裤 target=2119378818_灯笼棉裤_CharSkyKidBodyAPDancerPants01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\2119378818.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\2119378818_灯笼棉裤_CharSkyKidBodyAPDancerPants01.png`
+- [target_exists] type=body id=2121941988 name_cn=绊爱彩带连衣裙 target=2121941988_绊爱彩带连衣裙_UnknownOutfit2121941988.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\2121941988.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\2121941988_绊爱彩带连衣裙_UnknownOutfit2121941988.png`
+- [target_exists] type=body id=2160307077 name_cn=小丑睡衣 target=2160307077_小丑睡衣_CharSkyKidBodyAP14JesterPants01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\2160307077.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\2160307077_小丑睡衣_CharSkyKidBodyAP14JesterPants01.png`
+- [target_exists] type=body id=2173561040 name_cn=青鸟季皇家礼服 target=2173561040_青鸟季皇家礼服_CharSkyKidBodyAP26Royal.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\2173561040.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\2173561040_青鸟季皇家礼服_CharSkyKidBodyAP26Royal.png`
+- [target_exists] type=body id=2243774867 name_cn=必胜客连衣裙 target=2243774867_必胜客连衣裙_UnknownOutfit2243774867.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\2243774867.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\2243774867_必胜客连衣裙_UnknownOutfit2243774867.png`
+- [target_exists] type=body id=2283367548 name_cn=运动会滑冰服 target=2283367548_运动会滑冰服_UnknownOutfit2283367548.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\2283367548.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\2283367548_运动会滑冰服_UnknownOutfit2283367548.png`
+- [target_exists] type=body id=2329174634 name_cn=佩剑骑士服 target=2329174634_佩剑骑士服_CharSkyKidBodyAP11Sword01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\2329174634.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\2329174634_佩剑骑士服_CharSkyKidBodyAP11Sword01.png`
+- [target_exists] type=body id=2394803704 name_cn=宴会节毛绒短裙 target=2394803704_宴会节毛绒短裙_CharSkyKidBodyFeastCoat.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\2394803704.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\2394803704_宴会节毛绒短裙_CharSkyKidBodyFeastCoat.png`
+- [target_exists] type=body id=2399570789 name_cn=羽袖长袍 target=2399570789_羽袖长袍_CharSkyKidBodyAP12GradientTunic01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\2399570789.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\2399570789_羽袖长袍_CharSkyKidBodyAP12GradientTunic01.png`
+- [target_exists] type=body id=2432891829 name_cn=阔腿长裤 target=2432891829_阔腿长裤_CharSkyKidBodyLongDancePants.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\2432891829.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\2432891829_阔腿长裤_CharSkyKidBodyLongDancePants.png`
+- [target_exists] type=body id=2471203139 name_cn=史力奇裤子 target=2471203139_史力奇裤子_UnknownOutfit2471203139.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\2471203139.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\2471203139_史力奇裤子_UnknownOutfit2471203139.png`
+- [target_exists] type=body id=2505735620 name_cn=绑带舞服 target=2505735620_绑带舞服_CharSkyKidBodyAP16WhiteCropTop.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\2505735620.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\2505735620_绑带舞服_CharSkyKidBodyAP16WhiteCropTop.png`
+- [target_exists] type=body id=2644324022 name_cn=希腊长袍 target=2644324022_希腊长袍_CharSkyKidBodyGreekRobe.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\2644324022.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\2644324022_希腊长袍_CharSkyKidBodyGreekRobe.png`
+- [target_exists] type=body id=2738611896 name_cn=宽松长袍 target=2738611896_宽松长袍_UnknownOutfit2738611896.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\2738611896.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\2738611896_宽松长袍_UnknownOutfit2738611896.png`
+- [target_exists] type=body id=2739718932 name_cn=织光季紫色锦衣 target=2739718932_织光季紫色锦衣_CharSkyKidBodyAP29Layered.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\2739718932.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\2739718932_织光季紫色锦衣_CharSkyKidBodyAP29Layered.png`
+- [target_exists] type=body id=2757535836 name_cn=修身连体衣 target=2757535836_修身连体衣_CharSkyKidBodyAP09Uniform01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\2757535836.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\2757535836_修身连体衣_CharSkyKidBodyAP09Uniform01.png`
+- [target_exists] type=body id=2757660764 name_cn=黄色围裙式连衣裙 target=2757660764_黄色围裙式连衣裙_CharSkyKidBodyYellowPinafore.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\2757660764.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\2757660764_黄色围裙式连衣裙_CharSkyKidBodyYellowPinafore.png`
+- [target_exists] type=body id=2853496425 name_cn=周年纪念米色套装 target=2853496425_周年纪念米色套装_UnknownOutfit2853496425.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\2853496425.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\2853496425_周年纪念米色套装_UnknownOutfit2853496425.png`
+- [target_exists] type=body id=2882619199 name_cn=周年纪念衫 target=2882619199_周年纪念衫_CharSkyKidBodyBirthdayShirt05.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\2882619199.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\2882619199_周年纪念衫_CharSkyKidBodyBirthdayShirt05.png`
+- [target_exists] type=body id=2919054549 name_cn=水晶裙 target=2919054549_水晶裙_CharSkyKidBodyCrystalDress.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\2919054549.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\2919054549_水晶裙_CharSkyKidBodyCrystalDress.png`
+- [target_exists] type=body id=3044674135 name_cn=献瑞长蛇裤 target=3044674135_献瑞长蛇裤_CharSkyKidBodyFortuneSnake.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3044674135.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3044674135_献瑞长蛇裤_CharSkyKidBodyFortuneSnake.png`
+- [target_exists] type=body id=3091075289 name_cn=毛靴棉裤 target=3091075289_毛靴棉裤_UnknownOutfit3091075289.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3091075289.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3091075289_毛靴棉裤_UnknownOutfit3091075289.png`
+- [target_exists] type=body id=3094687844 name_cn=七夕礼服 target=3094687844_七夕礼服_UnknownOutfit3094687844.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3094687844.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3094687844_七夕礼服_UnknownOutfit3094687844.png`
+- [target_exists] type=body id=3114889986 name_cn=紧身棉裤 target=3114889986_紧身棉裤_CharSkyKidBodyAPActorPants01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3114889986.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3114889986_紧身棉裤_CharSkyKidBodyAPActorPants01.png`
+- [target_exists] type=body id=3172558216 name_cn=迁徙季毛绒短裤 target=3172558216_迁徙季毛绒短裤_CharSkyKidBodyAP28FurTrim.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3172558216.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3172558216_迁徙季毛绒短裤_CharSkyKidBodyAP28FurTrim.png`
+- [target_exists] type=body id=3209394519 name_cn=狩猎长袍 target=3209394519_狩猎长袍_CharSkyKidBodyAP21Coat.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3209394519.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3209394519_狩猎长袍_CharSkyKidBodyAP21Coat.png`
+- [target_exists] type=body id=3235919336 name_cn=龙鳞束身长袍 target=3235919336_龙鳞束身长袍_CharSkyKidBodyFortuneDragonRobe.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3235919336.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3235919336_龙鳞束身长袍_CharSkyKidBodyFortuneDragonRobe.png`
+- [target_exists] type=body id=3262838982 name_cn=高领背心裤 target=3262838982_高领背心裤_CharSkyKidBodyAP19CargoShorts.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3262838982.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3262838982_高领背心裤_CharSkyKidBodyAP19CargoShorts.png`
+- [target_exists] type=body id=3263857791 name_cn=水晶套装 target=3263857791_水晶套装_CharSkyKidBodyCrystalSuit.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3263857791.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3263857791_水晶套装_CharSkyKidBodyCrystalSuit.png`
+- [target_exists] type=body id=3273901261 name_cn=寻宝节探索裤子 target=3273901261_寻宝节探索裤子_CharSkyKidBodyTreasurePants.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3273901261.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3273901261_寻宝节探索裤子_CharSkyKidBodyTreasurePants.png`
+- [target_exists] type=body id=3300338401 name_cn=浅蓝长袍 target=3300338401_浅蓝长袍_CharSkyKidBodyAP12BlueTunic01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3300338401.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3300338401_浅蓝长袍_CharSkyKidBodyAP12BlueTunic01.png`
+- [target_exists] type=body id=3340820959 name_cn=宽松外衣短袍 target=3340820959_宽松外衣短袍_CharSkyKidBodyAP25Tunic.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3340820959.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3340820959_宽松外衣短袍_CharSkyKidBodyAP25Tunic.png`
+- [target_exists] type=body id=3359163064 name_cn=过膝长袍 target=3359163064_过膝长袍_UnknownOutfit3359163064.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3359163064.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3359163064_过膝长袍_UnknownOutfit3359163064.png`
+- [target_exists] type=body id=3365769672 name_cn=大提琴家基础装束 target=3365769672_大提琴家基础装束_CharSkyKidBodyAP23CellistBasic.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3365769672.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3365769672_大提琴家基础装束_CharSkyKidBodyAP23CellistBasic.png`
+- [target_exists] type=body id=3366656732 name_cn=双星季牧牛人服饰 target=3366656732_双星季牧牛人服饰_CharSkyKidBodyAP27Herder.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3366656732.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3366656732_双星季牧牛人服饰_CharSkyKidBodyAP27Herder.png`
+- [target_exists] type=body id=3368825743 name_cn=织光季紫色裤袍 target=3368825743_织光季紫色裤袍_CharSkyKidBodyAP29Pleated.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3368825743.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3368825743_织光季紫色裤袍_CharSkyKidBodyAP29Pleated.png`
+- [target_exists] type=body id=3524022789 name_cn=大提琴家礼服 target=3524022789_大提琴家礼服_CharSkyKidBodyAP23CellistDress.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3524022789.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3524022789_大提琴家礼服_CharSkyKidBodyAP23CellistDress.png`
+- [target_exists] type=body id=3566532901 name_cn=无袖长袍 target=3566532901_无袖长袍_CharSkyKidBodyAP20Robe.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3566532901.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3566532901_无袖长袍_CharSkyKidBodyAP20Robe.png`
+- [target_exists] type=body id=3593293058 name_cn=哥特长袍 target=3593293058_哥特长袍_CharSkyKidBodyGoth.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3593293058.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3593293058_哥特长袍_CharSkyKidBodyGoth.png`
+- [target_exists] type=body id=3613616928 name_cn=小王子连体裤 target=3613616928_小王子连体裤_UnknownOutfit3613616928.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3613616928.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3613616928_小王子连体裤_UnknownOutfit3613616928.png`
+- [target_exists] type=body id=3684928532 name_cn=躲猫猫流苏星长袍 target=3684928532_躲猫猫流苏星长袍_UnknownOutfit3684928532.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3684928532.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3684928532_躲猫猫流苏星长袍_UnknownOutfit3684928532.png`
+- [target_exists] type=body id=3691343236 name_cn=初始裤子 target=3691343236_初始裤子_CharSkyKidBodyClassicShortPants.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3691343236.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3691343236_初始裤子_CharSkyKidBodyClassicShortPants.png`
+- [target_exists] type=body id=3701136390 name_cn=月光礼裙 target=3701136390_月光礼裙_CharSkyKidBodyMoonlightDress.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3701136390.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3701136390_月光礼裙_CharSkyKidBodyMoonlightDress.png`
+- [target_exists] type=body id=3751864662 name_cn=褴褛长衫 target=3751864662_褴褛长衫_CharSkyKidBodyAP17RaggedTunic.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3751864662.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3751864662_褴褛长衫_CharSkyKidBodyAP17RaggedTunic.png`
+- [target_exists] type=body id=3812795131 name_cn=双星季士兵佩剑服 target=3812795131_双星季士兵佩剑服_CharSkyKidBodyAP27Guard.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3812795131.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3812795131_双星季士兵佩剑服_CharSkyKidBodyAP27Guard.png`
+- [target_exists] type=body id=3833103417 name_cn=乐队制服 target=3833103417_乐队制服_UnknownOutfit3833103417.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3833103417.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3833103417_乐队制服_UnknownOutfit3833103417.png`
+- [target_exists] type=body id=3855001923 name_cn=女巫长裙 target=3855001923_女巫长裙_CharSkyKidBodyWitch.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3855001923.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3855001923_女巫长裙_CharSkyKidBodyWitch.png`
+- [target_exists] type=body id=3876903238 name_cn=遥鲲长袍 target=3876903238_遥鲲长袍_CharSkyKidBodyAP15LightCreature01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3876903238.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3876903238_遥鲲长袍_CharSkyKidBodyAP15LightCreature01.png`
+- [target_exists] type=body id=3890107548 name_cn=彩虹链带裤 target=3890107548_彩虹链带裤_UnknownOutfit3890107548.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3890107548.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3890107548_彩虹链带裤_UnknownOutfit3890107548.png`
+- [target_exists] type=body id=3907395193 name_cn=花憩节绿叶短衫 target=3907395193_花憩节绿叶短衫_UnknownOutfit3907395193.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\3907395193.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\3907395193_花憩节绿叶短衫_UnknownOutfit3907395193.png`
+- [target_exists] type=body id=4004011364 name_cn=致爱套装 target=4004011364_致爱套装_CharSkyKidBodyAP16OrangeLove.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\4004011364.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\4004011364_致爱套装_CharSkyKidBodyAP16OrangeLove.png`
+- [target_exists] type=body id=4070169080 name_cn=平角短裤 target=4070169080_平角短裤_CharSkyKidBodyLongPants.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\4070169080.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\4070169080_平角短裤_CharSkyKidBodyLongPants.png`
+- [target_exists] type=body id=4086661700 name_cn=紧身裤 target=4086661700_紧身裤_CharSkyKidBodyLongSkinnyPants.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\4086661700.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\4086661700_紧身裤_CharSkyKidBodyLongSkinnyPants.png`
+- [target_exists] type=body id=4100650486 name_cn=红色长袍 target=4100650486_红色长袍_UnknownOutfit4100650486.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\4100650486.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\4100650486_红色长袍_UnknownOutfit4100650486.png`
+- [target_exists] type=body id=4142790102 name_cn=卷轴长裤 target=4142790102_卷轴长裤_UnknownOutfit4142790102.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\4142790102.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\4142790102_卷轴长裤_UnknownOutfit4142790102.png`
+- [target_exists] type=body id=4145832489 name_cn=宽松收腿裤 target=4145832489_宽松收腿裤_CharSkyKidBodyLongMonkPants.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\4145832489.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\4145832489_宽松收腿裤_CharSkyKidBodyLongMonkPants.png`
+- [target_exists] type=body id=4152353681 name_cn=双星季年迈长裤 target=4152353681_双星季年迈长裤_CharSkyKidBodyAP27OldMan.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\4152353681.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\4152353681_双星季年迈长裤_CharSkyKidBodyAP27OldMan.png`
+- [target_exists] type=body id=4167389358 name_cn=青鸟季红色礼裙 target=4167389358_青鸟季红色礼裙_UnknownOutfit4167389358.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\4167389358.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\4167389358_青鸟季红色礼裙_UnknownOutfit4167389358.png`
+- [target_exists] type=body id=4195187952 name_cn=向日葵裙 target=4195187952_向日葵裙_UnknownOutfit4195187952.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\4195187952.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\4195187952_向日葵裙_UnknownOutfit4195187952.png`
+- [target_exists] type=body id=4208380331 name_cn=奔月长袍 target=4208380331_奔月长袍_CharSkyKidBodyAP21SilkRaiment.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\4208380331.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\4208380331_奔月长袍_CharSkyKidBodyAP21SilkRaiment.png`
+- [target_exists] type=body id=4235588648 name_cn=背带裤 target=4235588648_背带裤_CharSkyKidBodyAP10Overalls01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\4235588648.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\4235588648_背带裤_CharSkyKidBodyAP10Overalls01.png`
+- [target_exists] type=body id=4274946012 name_cn=财富日马面裙 target=4274946012_财富日马面裙_CharSkyKidBodyFortunePanelDress.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\body\4274946012.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\body\4274946012_财富日马面裙_CharSkyKidBodyFortunePanelDress.png`
+- [target_exists] type=face id=252652358 name_cn=菱形头盔 target=252652358_菱形头盔_CharSkyKidMaskElderRain.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\252652358.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\252652358_菱形头盔_CharSkyKidMaskElderRain.png`
+- [target_exists] type=face id=367726874 name_cn=单片眼镜 target=367726874_单片眼镜_CharSkyKidFaceMonocle.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\367726874.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\367726874_单片眼镜_CharSkyKidFaceMonocle.png`
+- [target_exists] type=face id=497608138 name_cn=太阳镜 target=497608138_太阳镜_CharSkyKidMaskAP07Sunglasses.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\497608138.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\497608138_太阳镜_CharSkyKidMaskAP07Sunglasses.png`
+- [target_exists] type=face id=522657778 name_cn=太阳镜 target=522657778_太阳镜_CharSkyKidMaskBlueSunglasses.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\522657778.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\522657778_太阳镜_CharSkyKidMaskBlueSunglasses.png`
+- [target_exists] type=face id=679644723 name_cn=青鸟季羽冠面饰 target=679644723_青鸟季羽冠面饰_CharSkyKidFaceAP26Plume.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\679644723.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\679644723_青鸟季羽冠面饰_CharSkyKidFaceAP26Plume.png`
+- [target_exists] type=face id=776944197 name_cn=云野毕业面具 target=776944197_云野毕业面具_CharSkyKidMaskElderDay02.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\776944197.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\776944197_云野毕业面具_CharSkyKidMaskElderDay02.png`
+- [target_exists] type=face id=850155893 name_cn=晨岛毕业面具 target=850155893_晨岛毕业面具_UnknownOutfit850155893.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\850155893.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\850155893_晨岛毕业面具_UnknownOutfit850155893.png`
+- [target_exists] type=face id=870333428 name_cn=周年庆3D眼镜 target=870333428_周年庆3D眼镜_UnknownOutfit870333428.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\870333428.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\870333428_周年庆3D眼镜_UnknownOutfit870333428.png`
+- [target_exists] type=face id=895433144 name_cn=迁徙季圆框眼镜 target=895433144_迁徙季圆框眼镜_CharSkyKidFaceAP28RoundGlasses.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\895433144.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\895433144_迁徙季圆框眼镜_CharSkyKidFaceAP28RoundGlasses.png`
+- [target_exists] type=face id=1312732709 name_cn=MBTI爱心单边眼镜 target=1312732709_MBTI爱心单边眼镜_CharSkyKidFacePersonalityFLove.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\1312732709.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\1312732709_MBTI爱心单边眼镜_CharSkyKidFacePersonalityFLove.png`
+- [target_exists] type=face id=1417208065 name_cn=星星眼镜 target=1417208065_星星眼镜_CharSkyKidHornStarSunglasses.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\1417208065.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\1417208065_星星眼镜_CharSkyKidHornStarSunglasses.png`
+- [target_exists] type=face id=1505448625 name_cn=MBTI紫色方框眼镜 target=1505448625_MBTI紫色方框眼镜_CharSkyKidFacePersonalityPurpleGlasses.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\1505448625.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\1505448625_MBTI紫色方框眼镜_CharSkyKidFacePersonalityPurpleGlasses.png`
+- [target_exists] type=face id=1600525874 name_cn=船饰面具 target=1600525874_船饰面具_CharSkyKidMaskElderDawn.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\1600525874.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\1600525874_船饰面具_CharSkyKidMaskElderDawn.png`
+- [target_exists] type=face id=1620195144 name_cn=迁徙季鹿角头盔 target=1620195144_迁徙季鹿角头盔_CharSkyKidFaceAP28AntlerHelm.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\1620195144.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\1620195144_迁徙季鹿角头盔_CharSkyKidFaceAP28AntlerHelm.png`
+- [target_exists] type=face id=1627709855 name_cn=滑雪护目镜 target=1627709855_滑雪护目镜_UnknownOutfit1627709855.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\1627709855.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\1627709855_滑雪护目镜_UnknownOutfit1627709855.png`
+- [target_exists] type=face id=1769778398 name_cn=青鸟季蓝色羽饰 target=1769778398_青鸟季蓝色羽饰_UnknownOutfit1769778398.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\1769778398.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\1769778398_青鸟季蓝色羽饰_UnknownOutfit1769778398.png`
+- [target_exists] type=face id=1929978494 name_cn=复古面具 target=1929978494_复古面具_CharSkyKidMaskElderNight.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\1929978494.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\1929978494_复古面具_CharSkyKidMaskElderNight.png`
+- [target_exists] type=face id=2141120111 name_cn=麦穗 target=2141120111_麦穗_CharSkyKidHornAP19Straw.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\2141120111.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\2141120111_麦穗_CharSkyKidHornAP19Straw.png`
+- [target_exists] type=face id=2169410144 name_cn=财富日老钱风眼镜 target=2169410144_财富日老钱风眼镜_CharSkyKidHornFortuneGlasses.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\2169410144.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\2169410144_财富日老钱风眼镜_CharSkyKidHornFortuneGlasses.png`
+- [target_exists] type=face id=2359499304 name_cn=火焰眼镜 target=2359499304_火焰眼镜_UnknownOutfit2359499304.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\2359499304.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\2359499304_火焰眼镜_UnknownOutfit2359499304.png`
+- [target_exists] type=face id=2839033349 name_cn=拾光季胡子 target=2839033349_拾光季胡子_CharSkyKidHornAP19SkullJaw.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\2839033349.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\2839033349_拾光季胡子_CharSkyKidHornAP19SkullJaw.png`
+- [target_exists] type=face id=3066704308 name_cn=战士面具 target=3066704308_战士面具_CharSkyKidMaskElderSunsetB.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\3066704308.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\3066704308_战士面具_CharSkyKidMaskElderSunsetB.png`
+- [target_exists] type=face id=3089919808 name_cn=粗框眼镜 target=3089919808_粗框眼镜_CharSkyKidHornAP19Glasses.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\3089919808.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\3089919808_粗框眼镜_CharSkyKidHornAP19Glasses.png`
+- [target_exists] type=face id=3117037165 name_cn=高达面具 target=3117037165_高达面具_CharSkyKidMaskElderSunsetA.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\3117037165.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\3117037165_高达面具_CharSkyKidMaskElderSunsetA.png`
+- [target_exists] type=face id=3207378178 name_cn=头盔面具 target=3207378178_头盔面具_CharSkyKidMaskElderDay.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\3207378178.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\3207378178_头盔面具_CharSkyKidMaskElderDay.png`
+- [target_exists] type=face id=3345521846 name_cn=黄纸面饰 target=3345521846_黄纸面饰_UnknownOutfit3345521846.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\3345521846.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\3345521846_黄纸面饰_UnknownOutfit3345521846.png`
+- [target_exists] type=face id=3406101908 name_cn=必胜客披萨面饰 target=3406101908_必胜客披萨面饰_UnknownOutfit3406101908.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\3406101908.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\3406101908_必胜客披萨面饰_UnknownOutfit3406101908.png`
+- [target_exists] type=face id=3415277744 name_cn=镂空面饰 target=3415277744_镂空面饰_CharSkyKidFaceAP23Filigree.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\3415277744.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\3415277744_镂空面饰_CharSkyKidFaceAP23Filigree.png`
+- [target_exists] type=face id=3599986885 name_cn=未穿戴 target=3599986885_未穿戴_UnknownOutfit3599986885.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\3599986885.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\3599986885_未穿戴_UnknownOutfit3599986885.png`
+- [target_exists] type=face id=3659135953 name_cn=圣斗士面具 target=3659135953_圣斗士面具_CharSkyKidMaskElderDusk.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\3659135953.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\3659135953_圣斗士面具_CharSkyKidMaskElderDusk.png`
+- [target_exists] type=face id=3746116036 name_cn=MBTI机器齿轮眼镜 target=3746116036_MBTI机器齿轮眼镜_UnknownOutfit3746116036.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\3746116036.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\3746116036_MBTI机器齿轮眼镜_UnknownOutfit3746116036.png`
+- [target_exists] type=face id=4037336099 name_cn=爱心眼镜 target=4037336099_爱心眼镜_CharSkyKidHornHeartSunglasses.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\4037336099.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\4037336099_爱心眼镜_CharSkyKidHornHeartSunglasses.png`
+- [target_exists] type=face id=4247878009 name_cn=雨林毕业面具 target=4247878009_雨林毕业面具_UnknownOutfit4247878009.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\4247878009.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\4247878009_雨林毕业面具_UnknownOutfit4247878009.png`
+- [target_exists] type=face id=4273954144 name_cn=单框眼镜 target=4273954144_单框眼镜_UnknownOutfit4273954144.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\face\4273954144.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\face\4273954144_单框眼镜_UnknownOutfit4273954144.png`
+- [target_exists] type=feet id=74506959 name_cn=绊爱彩带平底鞋 target=74506959_绊爱彩带平底鞋_UnknownOutfit74506959.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\74506959.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\74506959_绊爱彩带平底鞋_UnknownOutfit74506959.png`
+- [target_exists] type=feet id=88286199 name_cn=黑皮鞋 target=88286199_黑皮鞋_UnknownOutfit88286199.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\88286199.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\88286199_黑皮鞋_UnknownOutfit88286199.png`
+- [target_exists] type=feet id=136350340 name_cn=短绑带凉鞋 target=136350340_短绑带凉鞋_CharSkyKidFeetAP20ShortStraps.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\136350340.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\136350340_短绑带凉鞋_CharSkyKidFeetAP20ShortStraps.png`
+- [target_exists] type=feet id=294393894 name_cn=青鸟季伐木靴 target=294393894_青鸟季伐木靴_CharSkyKidFeetAP26LumberjackBoots.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\294393894.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\294393894_青鸟季伐木靴_CharSkyKidFeetAP26LumberjackBoots.png`
+- [target_exists] type=feet id=423244060 name_cn=跃动跑鞋 target=423244060_跃动跑鞋_CharSkyKidFeetAuroraSneakers.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\423244060.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\423244060_跃动跑鞋_CharSkyKidFeetAuroraSneakers.png`
+- [target_exists] type=feet id=537125579 name_cn=七夕平底鞋 target=537125579_七夕平底鞋_UnknownOutfit537125579.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\537125579.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\537125579_七夕平底鞋_UnknownOutfit537125579.png`
+- [target_exists] type=feet id=630821616 name_cn=红色芭蕾舞鞋 target=630821616_红色芭蕾舞鞋_UnknownOutfit630821616.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\630821616.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\630821616_红色芭蕾舞鞋_UnknownOutfit630821616.png`
+- [target_exists] type=feet id=820007464 name_cn=双星季士兵长靴 target=820007464_双星季士兵长靴_CharSkyKidFeetAP27GuardBoots.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\820007464.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\820007464_双星季士兵长靴_CharSkyKidFeetAP27GuardBoots.png`
+- [target_exists] type=feet id=884373594 name_cn=绑带凉鞋 target=884373594_绑带凉鞋_CharSkyKidFeetAP23WrapSandals.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\884373594.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\884373594_绑带凉鞋_CharSkyKidFeetAP23WrapSandals.png`
+- [target_exists] type=feet id=1188947706 name_cn=海沫长靴 target=1188947706_海沫长靴_CharSkyKidFeetSeaFoam.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\1188947706.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\1188947706_海沫长靴_CharSkyKidFeetSeaFoam.png`
+- [target_exists] type=feet id=1206191412 name_cn=芭蕾舞鞋 target=1206191412_芭蕾舞鞋_CharSkyKidFeetBalletFlats.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\1206191412.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\1206191412_芭蕾舞鞋_CharSkyKidFeetBalletFlats.png`
+- [target_exists] type=feet id=1333301937 name_cn=运动会滑冰鞋 target=1333301937_运动会滑冰鞋_CharSkyKidFeetTriumphIceSkates.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\1333301937.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\1333301937_运动会滑冰鞋_CharSkyKidFeetTriumphIceSkates.png`
+- [target_exists] type=feet id=1401690627 name_cn=制服鞋子 target=1401690627_制服鞋子_CharSkyKidFeetAP09UniformBoots.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\1401690627.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\1401690627_制服鞋子_CharSkyKidFeetAP09UniformBoots.png`
+- [target_exists] type=feet id=1532093990 name_cn=未穿戴 target=1532093990_未穿戴_UnknownOutfit1532093990.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\1532093990.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\1532093990_未穿戴_UnknownOutfit1532093990.png`
+- [target_exists] type=feet id=1616682074 name_cn=夏日凉鞋 target=1616682074_夏日凉鞋_CharSkyKidFeetSunlightSandals.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\1616682074.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\1616682074_夏日凉鞋_CharSkyKidFeetSunlightSandals.png`
+- [target_exists] type=feet id=1905437419 name_cn=人字拖 target=1905437419_人字拖_CharSkyKidFeetAP20RobeSandals.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\1905437419.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\1905437419_人字拖_CharSkyKidFeetAP20RobeSandals.png`
+- [target_exists] type=feet id=1924654939 name_cn=哥特长靴 target=1924654939_哥特长靴_CharSkyKidFeetGothBoots.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\1924654939.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\1924654939_哥特长靴_CharSkyKidFeetGothBoots.png`
+- [target_exists] type=feet id=2157116232 name_cn=宴会节堆堆袜 target=2157116232_宴会节堆堆袜_CharSkyKidFeetFeastLegWarmers.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\2157116232.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\2157116232_宴会节堆堆袜_CharSkyKidFeetFeastLegWarmers.png`
+- [target_exists] type=feet id=2228162224 name_cn=迁徙季毛绒短靴 target=2228162224_迁徙季毛绒短靴_CharSkyKidFeetAP28FluffyBoots.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\2228162224.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\2228162224_迁徙季毛绒短靴_CharSkyKidFeetAP28FluffyBoots.png`
+- [target_exists] type=feet id=2446385866 name_cn=毛靴 target=2446385866_毛靴_CharSkyKidFeetAP10Overalls.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\2446385866.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\2446385866_毛靴_CharSkyKidFeetAP10Overalls.png`
+- [target_exists] type=feet id=2472875823 name_cn=女巫鞋 target=2472875823_女巫鞋_CharSkyKidFeetWitch.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\2472875823.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\2472875823_女巫鞋_CharSkyKidFeetWitch.png`
+- [target_exists] type=feet id=3008909143 name_cn=彩染季高筒靴 target=3008909143_彩染季高筒靴_CharSkyKidFeetAP25BootTall.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\3008909143.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\3008909143_彩染季高筒靴_CharSkyKidFeetAP25BootTall.png`
+- [target_exists] type=feet id=3239360482 name_cn=登山短靴 target=3239360482_登山短靴_CharSkyKidFeetAP19CargoShorts.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\3239360482.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\3239360482_登山短靴_CharSkyKidFeetAP19CargoShorts.png`
+- [target_exists] type=feet id=3249713966 name_cn=兔子拖鞋 target=3249713966_兔子拖鞋_CharSkyKidFeetBunnySlippers.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\3249713966.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\3249713966_兔子拖鞋_CharSkyKidFeetBunnySlippers.png`
+- [target_exists] type=feet id=3295997258 name_cn=寻宝节探索靴 target=3295997258_寻宝节探索靴_CharSkyKidFeetTreasureBoots.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\3295997258.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\3295997258_寻宝节探索靴_CharSkyKidFeetTreasureBoots.png`
+- [target_exists] type=feet id=3414313367 name_cn=周年庆蝴蝶鞋 target=3414313367_周年庆蝴蝶鞋_CharSkyKidFeetAnnivButterfly.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\3414313367.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\3414313367_周年庆蝴蝶鞋_CharSkyKidFeetAnnivButterfly.png`
+- [target_exists] type=feet id=3665959930 name_cn=雪人鞋 target=3665959930_雪人鞋_CharSkyKidFeetYetiBoots.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\3665959930.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\3665959930_雪人鞋_CharSkyKidFeetYetiBoots.png`
+- [target_exists] type=feet id=4036039271 name_cn=小黄鸭雨鞋 target=4036039271_小黄鸭雨鞋_UnknownOutfit4036039271.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\4036039271.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\4036039271_小黄鸭雨鞋_UnknownOutfit4036039271.png`
+- [target_exists] type=feet id=4039366130 name_cn=长绑带凉鞋 target=4039366130_长绑带凉鞋_CharSkyKidFeetAP20LongStraps.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\4039366130.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\4039366130_长绑带凉鞋_CharSkyKidFeetAP20LongStraps.png`
+- [target_exists] type=feet id=4079587922 name_cn=姆明毛绒靴 target=4079587922_姆明毛绒靴_CharSkyKidFeetAP24BellShoes.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\4079587922.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\4079587922_姆明毛绒靴_CharSkyKidFeetAP24BellShoes.png`
+- [target_exists] type=feet id=4235697122 name_cn=彩染季短靴 target=4235697122_彩染季短靴_UnknownOutfit4235697122.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\4235697122.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\4235697122_彩染季短靴_UnknownOutfit4235697122.png`
+- [target_exists] type=feet id=4272659714 name_cn=小布鞋 target=4272659714_小布鞋_CharSkyKidFeetAP17RaggedTunic.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\feet\4272659714.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\feet\4272659714_小布鞋_CharSkyKidFeetAP17RaggedTunic.png`
+- [target_exists] type=hair id=8842536 name_cn=凌乱卷发 target=8842536_凌乱卷发_CharSkyKidHairAP11Messy01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\8842536.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\8842536_凌乱卷发_CharSkyKidHairAP11Messy01.png`
+- [target_exists] type=hair id=12035514 name_cn=羊绒帽 target=12035514_羊绒帽_UnknownOutfit12035514.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\12035514.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\12035514_羊绒帽_UnknownOutfit12035514.png`
+- [target_exists] type=hair id=21382025 name_cn=偏分长发 target=21382025_偏分长发_CharSkyKidHairLongBob.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\21382025.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\21382025_偏分长发_CharSkyKidHairLongBob.png`
+- [target_exists] type=hair id=94314115 name_cn=花憩节葵花头巾发 target=94314115_花憩节葵花头巾发_CharSkyKidHairBloomSunflowerBandana.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\94314115.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\94314115_花憩节葵花头巾发_CharSkyKidHairBloomSunflowerBandana.png`
+- [target_exists] type=hair id=104243961 name_cn=迁徙季绒卷辫发 target=104243961_迁徙季绒卷辫发_CharSkyKidHairAP28Father.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\104243961.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\104243961_迁徙季绒卷辫发_CharSkyKidHairAP28Father.png`
+- [target_exists] type=hair id=124583663 name_cn=流星双马尾 target=124583663_流星双马尾_CharSkyKidHairMeteorPigtails.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\124583663.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\124583663_流星双马尾_CharSkyKidHairMeteorPigtails.png`
+- [target_exists] type=hair id=158418233 name_cn=短发 target=158418233_短发_CharSkyKidHairTopSharp.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\158418233.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\158418233_短发_CharSkyKidHairTopSharp.png`
+- [target_exists] type=hair id=168028151 name_cn=知性短发 target=168028151_知性短发_CharSkyKidHairAP04WavyBob01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\168028151.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\168028151_知性短发_CharSkyKidHairAP04WavyBob01.png`
+- [target_exists] type=hair id=185578776 name_cn=书虫发型 target=185578776_书虫发型_CharSkyKidHairAP07Braid01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\185578776.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\185578776_书虫发型_CharSkyKidHairAP07Braid01.png`
+- [target_exists] type=hair id=189805609 name_cn=小啾啾 target=189805609_小啾啾_CharSkyKidHairTopTwoKnot.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\189805609.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\189805609_小啾啾_CharSkyKidHairTopTwoKnot.png`
+- [target_exists] type=hair id=191656498 name_cn=福娃发型 target=191656498_福娃发型_CharSkyKidHairDoubleBun.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\191656498.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\191656498_福娃发型_CharSkyKidHairDoubleBun.png`
+- [target_exists] type=hair id=265421366 name_cn=绊爱发型 target=265421366_绊爱发型_CharSkyKidHairKizunaAiRed.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\265421366.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\265421366_绊爱发型_CharSkyKidHairKizunaAiRed.png`
+- [target_exists] type=hair id=280230718 name_cn=鸟羽双辫 target=280230718_鸟羽双辫_CharSkyKidHairAP16Fire.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\280230718.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\280230718_鸟羽双辫_CharSkyKidHairAP16Fire.png`
+- [target_exists] type=hair id=298050356 name_cn=白鸟发型 target=298050356_白鸟发型_CharSkyKidHairAP05Director01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\298050356.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\298050356_白鸟发型_CharSkyKidHairAP05Director01.png`
+- [target_exists] type=hair id=302731041 name_cn=织光季飘逸长发 target=302731041_织光季飘逸长发_CharSkyKidHairAP29Highlights.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\302731041.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\302731041_织光季飘逸长发_CharSkyKidHairAP29Highlights.png`
+- [target_exists] type=hair id=310226317 name_cn=翘菇短发 target=310226317_翘菇短发_CharSkyKidHairShortBob.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\310226317.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\310226317_翘菇短发_CharSkyKidHairShortBob.png`
+- [target_exists] type=hair id=335244637 name_cn=双环髻 target=335244637_双环髻_CharSkyKidHairAP08DoubleBun01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\335244637.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\335244637_双环髻_CharSkyKidHairAP08DoubleBun01.png`
+- [target_exists] type=hair id=340088294 name_cn=渔夫帽 target=340088294_渔夫帽_CharSkyKidHairAP13BucketHat01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\340088294.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\340088294_渔夫帽_CharSkyKidHairAP13BucketHat01.png`
+- [target_exists] type=hair id=351601302 name_cn=大丸子头 target=351601302_大丸子头_CharSkyKidHairBallCurly.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\351601302.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\351601302_大丸子头_CharSkyKidHairBallCurly.png`
+- [target_exists] type=hair id=392918653 name_cn=羊角辫 target=392918653_羊角辫_CharSkyKidHairTopTwoKnotBig.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\392918653.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\392918653_羊角辫_CharSkyKidHairTopTwoKnotBig.png`
+- [target_exists] type=hair id=396709100 name_cn=万圣节黑色羽毛帽 target=396709100_万圣节黑色羽毛帽_CharSkyKidHairMischiefFeatherHat.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\396709100.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\396709100_万圣节黑色羽毛帽_CharSkyKidHairMischiefFeatherHat.png`
+- [target_exists] type=hair id=411325058 name_cn=海蓝波浪发 target=411325058_海蓝波浪发_CharSkyKidHairNatureWater.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\411325058.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\411325058_海蓝波浪发_CharSkyKidHairNatureWater.png`
+- [target_exists] type=hair id=416680174 name_cn=长胡子发型 target=416680174_长胡子发型_CharSkyKidHairElderDawn.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\416680174.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\416680174_长胡子发型_CharSkyKidHairElderDawn.png`
+- [target_exists] type=hair id=439176151 name_cn=刘海波波头 target=439176151_刘海波波头_CharSkyKidHairAP25Bob.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\439176151.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\439176151_刘海波波头_CharSkyKidHairAP25Bob.png`
+- [target_exists] type=hair id=467964467 name_cn=三角刘海发型 target=467964467_三角刘海发型_CharSkyKidHairAP24Triangle.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\467964467.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\467964467_三角刘海发型_CharSkyKidHairAP24Triangle.png`
+- [target_exists] type=hair id=499685406 name_cn=锥形小帽 target=499685406_锥形小帽_CharSkyKidHairAP02Cone01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\499685406.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\499685406_锥形小帽_CharSkyKidHairAP02Cone01.png`
+- [target_exists] type=hair id=512277997 name_cn=蜘蛛朋克头 target=512277997_蜘蛛朋克头_CharSkyKidHairSpider01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\512277997.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\512277997_蜘蛛朋克头_CharSkyKidHairSpider01.png`
+- [target_exists] type=hair id=563247171 name_cn=不羁头巾 target=563247171_不羁头巾_CharSkyKidHairAP10Bandana01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\563247171.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\563247171_不羁头巾_CharSkyKidHairAP10Bandana01.png`
+- [target_exists] type=hair id=579079763 name_cn=地中海发型 target=579079763_地中海发型_CharSkyKidHairAP07Balding01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\579079763.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\579079763_地中海发型_CharSkyKidHairAP07Balding01.png`
+- [target_exists] type=hair id=581019533 name_cn=冥龙发型 target=581019533_冥龙发型_UnknownOutfit581019533.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\581019533.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\581019533_冥龙发型_UnknownOutfit581019533.png`
+- [target_exists] type=hair id=589320403 name_cn=超短刘海 target=589320403_超短刘海_CharSkyKidHairTopOneSideS.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\589320403.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\589320403_超短刘海_CharSkyKidHairTopOneSideS.png`
+- [target_exists] type=hair id=605141665 name_cn=散状长辫发 target=605141665_散状长辫发_CharSkyKidHairPurpleBraids.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\605141665.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\605141665_散状长辫发_CharSkyKidHairPurpleBraids.png`
+- [target_exists] type=hair id=640785264 name_cn=舞蹈家发 target=640785264_舞蹈家发_CharSkyKidHairAPDancer01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\640785264.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\640785264_舞蹈家发_CharSkyKidHairAPDancer01.png`
+- [target_exists] type=hair id=651777506 name_cn=狮子发型 target=651777506_狮子发型_CharSkyKidHairLion.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\651777506.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\651777506_狮子发型_CharSkyKidHairLion.png`
+- [target_exists] type=hair id=667804750 name_cn=帝企鹅发 target=667804750_帝企鹅发_CharSkyKidHairAP14TuftedDirector01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\667804750.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\667804750_帝企鹅发_CharSkyKidHairAP14TuftedDirector01.png`
+- [target_exists] type=hair id=695266768 name_cn=毛绒帽子 target=695266768_毛绒帽子_CharSkyKidHairAP12FeatherHat01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\695266768.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\695266768_毛绒帽子_CharSkyKidHairAP12FeatherHat01.png`
+- [target_exists] type=hair id=752338700 name_cn=遥鲲发型 target=752338700_遥鲲发型_UnknownOutfit752338700.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\752338700.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\752338700_遥鲲发型_UnknownOutfit752338700.png`
+- [target_exists] type=hair id=766797080 name_cn=侧辫中长发 target=766797080_侧辫中长发_CharSkyKidHairShoulderLongTie.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\766797080.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\766797080_侧辫中长发_CharSkyKidHairShoulderLongTie.png`
+- [target_exists] type=hair id=772774119 name_cn=献瑞高尾蛇发 target=772774119_献瑞高尾蛇发_UnknownOutfit772774119.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\772774119.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\772774119_献瑞高尾蛇发_UnknownOutfit772774119.png`
+- [target_exists] type=hair id=777066155 name_cn=唐僧帽 target=777066155_唐僧帽_CharSkyKidHairAP02Bhutan01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\777066155.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\777066155_唐僧帽_CharSkyKidHairAP02Bhutan01.png`
+- [target_exists] type=hair id=777821397 name_cn=卡卡发型 target=777821397_卡卡发型_CharSkyKidHairElderBro.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\777821397.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\777821397_卡卡发型_CharSkyKidHairElderBro.png`
+- [target_exists] type=hair id=834381284 name_cn=奔离远行发型 target=834381284_奔离远行发型_CharSkyKidHairAP16RunawayBob.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\834381284.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\834381284_奔离远行发型_CharSkyKidHairAP16RunawayBob.png`
+- [target_exists] type=hair id=847985255 name_cn=老君发型 target=847985255_老君发型_CharSkyKidHairAP21HunterBun.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\847985255.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\847985255_老君发型_CharSkyKidHairAP21HunterBun.png`
+- [target_exists] type=hair id=862984657 name_cn=魔法垂帽 target=862984657_魔法垂帽_CharSkyKidHairAP06WizardHat01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\862984657.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\862984657_魔法垂帽_CharSkyKidHairAP06WizardHat01.png`
+- [target_exists] type=hair id=894646226 name_cn=布巾发型 target=894646226_布巾发型_CharSkyKidHairAP17BandanaBraid.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\894646226.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\894646226_布巾发型_CharSkyKidHairAP17BandanaBraid.png`
+- [target_exists] type=hair id=900398132 name_cn=半扎马尾 target=900398132_半扎马尾_CharSkyKidHairAP12RuffledLong01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\900398132.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\900398132_半扎马尾_CharSkyKidHairAP12RuffledLong01.png`
+- [target_exists] type=hair id=947901990 name_cn=留辫蘑菇头 target=947901990_留辫蘑菇头_UnknownOutfit947901990.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\947901990.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\947901990_留辫蘑菇头_UnknownOutfit947901990.png`
+- [target_exists] type=hair id=962984138 name_cn=刺猬头带 target=962984138_刺猬头带_CharSkyKidHairAP18Spiky.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\962984138.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\962984138_刺猬头带_CharSkyKidHairAP18Spiky.png`
+- [target_exists] type=hair id=966853540 name_cn=双星季士兵马尾发 target=966853540_双星季士兵马尾发_CharSkyKidHairAP27HelmetPlumed.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\966853540.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\966853540_双星季士兵马尾发_CharSkyKidHairAP27HelmetPlumed.png`
+- [target_exists] type=hair id=970149675 name_cn=财富日宝骏马尾发 target=970149675_财富日宝骏马尾发_CharSkyKidHairFortunePonytail.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\970149675.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\970149675_财富日宝骏马尾发_CharSkyKidHairFortunePonytail.png`
+- [target_exists] type=hair id=985301559 name_cn=脏辫束发 target=985301559_脏辫束发_CharSkyKidHairAP10PonytailDreads01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\985301559.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\985301559_脏辫束发_CharSkyKidHairAP10PonytailDreads01.png`
+- [target_exists] type=hair id=998517415 name_cn=风旅发型 target=998517415_风旅发型_CharSkyKidHairTraveler01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\998517415.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\998517415_风旅发型_CharSkyKidHairTraveler01.png`
+- [target_exists] type=hair id=1001062354 name_cn=游牧连帽 target=1001062354_游牧连帽_CharSkyKidHairAP06ScoutHat01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1001062354.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1001062354_游牧连帽_CharSkyKidHairAP06ScoutHat01.png`
+- [target_exists] type=hair id=1015295034 name_cn=超凡风旅发型 target=1015295034_超凡风旅发型_CharSkyKidHairTraveler02.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1015295034.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1015295034_超凡风旅发型_CharSkyKidHairTraveler02.png`
+- [target_exists] type=hair id=1054319781 name_cn=行政官帽 target=1054319781_行政官帽_CharSkyKidHairAP11ConeHat01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1054319781.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1054319781_行政官帽_CharSkyKidHairAP11ConeHat01.png`
+- [target_exists] type=hair id=1075871354 name_cn=单片刘海 target=1075871354_单片刘海_CharSkyKidHairTopOneSideL.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1075871354.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1075871354_单片刘海_CharSkyKidHairTopOneSideL.png`
+- [target_exists] type=hair id=1078517906 name_cn=雨妈发型 target=1078517906_雨妈发型_UnknownOutfit1078517906.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1078517906.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1078517906_雨妈发型_UnknownOutfit1078517906.png`
+- [target_exists] type=hair id=1091766677 name_cn=火苗发型 target=1091766677_火苗发型_CharSkyKidHairBun.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1091766677.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1091766677_火苗发型_CharSkyKidHairBun.png`
+- [target_exists] type=hair id=1092648973 name_cn=中长刘海 target=1092648973_中长刘海_CharSkyKidHairTopOneSideM.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1092648973.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1092648973_中长刘海_CharSkyKidHairTopOneSideM.png`
+- [target_exists] type=hair id=1092928798 name_cn=脏辫马尾发 target=1092928798_脏辫马尾发_CharSkyKidHairAP16Earth.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1092928798.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1092928798_脏辫马尾发_CharSkyKidHairAP16Earth.png`
+- [target_exists] type=hair id=1137446101 name_cn=波浪刘海发 target=1137446101_波浪刘海发_CharSkyKidHairAP16Water.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1137446101.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1137446101_波浪刘海发_CharSkyKidHairAP16Water.png`
+- [target_exists] type=hair id=1151632134 name_cn=披肩长发 target=1151632134_披肩长发_CharSkyKidHairShoulderLong.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1151632134.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1151632134_披肩长发_CharSkyKidHairShoulderLong.png`
+- [target_exists] type=hair id=1171373479 name_cn=摇滚发型 target=1171373479_摇滚发型_CharSkyKidHairAP14CurlyLong01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1171373479.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1171373479_摇滚发型_CharSkyKidHairAP14CurlyLong01.png`
+- [target_exists] type=hair id=1181948107 name_cn=雪人头套 target=1181948107_雪人头套_UnknownOutfit1181948107.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1181948107.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1181948107_雪人头套_UnknownOutfit1181948107.png`
+- [target_exists] type=hair id=1182848068 name_cn=花环长发 target=1182848068_花环长发_CharSkyKidHairAP10StrawCrown01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1182848068.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1182848068_花环长发_CharSkyKidHairAP10StrawCrown01.png`
+- [target_exists] type=hair id=1216449043 name_cn=月光发髻 target=1216449043_月光发髻_CharSkyKidHairMoonlightUpdo.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1216449043.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1216449043_月光发髻_CharSkyKidHairMoonlightUpdo.png`
+- [target_exists] type=hair id=1229053584 name_cn=萌新发型 target=1229053584_萌新发型_CharSkyKidHairBraidSideSmall.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1229053584.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1229053584_萌新发型_CharSkyKidHairBraidSideSmall.png`
+- [target_exists] type=hair id=1292019970 name_cn=偏分脏辫 target=1292019970_偏分脏辫_CharSkyKidHairAP08ShortDreads01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1292019970.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1292019970_偏分脏辫_CharSkyKidHairAP08ShortDreads01.png`
+- [target_exists] type=hair id=1333659676 name_cn=希腊发型 target=1333659676_希腊发型_CharSkyKidHairGreek.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1333659676.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1333659676_希腊发型_CharSkyKidHairGreek.png`
+- [target_exists] type=hair id=1353453524 name_cn=运动会火苗短发 target=1353453524_运动会火苗短发_UnknownOutfit1353453524.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1353453524.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1353453524_运动会火苗短发_UnknownOutfit1353453524.png`
+- [target_exists] type=hair id=1380982476 name_cn=织光季紫色长兜帽 target=1380982476_织光季紫色长兜帽_CharSkyKidHairAP29LongHood.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1380982476.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1380982476_织光季紫色长兜帽_CharSkyKidHairAP29LongHood.png`
+- [target_exists] type=hair id=1415190429 name_cn=双麻花辫 target=1415190429_双麻花辫_CharSkyKidHairTwoTails.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1415190429.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1415190429_双麻花辫_CharSkyKidHairTwoTails.png`
+- [target_exists] type=hair id=1458373057 name_cn=扇子发型 target=1458373057_扇子发型_CharSkyKidHairAPJuggler01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1458373057.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1458373057_扇子发型_CharSkyKidHairAPJuggler01.png`
+- [target_exists] type=hair id=1464537338 name_cn=五溯羽发 target=1464537338_五溯羽发_CharSkyKidHairAP20MaypoleNoRibbons.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1464537338.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1464537338_五溯羽发_CharSkyKidHairAP20MaypoleNoRibbons.png`
+- [target_exists] type=hair id=1469931494 name_cn=紫色魔法帽 target=1469931494_紫色魔法帽_CharSkyKidHairAP06WizardHair01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1469931494.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1469931494_紫色魔法帽_CharSkyKidHairAP06WizardHair01.png`
+- [target_exists] type=hair id=1472657881 name_cn=寸头发型 target=1472657881_寸头发型_CharSkyKidHairBuzz.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1472657881.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1472657881_寸头发型_CharSkyKidHairBuzz.png`
+- [target_exists] type=hair id=1524008359 name_cn=迁徙季莫西干发型 target=1524008359_迁徙季莫西干发型_CharSkyKidHairAP28MantaWhisperer.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1524008359.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1524008359_迁徙季莫西干发型_CharSkyKidHairAP28MantaWhisperer.png`
+- [target_exists] type=hair id=1547187937 name_cn=七夕双辫发型 target=1547187937_七夕双辫发型_UnknownOutfit1547187937.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1547187937.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1547187937_七夕双辫发型_UnknownOutfit1547187937.png`
+- [target_exists] type=hair id=1557042466 name_cn=中长卷发 target=1557042466_中长卷发_CharSkyKidHairAP11LongWavy01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1557042466.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1557042466_中长卷发_CharSkyKidHairAP11LongWavy01.png`
+- [target_exists] type=hair id=1608794967 name_cn=歪斜冲天辫 target=1608794967_歪斜冲天辫_CharSkyKidHairAP19DoubleBraidBack.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1608794967.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1608794967_歪斜冲天辫_CharSkyKidHairAP19DoubleBraidBack.png`
+- [target_exists] type=hair id=1631935520 name_cn=国王帽子 target=1631935520_国王帽子_CharSkyKidHairAP11Crown01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1631935520.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1631935520_国王帽子_CharSkyKidHairAP11Crown01.png`
+- [target_exists] type=hair id=1636174276 name_cn=武士头 target=1636174276_武士头_CharSkyKidHairAP03Samurai01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1636174276.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1636174276_武士头_CharSkyKidHairAP03Samurai01.png`
+- [target_exists] type=hair id=1644550510 name_cn=丝织帽发型 target=1644550510_丝织帽发型_UnknownOutfit1644550510.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1644550510.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1644550510_丝织帽发型_UnknownOutfit1644550510.png`
+- [target_exists] type=hair id=1677355248 name_cn=单辫短发 target=1677355248_单辫短发_CharSkyKidHairAP12RuffledShort01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1677355248.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1677355248_单辫短发_CharSkyKidHairAP12RuffledShort01.png`
+- [target_exists] type=hair id=1685967592 name_cn=凌乱短发 target=1685967592_凌乱短发_CharSkyKidHairAP17Genius.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1685967592.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1685967592_凌乱短发_CharSkyKidHairAP17Genius.png`
+- [target_exists] type=hair id=1709375144 name_cn=印记纹理 target=1709375144_印记纹理_CharSkyKidHairAP19HeadTattoo.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1709375144.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1709375144_印记纹理_CharSkyKidHairAP19HeadTattoo.png`
+- [target_exists] type=hair id=1734511916 name_cn=红色头巾 target=1734511916_红色头巾_CharSkyKidHairAP14HeadWrap01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1734511916.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1734511916_红色头巾_CharSkyKidHairAP14HeadWrap01.png`
+- [target_exists] type=hair id=1740771042 name_cn=光头 target=1740771042_光头_CharSkyKidHairNone.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1740771042.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1740771042_光头_CharSkyKidHairNone.png`
+- [target_exists] type=hair id=1747536341 name_cn=女生长发 target=1747536341_女生长发_CharSkyKidHairBackLong.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1747536341.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1747536341_女生长发_CharSkyKidHairBackLong.png`
+- [target_exists] type=hair id=1771957565 name_cn=飞天盘发 target=1771957565_飞天盘发_CharSkyKidHairAP21FancyUpdo.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1771957565.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1771957565_飞天盘发_CharSkyKidHairAP21FancyUpdo.png`
+- [target_exists] type=hair id=1779588853 name_cn=莫霍克发型 target=1779588853_莫霍克发型_CharSkyKidHairMohawk.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1779588853.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1779588853_莫霍克发型_CharSkyKidHairMohawk.png`
+- [target_exists] type=hair id=1809713977 name_cn=设计师双辫 target=1809713977_设计师双辫_CharSkyKidHairAP22Pigtail.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1809713977.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1809713977_设计师双辫_CharSkyKidHairAP22Pigtail.png`
+- [target_exists] type=hair id=1833695876 name_cn=姆明洋葱发型 target=1833695876_姆明洋葱发型_CharSkyKidHairAP24Onion.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1833695876.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1833695876_姆明洋葱发型_CharSkyKidHairAP24Onion.png`
+- [target_exists] type=hair id=1854693120 name_cn=宴会绒帽 target=1854693120_宴会绒帽_CharSkyKidHairWinterHat01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1854693120.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1854693120_宴会绒帽_CharSkyKidHairWinterHat01.png`
+- [target_exists] type=hair id=1859574381 name_cn=蝴蝶结 target=1859574381_蝴蝶结_CharSkyKidHairAP04Ribbon01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1859574381.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1859574381_蝴蝶结_CharSkyKidHairAP04Ribbon01.png`
+- [target_exists] type=hair id=1861676609 name_cn=青春中长发 target=1861676609_青春中长发_CharSkyKidHairAP10LongBangs01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1861676609.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1861676609_青春中长发_CharSkyKidHairAP10LongBangs01.png`
+- [target_exists] type=hair id=1881845530 name_cn=公主头 target=1881845530_公主头_CharSkyKidHairAP06BunRound01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1881845530.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1881845530_公主头_CharSkyKidHairAP06BunRound01.png`
+- [target_exists] type=hair id=1884335548 name_cn=蓝色长纹图腾 target=1884335548_蓝色长纹图腾_UnknownOutfit1884335548.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1884335548.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1884335548_蓝色长纹图腾_UnknownOutfit1884335548.png`
+- [target_exists] type=hair id=1941159163 name_cn=圣诞帽 target=1941159163_圣诞帽_CharSkyKidHairXmas.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1941159163.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1941159163_圣诞帽_CharSkyKidHairXmas.png`
+- [target_exists] type=hair id=1960678833 name_cn=双丸子头 target=1960678833_双丸子头_CharSkyKidHairTwoBallsCurly.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1960678833.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1960678833_双丸子头_CharSkyKidHairTwoBallsCurly.png`
+- [target_exists] type=hair id=1966947567 name_cn=朋克发型 target=1966947567_朋克发型_CharSkyKidHairPunkTall.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1966947567.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1966947567_朋克发型_CharSkyKidHairPunkTall.png`
+- [target_exists] type=hair id=1967941939 name_cn=女巫发型 target=1967941939_女巫发型_CharSkyKidHairWitch.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1967941939.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1967941939_女巫发型_CharSkyKidHairWitch.png`
+- [target_exists] type=hair id=1969205567 name_cn=多彩绒帽 target=1969205567_多彩绒帽_CharSkyKidHairRainbowHat01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\1969205567.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\1969205567_多彩绒帽_CharSkyKidHairRainbowHat01.png`
+- [target_exists] type=hair id=2025123542 name_cn=乐队帽 target=2025123542_乐队帽_UnknownOutfit2025123542.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\2025123542.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\2025123542_乐队帽_UnknownOutfit2025123542.png`
+- [target_exists] type=hair id=2140738449 name_cn=自然日火苗飘逸发 target=2140738449_自然日火苗飘逸发_CharSkyKidHairNatureFloating.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\2140738449.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\2140738449_自然日火苗飘逸发_CharSkyKidHairNatureFloating.png`
+- [target_exists] type=hair id=2159918060 name_cn=齐刘海马尾 target=2159918060_齐刘海马尾_CharSkyKidHairPigtailLow.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\2159918060.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\2159918060_齐刘海马尾_CharSkyKidHairPigtailLow.png`
+- [target_exists] type=hair id=2206820531 name_cn=大提琴家发髻 target=2206820531_大提琴家发髻_CharSkyKidHairAP23CellistBun.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\2206820531.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\2206820531_大提琴家发髻_CharSkyKidHairAP23CellistBun.png`
+- [target_exists] type=hair id=2231097150 name_cn=缀珠斗笠 target=2231097150_缀珠斗笠_CharSkyKidHairAP03Umbrella01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\2231097150.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\2231097150_缀珠斗笠_CharSkyKidHairAP03Umbrella01.png`
+- [target_exists] type=hair id=2330207038 name_cn=维京发型 target=2330207038_维京发型_CharSkyKidHairAP13LongBraids01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\2330207038.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\2330207038_维京发型_CharSkyKidHairAP13LongBraids01.png`
+- [target_exists] type=hair id=2432602294 name_cn=小飞象发型 target=2432602294_小飞象发型_UnknownOutfit2432602294.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\2432602294.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\2432602294_小飞象发型_UnknownOutfit2432602294.png`
+- [target_exists] type=hair id=2494409544 name_cn=猫耳发型 target=2494409544_猫耳发型_CharSkyKidHairMischiefCat.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\2494409544.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\2494409544_猫耳发型_CharSkyKidHairMischiefCat.png`
+- [target_exists] type=hair id=2519946647 name_cn=织光季珠光束发 target=2519946647_织光季珠光束发_CharSkyKidHairAP29KnotBun.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\2519946647.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\2519946647_织光季珠光束发_CharSkyKidHairAP29KnotBun.png`
+- [target_exists] type=hair id=2565555477 name_cn=双星季海牛披肩发 target=2565555477_双星季海牛披肩发_UnknownOutfit2565555477.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\2565555477.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\2565555477_双星季海牛披肩发_UnknownOutfit2565555477.png`
+- [target_exists] type=hair id=2573732532 name_cn=鲤跃头套 target=2573732532_鲤跃头套_UnknownOutfit2573732532.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\2573732532.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\2573732532_鲤跃头套_UnknownOutfit2573732532.png`
+- [target_exists] type=hair id=2576690543 name_cn=短卷发 target=2576690543_短卷发_UnknownOutfit2576690543.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\2576690543.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\2576690543_短卷发_UnknownOutfit2576690543.png`
+- [target_exists] type=hair id=2582832281 name_cn=脏辫发型 target=2582832281_脏辫发型_CharSkyKidHairDreads.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\2582832281.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\2582832281_脏辫发型_CharSkyKidHairDreads.png`
+- [target_exists] type=hair id=2589518446 name_cn=正太发型 target=2589518446_正太发型_CharSkyKidHairAP07BowlCut01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\2589518446.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\2589518446_正太发型_CharSkyKidHairAP07BowlCut01.png`
+- [target_exists] type=hair id=2611730485 name_cn=舞狮帽 target=2611730485_舞狮帽_CharSkyKidHairLionDance.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\2611730485.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\2611730485_舞狮帽_CharSkyKidHairLionDance.png`
+- [target_exists] type=hair id=2666640712 name_cn=爆炸头 target=2666640712_爆炸头_CharSkyKidHairAfro.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\2666640712.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\2666640712_爆炸头_CharSkyKidHairAfro.png`
+- [target_exists] type=hair id=2681369749 name_cn=龙骨发型 target=2681369749_龙骨发型_UnknownOutfit2681369749.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\2681369749.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\2681369749_龙骨发型_UnknownOutfit2681369749.png`
+- [target_exists] type=hair id=2704502947 name_cn=半扎马尾 target=2704502947_半扎马尾_CharSkyKidHairAP18SlickBack.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\2704502947.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\2704502947_半扎马尾_CharSkyKidHairAP18SlickBack.png`
+- [target_exists] type=hair id=2708364799 name_cn=报童帽发 target=2708364799_报童帽发_CharSkyKidHairAP17PaperboyCap.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\2708364799.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\2708364799_报童帽发_CharSkyKidHairAP17PaperboyCap.png`
+- [target_exists] type=hair id=2720882556 name_cn=彩色脏辫发 target=2720882556_彩色脏辫发_CharSkyKidHairAP20Beads.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\2720882556.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\2720882556_彩色脏辫发_CharSkyKidHairAP20Beads.png`
+- [target_exists] type=hair id=2737207737 name_cn=樱花发型 target=2737207737_樱花发型_CharSkyKidHairBlossom01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\2737207737.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\2737207737_樱花发型_CharSkyKidHairBlossom01.png`
+- [target_exists] type=hair id=2784461785 name_cn=单马尾 target=2784461785_单马尾_CharSkyKidHairBraidSide.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\2784461785.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\2784461785_单马尾_CharSkyKidHairBraidSide.png`
+- [target_exists] type=hair id=2802448856 name_cn=双辫发型 target=2802448856_双辫发型_CharSkyKidHairBraidTwo.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\2802448856.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\2802448856_双辫发型_CharSkyKidHairBraidTwo.png`
+- [target_exists] type=hair id=2809306606 name_cn=巫师帽 target=2809306606_巫师帽_CharSkyKidHairWitchHat01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\2809306606.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\2809306606_巫师帽_CharSkyKidHairWitchHat01.png`
+- [target_exists] type=hair id=2811958899 name_cn=尖刺发型 target=2811958899_尖刺发型_CharSkyKidHairBloomSpiky.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\2811958899.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\2811958899_尖刺发型_CharSkyKidHairBloomSpiky.png`
+- [target_exists] type=hair id=2907785503 name_cn=玫瑰绣边辫子 target=2907785503_玫瑰绣边辫子_UnknownOutfit2907785503.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\2907785503.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\2907785503_玫瑰绣边辫子_UnknownOutfit2907785503.png`
+- [target_exists] type=hair id=2922870804 name_cn=双星季玩具匠头巾 target=2922870804_双星季玩具匠头巾_CharSkyKidHairAP27CaretakerHood.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\2922870804.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\2922870804_双星季玩具匠头巾_CharSkyKidHairAP27CaretakerHood.png`
+- [target_exists] type=hair id=2926311387 name_cn=南瓜头 target=2926311387_南瓜头_CharSkyKidHairAP04Pumpkin01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\2926311387.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\2926311387_南瓜头_CharSkyKidHairAP04Pumpkin01.png`
+- [target_exists] type=hair id=2973360164 name_cn=小王子发型 target=2973360164_小王子发型_CharSkyKidHairAP11Prince01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\2973360164.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\2973360164_小王子发型_CharSkyKidHairAP11Prince01.png`
+- [target_exists] type=hair id=3027173765 name_cn=火焰背头 target=3027173765_火焰背头_CharSkyKidHairAP18SideFade.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3027173765.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3027173765_火焰背头_CharSkyKidHairAP18SideFade.png`
+- [target_exists] type=hair id=3066279406 name_cn=蓝色野兔发型 target=3066279406_蓝色野兔发型_CharSkyKidHairBlueHare.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3066279406.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3066279406_蓝色野兔发型_CharSkyKidHairBlueHare.png`
+- [target_exists] type=hair id=3071068126 name_cn=狼尾发型 target=3071068126_狼尾发型_CharSkyKidHairAP18MediumBob.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3071068126.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3071068126_狼尾发型_CharSkyKidHairAP18MediumBob.png`
+- [target_exists] type=hair id=3074254138 name_cn=五朔彩羽发 target=3074254138_五朔彩羽发_CharSkyKidHairAP20Maypole.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3074254138.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3074254138_五朔彩羽发_CharSkyKidHairAP20Maypole.png`
+- [target_exists] type=hair id=3074656880 name_cn=沙地发型 target=3074656880_沙地发型_CharSkyKidHairAP21Turban.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3074656880.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3074656880_沙地发型_CharSkyKidHairAP21Turban.png`
+- [target_exists] type=hair id=3075031305 name_cn=冲天辫 target=3075031305_冲天辫_CharSkyKidHairBraidBack.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3075031305.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3075031305_冲天辫_CharSkyKidHairBraidBack.png`
+- [target_exists] type=hair id=3079030961 name_cn=花苞编辫发 target=3079030961_花苞编辫发_CharSkyKidHairAP08Braid01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3079030961.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3079030961_花苞编辫发_CharSkyKidHairAP08Braid01.png`
+- [target_exists] type=hair id=3106806383 name_cn=女侠高马尾 target=3106806383_女侠高马尾_CharSkyKidHairAP08Ponytail01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3106806383.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3106806383_女侠高马尾_CharSkyKidHairAP08Ponytail01.png`
+- [target_exists] type=hair id=3121880340 name_cn=飞行员头 target=3121880340_飞行员头_CharSkyKidHairAP12Goggles01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3121880340.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3121880340_飞行员头_CharSkyKidHairAP12Goggles01.png`
+- [target_exists] type=hair id=3151596915 name_cn=明制帽 target=3151596915_明制帽_CharSkyKidHairAP09Hat01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3151596915.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3151596915_明制帽_CharSkyKidHairAP09Hat01.png`
+- [target_exists] type=hair id=3166060424 name_cn=圆环发辫 target=3166060424_圆环发辫_CharSkyKidHairAP16Wind.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3166060424.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3166060424_圆环发辫_CharSkyKidHairAP16Wind.png`
+- [target_exists] type=hair id=3176327135 name_cn=长者蝠鲼发 target=3176327135_长者蝠鲼发_CharSkyKidHairElderManta.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3176327135.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3176327135_长者蝠鲼发_CharSkyKidHairElderManta.png`
+- [target_exists] type=hair id=3216257586 name_cn=艺术家发 target=3216257586_艺术家发_CharSkyKidHairAPMusician01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3216257586.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3216257586_艺术家发_CharSkyKidHairAPMusician01.png`
+- [target_exists] type=hair id=3225530939 name_cn=阿拉丁帽 target=3225530939_阿拉丁帽_CharSkyKidHairAP06Turban01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3225530939.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3225530939_阿拉丁帽_CharSkyKidHairAP06Turban01.png`
+- [target_exists] type=hair id=3273609261 name_cn=温婉挽发 target=3273609261_温婉挽发_CharSkyKidHairAP09MultiBuns01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3273609261.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3273609261_温婉挽发_CharSkyKidHairAP09MultiBuns01.png`
+- [target_exists] type=hair id=3297002457 name_cn=双星季士兵束发 target=3297002457_双星季士兵束发_UnknownOutfit3297002457.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3297002457.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3297002457_双星季士兵束发_UnknownOutfit3297002457.png`
+- [target_exists] type=hair id=3342968869 name_cn=太阳帽 target=3342968869_太阳帽_CharSkyKidHairAP03Victorian01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3342968869.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3342968869_太阳帽_CharSkyKidHairAP03Victorian01.png`
+- [target_exists] type=hair id=3349548343 name_cn=箬笠 target=3349548343_箬笠_UnknownOutfit3349548343.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3349548343.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3349548343_箬笠_UnknownOutfit3349548343.png`
+- [target_exists] type=hair id=3381405437 name_cn=平菇发型 target=3381405437_平菇发型_CharSkyKidHairElderSis.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3381405437.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3381405437_平菇发型_CharSkyKidHairElderSis.png`
+- [target_exists] type=hair id=3423843452 name_cn=背头发型 target=3423843452_背头发型_CharSkyKidHairAP07Undercut01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3423843452.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3423843452_背头发型_CharSkyKidHairAP07Undercut01.png`
+- [target_exists] type=hair id=3432481452 name_cn=制服帽子 target=3432481452_制服帽子_CharSkyKidHairAP11UniformHat01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3432481452.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3432481452_制服帽子_CharSkyKidHairAP11UniformHat01.png`
+- [target_exists] type=hair id=3437606455 name_cn=太阳花发型 target=3437606455_太阳花发型_CharSkyKidHairPuff.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3437606455.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3437606455_太阳花发型_CharSkyKidHairPuff.png`
+- [target_exists] type=hair id=3441194314 name_cn=宝冠头 target=3441194314_宝冠头_CharSkyKidHairAP02Stupa01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3441194314.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3441194314_宝冠头_CharSkyKidHairAP02Stupa01.png`
+- [target_exists] type=hair id=3462129665 name_cn=大耳狗发型 target=3462129665_大耳狗发型_UnknownOutfit3462129665.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3462129665.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3462129665_大耳狗发型_UnknownOutfit3462129665.png`
+- [target_exists] type=hair id=3506415534 name_cn=青鸟季低顶礼帽 target=3506415534_青鸟季低顶礼帽_CharSkyKidHairAP26LowHat.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3506415534.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3506415534_青鸟季低顶礼帽_CharSkyKidHairAP26LowHat.png`
+- [target_exists] type=hair id=3509269224 name_cn=猫耳头套 target=3509269224_猫耳头套_CharSkyKidHairAP14ShadowHood01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3509269224.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3509269224_猫耳头套_CharSkyKidHairAP14ShadowHood01.png`
+- [target_exists] type=hair id=3530481152 name_cn=钢琴家发髻 target=3530481152_钢琴家发髻_CharSkyKidHairAP23PianistKnot.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3530481152.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3530481152_钢琴家发髻_CharSkyKidHairAP23PianistKnot.png`
+- [target_exists] type=hair id=3559895758 name_cn=粗辫发型 target=3559895758_粗辫发型_CharSkyKidHairAP06Pigtails01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3559895758.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3559895758_粗辫发型_CharSkyKidHairAP06Pigtails01.png`
+- [target_exists] type=hair id=3595485163 name_cn=马蹄莲发型 target=3595485163_马蹄莲发型_CharSkyKidHairCallaLily.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3595485163.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3595485163_马蹄莲发型_CharSkyKidHairCallaLily.png`
+- [target_exists] type=hair id=3623892047 name_cn=王水母发 target=3623892047_王水母发_UnknownOutfit3623892047.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3623892047.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3623892047_王水母发_UnknownOutfit3623892047.png`
+- [target_exists] type=hair id=3668577427 name_cn=学生短发 target=3668577427_学生短发_CharSkyKidHairShortBobRound.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3668577427.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3668577427_学生短发_CharSkyKidHairShortBobRound.png`
+- [target_exists] type=hair id=3701634531 name_cn=柔顺短发 target=3701634531_柔顺短发_CharSkyKidHairAP20SlickBowlCut.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3701634531.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3701634531_柔顺短发_CharSkyKidHairAP20SlickBowlCut.png`
+- [target_exists] type=hair id=3711594408 name_cn=水母头 target=3711594408_水母头_CharSkyKidHairAP07Jellyfish01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3711594408.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3711594408_水母头_CharSkyKidHairAP07Jellyfish01.png`
+- [target_exists] type=hair id=3721236258 name_cn=指甲盖发型 target=3721236258_指甲盖发型_UnknownOutfit3721236258.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3721236258.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3721236258_指甲盖发型_UnknownOutfit3721236258.png`
+- [target_exists] type=hair id=3978184428 name_cn=国风发簪 target=3978184428_国风发簪_CharSkyKidHairAP21RoyalBun.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3978184428.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3978184428_国风发簪_CharSkyKidHairAP21RoyalBun.png`
+- [target_exists] type=hair id=3995121582 name_cn=温婉麻花辫 target=3995121582_温婉麻花辫_CharSkyKidHairAP10FrontBraids01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\3995121582.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\3995121582_温婉麻花辫_CharSkyKidHairAP10FrontBraids01.png`
+- [target_exists] type=hair id=4055513070 name_cn=短胡子发型 target=4055513070_短胡子发型_CharSkyKidHairBeard.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\4055513070.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\4055513070_短胡子发型_CharSkyKidHairBeard.png`
+- [target_exists] type=hair id=4087827384 name_cn=兜帽女巫发 target=4087827384_兜帽女巫发_UnknownOutfit4087827384.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\4087827384.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\4087827384_兜帽女巫发_UnknownOutfit4087827384.png`
+- [target_exists] type=hair id=4147463881 name_cn=尖角篷发帽 target=4147463881_尖角篷发帽_CharSkyKidHairAP06ConeHat01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\4147463881.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\4147463881_尖角篷发帽_CharSkyKidHairAP06ConeHat01.png`
+- [target_exists] type=hair id=4152249299 name_cn=木簪丸子 target=4152249299_木簪丸子_CharSkyKidHairAP03Barrette01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\4152249299.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\4152249299_木簪丸子_CharSkyKidHairAP03Barrette01.png`
+- [target_exists] type=hair id=4157562857 name_cn=绘梦节落拓发型 target=4157562857_绘梦节落拓发型_UnknownOutfit4157562857.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\4157562857.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\4157562857_绘梦节落拓发型_UnknownOutfit4157562857.png`
+- [target_exists] type=hair id=4161779120 name_cn=奶奶头 target=4161779120_奶奶头_CharSkyKidHairAP03Upstyle01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\4161779120.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\4161779120_奶奶头_CharSkyKidHairAP03Upstyle01.png`
+- [target_exists] type=hair id=4166901385 name_cn=凌乱微卷发型· target=4166901385_凌乱微卷发型·_CharSkyKidHairFrantic.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\4166901385.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\4166901385_凌乱微卷发型·_CharSkyKidHairFrantic.png`
+- [target_exists] type=hair id=4191758612 name_cn=兽骨发型 target=4191758612_兽骨发型_CharSkyKidHairAP19Skull.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\4191758612.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\4191758612_兽骨发型_CharSkyKidHairAP19Skull.png`
+- [target_exists] type=hair id=4197706078 name_cn=六边锅帽子 target=4197706078_六边锅帽子_CharSkyKidHairAP10PotHat01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\4197706078.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\4197706078_六边锅帽子_CharSkyKidHairAP10PotHat01.png`
+- [target_exists] type=hair id=4275257661 name_cn=摇滚明星发型 target=4275257661_摇滚明星发型_UnknownOutfit4275257661.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\4275257661.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\4275257661_摇滚明星发型_UnknownOutfit4275257661.png`
+- [target_exists] type=hair id=4275358862 name_cn=蜘蛛发髻头 target=4275358862_蜘蛛发髻头_CharSkyKidHairSpiderBun.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\4275358862.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\4275358862_蜘蛛发髻头_CharSkyKidHairSpiderBun.png`
+- [target_exists] type=hair id=4289515375 name_cn=脏辫绑发 target=4289515375_脏辫绑发_CharSkyKidHairAP13TattooBraids01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hair\4289515375.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hair\4289515375_脏辫绑发_CharSkyKidHairAP13TattooBraids01.png`
+- [target_exists] type=hat id=42895742 name_cn=双星季禁阁星环 target=42895742_双星季禁阁星环_CharSkyKidHatAP27Constellation.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\42895742.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\42895742_双星季禁阁星环_CharSkyKidHatAP27Constellation.png`
+- [target_exists] type=hat id=96846842 name_cn=松果发饰 target=96846842_松果发饰_CharSkyKidHornPinecone.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\96846842.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\96846842_松果发饰_CharSkyKidHornPinecone.png`
+- [target_exists] type=hat id=216110408 name_cn=小丑生日帽 target=216110408_小丑生日帽_CharSkyKidHornBirthdayHat04.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\216110408.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\216110408_小丑生日帽_CharSkyKidHornBirthdayHat04.png`
+- [target_exists] type=hat id=232888027 name_cn=生日星星发 target=232888027_生日星星发_CharSkyKidHornBirthdayHat05.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\232888027.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\232888027_生日星星发_CharSkyKidHornBirthdayHat05.png`
+- [target_exists] type=hat id=261157329 name_cn=暗花发饰 target=261157329_暗花发饰_UnknownOutfit261157329.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\261157329.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\261157329_暗花发饰_UnknownOutfit261157329.png`
+- [target_exists] type=hat id=299998503 name_cn=一周年帽子 target=299998503_一周年帽子_CharSkyKidHornBirthdayHat01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\299998503.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\299998503_一周年帽子_CharSkyKidHornBirthdayHat01.png`
+- [target_exists] type=hat id=316776122 name_cn=二周年帽子 target=316776122_二周年帽子_CharSkyKidHornBirthdayHat02.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\316776122.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\316776122_二周年帽子_CharSkyKidHornBirthdayHat02.png`
+- [target_exists] type=hat id=333553741 name_cn=生日王冠 target=333553741_生日王冠_CharSkyKidHornBirthdayHat03.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\333553741.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\333553741_生日王冠_CharSkyKidHornBirthdayHat03.png`
+- [target_exists] type=hat id=423685869 name_cn=宴会节雪人头饰 target=423685869_宴会节雪人头饰_CharSkyKidHatFeastSnowman.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\423685869.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\423685869_宴会节雪人头饰_CharSkyKidHatFeastSnowman.png`
+- [target_exists] type=hat id=460877065 name_cn=毕业羽毛 target=460877065_毕业羽毛_CharSkyKidHornAP12DeluxeFeather01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\460877065.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\460877065_毕业羽毛_CharSkyKidHornAP12DeluxeFeather01.png`
+- [target_exists] type=hat id=490921073 name_cn=粽子发饰 target=490921073_粽子发饰_UnknownOutfit490921073.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\490921073.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\490921073_粽子发饰_UnknownOutfit490921073.png`
+- [target_exists] type=hat id=518018131 name_cn=蝴蝶发饰 target=518018131_蝴蝶发饰_CharSkyKidHornAP15Butterfly01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\518018131.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\518018131_蝴蝶发饰_CharSkyKidHornAP15Butterfly01.png`
+- [target_exists] type=hat id=609163907 name_cn=贝壳发饰 target=609163907_贝壳发饰_CharSkyKidHornShell01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\609163907.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\609163907_贝壳发饰_CharSkyKidHornShell01.png`
+- [target_exists] type=hat id=638183642 name_cn=比翼发饰 target=638183642_比翼发饰_UnknownOutfit638183642.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\638183642.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\638183642_比翼发饰_UnknownOutfit638183642.png`
+- [target_exists] type=hat id=755945769 name_cn=夏之日水母帽 target=755945769_夏之日水母帽_CharSkyKidHatSunlightJelly.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\755945769.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\755945769_夏之日水母帽_CharSkyKidHatSunlightJelly.png`
+- [target_exists] type=hat id=797945263 name_cn=小狗周年头 target=797945263_小狗周年头_UnknownOutfit797945263.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\797945263.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\797945263_小狗周年头_UnknownOutfit797945263.png`
+- [target_exists] type=hat id=805833241 name_cn=青鸟季红蝴蝶结 target=805833241_青鸟季红蝴蝶结_CharSkyKidHatAP26RedBow.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\805833241.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\805833241_青鸟季红蝴蝶结_CharSkyKidHatAP26RedBow.png`
+- [target_exists] type=hat id=823793333 name_cn=双星季小海牛发饰 target=823793333_双星季小海牛发饰_CharSkyKidHatAP27ManateeChibi.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\823793333.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\823793333_双星季小海牛发饰_CharSkyKidHatAP27ManateeChibi.png`
+- [target_exists] type=hat id=828149591 name_cn=南瓜螃蟹发 target=828149591_南瓜螃蟹发_CharSkyKidHornPumpkinCrab.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\828149591.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\828149591_南瓜螃蟹发_CharSkyKidHornPumpkinCrab.png`
+- [target_exists] type=hat id=999368342 name_cn=领主发冠 target=999368342_领主发冠_CharSkyKidHornAP21Crown.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\999368342.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\999368342_领主发冠_CharSkyKidHornAP21Crown.png`
+- [target_exists] type=hat id=1018554765 name_cn=纸船发饰 target=1018554765_纸船发饰_CharSkyKidHornAP20MessageBoat.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\1018554765.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\1018554765_纸船发饰_CharSkyKidHornAP20MessageBoat.png`
+- [target_exists] type=hat id=1097951337 name_cn=小鸟头饰 target=1097951337_小鸟头饰_CharSkyKidHornAP12Dove01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\1097951337.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\1097951337_小鸟头饰_CharSkyKidHornAP12Dove01.png`
+- [target_exists] type=hat id=1098827945 name_cn=迁徙季蝴蝶触角 target=1098827945_迁徙季蝴蝶触角_CharSkyKidHornAP28ButterflyAntennae.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\1098827945.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\1098827945_迁徙季蝴蝶触角_CharSkyKidHornAP28ButterflyAntennae.png`
+- [target_exists] type=hat id=1100765809 name_cn=单边羽毛 target=1100765809_单边羽毛_CharSkyKidHornAP12SideFeather01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\1100765809.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\1100765809_单边羽毛_CharSkyKidHornAP12SideFeather01.png`
+- [target_exists] type=hat id=1106159439 name_cn=MBTI黄刷发箍 target=1106159439_MBTI黄刷发箍_UnknownOutfit1106159439.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\1106159439.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\1106159439_MBTI黄刷发箍_UnknownOutfit1106159439.png`
+- [target_exists] type=hat id=1112272068 name_cn=双星季蝶恋花发饰 target=1112272068_双星季蝶恋花发饰_CharSkyKidHatAP27MemoryFlowers.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\1112272068.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\1112272068_双星季蝶恋花发饰_CharSkyKidHatAP27MemoryFlowers.png`
+- [target_exists] type=hat id=1249084204 name_cn=鼠标发饰 target=1249084204_鼠标发饰_UnknownOutfit1249084204.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\1249084204.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\1249084204_鼠标发饰_UnknownOutfit1249084204.png`
+- [target_exists] type=hat id=1329825593 name_cn=向日葵帽 target=1329825593_向日葵帽_UnknownOutfit1329825593.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\1329825593.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\1329825593_向日葵帽_UnknownOutfit1329825593.png`
+- [target_exists] type=hat id=1336357503 name_cn=高顶堆叠帽子 target=1336357503_高顶堆叠帽子_CharSkyKidHatStackedHat.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\1336357503.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\1336357503_高顶堆叠帽子_CharSkyKidHatStackedHat.png`
+- [target_exists] type=hat id=1356773082 name_cn=织光季珠光遮阳帽 target=1356773082_织光季珠光遮阳帽_CharSkyKidHatAP29SunHat.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\1356773082.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\1356773082_织光季珠光遮阳帽_CharSkyKidHatAP29SunHat.png`
+- [target_exists] type=hat id=1448801278 name_cn=必胜客披萨斜帽 target=1448801278_必胜客披萨斜帽_UnknownOutfit1448801278.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\1448801278.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\1448801278_必胜客披萨斜帽_UnknownOutfit1448801278.png`
+- [target_exists] type=hat id=1462865130 name_cn=MBTI小狗耳朵 target=1462865130_MBTI小狗耳朵_UnknownOutfit1462865130.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\1462865130.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\1462865130_MBTI小狗耳朵_UnknownOutfit1462865130.png`
+- [target_exists] type=hat id=1470462579 name_cn=未穿戴 target=1470462579_未穿戴_UnknownOutfit1470462579.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\1470462579.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\1470462579_未穿戴_UnknownOutfit1470462579.png`
+- [target_exists] type=hat id=1490938927 name_cn=兔耳发饰 target=1490938927_兔耳发饰_CharSkyKidHatAP24ClassicEars.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\1490938927.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\1490938927_兔耳发饰_CharSkyKidHatAP24ClassicEars.png`
+- [target_exists] type=hat id=1491730970 name_cn=万圣节黑色猫耳 target=1491730970_万圣节黑色猫耳_CharSkyKidHatMischiefCatEars.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\1491730970.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\1491730970_万圣节黑色猫耳_CharSkyKidHatMischiefCatEars.png`
+- [target_exists] type=hat id=1519286664 name_cn=六周年生日帽 target=1519286664_六周年生日帽_CharSkyKidHatBirthdayHat06.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\1519286664.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\1519286664_六周年生日帽_CharSkyKidHatBirthdayHat06.png`
+- [target_exists] type=hat id=1671013067 name_cn=史力奇帽子 target=1671013067_史力奇帽子_UnknownOutfit1671013067.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\1671013067.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\1671013067_史力奇帽子_UnknownOutfit1671013067.png`
+- [target_exists] type=hat id=1808071775 name_cn=小红花 target=1808071775_小红花_CharSkyKidHornFlowerPoppy02.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\1808071775.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\1808071775_小红花_CharSkyKidHornFlowerPoppy02.png`
+- [target_exists] type=hat id=1828965424 name_cn=躲猫猫鎏金魔法帽 target=1828965424_躲猫猫鎏金魔法帽_UnknownOutfit1828965424.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\1828965424.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\1828965424_躲猫猫鎏金魔法帽_UnknownOutfit1828965424.png`
+- [target_exists] type=hat id=1953498523 name_cn=爱心贝雷帽 target=1953498523_爱心贝雷帽_CharSkyKidHornHeartBeret.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\1953498523.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\1953498523_爱心贝雷帽_CharSkyKidHornHeartBeret.png`
+- [target_exists] type=hat id=1986529378 name_cn=月桂角饰 target=1986529378_月桂角饰_CharSkyKidHornLaurel.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\1986529378.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\1986529378_月桂角饰_CharSkyKidHornLaurel.png`
+- [target_exists] type=hat id=2103066149 name_cn=年年有鱼 target=2103066149_年年有鱼_UnknownOutfit2103066149.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\2103066149.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\2103066149_年年有鱼_UnknownOutfit2103066149.png`
+- [target_exists] type=hat id=2162765417 name_cn=三角帽 target=2162765417_三角帽_CharSkyKidHornAP19TriangleHat.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\2162765417.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\2162765417_三角帽_CharSkyKidHornAP19TriangleHat.png`
+- [target_exists] type=hat id=2175662240 name_cn=蝴蝶结发饰 target=2175662240_蝴蝶结发饰_CharSkyKidHornAP20Ribbon.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\2175662240.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\2175662240_蝴蝶结发饰_CharSkyKidHornAP20Ribbon.png`
+- [target_exists] type=hat id=2206693873 name_cn=装饰小帽 target=2206693873_装饰小帽_UnknownOutfit2206693873.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\2206693873.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\2206693873_装饰小帽_UnknownOutfit2206693873.png`
+- [target_exists] type=hat id=2335418069 name_cn=青鸟季羽毛发夹 target=2335418069_青鸟季羽毛发夹_CharSkyKidHatAP26FeatherClip.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\2335418069.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\2335418069_青鸟季羽毛发夹_CharSkyKidHatAP26FeatherClip.png`
+- [target_exists] type=hat id=2353681667 name_cn=月光花帽 target=2353681667_月光花帽_CharSkyKidHatMoonlightFlower.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\2353681667.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\2353681667_月光花帽_CharSkyKidHatMoonlightFlower.png`
+- [target_exists] type=hat id=2426328587 name_cn=高筒帽 target=2426328587_高筒帽_UnknownOutfit2426328587.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\2426328587.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\2426328587_高筒帽_UnknownOutfit2426328587.png`
+- [target_exists] type=hat id=2458747781 name_cn=单片羽毛 target=2458747781_单片羽毛_UnknownOutfit2458747781.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\2458747781.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\2458747781_单片羽毛_UnknownOutfit2458747781.png`
+- [target_exists] type=hat id=2526696914 name_cn=珊瑚头饰 target=2526696914_珊瑚头饰_CharSkyKidHornCoral01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\2526696914.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\2526696914_珊瑚头饰_CharSkyKidHornCoral01.png`
+- [target_exists] type=hat id=2584959970 name_cn=四叶草发饰 target=2584959970_四叶草发饰_UnknownOutfit2584959970.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\2584959970.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\2584959970_四叶草发饰_UnknownOutfit2584959970.png`
+- [target_exists] type=hat id=2642663739 name_cn=大耳狗耳饰 target=2642663739_大耳狗耳饰_CharSkyKidHornPastryEars.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\2642663739.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\2642663739_大耳狗耳饰_CharSkyKidHornPastryEars.png`
+- [target_exists] type=hat id=2656707950 name_cn=太阳帽 target=2656707950_太阳帽_CharSkyKidHairAP07StrawHat01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\2656707950.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\2656707950_太阳帽_CharSkyKidHairAP07StrawHat01.png`
+- [target_exists] type=hat id=2681575195 name_cn=设计师铅笔 target=2681575195_设计师铅笔_CharSkyKidHornAP22Pencil.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\2681575195.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\2681575195_设计师铅笔_CharSkyKidHornAP22Pencil.png`
+- [target_exists] type=hat id=2710957657 name_cn=迷你鸭发饰 target=2710957657_迷你鸭发饰_UnknownOutfit2710957657.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\2710957657.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\2710957657_迷你鸭发饰_UnknownOutfit2710957657.png`
+- [target_exists] type=hat id=2718540272 name_cn=迁徙季绑带耳罩 target=2718540272_迁徙季绑带耳罩_CharSkyKidHatAP28HairBells.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\2718540272.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\2718540272_迁徙季绑带耳罩_CharSkyKidHatAP28HairBells.png`
+- [target_exists] type=hat id=2832286661 name_cn=向日葵发饰 target=2832286661_向日葵发饰_UnknownOutfit2832286661.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\2832286661.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\2832286661_向日葵发饰_UnknownOutfit2832286661.png`
+- [target_exists] type=hat id=2851189953 name_cn=MBTI天线星星头饰 target=2851189953_MBTI天线星星头饰_UnknownOutfit2851189953.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\2851189953.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\2851189953_MBTI天线星星头饰_UnknownOutfit2851189953.png`
+- [target_exists] type=hat id=2852204993 name_cn=大桔大利 target=2852204993_大桔大利_CharSkyKidHornOrange.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\2852204993.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\2852204993_大桔大利_CharSkyKidHornOrange.png`
+- [target_exists] type=hat id=2915823949 name_cn=寻宝节探宝翎羽帽 target=2915823949_寻宝节探宝翎羽帽_CharSkyKidHatTreasurePirate.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\2915823949.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\2915823949_寻宝节探宝翎羽帽_CharSkyKidHatTreasurePirate.png`
+- [target_exists] type=hat id=2916912976 name_cn=MBTI螺旋星星头饰 target=2916912976_MBTI螺旋星星头饰_CharSkyKidHatPersonalityPCurve.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\2916912976.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\2916912976_MBTI螺旋星星头饰_CharSkyKidHatPersonalityPCurve.png`
+- [target_exists] type=hat id=3096008923 name_cn=花环发饰 target=3096008923_花环发饰_UnknownOutfit3096008923.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\3096008923.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\3096008923_花环发饰_UnknownOutfit3096008923.png`
+- [target_exists] type=hat id=3130864157 name_cn=雪花发夹 target=3130864157_雪花发夹_UnknownOutfit3130864157.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\3130864157.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\3130864157_雪花发夹_UnknownOutfit3130864157.png`
+- [target_exists] type=hat id=3144882392 name_cn=合服同心发饰 target=3144882392_合服同心发饰_UnknownOutfit3144882392.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\3144882392.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\3144882392_合服同心发饰_UnknownOutfit3144882392.png`
+- [target_exists] type=hat id=3169058899 name_cn=热心指路帽 target=3169058899_热心指路帽_UnknownOutfit3169058899.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\3169058899.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\3169058899_热心指路帽_UnknownOutfit3169058899.png`
+- [target_exists] type=hat id=3187411260 name_cn=大耳狗茶杯 target=3187411260_大耳狗茶杯_UnknownOutfit3187411260.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\3187411260.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\3187411260_大耳狗茶杯_UnknownOutfit3187411260.png`
+- [target_exists] type=hat id=3197147422 name_cn=飞蛾发饰 target=3197147422_飞蛾发饰_CharSkyKidHornMothAntenna.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\3197147422.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\3197147422_飞蛾发饰_CharSkyKidHornMothAntenna.png`
+- [target_exists] type=hat id=3217045629 name_cn=万圣节枫叶发饰 target=3217045629_万圣节枫叶发饰_UnknownOutfit3217045629.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\3217045629.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\3217045629_万圣节枫叶发饰_UnknownOutfit3217045629.png`
+- [target_exists] type=hat id=3222069277 name_cn=大耳狗头饰 target=3222069277_大耳狗头饰_CharSkyKidHornPastryMini.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\3222069277.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\3222069277_大耳狗头饰_CharSkyKidHornPastryMini.png`
+- [target_exists] type=hat id=3250808503 name_cn=牛仔帽 target=3250808503_牛仔帽_CharSkyKidHornAP19WesternHat.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\3250808503.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\3250808503_牛仔帽_CharSkyKidHornAP19WesternHat.png`
+- [target_exists] type=hat id=3296834872 name_cn=MBTI护士帽 target=3296834872_MBTI护士帽_UnknownOutfit3296834872.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\3296834872.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\3296834872_MBTI护士帽_UnknownOutfit3296834872.png`
+- [target_exists] type=hat id=3339760965 name_cn=蓝色音符 target=3339760965_蓝色音符_CharSkyKidHornMusicNote02.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\3339760965.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\3339760965_蓝色音符_CharSkyKidHornMusicNote02.png`
+- [target_exists] type=hat id=3474308057 name_cn=玉兔发饰 target=3474308057_玉兔发饰_CharSkyKidHornBunny01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\3474308057.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\3474308057_玉兔发饰_CharSkyKidHornBunny01.png`
+- [target_exists] type=hat id=3494701775 name_cn=遮阳帽 target=3494701775_遮阳帽_CharSkyKidHornSummerHat01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\3494701775.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\3494701775_遮阳帽_CharSkyKidHornSummerHat01.png`
+- [target_exists] type=hat id=3499444951 name_cn=双侧羽毛 target=3499444951_双侧羽毛_CharSkyKidHornAP12DoubleFeather01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\3499444951.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\3499444951_双侧羽毛_CharSkyKidHornAP12DoubleFeather01.png`
+- [target_exists] type=hat id=3542628390 name_cn=莲花发饰 target=3542628390_莲花发饰_CharSkyKidHornAP21Lotus.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\3542628390.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\3542628390_莲花发饰_CharSkyKidHornAP21Lotus.png`
+- [target_exists] type=hat id=3553474908 name_cn=露珠叶子 target=3553474908_露珠叶子_CharSkyKidHornAP19Dew.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\3553474908.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\3553474908_露珠叶子_CharSkyKidHornAP19Dew.png`
+- [target_exists] type=hat id=3724487321 name_cn=绊爱发饰 target=3724487321_绊爱发饰_CharSkyKidHornKizunaAi.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\3724487321.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\3724487321_绊爱发饰_CharSkyKidHornKizunaAi.png`
+- [target_exists] type=hat id=3809442297 name_cn=姆明花环 target=3809442297_姆明花环_CharSkyKidHatAP24Wreath.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\3809442297.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\3809442297_姆明花环_CharSkyKidHatAP24Wreath.png`
+- [target_exists] type=hat id=3810181932 name_cn=水晶心形发饰 target=3810181932_水晶心形发饰_CharSkyKidHatCrystalHearts.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\3810181932.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\3810181932_水晶心形发饰_CharSkyKidHatCrystalHearts.png`
+- [target_exists] type=hat id=3858960511 name_cn=大号蝴蝶结 target=3858960511_大号蝴蝶结_CharSkyKidHatAP24BellRibbon.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\3858960511.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\3858960511_大号蝴蝶结_CharSkyKidHatAP24BellRibbon.png`
+- [target_exists] type=hat id=3894684459 name_cn=蓝色蝴蝶结 target=3894684459_蓝色蝴蝶结_CharSkyKidHatBlueBow.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\3894684459.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\3894684459_蓝色蝴蝶结_CharSkyKidHatBlueBow.png`
+- [target_exists] type=hat id=3899522921 name_cn=侧边绑袜头饰 target=3899522921_侧边绑袜头饰_UnknownOutfit3899522921.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\3899522921.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\3899522921_侧边绑袜头饰_UnknownOutfit3899522921.png`
+- [target_exists] type=hat id=4134419610 name_cn=宴会节粉色毛绒帽 target=4134419610_宴会节粉色毛绒帽_CharSkyKidHatFeastFurHat.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\4134419610.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\4134419610_宴会节粉色毛绒帽_CharSkyKidHatFeastFurHat.png`
+- [target_exists] type=hat id=4176666281 name_cn=自然日海浪帷帽 target=4176666281_自然日海浪帷帽_UnknownOutfit4176666281.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\4176666281.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\4176666281_自然日海浪帷帽_UnknownOutfit4176666281.png`
+- [target_exists] type=hat id=4177943566 name_cn=松果帽子 target=4177943566_松果帽子_CharSkyKidHornAP13AcornHat01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\hat\4177943566.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\hat\4177943566_松果帽子_CharSkyKidHornAP13AcornHat01.png`
+- [target_exists] type=horn id=240329801 name_cn=黄色短纹图腾 target=240329801_黄色短纹图腾_CharSkyKidHornAP25YellowPaint.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\horn\240329801.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\horn\240329801_黄色短纹图腾_CharSkyKidHornAP25YellowPaint.png`
+- [target_exists] type=horn id=343022577 name_cn=红耳机 target=343022577_红耳机_CharSkyKidHornAP04EarMuffs.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\horn\343022577.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\horn\343022577_红耳机_CharSkyKidHornAP04EarMuffs.png`
+- [target_exists] type=horn id=402481655 name_cn=彩虹耳饰 target=402481655_彩虹耳饰_CharSkyKidHornRainbowEarring01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\horn\402481655.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\horn\402481655_彩虹耳饰_CharSkyKidHornRainbowEarring01.png`
+- [target_exists] type=horn id=415201570 name_cn=织光季光球耳坠 target=415201570_织光季光球耳坠_CharSkyKidHornAP29OrbEarring.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\horn\415201570.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\horn\415201570_织光季光球耳坠_CharSkyKidHornAP29OrbEarring.png`
+- [target_exists] type=horn id=465529931 name_cn=圣诞鹿角 target=465529931_圣诞鹿角_CharSkyKidHornElk.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\horn\465529931.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\horn\465529931_圣诞鹿角_CharSkyKidHornElk.png`
+- [target_exists] type=horn id=543767647 name_cn=神鹿祝福头 target=543767647_神鹿祝福头_CharSkyKidHornAP21Deer.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\horn\543767647.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\horn\543767647_神鹿祝福头_CharSkyKidHornAP21Deer.png`
+- [target_exists] type=horn id=632704347 name_cn=双星季冥龙头角 target=632704347_双星季冥龙头角_CharSkyKidHornAP27KrillHorns.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\horn\632704347.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\horn\632704347_双星季冥龙头角_CharSkyKidHornAP27KrillHorns.png`
+- [target_exists] type=horn id=1407984050 name_cn=自然日海灵耳饰 target=1407984050_自然日海灵耳饰_CharSkyKidHornNatureFins.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\horn\1407984050.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\horn\1407984050_自然日海灵耳饰_CharSkyKidHornNatureFins.png`
+- [target_exists] type=horn id=1455441344 name_cn=月亮耳环 target=1455441344_月亮耳环_CharSkyKidHornMoonEarring.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\horn\1455441344.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\horn\1455441344_月亮耳环_CharSkyKidHornMoonEarring.png`
+- [target_exists] type=horn id=1724896208 name_cn=阳光耳环 target=1724896208_阳光耳环_CharSkyKidHornSunnyEarring.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\horn\1724896208.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\horn\1724896208_阳光耳环_CharSkyKidHornSunnyEarring.png`
+- [target_exists] type=horn id=1941670246 name_cn=金鳞耳坠 target=1941670246_金鳞耳坠_CharSkyKidHornDragonEarring.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\horn\1941670246.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\horn\1941670246_金鳞耳坠_CharSkyKidHornDragonEarring.png`
+- [target_exists] type=horn id=2066928294 name_cn=雪人头饰 target=2066928294_雪人头饰_CharSkyKidHornAP09Yeti01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\horn\2066928294.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\horn\2066928294_雪人头饰_CharSkyKidHornAP09Yeti01.png`
+- [target_exists] type=horn id=2098032228 name_cn=飘带耳饰 target=2098032228_飘带耳饰_CharSkyKidHornAP18FabricStrip.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\horn\2098032228.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\horn\2098032228_飘带耳饰_CharSkyKidHornAP18FabricStrip.png`
+- [target_exists] type=horn id=2120438208 name_cn=星月头冠 target=2120438208_星月头冠_CharSkyKidHornAP16MoonStar.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\horn\2120438208.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\horn\2120438208_星月头冠_CharSkyKidHornAP16MoonStar.png`
+- [target_exists] type=horn id=2239648913 name_cn=单边小辫 target=2239648913_单边小辫_CharSkyKidHornAP13Braids01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\horn\2239648913.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\horn\2239648913_单边小辫_CharSkyKidHornAP13Braids01.png`
+- [target_exists] type=horn id=2784731062 name_cn=彩虹耳机 target=2784731062_彩虹耳机_CharSkyKidHornRainbowHeadphones01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\horn\2784731062.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\horn\2784731062_彩虹耳机_CharSkyKidHornRainbowHeadphones01.png`
+- [target_exists] type=horn id=2974245021 name_cn=巫术犄角 target=2974245021_巫术犄角_CharSkyKidHornWithered01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\horn\2974245021.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\horn\2974245021_巫术犄角_CharSkyKidHornWithered01.png`
+- [target_exists] type=horn id=3163931287 name_cn=花憩节葵花耳饰 target=3163931287_花憩节葵花耳饰_CharSkyKidHornBloomSunflowerEarring.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\horn\3163931287.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\horn\3163931287_花憩节葵花耳饰_CharSkyKidHornBloomSunflowerEarring.png`
+- [target_exists] type=horn id=3307772112 name_cn=烟花节耳坠 target=3307772112_烟花节耳坠_CharSkyKidHornFireworkEarring.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\horn\3307772112.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\horn\3307772112_烟花节耳坠_CharSkyKidHornFireworkEarring.png`
+- [target_exists] type=horn id=3622638528 name_cn=网易耳机 target=3622638528_网易耳机_UnknownOutfit3622638528.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\horn\3622638528.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\horn\3622638528_网易耳机_UnknownOutfit3622638528.png`
+- [target_exists] type=horn id=3680499229 name_cn=未穿戴 target=3680499229_未穿戴_CharSkyKidHornNone.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\horn\3680499229.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\horn\3680499229_未穿戴_CharSkyKidHornNone.png`
+- [target_exists] type=horn id=3840286276 name_cn=青鸟季羽毛耳罩 target=3840286276_青鸟季羽毛耳罩_CharSkyKidHornAP26EarMuff.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\horn\3840286276.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\horn\3840286276_青鸟季羽毛耳罩_CharSkyKidHornAP26EarMuff.png`
+- [target_exists] type=horn id=3886634356 name_cn=魔法季耳坠 target=3886634356_魔法季耳坠_CharSkyKidHornAP06Tassel.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\horn\3886634356.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\horn\3886634356_魔法季耳坠_CharSkyKidHornAP06Tassel.png`
+- [target_exists] type=horn id=4144878506 name_cn=双星季海牛双耳 target=4144878506_双星季海牛双耳_CharSkyKidHornAP27ManateeFins.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\horn\4144878506.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\horn\4144878506_双星季海牛双耳_CharSkyKidHornAP27ManateeFins.png`
+- [target_exists] type=horn id=4201698142 name_cn=兽牙耳饰 target=4201698142_兽牙耳饰_CharSkyKidHornAP18Tusk.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\horn\4201698142.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\horn\4201698142_兽牙耳饰_CharSkyKidHornAP18Tusk.png`
+- [target_exists] type=horn id=4281186011 name_cn=彩虹耳坠 target=4281186011_彩虹耳坠_CharSkyKidHornRainbowTassel01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\horn\4281186011.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\horn\4281186011_彩虹耳坠_CharSkyKidHornRainbowTassel01.png`
+- [target_exists] type=mask id=377387846 name_cn=胡鸟面具 target=377387846_胡鸟面具_CharSkyKidMaskAP09Pigeon01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\377387846.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\377387846_胡鸟面具_CharSkyKidMaskAP09Pigeon01.png`
+- [target_exists] type=mask id=378937945 name_cn=花钿面具 target=378937945_花钿面具_CharSkyKidMaskAP04Child.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\378937945.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\378937945_花钿面具_CharSkyKidMaskAP04Child.png`
+- [target_exists] type=mask id=570479295 name_cn=扁嘴雀面 target=570479295_扁嘴雀面_CharSkyKidMaskAP05Musician01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\570479295.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\570479295_扁嘴雀面_CharSkyKidMaskAP05Musician01.png`
+- [target_exists] type=mask id=576463963 name_cn=白色面罩 target=576463963_白色面罩_CharSkyKidMaskBandana.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\576463963.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\576463963_白色面罩_CharSkyKidMaskBandana.png`
+- [target_exists] type=mask id=685288461 name_cn=全脸面具 target=685288461_全脸面具_CharSkyKidMaskSmoke.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\685288461.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\685288461_全脸面具_CharSkyKidMaskSmoke.png`
+- [target_exists] type=mask id=829098419 name_cn=氧气面具 target=829098419_氧气面具_UnknownOutfit829098419.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\829098419.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\829098419_氧气面具_UnknownOutfit829098419.png`
+- [target_exists] type=mask id=838868770 name_cn=黄眉企鹅面 target=838868770_黄眉企鹅面_CharSkyKidMaskAP14LongTufts01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\838868770.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\838868770_黄眉企鹅面_CharSkyKidMaskAP14LongTufts01.png`
+- [target_exists] type=mask id=863399530 name_cn=竖纹面具 target=863399530_竖纹面具_CharSkyKidMaskAP10MaskD01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\863399530.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\863399530_竖纹面具_CharSkyKidMaskAP10MaskD01.png`
+- [target_exists] type=mask id=874165952 name_cn=狼蛛面具 target=874165952_狼蛛面具_CharSkyKidMaskAP08Spider.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\874165952.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\874165952_狼蛛面具_CharSkyKidMaskAP08Spider.png`
+- [target_exists] type=mask id=968949049 name_cn=树枝面具 target=968949049_树枝面具_CharSkyKidMaskAP10Sticks01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\968949049.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\968949049_树枝面具_CharSkyKidMaskAP10Sticks01.png`
+- [target_exists] type=mask id=1040588703 name_cn=峡湾企鹅面 target=1040588703_峡湾企鹅面_CharSkyKidMaskAP14Determined01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\1040588703.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\1040588703_峡湾企鹅面_CharSkyKidMaskAP14Determined01.png`
+- [target_exists] type=mask id=1157549055 name_cn=氧气面具 target=1157549055_氧气面具_UnknownOutfit1157549055.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\1157549055.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\1157549055_氧气面具_UnknownOutfit1157549055.png`
+- [target_exists] type=mask id=1227125760 name_cn=红兔面具 target=1227125760_红兔面具_CharSkyKidMaskAP09Rabbit01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\1227125760.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\1227125760_红兔面具_CharSkyKidMaskAP09Rabbit01.png`
+- [target_exists] type=mask id=1304488902 name_cn=颊纹三角面 target=1304488902_颊纹三角面_CharSkyKidMaskAPDefault.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\1304488902.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\1304488902_颊纹三角面_CharSkyKidMaskAPDefault.png`
+- [target_exists] type=mask id=1453662570 name_cn=绑绳胡须 target=1453662570_绑绳胡须_CharSkyKidMaskAP06WizardBeard.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\1453662570.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\1453662570_绑绳胡须_CharSkyKidMaskAP06WizardBeard.png`
+- [target_exists] type=mask id=1464727579 name_cn=鎏金面纱 target=1464727579_鎏金面纱_CharSkyKidMaskAP06VeilB.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\1464727579.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\1464727579_鎏金面纱_CharSkyKidMaskAP06VeilB.png`
+- [target_exists] type=mask id=1481505198 name_cn=流苏面纱 target=1481505198_流苏面纱_CharSkyKidMaskAP06VeilA.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\1481505198.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\1481505198_流苏面纱_CharSkyKidMaskAP06VeilA.png`
+- [target_exists] type=mask id=1803698272 name_cn=蝙蝠面具 target=1803698272_蝙蝠面具_CharSkyKidMaskAP08Bat.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\1803698272.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\1803698272_蝙蝠面具_CharSkyKidMaskAP08Bat.png`
+- [target_exists] type=mask id=1804120909 name_cn=凤凰面具 target=1804120909_凤凰面具_CharSkyKidMaskAP09Phoenix01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\1804120909.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\1804120909_凤凰面具_CharSkyKidMaskAP09Phoenix01.png`
+- [target_exists] type=mask id=1837529177 name_cn=弯喙面具 target=1837529177_弯喙面具_CharSkyKidMaskAPMerchant01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\1837529177.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\1837529177_弯喙面具_CharSkyKidMaskAPMerchant01.png`
+- [target_exists] type=mask id=1841716599 name_cn=海龟面具 target=1841716599_海龟面具_CharSkyKidMaskAP08Turtle.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\1841716599.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\1841716599_海龟面具_CharSkyKidMaskAP08Turtle.png`
+- [target_exists] type=mask id=1884179272 name_cn=三角面具 target=1884179272_三角面具_CharSkyKidMaskAP03D.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\1884179272.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\1884179272_三角面具_CharSkyKidMaskAP03D.png`
+- [target_exists] type=mask id=1900956891 name_cn=侠者面具 target=1900956891_侠者面具_CharSkyKidMaskAP03E.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\1900956891.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\1900956891_侠者面具_CharSkyKidMaskAP03E.png`
+- [target_exists] type=mask id=1917305945 name_cn=泪滴面具 target=1917305945_泪滴面具_CharSkyKidMaskAP10MaskC01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\1917305945.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\1917305945_泪滴面具_CharSkyKidMaskAP10MaskC01.png`
+- [target_exists] type=mask id=1917734510 name_cn=倒三角面具 target=1917734510_倒三角面具_CharSkyKidMaskAP03F.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\1917734510.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\1917734510_倒三角面具_CharSkyKidMaskAP03F.png`
+- [target_exists] type=mask id=1968067367 name_cn=涂鸦面具 target=1968067367_涂鸦面具_CharSkyKidMaskAP03A.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\1968067367.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\1968067367_涂鸦面具_CharSkyKidMaskAP03A.png`
+- [target_exists] type=mask id=1975317361 name_cn=阿努比斯 target=1975317361_阿努比斯_CharSkyKidMaskAP08Wolf.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\1975317361.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\1975317361_阿努比斯_CharSkyKidMaskAP08Wolf.png`
+- [target_exists] type=mask id=1984844986 name_cn=条纹白面具 target=1984844986_条纹白面具_CharSkyKidMaskAP03B.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\1984844986.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\1984844986_条纹白面具_CharSkyKidMaskAP03B.png`
+- [target_exists] type=mask id=2001622605 name_cn=泪痣白面具 target=2001622605_泪痣白面具_CharSkyKidMaskAP03C.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\2001622605.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\2001622605_泪痣白面具_CharSkyKidMaskAP03C.png`
+- [target_exists] type=mask id=2040915884 name_cn=红鸟脸面具 target=2040915884_红鸟脸面具_CharSkyKidMaskAP09Quail01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\2040915884.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\2040915884_红鸟脸面具_CharSkyKidMaskAP09Quail01.png`
+- [target_exists] type=mask id=2228385984 name_cn=老爷爷面具 target=2228385984_老爷爷面具_CharSkyKidMaskAP07ThickBrows.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\2228385984.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\2228385984_老爷爷面具_CharSkyKidMaskAP07ThickBrows.png`
+- [target_exists] type=mask id=2256279494 name_cn=企鹅小丑面 target=2256279494_企鹅小丑面_CharSkyKidMaskAP14Sad01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\2256279494.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\2256279494_企鹅小丑面_CharSkyKidMaskAP14Sad01.png`
+- [target_exists] type=mask id=2479708305 name_cn=白胡子面具 target=2479708305_白胡子面具_CharSkyKidMaskAP04Beard.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\2479708305.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\2479708305_白胡子面具_CharSkyKidMaskAP04Beard.png`
+- [target_exists] type=mask id=2535142832 name_cn=牛头面具 target=2535142832_牛头面具_CharSkyKidMaskAP02Bull01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\2535142832.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\2535142832_牛头面具_CharSkyKidMaskAP02Bull01.png`
+- [target_exists] type=mask id=2539746779 name_cn=队长面具 target=2539746779_队长面具_CharSkyKidMaskAP10QuestGiver01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\2539746779.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\2539746779_队长面具_CharSkyKidMaskAP10QuestGiver01.png`
+- [target_exists] type=mask id=2580070469 name_cn=飞鸟面具 target=2580070469_飞鸟面具_CharSkyKidMaskAPDirector01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\2580070469.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\2580070469_飞鸟面具_CharSkyKidMaskAPDirector01.png`
+- [target_exists] type=mask id=2699133379 name_cn=八字胡子 target=2699133379_八字胡子_CharSkyKidMaskAP04Mustache.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\2699133379.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\2699133379_八字胡子_CharSkyKidMaskAP04Mustache.png`
+- [target_exists] type=mask id=2726619261 name_cn=螃蟹面具 target=2726619261_螃蟹面具_CharSkyKidMaskAP02Crab01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\2726619261.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\2726619261_螃蟹面具_CharSkyKidMaskAP02Crab01.png`
+- [target_exists] type=mask id=2810531591 name_cn=石狮面具 target=2810531591_石狮面具_CharSkyKidMaskAP08Lion.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\2810531591.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\2810531591_石狮面具_CharSkyKidMaskAP08Lion.png`
+- [target_exists] type=mask id=2828771153 name_cn=帽带企鹅面 target=2828771153_帽带企鹅面_CharSkyKidMaskAP14Surprised01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\2828771153.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\2828771153_帽带企鹅面_CharSkyKidMaskAP14Surprised01.png`
+- [target_exists] type=mask id=2954671753 name_cn=矮人面具 target=2954671753_矮人面具_CharSkyKidMaskBasicQ.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\2954671753.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\2954671753_矮人面具_CharSkyKidMaskBasicQ.png`
+- [target_exists] type=mask id=2971069819 name_cn=创口贴面 target=2971069819_创口贴面_CharSkyKidMaskAP10MaskA01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\2971069819.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\2971069819_创口贴面_CharSkyKidMaskAP10MaskA01.png`
+- [target_exists] type=mask id=3095923099 name_cn=宝石面具 target=3095923099_宝石面具_CharSkyKidMaskAP04Adult.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\3095923099.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\3095923099_宝石面具_CharSkyKidMaskAP04Adult.png`
+- [target_exists] type=mask id=3107843108 name_cn=黄鼠狼面具 target=3107843108_黄鼠狼面具_CharSkyKidMaskAP02Weasel01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\3107843108.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\3107843108_黄鼠狼面具_CharSkyKidMaskAP02Weasel01.png`
+- [target_exists] type=mask id=3129801434 name_cn=直线图腾面 target=3129801434_直线图腾面_CharSkyKidMaskAP16Fire.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\3129801434.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\3129801434_直线图腾面_CharSkyKidMaskAP16Fire.png`
+- [target_exists] type=mask id=3367308484 name_cn=三角面具 target=3367308484_三角面具_CharSkyKidMaskAP10MaskB01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\3367308484.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\3367308484_三角面具_CharSkyKidMaskAP10MaskB01.png`
+- [target_exists] type=mask id=3456549768 name_cn=蒙面护具 target=3456549768_蒙面护具_CharSkyKidMaskAP06Scarf.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\3456549768.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\3456549768_蒙面护具_CharSkyKidMaskAP06Scarf.png`
+- [target_exists] type=mask id=3476360592 name_cn=双辫胡子 target=3476360592_双辫胡子_CharSkyKidMaskAP13BraidedBeard01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\3476360592.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\3476360592_双辫胡子_CharSkyKidMaskAP13BraidedBeard01.png`
+- [target_exists] type=mask id=3555166118 name_cn=金翅鸟面 target=3555166118_金翅鸟面_CharSkyKidMaskAP02Bird01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\3555166118.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\3555166118_金翅鸟面_CharSkyKidMaskAP02Bird01.png`
+- [target_exists] type=mask id=3656368045 name_cn=青蛙面具 target=3656368045_青蛙面具_CharSkyKidMaskAP11Frog01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\3656368045.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\3656368045_青蛙面具_CharSkyKidMaskAP11Frog01.png`
+- [target_exists] type=mask id=3663390882 name_cn=初始面具 target=3663390882_初始面具_CharSkyKidMaskBasic.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\3663390882.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\3663390882_初始面具_CharSkyKidMaskBasic.png`
+- [target_exists] type=mask id=3694334425 name_cn=独眼面具 target=3694334425_独眼面具_CharSkyKidMaskAP10Eyepatch01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\3694334425.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\3694334425_独眼面具_CharSkyKidMaskAP10Eyepatch01.png`
+- [target_exists] type=mask id=3709738516 name_cn=双痕面具 target=3709738516_双痕面具_CharSkyKidMaskAP13ScarB01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\3709738516.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\3709738516_双痕面具_CharSkyKidMaskAP13ScarB01.png`
+- [target_exists] type=mask id=3716657324 name_cn=长嘴鸟面具 target=3716657324_长嘴鸟面具_CharSkyKidMaskAPActor01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\3716657324.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\3716657324_长嘴鸟面具_CharSkyKidMaskAPActor01.png`
+- [target_exists] type=mask id=3749509272 name_cn=蓝企鹅面 target=3749509272_蓝企鹅面_CharSkyKidMaskAP14Happy01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\3749509272.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\3749509272_蓝企鹅面_CharSkyKidMaskAP14Happy01.png`
+- [target_exists] type=mask id=3803802524 name_cn=络腮胡面具 target=3803802524_络腮胡面具_CharSkyKidMaskAP13FullBeard01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\3803802524.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\3803802524_络腮胡面具_CharSkyKidMaskAP13FullBeard01.png`
+- [target_exists] type=mask id=3854957370 name_cn=破碎面具 target=3854957370_破碎面具_CharSkyKidMaskAP13Cracked01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\3854957370.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\3854957370_破碎面具_CharSkyKidMaskAP13Cracked01.png`
+- [target_exists] type=mask id=3965413610 name_cn=暗花面具 target=3965413610_暗花面具_UnknownOutfit3965413610.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\3965413610.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\3965413610_暗花面具_UnknownOutfit3965413610.png`
+- [target_exists] type=mask id=3979589429 name_cn=环企鹅面 target=3979589429_环企鹅面_CharSkyKidMaskAP14Focused01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\3979589429.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\3979589429_环企鹅面_CharSkyKidMaskAP14Focused01.png`
+- [target_exists] type=mask id=4228619598 name_cn=狐狸面具 target=4228619598_狐狸面具_CharSkyKidMaskAP02Fox01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\mask\4228619598.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\mask\4228619598_狐狸面具_CharSkyKidMaskAP02Fox01.png`
+- [target_exists] type=neck id=111442902 name_cn=毛绒领子 target=111442902_毛绒领子_CharSkyKidNeckAP12Scales01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\111442902.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\111442902_毛绒领子_CharSkyKidNeckAP12Scales01.png`
+- [target_exists] type=neck id=148607714 name_cn=圣诞领结 target=148607714_圣诞领结_CharSkyKidNeckXmas.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\148607714.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\148607714_圣诞领结_CharSkyKidNeckXmas.png`
+- [target_exists] type=neck id=241955936 name_cn=归巢季项链 target=241955936_归巢季项链_CharSkyKidNeckAP20Pendant.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\241955936.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\241955936_归巢季项链_CharSkyKidNeckAP20Pendant.png`
+- [target_exists] type=neck id=268594609 name_cn=圣岛季项链 target=268594609_圣岛季项链_CharSkyKidNeckAP07Pendant.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\268594609.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\268594609_圣岛季项链_CharSkyKidNeckAP07Pendant.png`
+- [target_exists] type=neck id=348351073 name_cn=表演季项链 target=348351073_表演季项链_CharSkyKidNeckAP14Pendant.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\348351073.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\348351073_表演季项链_CharSkyKidNeckAP14Pendant.png`
+- [target_exists] type=neck id=388197051 name_cn=狂欢季项链 target=388197051_狂欢季项链_CharSkyKidNeckAP30Pendant.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\388197051.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\388197051_狂欢季项链_CharSkyKidNeckAP30Pendant.png`
+- [target_exists] type=neck id=472119629 name_cn=兔子尾巴 target=472119629_兔子尾巴_CharSkyKidTailMoonlightRabbit.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\472119629.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\472119629_兔子尾巴_CharSkyKidTailMoonlightRabbit.png`
+- [target_exists] type=neck id=508053549 name_cn=幽灵肩饰 target=508053549_幽灵肩饰_CharSkyKidNeckAP24Arms.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\508053549.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\508053549_幽灵肩饰_CharSkyKidNeckAP24Arms.png`
+- [target_exists] type=neck id=543336463 name_cn=粉色大领结 target=543336463_粉色大领结_CharSkyKidNeckAP24OnionRibbon.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\543336463.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\543336463_粉色大领结_CharSkyKidNeckAP24OnionRibbon.png`
+- [target_exists] type=neck id=549282393 name_cn=九色鹿项链 target=549282393_九色鹿项链_CharSkyKidNeckAP21Pendant.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\549282393.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\549282393_九色鹿项链_CharSkyKidNeckAP21Pendant.png`
+- [target_exists] type=neck id=637137758 name_cn=筑巢季项链 target=637137758_筑巢季项链_CharSkyKidNeckAP22Pendant.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\637137758.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\637137758_筑巢季项链_CharSkyKidNeckAP22Pendant.png`
+- [target_exists] type=neck id=735408670 name_cn=寻宝节海盗蟹肩饰 target=735408670_寻宝节海盗蟹肩饰_CharSkyKidNeckCrabBandana.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\735408670.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\735408670_寻宝节海盗蟹肩饰_CharSkyKidNeckCrabBandana.png`
+- [target_exists] type=neck id=746070101 name_cn=夜行季项链 target=746070101_夜行季项链_CharSkyKidNeckAP18Pendant.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\746070101.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\746070101_夜行季项链_CharSkyKidNeckAP18Pendant.png`
+- [target_exists] type=neck id=801960077 name_cn=集结季项链 target=801960077_集结季项链_CharSkyKidNeckAP10Pendant.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\801960077.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\801960077_集结季项链_CharSkyKidNeckAP10Pendant.png`
+- [target_exists] type=neck id=1031539147 name_cn=双星季项链 target=1031539147_双星季项链_CharSkyKidNeckAP27Pendant.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\1031539147.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\1031539147_双星季项链_CharSkyKidNeckAP27Pendant.png`
+- [target_exists] type=neck id=1032801203 name_cn=风行季项链 target=1032801203_风行季项链_CharSkyKidNeckAP12Pendant.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\1032801203.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\1032801203_风行季项链_CharSkyKidNeckAP12Pendant.png`
+- [target_exists] type=neck id=1096380139 name_cn=梦想季项链 target=1096380139_梦想季项链_CharSkyKidNeckAP09Pendant.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\1096380139.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\1096380139_梦想季项链_CharSkyKidNeckAP09Pendant.png`
+- [target_exists] type=neck id=1178170170 name_cn=预言季项链 target=1178170170_预言季项链_CharSkyKidNeckAP08Pendant.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\1178170170.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\1178170170_预言季项链_CharSkyKidNeckAP08Pendant.png`
+- [target_exists] type=neck id=1271596580 name_cn=狐狸吊坠 target=1271596580_狐狸吊坠_CharSkyKidNeckAP11Pendant.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\1271596580.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\1271596580_狐狸吊坠_CharSkyKidNeckAP11Pendant.png`
+- [target_exists] type=neck id=1274410097 name_cn=宴会围巾 target=1274410097_宴会围巾_CharSkyKidNeckWinterScarf01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\1274410097.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\1274410097_宴会围巾_CharSkyKidNeckWinterScarf01.png`
+- [target_exists] type=neck id=1387420248 name_cn=迁徙季项链 target=1387420248_迁徙季项链_CharSkyKidNeckAP28Pendant.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\1387420248.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\1387420248_迁徙季项链_CharSkyKidNeckAP28Pendant.png`
+- [target_exists] type=neck id=1508808346 name_cn=万圣节黑猫尾巴 target=1508808346_万圣节黑猫尾巴_UnknownOutfit1508808346.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\1508808346.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\1508808346_万圣节黑猫尾巴_UnknownOutfit1508808346.png`
+- [target_exists] type=neck id=1535462337 name_cn=双星季海牛尾巴 target=1535462337_双星季海牛尾巴_CharSkyKidTailAP27ManateeTail.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\1535462337.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\1535462337_双星季海牛尾巴_CharSkyKidTailAP27ManateeTail.png`
+- [target_exists] type=neck id=1539087887 name_cn=黑色领结 target=1539087887_黑色领结_CharSkyKidNeckAP07BowTie.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\1539087887.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\1539087887_黑色领结_CharSkyKidNeckAP07BowTie.png`
+- [target_exists] type=neck id=1557749105 name_cn=系结围巾 target=1557749105_系结围巾_CharSkyKidNeckAP17Scarf.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\1557749105.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\1557749105_系结围巾_CharSkyKidNeckAP17Scarf.png`
+- [target_exists] type=neck id=1861774843 name_cn=金灰围脖 target=1861774843_金灰围脖_CharSkyKidNeckAP17Sash.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\1861774843.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\1861774843_金灰围脖_CharSkyKidNeckAP17Sash.png`
+- [target_exists] type=neck id=1885187190 name_cn=红色领结 target=1885187190_红色领结_UnknownOutfit1885187190.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\1885187190.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\1885187190_红色领结_UnknownOutfit1885187190.png`
+- [target_exists] type=neck id=1962184054 name_cn=归属季项链 target=1962184054_归属季项链_CharSkyKidNeckAP04Pendant.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\1962184054.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\1962184054_归属季项链_CharSkyKidNeckAP04Pendant.png`
+- [target_exists] type=neck id=1976641388 name_cn=拾光季项链 target=1976641388_拾光季项链_CharSkyKidNeckAP19Pendant.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\1976641388.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\1976641388_拾光季项链_CharSkyKidNeckAP19Pendant.png`
+- [target_exists] type=neck id=2018127955 name_cn=优雅领巾 target=2018127955_优雅领巾_CharSkyKidNeckBow.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\2018127955.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\2018127955_优雅领巾_CharSkyKidNeckBow.png`
+- [target_exists] type=neck id=2049250562 name_cn=浪花丝巾 target=2049250562_浪花丝巾_CharSkyKidNeckOceanScarf.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\2049250562.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\2049250562_浪花丝巾_CharSkyKidNeckOceanScarf.png`
+- [target_exists] type=neck id=2190506520 name_cn=海龟肩饰 target=2190506520_海龟肩饰_CharSkyKidNeckSeaTurtle01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\2190506520.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\2190506520_海龟肩饰_CharSkyKidNeckSeaTurtle01.png`
+- [target_exists] type=neck id=2304273623 name_cn=欧若拉季项链 target=2304273623_欧若拉季项链_CharSkyKidNeckAP16Pendant.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\2304273623.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\2304273623_欧若拉季项链_CharSkyKidNeckAP16Pendant.png`
+- [target_exists] type=neck id=2364036392 name_cn=破晓季项链 target=2364036392_破晓季项链_CharSkyKidNeckAP15Pendant.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\2364036392.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\2364036392_破晓季项链_CharSkyKidNeckAP15Pendant.png`
+- [target_exists] type=neck id=2386007621 name_cn=彩染季项链 target=2386007621_彩染季项链_CharSkyKidNeckAP25Pendant.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\2386007621.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\2386007621_彩染季项链_CharSkyKidNeckAP25Pendant.png`
+- [target_exists] type=neck id=2407281930 name_cn=黑色领巾 target=2407281930_黑色领巾_UnknownOutfit2407281930.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\2407281930.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\2407281930_黑色领巾_UnknownOutfit2407281930.png`
+- [target_exists] type=neck id=2513756879 name_cn=二重季项链 target=2513756879_二重季项链_CharSkyKidNeckAP23Pendant.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\2513756879.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\2513756879_二重季项链_CharSkyKidNeckAP23Pendant.png`
+- [target_exists] type=neck id=2521694302 name_cn=必胜客纪念围巾 target=2521694302_必胜客纪念围巾_UnknownOutfit2521694302.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\2521694302.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\2521694302_必胜客纪念围巾_UnknownOutfit2521694302.png`
+- [target_exists] type=neck id=2822050914 name_cn=潜海季项链 target=2822050914_潜海季项链_UnknownOutfit2822050914.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\2822050914.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\2822050914_潜海季项链_UnknownOutfit2822050914.png`
+- [target_exists] type=neck id=2852268102 name_cn=绅士领结 target=2852268102_绅士领结_CharSkyKidNeckAP11Ascot01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\2852268102.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\2852268102_绅士领结_CharSkyKidNeckAP11Ascot01.png`
+- [target_exists] type=neck id=2862044650 name_cn=双星季冥龙尾巴 target=2862044650_双星季冥龙尾巴_CharSkyKidTailAP27KrillTail.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\2862044650.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\2862044650_双星季冥龙尾巴_CharSkyKidTailAP27KrillTail.png`
+- [target_exists] type=neck id=2998588256 name_cn=毛围领 target=2998588256_毛围领_CharSkyKidNeckAP18FluffyRuff.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\2998588256.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\2998588256_毛围领_CharSkyKidNeckAP18FluffyRuff.png`
+- [target_exists] type=neck id=3076646648 name_cn=魔法季项链 target=3076646648_魔法季项链_CharSkyKidNeckAP06Pendant.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\3076646648.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\3076646648_魔法季项链_CharSkyKidNeckAP06Pendant.png`
+- [target_exists] type=neck id=3081926749 name_cn=水母肩饰 target=3081926749_水母肩饰_CharSkyKidNeckJellyfish01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\3081926749.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\3081926749_水母肩饰_CharSkyKidNeckJellyfish01.png`
+- [target_exists] type=neck id=3097983121 name_cn=织光季项链 target=3097983121_织光季项链_CharSkyKidNeckAP29Pendant.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\3097983121.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\3097983121_织光季项链_CharSkyKidNeckAP29Pendant.png`
+- [target_exists] type=neck id=3216608471 name_cn=姆明季铃铛 target=3216608471_姆明季铃铛_CharSkyKidNeckAP24Bell.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\3216608471.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\3216608471_姆明季铃铛_CharSkyKidNeckAP24Bell.png`
+- [target_exists] type=neck id=3335305759 name_cn=史力奇围巾 target=3335305759_史力奇围巾_CharSkyKidNeckAP24TriangleScarf.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\3335305759.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\3335305759_史力奇围巾_CharSkyKidNeckAP24TriangleScarf.png`
+- [target_exists] type=neck id=3366453218 name_cn=螃蟹肩饰 target=3366453218_螃蟹肩饰_CharSkyKidNeckAP15Crab01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\3366453218.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\3366453218_螃蟹肩饰_CharSkyKidNeckAP15Crab01.png`
+- [target_exists] type=neck id=3424072038 name_cn=追忆季项链 target=3424072038_追忆季项链_CharSkyKidNeckAP17Pendant.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\3424072038.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\3424072038_追忆季项链_CharSkyKidNeckAP17Pendant.png`
+- [target_exists] type=neck id=3546169335 name_cn=姆明尾巴 target=3546169335_姆明尾巴_CharSkyKidTailAP24Classic.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\3546169335.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\3546169335_姆明尾巴_CharSkyKidTailAP24Classic.png`
+- [target_exists] type=neck id=3594119491 name_cn=音韵季项链 target=3594119491_音韵季项链_CharSkyKidNeckAP01Pendant.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\3594119491.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\3594119491_音韵季项链_CharSkyKidNeckAP01Pendant.png`
+- [target_exists] type=neck id=3624197084 name_cn=姆明季项链 target=3624197084_姆明季项链_CharSkyKidNeckAP24Pendant.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\3624197084.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\3624197084_姆明季项链_CharSkyKidNeckAP24Pendant.png`
+- [target_exists] type=neck id=3759684304 name_cn=大耳狗领结 target=3759684304_大耳狗领结_UnknownOutfit3759684304.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\3759684304.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\3759684304_大耳狗领结_UnknownOutfit3759684304.png`
+- [target_exists] type=neck id=3800884691 name_cn=未穿戴 target=3800884691_未穿戴_CharSkyKidNeckNone.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\3800884691.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\3800884691_未穿戴_CharSkyKidNeckNone.png`
+- [target_exists] type=neck id=3830947937 name_cn=姆明季卡围巾 target=3830947937_姆明季卡围巾_CharSkyKidNeckAP24StripesScarf.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\3830947937.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\3830947937_姆明季卡围巾_CharSkyKidNeckAP24StripesScarf.png`
+- [target_exists] type=neck id=3838528540 name_cn=向日葵领巾 target=3838528540_向日葵领巾_UnknownOutfit3838528540.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\3838528540.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\3838528540_向日葵领巾_UnknownOutfit3838528540.png`
+- [target_exists] type=neck id=3911363147 name_cn=克里尔领带 target=3911363147_克里尔领带_CharSkyKidNeckKrillTie.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\3911363147.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\3911363147_克里尔领带_CharSkyKidNeckKrillTie.png`
+- [target_exists] type=neck id=3991464090 name_cn=青鸟季项链 target=3991464090_青鸟季项链_CharSkyKidNeckAP26Pendant.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\3991464090.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\3991464090_青鸟季项链_CharSkyKidNeckAP26Pendant.png`
+- [target_exists] type=neck id=4243195909 name_cn=海螺项链 target=4243195909_海螺项链_CharSkyKidNeckOcean01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\neck\4243195909.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\neck\4243195909_海螺项链_CharSkyKidNeckOcean01.png`
+- [target_exists] type=prop id=15959877 name_cn=宴会节小冰桌子 target=15959877_宴会节小冰桌子_UnknownOutfit15959877.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\15959877.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\15959877_宴会节小冰桌子_UnknownOutfit15959877.png`
+- [target_exists] type=prop id=31683673 name_cn=台式钢琴 target=31683673_台式钢琴_UnknownOutfit31683673.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\31683673.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\31683673_台式钢琴_UnknownOutfit31683673.png`
+- [target_exists] type=prop id=90660037 name_cn=音韵旗帜 target=90660037_音韵旗帜_UnknownOutfit90660037.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\90660037.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\90660037_音韵旗帜_UnknownOutfit90660037.png`
+- [target_exists] type=prop id=92994870 name_cn=茶杯 target=92994870_茶杯_CharSkyKidPropTeaBath.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\92994870.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\92994870_茶杯_CharSkyKidPropTeaBath.png`
+- [target_exists] type=prop id=94900427 name_cn=石制蜡烛架 target=94900427_石制蜡烛架_UnknownOutfit94900427.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\94900427.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\94900427_石制蜡烛架_UnknownOutfit94900427.png`
+- [target_exists] type=prop id=119790202 name_cn=树枝艺术吊 target=119790202_树枝艺术吊_UnknownOutfit119790202.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\119790202.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\119790202_树枝艺术吊_UnknownOutfit119790202.png`
+- [target_exists] type=prop id=120659421 name_cn=猫咪背饰 target=120659421_猫咪背饰_UnknownOutfit120659421.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\120659421.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\120659421_猫咪背饰_UnknownOutfit120659421.png`
+- [target_exists] type=prop id=134220884 name_cn=万圣节谜题宝箱 target=134220884_万圣节谜题宝箱_UnknownOutfit134220884.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\134220884.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\134220884_万圣节谜题宝箱_UnknownOutfit134220884.png`
+- [target_exists] type=prop id=135173365 name_cn=原木茶桌 target=135173365_原木茶桌_UnknownOutfit135173365.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\135173365.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\135173365_原木茶桌_UnknownOutfit135173365.png`
+- [target_exists] type=prop id=174990797 name_cn=茶几长桌 target=174990797_茶几长桌_UnknownOutfit174990797.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\174990797.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\174990797_茶几长桌_UnknownOutfit174990797.png`
+- [target_exists] type=prop id=179847918 name_cn=财富日八音盒 target=179847918_财富日八音盒_CharSkyKidPropFortuneCarousel.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\179847918.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\179847918_财富日八音盒_CharSkyKidPropFortuneCarousel.png`
+- [target_exists] type=prop id=191494937 name_cn=茶几圆桌 target=191494937_茶几圆桌_UnknownOutfit191494937.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\191494937.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\191494937_茶几圆桌_UnknownOutfit191494937.png`
+- [target_exists] type=prop id=250062849 name_cn=迁徙季铃铛摆具 target=250062849_迁徙季铃铛摆具_UnknownOutfit250062849.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\250062849.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\250062849_迁徙季铃铛摆具_UnknownOutfit250062849.png`
+- [target_exists] type=prop id=313507026 name_cn=火炉 target=313507026_火炉_UnknownOutfit313507026.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\313507026.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\313507026_火炉_UnknownOutfit313507026.png`
+- [target_exists] type=prop id=322796797 name_cn=宴会节冰凳子 target=322796797_宴会节冰凳子_UnknownOutfit322796797.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\322796797.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\322796797_宴会节冰凳子_UnknownOutfit322796797.png`
+- [target_exists] type=prop id=334772634 name_cn=织光季剑笛乐器 target=334772634_织光季剑笛乐器_CharSkyKidPropAP29Piccolo.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\334772634.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\334772634_织光季剑笛乐器_CharSkyKidPropAP29Piccolo.png`
+- [target_exists] type=prop id=349632547 name_cn=Sky放置气球 target=349632547_Sky放置气球_CharSkyKidPropSkyBalloon.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\349632547.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\349632547_Sky放置气球_CharSkyKidPropSkyBalloon.png`
+- [target_exists] type=prop id=396560731 name_cn=长笛 target=396560731_长笛_CharSkyKidPropAP03Flute01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\396560731.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\396560731_长笛_CharSkyKidPropAP03Flute01.png`
+- [target_exists] type=prop id=399957901 name_cn=木琴 target=399957901_木琴_CharSkyKidPropAP05Xylophone.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\399957901.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\399957901_木琴_CharSkyKidPropAP05Xylophone.png`
+- [target_exists] type=prop id=400728495 name_cn=典雅花瓶 target=400728495_典雅花瓶_UnknownOutfit400728495.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\400728495.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\400728495_典雅花瓶_UnknownOutfit400728495.png`
+- [target_exists] type=prop id=445114499 name_cn=音韵吉他 target=445114499_音韵吉他_CharSkyKidPropAP04Guitar02.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\445114499.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\445114499_音韵吉他_CharSkyKidPropAP04Guitar02.png`
+- [target_exists] type=prop id=448440286 name_cn=萨克斯 target=448440286_萨克斯_UnknownOutfit448440286.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\448440286.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\448440286_萨克斯_UnknownOutfit448440286.png`
+- [target_exists] type=prop id=472085675 name_cn=球赛礼包 target=472085675_球赛礼包_UnknownOutfit472085675.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\472085675.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\472085675_球赛礼包_UnknownOutfit472085675.png`
+- [target_exists] type=prop id=478645060 name_cn=宴会节拱形冰块 target=478645060_宴会节拱形冰块_UnknownOutfit478645060.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\478645060.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\478645060_宴会节拱形冰块_UnknownOutfit478645060.png`
+- [target_exists] type=prop id=492045003 name_cn=运动会冰晶滑雪板 target=492045003_运动会冰晶滑雪板_UnknownOutfit492045003.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\492045003.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\492045003_运动会冰晶滑雪板_UnknownOutfit492045003.png`
+- [target_exists] type=prop id=515565800 name_cn=原木花型吊 target=515565800_原木花型吊_UnknownOutfit515565800.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\515565800.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\515565800_原木花型吊_UnknownOutfit515565800.png`
+- [target_exists] type=prop id=520635031 name_cn=宴会节横向冰块 target=520635031_宴会节横向冰块_UnknownOutfit520635031.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\520635031.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\520635031_宴会节横向冰块_UnknownOutfit520635031.png`
+- [target_exists] type=prop id=617515221 name_cn=原木单人床 target=617515221_原木单人床_UnknownOutfit617515221.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\617515221.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\617515221_原木单人床_UnknownOutfit617515221.png`
+- [target_exists] type=prop id=638878223 name_cn=大凳子 target=638878223_大凳子_UnknownOutfit638878223.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\638878223.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\638878223_大凳子_UnknownOutfit638878223.png`
+- [target_exists] type=prop id=638976622 name_cn=星星灯 target=638976622_星星灯_CharSkyKidPropAP11Star01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\638976622.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\638976622_星星灯_CharSkyKidPropAP11Star01.png`
+- [target_exists] type=prop id=660764419 name_cn=圆石火盆 target=660764419_圆石火盆_UnknownOutfit660764419.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\660764419.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\660764419_圆石火盆_UnknownOutfit660764419.png`
+- [target_exists] type=prop id=664718346 name_cn=七夕伞道具 target=664718346_七夕伞道具_UnknownOutfit664718346.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\664718346.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\664718346_七夕伞道具_UnknownOutfit664718346.png`
+- [target_exists] type=prop id=665447105 name_cn=献瑞折扇 target=665447105_献瑞折扇_CharSkyKidPropFortuneFan.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\665447105.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\665447105_献瑞折扇_CharSkyKidPropFortuneFan.png`
+- [target_exists] type=prop id=691838905 name_cn=梳妆凳 target=691838905_梳妆凳_UnknownOutfit691838905.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\691838905.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\691838905_梳妆凳_UnknownOutfit691838905.png`
+- [target_exists] type=prop id=710288298 name_cn=月光石灯 target=710288298_月光石灯_CharSkyKidPropMoonlightLantern.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\710288298.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\710288298_月光石灯_CharSkyKidPropMoonlightLantern.png`
+- [target_exists] type=prop id=772545524 name_cn=季卡相机 target=772545524_季卡相机_CharSkyKidPropAP19UltimateCamera.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\772545524.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\772545524_季卡相机_CharSkyKidPropAP19UltimateCamera.png`
+- [target_exists] type=prop id=817549769 name_cn=留声机 target=817549769_留声机_UnknownOutfit817549769.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\817549769.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\817549769_留声机_UnknownOutfit817549769.png`
+- [target_exists] type=prop id=817681551 name_cn=双星季记忆水晶 target=817681551_双星季记忆水晶_CharSkyKidPropAP27Projector.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\817681551.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\817681551_双星季记忆水晶_CharSkyKidPropAP27Projector.png`
+- [target_exists] type=prop id=825787368 name_cn=宴会节冰块梯子 target=825787368_宴会节冰块梯子_UnknownOutfit825787368.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\825787368.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\825787368_宴会节冰块梯子_UnknownOutfit825787368.png`
+- [target_exists] type=prop id=834342298 name_cn=方沙发 target=834342298_方沙发_UnknownOutfit834342298.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\834342298.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\834342298_方沙发_UnknownOutfit834342298.png`
+- [target_exists] type=prop id=838310270 name_cn=大耳狗抱枕 target=838310270_大耳狗抱枕_UnknownOutfit838310270.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\838310270.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\838310270_大耳狗抱枕_UnknownOutfit838310270.png`
+- [target_exists] type=prop id=843122153 name_cn=铜钱树盆 target=843122153_铜钱树盆_UnknownOutfit843122153.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\843122153.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\843122153_铜钱树盆_UnknownOutfit843122153.png`
+- [target_exists] type=prop id=880849997 name_cn=冲浪板 target=880849997_冲浪板_CharSkyKidPropSurfboard.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\880849997.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\880849997_冲浪板_CharSkyKidPropSurfboard.png`
+- [target_exists] type=prop id=900914909 name_cn=手碟 target=900914909_手碟_CharSkyKidPropAP07HandPan.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\900914909.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\900914909_手碟_CharSkyKidPropAP07HandPan.png`
+- [target_exists] type=prop id=940241865 name_cn=双星季三人茶摊 target=940241865_双星季三人茶摊_UnknownOutfit940241865.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\940241865.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\940241865_双星季三人茶摊_UnknownOutfit940241865.png`
+- [target_exists] type=prop id=946432484 name_cn=沙滩伞 target=946432484_沙滩伞_CharSkyKidPropIslandUmbrella01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\946432484.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\946432484_沙滩伞_CharSkyKidPropIslandUmbrella01.png`
+- [target_exists] type=prop id=992885953 name_cn=靠背座椅 target=992885953_靠背座椅_CharSkyKidPropTable.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\992885953.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\992885953_靠背座椅_CharSkyKidPropTable.png`
+- [target_exists] type=prop id=1021011859 name_cn=号角 target=1021011859_号角_CharSkyKidPropVoice.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1021011859.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1021011859_号角_CharSkyKidPropVoice.png`
+- [target_exists] type=prop id=1049677321 name_cn=铜钱海报 target=1049677321_铜钱海报_UnknownOutfit1049677321.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1049677321.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1049677321_铜钱海报_UnknownOutfit1049677321.png`
+- [target_exists] type=prop id=1064146256 name_cn=圆琴 target=1064146256_圆琴_CharSkyKidPropBass.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1064146256.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1064146256_圆琴_CharSkyKidPropBass.png`
+- [target_exists] type=prop id=1066276511 name_cn=单人沙发 target=1066276511_单人沙发_UnknownOutfit1066276511.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1066276511.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1066276511_单人沙发_UnknownOutfit1066276511.png`
+- [target_exists] type=prop id=1079120316 name_cn=木书架 target=1079120316_木书架_UnknownOutfit1079120316.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1079120316.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1079120316_木书架_UnknownOutfit1079120316.png`
+- [target_exists] type=prop id=1101767308 name_cn=粽叶吊床 target=1101767308_粽叶吊床_UnknownOutfit1101767308.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1101767308.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1101767308_粽叶吊床_UnknownOutfit1101767308.png`
+- [target_exists] type=prop id=1105476656 name_cn=周年庆打碟机 target=1105476656_周年庆打碟机_UnknownOutfit1105476656.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1105476656.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1105476656_周年庆打碟机_UnknownOutfit1105476656.png`
+- [target_exists] type=prop id=1123438996 name_cn=滑雪板 target=1123438996_滑雪板_CharSkyKidPropSnowboard.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1123438996.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1123438996_滑雪板_CharSkyKidPropSnowboard.png`
+- [target_exists] type=prop id=1128529984 name_cn=简约布帘 target=1128529984_简约布帘_UnknownOutfit1128529984.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1128529984.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1128529984_简约布帘_UnknownOutfit1128529984.png`
+- [target_exists] type=prop id=1147334487 name_cn=周年庆电影记板 target=1147334487_周年庆电影记板_CharSkyKidPropAnniversaryClapboard.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1147334487.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1147334487_周年庆电影记板_CharSkyKidPropAnniversaryClapboard.png`
+- [target_exists] type=prop id=1192794220 name_cn=管道 target=1192794220_管道_UnknownOutfit1192794220.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1192794220.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1192794220_管道_UnknownOutfit1192794220.png`
+- [target_exists] type=prop id=1222254814 name_cn=石制厨房抽屉 target=1222254814_石制厨房抽屉_UnknownOutfit1222254814.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1222254814.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1222254814_石制厨房抽屉_UnknownOutfit1222254814.png`
+- [target_exists] type=prop id=1237767078 name_cn=排萧 target=1237767078_排萧_CharSkyKidPropAP03PanFlute01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1237767078.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1237767078_排萧_CharSkyKidPropAP03PanFlute01.png`
+- [target_exists] type=prop id=1255087004 name_cn=茶几方桌 target=1255087004_茶几方桌_UnknownOutfit1255087004.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1255087004.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1255087004_茶几方桌_UnknownOutfit1255087004.png`
+- [target_exists] type=prop id=1279207725 name_cn=女巫茶桌 target=1279207725_女巫茶桌_CharSkyKidPropMischiefTable.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1279207725.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1279207725_女巫茶桌_CharSkyKidPropMischiefTable.png`
+- [target_exists] type=prop id=1318519644 name_cn=双星季盾牌 target=1318519644_双星季盾牌_UnknownOutfit1318519644.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1318519644.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1318519644_双星季盾牌_UnknownOutfit1318519644.png`
+- [target_exists] type=prop id=1330072768 name_cn=单人沙发2 target=1330072768_单人沙发2_UnknownOutfit1330072768.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1330072768.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1330072768_单人沙发2_UnknownOutfit1330072768.png`
+- [target_exists] type=prop id=1335924637 name_cn=办公桌 target=1335924637_办公桌_UnknownOutfit1335924637.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1335924637.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1335924637_办公桌_UnknownOutfit1335924637.png`
+- [target_exists] type=prop id=1365752287 name_cn=荷叶伞 target=1365752287_荷叶伞_CharSkyKidPropLilyUmbrella.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1365752287.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1365752287_荷叶伞_CharSkyKidPropLilyUmbrella.png`
+- [target_exists] type=prop id=1415291630 name_cn=运动会颁奖台 target=1415291630_运动会颁奖台_UnknownOutfit1415291630.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1415291630.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1415291630_运动会颁奖台_UnknownOutfit1415291630.png`
+- [target_exists] type=prop id=1459210234 name_cn=姆明口琴 target=1459210234_姆明口琴_CharSkyKidPropAP24Harmonica.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1459210234.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1459210234_姆明口琴_CharSkyKidPropAP24Harmonica.png`
+- [target_exists] type=prop id=1480625729 name_cn=沙滩躺椅 target=1480625729_沙滩躺椅_UnknownOutfit1480625729.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1480625729.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1480625729_沙滩躺椅_UnknownOutfit1480625729.png`
+- [target_exists] type=prop id=1492361361 name_cn=冥龙号角 target=1492361361_冥龙号角_CharSkyKidPropAP15DarkHorn01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1492361361.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1492361361_冥龙号角_CharSkyKidPropAP15DarkHorn01.png`
+- [target_exists] type=prop id=1520401291 name_cn=烛灯 target=1520401291_烛灯_UnknownOutfit1520401291.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1520401291.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1520401291_烛灯_UnknownOutfit1520401291.png`
+- [target_exists] type=prop id=1623048596 name_cn=野餐礼包 target=1623048596_野餐礼包_CharSkyKidPropPicnicBlanket.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1623048596.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1623048596_野餐礼包_CharSkyKidPropPicnicBlanket.png`
+- [target_exists] type=prop id=1661108877 name_cn=六边木框 target=1661108877_六边木框_CharSkyKidPropAP10Hoop01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1661108877.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1661108877_六边木框_CharSkyKidPropAP10Hoop01.png`
+- [target_exists] type=prop id=1690003492 name_cn=姆明童伞 target=1690003492_姆明童伞_CharSkyKidPropAP24Umbrella.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1690003492.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1690003492_姆明童伞_CharSkyKidPropAP24Umbrella.png`
+- [target_exists] type=prop id=1725054932 name_cn=惊喜手杖 target=1725054932_惊喜手杖_CharSkyKidPropHeartFirework.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1725054932.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1725054932_惊喜手杖_CharSkyKidPropHeartFirework.png`
+- [target_exists] type=prop id=1742830864 name_cn=祥云瑞气纸伞 target=1742830864_祥云瑞气纸伞_CharSkyKidPropFortuneUmbrella.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1742830864.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1742830864_祥云瑞气纸伞_CharSkyKidPropFortuneUmbrella.png`
+- [target_exists] type=prop id=1790995566 name_cn=双星季树枝装饰 target=1790995566_双星季树枝装饰_UnknownOutfit1790995566.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1790995566.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1790995566_双星季树枝装饰_UnknownOutfit1790995566.png`
+- [target_exists] type=prop id=1792913618 name_cn=向日葵灯 target=1792913618_向日葵灯_UnknownOutfit1792913618.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1792913618.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1792913618_向日葵灯_UnknownOutfit1792913618.png`
+- [target_exists] type=prop id=1793801900 name_cn=石墩火盆 target=1793801900_石墩火盆_UnknownOutfit1793801900.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1793801900.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1793801900_石墩火盆_UnknownOutfit1793801900.png`
+- [target_exists] type=prop id=1800739927 name_cn=向日葵花圈 target=1800739927_向日葵花圈_UnknownOutfit1800739927.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1800739927.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1800739927_向日葵花圈_UnknownOutfit1800739927.png`
+- [target_exists] type=prop id=1816940630 name_cn=自然日蔚蓝旗帜 target=1816940630_自然日蔚蓝旗帜_UnknownOutfit1816940630.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1816940630.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1816940630_自然日蔚蓝旗帜_UnknownOutfit1816940630.png`
+- [target_exists] type=prop id=1818899794 name_cn=双星季长矛 target=1818899794_双星季长矛_CharSkyKidPropAP27Spear.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1818899794.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1818899794_双星季长矛_CharSkyKidPropAP27Spear.png`
+- [target_exists] type=prop id=1859482246 name_cn=彩染季帷幔 target=1859482246_彩染季帷幔_UnknownOutfit1859482246.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1859482246.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1859482246_彩染季帷幔_UnknownOutfit1859482246.png`
+- [target_exists] type=prop id=1859928985 name_cn=茶壶 target=1859928985_茶壶_CharSkyKidPropAP17Kettle.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1859928985.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1859928985_茶壶_CharSkyKidPropAP17Kettle.png`
+- [target_exists] type=prop id=1866875264 name_cn=繁花拱门 target=1866875264_繁花拱门_UnknownOutfit1866875264.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1866875264.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1866875264_繁花拱门_UnknownOutfit1866875264.png`
+- [target_exists] type=prop id=1870200002 name_cn=莲花浴缸 target=1870200002_莲花浴缸_UnknownOutfit1870200002.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1870200002.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1870200002_莲花浴缸_UnknownOutfit1870200002.png`
+- [target_exists] type=prop id=1889256860 name_cn=钢琴 target=1889256860_钢琴_CharSkyKidPropPiano.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1889256860.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1889256860_钢琴_CharSkyKidPropPiano.png`
+- [target_exists] type=prop id=1897925656 name_cn=万圣节谜题盒子 target=1897925656_万圣节谜题盒子_UnknownOutfit1897925656.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1897925656.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1897925656_万圣节谜题盒子_UnknownOutfit1897925656.png`
+- [target_exists] type=prop id=1909194311 name_cn=万圣节枯树 target=1909194311_万圣节枯树_UnknownOutfit1909194311.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1909194311.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1909194311_万圣节枯树_UnknownOutfit1909194311.png`
+- [target_exists] type=prop id=1963462002 name_cn=石制厨房烤箱 target=1963462002_石制厨房烤箱_UnknownOutfit1963462002.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1963462002.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1963462002_石制厨房烤箱_UnknownOutfit1963462002.png`
+- [target_exists] type=prop id=1976308516 name_cn=双人茶点桌 target=1976308516_双人茶点桌_UnknownOutfit1976308516.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1976308516.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1976308516_双人茶点桌_UnknownOutfit1976308516.png`
+- [target_exists] type=prop id=1994487329 name_cn=吊床 target=1994487329_吊床_CharSkyKidPropAP10Hammock01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\1994487329.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\1994487329_吊床_CharSkyKidPropAP10Hammock01.png`
+- [target_exists] type=prop id=2003040587 name_cn=小鼓 target=2003040587_小鼓_CharSkyKidPropDrum.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2003040587.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2003040587_小鼓_CharSkyKidPropDrum.png`
+- [target_exists] type=prop id=2035109393 name_cn=未穿戴 target=2035109393_未穿戴_CharSkyKidPropNone.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2035109393.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2035109393_未穿戴_CharSkyKidPropNone.png`
+- [target_exists] type=prop id=2078878708 name_cn=光之子试衣 target=2078878708_光之子试衣_UnknownOutfit2078878708.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2078878708.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2078878708_光之子试衣_UnknownOutfit2078878708.png`
+- [target_exists] type=prop id=2100673915 name_cn=单人床 target=2100673915_单人床_UnknownOutfit2100673915.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2100673915.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2100673915_单人床_UnknownOutfit2100673915.png`
+- [target_exists] type=prop id=2130338881 name_cn=石制厨房炉灶 target=2130338881_石制厨房炉灶_UnknownOutfit2130338881.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2130338881.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2130338881_石制厨房炉灶_UnknownOutfit2130338881.png`
+- [target_exists] type=prop id=2152276643 name_cn=小憩茶桌 target=2152276643_小憩茶桌_CharSkyKidPropWisteriaTeaTable.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2152276643.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2152276643_小憩茶桌_CharSkyKidPropWisteriaTeaTable.png`
+- [target_exists] type=prop id=2164056940 name_cn=舞龙鼓 target=2164056940_舞龙鼓_UnknownOutfit2164056940.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2164056940.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2164056940_舞龙鼓_UnknownOutfit2164056940.png`
+- [target_exists] type=prop id=2166729056 name_cn=盆景 target=2166729056_盆景_UnknownOutfit2166729056.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2166729056.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2166729056_盆景_UnknownOutfit2166729056.png`
+- [target_exists] type=prop id=2180164522 name_cn=斜沙发 target=2180164522_斜沙发_UnknownOutfit2180164522.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2180164522.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2180164522_斜沙发_UnknownOutfit2180164522.png`
+- [target_exists] type=prop id=2194864345 name_cn=单边窗帘 target=2194864345_单边窗帘_UnknownOutfit2194864345.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2194864345.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2194864345_单边窗帘_UnknownOutfit2194864345.png`
+- [target_exists] type=prop id=2200254997 name_cn=悬浮吊灯 target=2200254997_悬浮吊灯_CharSkyKidPropAP10Spotlight01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2200254997.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2200254997_悬浮吊灯_CharSkyKidPropAP10Spotlight01.png`
+- [target_exists] type=prop id=2236626508 name_cn=夏日阳伞 target=2236626508_夏日阳伞_CharSkyKidPropSummerUmbrella01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2236626508.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2236626508_夏日阳伞_CharSkyKidPropSummerUmbrella01.png`
+- [target_exists] type=prop id=2262109314 name_cn=原木舒适浴 target=2262109314_原木舒适浴_UnknownOutfit2262109314.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2262109314.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2262109314_原木舒适浴_UnknownOutfit2262109314.png`
+- [target_exists] type=prop id=2299496947 name_cn=追忆之书 target=2299496947_追忆之书_UnknownOutfit2299496947.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2299496947.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2299496947_追忆之书_UnknownOutfit2299496947.png`
+- [target_exists] type=prop id=2322000786 name_cn=青鸟季栖息树枝 target=2322000786_青鸟季栖息树枝_CharSkyKidPropAP26TreePerch.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2322000786.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2322000786_青鸟季栖息树枝_CharSkyKidPropAP26TreePerch.png`
+- [target_exists] type=prop id=2323059536 name_cn=夏日帐篷 target=2323059536_夏日帐篷_CharSkyKidPropTent01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2323059536.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2323059536_夏日帐篷_CharSkyKidPropTent01.png`
+- [target_exists] type=prop id=2336185410 name_cn=石制高方块 target=2336185410_石制高方块_UnknownOutfit2336185410.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2336185410.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2336185410_石制高方块_UnknownOutfit2336185410.png`
+- [target_exists] type=prop id=2352004821 name_cn=尤克里里 target=2352004821_尤克里里_CharSkyKidPropAP04Ukulele.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2352004821.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2352004821_尤克里里_CharSkyKidPropAP04Ukulele.png`
+- [target_exists] type=prop id=2363400055 name_cn=桌子23 target=2363400055_桌子23_UnknownOutfit2363400055.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2363400055.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2363400055_桌子23_UnknownOutfit2363400055.png`
+- [target_exists] type=prop id=2383799717 name_cn=多人沙发 target=2383799717_多人沙发_UnknownOutfit2383799717.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2383799717.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2383799717_多人沙发_UnknownOutfit2383799717.png`
+- [target_exists] type=prop id=2391813810 name_cn=小凳子 target=2391813810_小凳子_UnknownOutfit2391813810.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2391813810.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2391813810_小凳子_UnknownOutfit2391813810.png`
+- [target_exists] type=prop id=2401211033 name_cn=立式钢琴 target=2401211033_立式钢琴_UnknownOutfit2401211033.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2401211033.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2401211033_立式钢琴_UnknownOutfit2401211033.png`
+- [target_exists] type=prop id=2426271504 name_cn=鲲埙 target=2426271504_鲲埙_CharSkyKidPropAP18Ocarina.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2426271504.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2426271504_鲲埙_CharSkyKidPropAP18Ocarina.png`
+- [target_exists] type=prop id=2427867502 name_cn=小提琴 target=2427867502_小提琴_UnknownOutfit2427867502.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2427867502.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2427867502_小提琴_UnknownOutfit2427867502.png`
+- [target_exists] type=prop id=2475350032 name_cn=必胜客分享披萨 target=2475350032_必胜客分享披萨_UnknownOutfit2475350032.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2475350032.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2475350032_必胜客分享披萨_UnknownOutfit2475350032.png`
+- [target_exists] type=prop id=2480996679 name_cn=向日葵小床 target=2480996679_向日葵小床_UnknownOutfit2480996679.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2480996679.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2480996679_向日葵小床_UnknownOutfit2480996679.png`
+- [target_exists] type=prop id=2483986553 name_cn=宴会节柱形冰块 target=2483986553_宴会节柱形冰块_UnknownOutfit2483986553.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2483986553.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2483986553_宴会节柱形冰块_UnknownOutfit2483986553.png`
+- [target_exists] type=prop id=2506079720 name_cn=悬挂花盆 target=2506079720_悬挂花盆_UnknownOutfit2506079720.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2506079720.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2506079720_悬挂花盆_UnknownOutfit2506079720.png`
+- [target_exists] type=prop id=2532849479 name_cn=火炬 target=2532849479_火炬_CharSkyKidPropAP10Torch01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2532849479.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2532849479_火炬_CharSkyKidPropAP10Torch01.png`
+- [target_exists] type=prop id=2541154237 name_cn=欧若拉之声 target=2541154237_欧若拉之声_CharSkyKidPropAP16Microphone.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2541154237.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2541154237_欧若拉之声_CharSkyKidPropAP16Microphone.png`
+- [target_exists] type=prop id=2549161743 name_cn=万圣节谜题笼子 target=2549161743_万圣节谜题笼子_UnknownOutfit2549161743.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2549161743.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2549161743_万圣节谜题笼子_UnknownOutfit2549161743.png`
+- [target_exists] type=prop id=2555203639 name_cn=浴缸 target=2555203639_浴缸_UnknownOutfit2555203639.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2555203639.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2555203639_浴缸_UnknownOutfit2555203639.png`
+- [target_exists] type=prop id=2569292673 name_cn=大号纯色地毯 target=2569292673_大号纯色地毯_UnknownOutfit2569292673.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2569292673.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2569292673_大号纯色地毯_UnknownOutfit2569292673.png`
+- [target_exists] type=prop id=2571086901 name_cn=小狐狸 target=2571086901_小狐狸_CharSkyKidPropAP11Fox01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2571086901.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2571086901_小狐狸_CharSkyKidPropAP11Fox01.png`
+- [target_exists] type=prop id=2574095143 name_cn=简约雨伞 target=2574095143_简约雨伞_CharSkyKidPropUmbrella.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2574095143.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2574095143_简约雨伞_CharSkyKidPropUmbrella.png`
+- [target_exists] type=prop id=2580215163 name_cn=橱窗 target=2580215163_橱窗_UnknownOutfit2580215163.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2580215163.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2580215163_橱窗_UnknownOutfit2580215163.png`
+- [target_exists] type=prop id=2643573525 name_cn=烟花权杖 target=2643573525_烟花权杖_CharSkyKidPropScepterWand.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2643573525.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2643573525_烟花权杖_CharSkyKidPropScepterWand.png`
+- [target_exists] type=prop id=2657110838 name_cn=卡林巴琴 target=2657110838_卡林巴琴_CharSkyKidPropAP12Kalimba01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2657110838.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2657110838_卡林巴琴_CharSkyKidPropAP12Kalimba01.png`
+- [target_exists] type=prop id=2671000446 name_cn=竖琴 target=2671000446_竖琴_CharSkyKidPropHarp.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2671000446.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2671000446_竖琴_CharSkyKidPropHarp.png`
+- [target_exists] type=prop id=2701016401 name_cn=灯笼 target=2701016401_灯笼_CharSkyKidPropLantern.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2701016401.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2701016401_灯笼_CharSkyKidPropLantern.png`
+- [target_exists] type=prop id=2710392028 name_cn=派对礼炮 target=2710392028_派对礼炮_UnknownOutfit2710392028.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2710392028.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2710392028_派对礼炮_UnknownOutfit2710392028.png`
+- [target_exists] type=prop id=2781793496 name_cn=遮雨棚 target=2781793496_遮雨棚_UnknownOutfit2781793496.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2781793496.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2781793496_遮雨棚_UnknownOutfit2781793496.png`
+- [target_exists] type=prop id=2789085020 name_cn=周年庆爆米花桶 target=2789085020_周年庆爆米花桶_CharSkyKidPropAnniversaryPopcorn.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2789085020.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2789085020_周年庆爆米花桶_CharSkyKidPropAnniversaryPopcorn.png`
+- [target_exists] type=prop id=2798263765 name_cn=周年庆手持 target=2798263765_周年庆手持_UnknownOutfit2798263765.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2798263765.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2798263765_周年庆手持_UnknownOutfit2798263765.png`
+- [target_exists] type=prop id=2805583371 name_cn=普通相机 target=2805583371_普通相机_CharSkyKidPropAP19Camera.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2805583371.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2805583371_普通相机_CharSkyKidPropAP19Camera.png`
+- [target_exists] type=prop id=2850020126 name_cn=圣诞椅子 target=2850020126_圣诞椅子_CharSkyKidPropTableXmas.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2850020126.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2850020126_圣诞椅子_CharSkyKidPropTableXmas.png`
+- [target_exists] type=prop id=2862066111 name_cn=洗漱台 target=2862066111_洗漱台_UnknownOutfit2862066111.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2862066111.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2862066111_洗漱台_UnknownOutfit2862066111.png`
+- [target_exists] type=prop id=2863573149 name_cn=寻宝节铁锹 target=2863573149_寻宝节铁锹_CharSkyKidPropTreasureShovel.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2863573149.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2863573149_寻宝节铁锹_CharSkyKidPropTreasureShovel.png`
+- [target_exists] type=prop id=2909815194 name_cn=疯狂兔子传送门 target=2909815194_疯狂兔子传送门_UnknownOutfit2909815194.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2909815194.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2909815194_疯狂兔子传送门_UnknownOutfit2909815194.png`
+- [target_exists] type=prop id=2912111789 name_cn=琵琶乐器 target=2912111789_琵琶乐器_CharSkyKidPropAP09Lute01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2912111789.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2912111789_琵琶乐器_CharSkyKidPropAP09Lute01.png`
+- [target_exists] type=prop id=2921973017 name_cn=采药筐 target=2921973017_采药筐_CharSkyKidPropAP21Basket.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2921973017.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2921973017_采药筐_CharSkyKidPropAP21Basket.png`
+- [target_exists] type=prop id=2942701550 name_cn=双人沙滩椅 target=2942701550_双人沙滩椅_UnknownOutfit2942701550.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2942701550.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2942701550_双人沙滩椅_UnknownOutfit2942701550.png`
+- [target_exists] type=prop id=2968439094 name_cn=石制宽方块 target=2968439094_石制宽方块_UnknownOutfit2968439094.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\2968439094.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\2968439094_石制宽方块_UnknownOutfit2968439094.png`
+- [target_exists] type=prop id=3049207033 name_cn=小座椅 target=3049207033_小座椅_UnknownOutfit3049207033.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3049207033.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3049207033_小座椅_UnknownOutfit3049207033.png`
+- [target_exists] type=prop id=3050534175 name_cn=原木双人沙 target=3050534175_原木双人沙_UnknownOutfit3050534175.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3050534175.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3050534175_原木双人沙_UnknownOutfit3050534175.png`
+- [target_exists] type=prop id=3082302140 name_cn=派对围栏灯 target=3082302140_派对围栏灯_UnknownOutfit3082302140.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3082302140.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3082302140_派对围栏灯_UnknownOutfit3082302140.png`
+- [target_exists] type=prop id=3102291624 name_cn=躺椅 target=3102291624_躺椅_UnknownOutfit3102291624.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3102291624.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3102291624_躺椅_UnknownOutfit3102291624.png`
+- [target_exists] type=prop id=3166902855 name_cn=石制花架 target=3166902855_石制花架_UnknownOutfit3166902855.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3166902855.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3166902855_石制花架_UnknownOutfit3166902855.png`
+- [target_exists] type=prop id=3186253067 name_cn=单人沙发木 target=3186253067_单人沙发木_UnknownOutfit3186253067.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3186253067.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3186253067_单人沙发木_UnknownOutfit3186253067.png`
+- [target_exists] type=prop id=3214955312 name_cn=凯旋手碟 target=3214955312_凯旋手碟_CharSkyKidPropAP07HandPan02.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3214955312.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3214955312_凯旋手碟_CharSkyKidPropAP07HandPan02.png`
+- [target_exists] type=prop id=3252215039 name_cn=水桶 target=3252215039_水桶_UnknownOutfit3252215039.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3252215039.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3252215039_水桶_UnknownOutfit3252215039.png`
+- [target_exists] type=prop id=3254169352 name_cn=蜡烛旗 target=3254169352_蜡烛旗_UnknownOutfit3254169352.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3254169352.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3254169352_蜡烛旗_UnknownOutfit3254169352.png`
+- [target_exists] type=prop id=3264472211 name_cn=跷跷板 target=3264472211_跷跷板_CharSkyKidPropSeesaw.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3264472211.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3264472211_跷跷板_CharSkyKidPropSeesaw.png`
+- [target_exists] type=prop id=3269660804 name_cn=红色吉他 target=3269660804_红色吉他_CharSkyKidPropAP04Guitar.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3269660804.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3269660804_红色吉他_CharSkyKidPropAP04Guitar.png`
+- [target_exists] type=prop id=3275797515 name_cn=高音钢琴 target=3275797515_高音钢琴_CharSkyKidPropAPPiano01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3275797515.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3275797515_高音钢琴_CharSkyKidPropAPPiano01.png`
+- [target_exists] type=prop id=3276984188 name_cn=经典大提琴 target=3276984188_经典大提琴_UnknownOutfit3276984188.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3276984188.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3276984188_经典大提琴_UnknownOutfit3276984188.png`
+- [target_exists] type=prop id=3280753494 name_cn=烟花棒 target=3280753494_烟花棒_CharSkyKidPropFirework.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3280753494.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3280753494_烟花棒_CharSkyKidPropFirework.png`
+- [target_exists] type=prop id=3314486409 name_cn=茶座 target=3314486409_茶座_CharSkyKidPropTeaTable.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3314486409.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3314486409_茶座_CharSkyKidPropTeaTable.png`
+- [target_exists] type=prop id=3360525431 name_cn=夏之日荧光波浪灯 target=3360525431_夏之日荧光波浪灯_CharSkyKidPropSunlightProjector.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3360525431.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3360525431_夏之日荧光波浪灯_CharSkyKidPropSunlightProjector.png`
+- [target_exists] type=prop id=3398864498 name_cn=胜利号角 target=3398864498_胜利号角_CharSkyKidPropAP10Bugle01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3398864498.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3398864498_胜利号角_CharSkyKidPropAP10Bugle01.png`
+- [target_exists] type=prop id=3419274280 name_cn=手持火炬 target=3419274280_手持火炬_UnknownOutfit3419274280.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3419274280.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3419274280_手持火炬_UnknownOutfit3419274280.png`
+- [target_exists] type=prop id=3454884039 name_cn=夜明珠 target=3454884039_夜明珠_UnknownOutfit3454884039.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3454884039.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3454884039_夜明珠_UnknownOutfit3454884039.png`
+- [target_exists] type=prop id=3499881140 name_cn=手拍鼓 target=3499881140_手拍鼓_CharSkyKidPropAP08Dundun.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3499881140.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3499881140_手拍鼓_CharSkyKidPropAP08Dundun.png`
+- [target_exists] type=prop id=3507421896 name_cn=夏日游泳圈 target=3507421896_夏日游泳圈_CharSkyKidPropMantaFloat.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3507421896.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3507421896_夏日游泳圈_CharSkyKidPropMantaFloat.png`
+- [target_exists] type=prop id=3515083879 name_cn=毕业大提琴 target=3515083879_毕业大提琴_UnknownOutfit3515083879.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3515083879.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3515083879_毕业大提琴_UnknownOutfit3515083879.png`
+- [target_exists] type=prop id=3517576809 name_cn=贝斯 target=3517576809_贝斯_CharSkyKidPropAP14Guitar01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3517576809.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3517576809_贝斯_CharSkyKidPropAP14Guitar01.png`
+- [target_exists] type=prop id=3580839943 name_cn=情人秋千 target=3580839943_情人秋千_UnknownOutfit3580839943.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3580839943.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3580839943_情人秋千_UnknownOutfit3580839943.png`
+- [target_exists] type=prop id=3640483204 name_cn=石制厨房橱柜 target=3640483204_石制厨房橱柜_UnknownOutfit3640483204.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3640483204.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3640483204_石制厨房橱柜_UnknownOutfit3640483204.png`
+- [target_exists] type=prop id=3732558756 name_cn=自然之声 target=3732558756_自然之声_UnknownOutfit3732558756.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3732558756.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3732558756_自然之声_UnknownOutfit3732558756.png`
+- [target_exists] type=prop id=3746783511 name_cn=小凳子 target=3746783511_小凳子_UnknownOutfit3746783511.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3746783511.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3746783511_小凳子_UnknownOutfit3746783511.png`
+- [target_exists] type=prop id=3779226149 name_cn=篝火 target=3779226149_篝火_CharSkyKidPropAP04Bonfire.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3779226149.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3779226149_篝火_CharSkyKidPropAP04Bonfire.png`
+- [target_exists] type=prop id=3813772970 name_cn=铙钹 target=3813772970_铙钹_CharSkyKidPropAP25Cymbals.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3813772970.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3813772970_铙钹_CharSkyKidPropAP25Cymbals.png`
+- [target_exists] type=prop id=3824926188 name_cn=双星季海牛权杖 target=3824926188_双星季海牛权杖_CharSkyKidPropAP27ShepherdStaff.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3824926188.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3824926188_双星季海牛权杖_CharSkyKidPropAP27ShepherdStaff.png`
+- [target_exists] type=prop id=3871911060 name_cn=花憩节缀边木梯 target=3871911060_花憩节缀边木梯_UnknownOutfit3871911060.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3871911060.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3871911060_花憩节缀边木梯_UnknownOutfit3871911060.png`
+- [target_exists] type=prop id=3879569417 name_cn=情人小船 target=3879569417_情人小船_UnknownOutfit3879569417.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3879569417.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3879569417_情人小船_UnknownOutfit3879569417.png`
+- [target_exists] type=prop id=3911262457 name_cn=女巫小锅 target=3911262457_女巫小锅_UnknownOutfit3911262457.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\3911262457.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\3911262457_女巫小锅_UnknownOutfit3911262457.png`
+- [target_exists] type=prop id=4008449178 name_cn=气球拱门 target=4008449178_气球拱门_UnknownOutfit4008449178.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\4008449178.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\4008449178_气球拱门_UnknownOutfit4008449178.png`
+- [target_exists] type=prop id=4031431925 name_cn=迪斯科灯 target=4031431925_迪斯科灯_UnknownOutfit4031431925.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\4031431925.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\4031431925_迪斯科灯_UnknownOutfit4031431925.png`
+- [target_exists] type=prop id=4038870504 name_cn=堆雪桶 target=4038870504_堆雪桶_UnknownOutfit4038870504.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\4038870504.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\4038870504_堆雪桶_UnknownOutfit4038870504.png`
+- [target_exists] type=prop id=4070704730 name_cn=台式季卡钢琴 target=4070704730_台式季卡钢琴_CharSkyKidPropAP23PlaceablePianoFancy.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\4070704730.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\4070704730_台式季卡钢琴_CharSkyKidPropAP23PlaceablePianoFancy.png`
+- [target_exists] type=prop id=4094759137 name_cn=姆明尖顶帐篷 target=4094759137_姆明尖顶帐篷_UnknownOutfit4094759137.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\4094759137.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\4094759137_姆明尖顶帐篷_UnknownOutfit4094759137.png`
+- [target_exists] type=prop id=4130525092 name_cn=向日葵屏风 target=4130525092_向日葵屏风_UnknownOutfit4130525092.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\4130525092.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\4130525092_向日葵屏风_UnknownOutfit4130525092.png`
+- [target_exists] type=prop id=4144850092 name_cn=茶桌 target=4144850092_茶桌_UnknownOutfit4144850092.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\4144850092.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\4144850092_茶桌_UnknownOutfit4144850092.png`
+- [target_exists] type=prop id=4157919669 name_cn=双星季海牛玩具 target=4157919669_双星季海牛玩具_UnknownOutfit4157919669.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\4157919669.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\4157919669_双星季海牛玩具_UnknownOutfit4157919669.png`
+- [target_exists] type=prop id=4167049644 name_cn=飞天扫帚 target=4167049644_飞天扫帚_CharSkyKidPropMischiefBroom.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\4167049644.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\4167049644_飞天扫帚_CharSkyKidPropMischiefBroom.png`
+- [target_exists] type=prop id=4174653841 name_cn=雏鸟之琴 target=4174653841_雏鸟之琴_CharSkyKidPropHarp02.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\4174653841.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\4174653841_雏鸟之琴_CharSkyKidPropHarp02.png`
+- [target_exists] type=prop id=4181754095 name_cn=花憩节葵花高脚桌 target=4181754095_花憩节葵花高脚桌_UnknownOutfit4181754095.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\4181754095.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\4181754095_花憩节葵花高脚桌_UnknownOutfit4181754095.png`
+- [target_exists] type=prop id=4186114166 name_cn=姆明时钟 target=4186114166_姆明时钟_UnknownOutfit4186114166.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\4186114166.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\4186114166_姆明时钟_UnknownOutfit4186114166.png`
+- [target_exists] type=prop id=4196378836 name_cn=手敲钟 target=4196378836_手敲钟_CharSkyKidPropAP02Bell02.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\4196378836.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\4196378836_手敲钟_CharSkyKidPropAP02Bell02.png`
+- [target_exists] type=prop id=4224515207 name_cn=花憩节向阳花伞 target=4224515207_花憩节向阳花伞_CharSkyKidPropBloomSunflowerUmbrella.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\4224515207.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\4224515207_花憩节向阳花伞_CharSkyKidPropBloomSunflowerUmbrella.png`
+- [target_exists] type=prop id=4231705121 name_cn=周年庆双人座椅 target=4231705121_周年庆双人座椅_UnknownOutfit4231705121.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\4231705121.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\4231705121_周年庆双人座椅_UnknownOutfit4231705121.png`
+- [target_exists] type=prop id=4246711693 name_cn=小铃铛 target=4246711693_小铃铛_CharSkyKidPropAP02Bell01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\4246711693.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\4246711693_小铃铛_CharSkyKidPropAP02Bell01.png`
+- [target_exists] type=prop id=4248068234 name_cn=绊爱大铁头 target=4248068234_绊爱大铁头_UnknownOutfit4248068234.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\4248068234.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\4248068234_绊爱大铁头_UnknownOutfit4248068234.png`
+- [target_exists] type=prop id=4257679730 name_cn=梳妆台 target=4257679730_梳妆台_UnknownOutfit4257679730.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\prop\4257679730.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\prop\4257679730_梳妆台_UnknownOutfit4257679730.png`
+- [target_exists] type=wing id=11666630 name_cn=鱼鳞半边斗篷 target=11666630_鱼鳞半边斗篷_CharSkyKidWingAP13Shoulder01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\11666630.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\11666630_鱼鳞半边斗篷_CharSkyKidWingAP13Shoulder01.png`
+- [target_exists] type=wing id=68102609 name_cn=水波斗篷 target=68102609_水波斗篷_UnknownOutfit68102609.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\68102609.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\68102609_水波斗篷_UnknownOutfit68102609.png`
+- [target_exists] type=wing id=69520136 name_cn=冬季缝斗 target=69520136_冬季缝斗_UnknownOutfit69520136.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\69520136.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\69520136_冬季缝斗_UnknownOutfit69520136.png`
+- [target_exists] type=wing id=92214283 name_cn=鱼纹斗篷 target=92214283_鱼纹斗篷_UnknownOutfit92214283.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\92214283.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\92214283_鱼纹斗篷_UnknownOutfit92214283.png`
+- [target_exists] type=wing id=122710957 name_cn=双层大袖斗篷 target=122710957_双层大袖斗篷_CharSkyKidWingAP09Robe01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\122710957.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\122710957_双层大袖斗篷_CharSkyKidWingAP09Robe01.png`
+- [target_exists] type=wing id=171834165 name_cn=拇指斗篷 target=171834165_拇指斗篷_CharSkyKidWingAP24Arms.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\171834165.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\171834165_拇指斗篷_CharSkyKidWingAP24Arms.png`
+- [target_exists] type=wing id=177057533 name_cn=奉献斗篷 target=177057533_奉献斗篷_CharSkyKidWingAP16OrangeLove.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\177057533.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\177057533_奉献斗篷_CharSkyKidWingAP16OrangeLove.png`
+- [target_exists] type=wing id=266898341 name_cn=渔夫流苏斗篷 target=266898341_渔夫流苏斗篷_CharSkyKidWingAP13Shawl01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\266898341.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\266898341_渔夫流苏斗篷_CharSkyKidWingAP13Shawl01.png`
+- [target_exists] type=wing id=276925723 name_cn=二重季毕业礼 target=276925723_二重季毕业礼_CharSkyKidWingAP23PianistCloak.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\276925723.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\276925723_二重季毕业礼_CharSkyKidWingAP23PianistCloak.png`
+- [target_exists] type=wing id=322850602 name_cn=黄色鸭帽斗篷 target=322850602_黄色鸭帽斗篷_UnknownOutfit322850602.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\322850602.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\322850602_黄色鸭帽斗篷_UnknownOutfit322850602.png`
+- [target_exists] type=wing id=338030121 name_cn=白色镶边斗篷 target=338030121_白色镶边斗篷_UnknownOutfit338030121.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\338030121.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\338030121_白色镶边斗篷_UnknownOutfit338030121.png`
+- [target_exists] type=wing id=381927458 name_cn=领链暗红斗篷 target=381927458_领链暗红斗篷_CharSkyKidWingAP13NobleCloak01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\381927458.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\381927458_领链暗红斗篷_CharSkyKidWingAP13NobleCloak01.png`
+- [target_exists] type=wing id=389333831 name_cn=鲤跃斗篷 target=389333831_鲤跃斗篷_UnknownOutfit389333831.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\389333831.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\389333831_鲤跃斗篷_UnknownOutfit389333831.png`
+- [target_exists] type=wing id=393014201 name_cn=双星季老者道袍 target=393014201_双星季老者道袍_UnknownOutfit393014201.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\393014201.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\393014201_双星季老者道袍_UnknownOutfit393014201.png`
+- [target_exists] type=wing id=441553228 name_cn=凤凰斗蓬 target=441553228_凤凰斗蓬_CharSkyKidWingAP09Phoenix01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\441553228.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\441553228_凤凰斗蓬_CharSkyKidWingAP09Phoenix01.png`
+- [target_exists] type=wing id=465012383 name_cn=水军大衣斗篷 target=465012383_水军大衣斗篷_CharSkyKidWingAP13Coat01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\465012383.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\465012383_水军大衣斗篷_CharSkyKidWingAP13Coat01.png`
+- [target_exists] type=wing id=475588674 name_cn=镶边潜海斗 target=475588674_镶边潜海斗_CharSkyKidWingAP20Abyss.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\475588674.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\475588674_镶边潜海斗_CharSkyKidWingAP20Abyss.png`
+- [target_exists] type=wing id=511060416 name_cn=樱花斗篷 target=511060416_樱花斗篷_CharSkyKidWingBlossom01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\511060416.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\511060416_樱花斗篷_CharSkyKidWingBlossom01.png`
+- [target_exists] type=wing id=549718023 name_cn=双翼遥鲲斗篷 target=549718023_双翼遥鲲斗篷_UnknownOutfit549718023.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\549718023.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\549718023_双翼遥鲲斗篷_UnknownOutfit549718023.png`
+- [target_exists] type=wing id=585866161 name_cn=异色莲花斗 target=585866161_异色莲花斗_UnknownOutfit585866161.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\585866161.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\585866161_异色莲花斗_UnknownOutfit585866161.png`
+- [target_exists] type=wing id=654884315 name_cn=青鸟季鸟扇状斗篷 target=654884315_青鸟季鸟扇状斗篷_UnknownOutfit654884315.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\654884315.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\654884315_青鸟季鸟扇状斗篷_UnknownOutfit654884315.png`
+- [target_exists] type=wing id=662395186 name_cn=迁徙季三角叶斗篷 target=662395186_迁徙季三角叶斗篷_CharSkyKidWingAP28MantaWhisperer.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\662395186.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\662395186_迁徙季三角叶斗篷_CharSkyKidWingAP28MantaWhisperer.png`
+- [target_exists] type=wing id=662821395 name_cn=财富日琅骏金织斗 target=662821395_财富日琅骏金织斗_CharSkyKidWingFortuneHorse.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\662821395.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\662821395_财富日琅骏金织斗_CharSkyKidWingFortuneHorse.png`
+- [target_exists] type=wing id=704153146 name_cn=蓝色毛巾 target=704153146_蓝色毛巾_UnknownOutfit704153146.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\704153146.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\704153146_蓝色毛巾_UnknownOutfit704153146.png`
+- [target_exists] type=wing id=705761080 name_cn=镶边紫色斗篷 target=705761080_镶边紫色斗篷_CharSkyKidWingAP06Trim01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\705761080.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\705761080_镶边紫色斗篷_CharSkyKidWingAP06Trim01.png`
+- [target_exists] type=wing id=716837019 name_cn=暗花斗篷 target=716837019_暗花斗篷_UnknownOutfit716837019.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\716837019.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\716837019_暗花斗篷_UnknownOutfit716837019.png`
+- [target_exists] type=wing id=729135671 name_cn=皮皮猫斗篷 target=729135671_皮皮猫斗篷_UnknownOutfit729135671.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\729135671.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\729135671_皮皮猫斗篷_UnknownOutfit729135671.png`
+- [target_exists] type=wing id=748003864 name_cn=斜边队长斗篷 target=748003864_斜边队长斗篷_CharSkyKidWingAP10YellowCape01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\748003864.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\748003864_斜边队长斗篷_CharSkyKidWingAP10YellowCape01.png`
+- [target_exists] type=wing id=769730861 name_cn=周年线框斗 target=769730861_周年线框斗_CharSkyKidWingTGCWireframe.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\769730861.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\769730861_周年线框斗_CharSkyKidWingTGCWireframe.png`
+- [target_exists] type=wing id=774729659 name_cn=落紫斗篷 target=774729659_落紫斗篷_CharSkyKidWingWisteria01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\774729659.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\774729659_落紫斗篷_CharSkyKidWingWisteria01.png`
+- [target_exists] type=wing id=798847432 name_cn=印花斗篷 target=798847432_印花斗篷_CharSkyKidWingAP07Aloha01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\798847432.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\798847432_印花斗篷_CharSkyKidWingAP07Aloha01.png`
+- [target_exists] type=wing id=803430286 name_cn=羽翼斗篷 target=803430286_羽翼斗篷_CharSkyKidWingAPDirector01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\803430286.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\803430286_羽翼斗篷_CharSkyKidWingAPDirector01.png`
+- [target_exists] type=wing id=832452232 name_cn=蜘蛛斗篷 target=832452232_蜘蛛斗篷_CharSkyKidWingSpiderWeb01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\832452232.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\832452232_蜘蛛斗篷_CharSkyKidWingSpiderWeb01.png`
+- [target_exists] type=wing id=839472537 name_cn=紫红垫肩斗篷 target=839472537_紫红垫肩斗篷_CharSkyKidWingAP08Spider01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\839472537.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\839472537_紫红垫肩斗篷_CharSkyKidWingAP08Spider01.png`
+- [target_exists] type=wing id=844189904 name_cn=蔚紫斗篷 target=844189904_蔚紫斗篷_CharSkyKidWingAPJuggler01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\844189904.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\844189904_蔚紫斗篷_CharSkyKidWingAPJuggler01.png`
+- [target_exists] type=wing id=884875389 name_cn=展翼圆环斗篷 target=884875389_展翼圆环斗篷_CharSkyKidWingAP16Wind.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\884875389.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\884875389_展翼圆环斗篷_CharSkyKidWingAP16Wind.png`
+- [target_exists] type=wing id=887471242 name_cn=欧若拉之翼 target=887471242_欧若拉之翼_CharSkyKidWingAP16ButterflyYellow.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\887471242.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\887471242_欧若拉之翼_CharSkyKidWingAP16ButterflyYellow.png`
+- [target_exists] type=wing id=915389313 name_cn=寻宝节海盗金币斗 target=915389313_寻宝节海盗金币斗_CharSkyKidWingTreasureCoin.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\915389313.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\915389313_寻宝节海盗金币斗_CharSkyKidWingTreasureCoin.png`
+- [target_exists] type=wing id=928886892 name_cn=绿色镶边斗篷 target=928886892_绿色镶边斗篷_UnknownOutfit928886892.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\928886892.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\928886892_绿色镶边斗篷_UnknownOutfit928886892.png`
+- [target_exists] type=wing id=986842510 name_cn=围领丝带斗篷 target=986842510_围领丝带斗篷_CharSkyKidWingAP25Ribbons.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\986842510.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\986842510_围领丝带斗篷_CharSkyKidWingAP25Ribbons.png`
+- [target_exists] type=wing id=1022316355 name_cn=运动会冰晶翼斗篷 target=1022316355_运动会冰晶翼斗篷_CharSkyKidWingTriumphIce.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1022316355.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1022316355_运动会冰晶翼斗篷_CharSkyKidWingTriumphIce.png`
+- [target_exists] type=wing id=1023970646 name_cn=织光季长袍珠光斗 target=1023970646_织光季长袍珠光斗_CharSkyKidWingAP29Shush.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1023970646.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1023970646_织光季长袍珠光斗_CharSkyKidWingAP29Shush.png`
+- [target_exists] type=wing id=1047044186 name_cn=迁徙季鸟翼斜披斗 target=1047044186_迁徙季鸟翼斜披斗_CharSkyKidWingAP28BirdWhisperer.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1047044186.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1047044186_迁徙季鸟翼斜披斗_CharSkyKidWingAP28BirdWhisperer.png`
+- [target_exists] type=wing id=1057666324 name_cn=绘梦节青衫斗篷 target=1057666324_绘梦节青衫斗篷_UnknownOutfit1057666324.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1057666324.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1057666324_绘梦节青衫斗篷_UnknownOutfit1057666324.png`
+- [target_exists] type=wing id=1079685410 name_cn=运动会雨林队斗篷 target=1079685410_运动会雨林队斗篷_UnknownOutfit1079685410.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1079685410.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1079685410_运动会雨林队斗篷_UnknownOutfit1079685410.png`
+- [target_exists] type=wing id=1098211010 name_cn=迁徙季异色毛绒斗 target=1098211010_迁徙季异色毛绒斗_CharSkyKidWingAP28GuardianCape.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1098211010.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1098211010_迁徙季异色毛绒斗_CharSkyKidWingAP28GuardianCape.png`
+- [target_exists] type=wing id=1140633536 name_cn=夏之日珠光披肩斗 target=1140633536_夏之日珠光披肩斗_UnknownOutfit1140633536.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1140633536.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1140633536_夏之日珠光披肩斗_UnknownOutfit1140633536.png`
+- [target_exists] type=wing id=1140668738 name_cn=运动会霞谷队斗篷 target=1140668738_运动会霞谷队斗篷_UnknownOutfit1140668738.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1140668738.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1140668738_运动会霞谷队斗篷_UnknownOutfit1140668738.png`
+- [target_exists] type=wing id=1155951821 name_cn=垂翼斗翼 target=1155951821_垂翼斗翼_CharSkyKidWingAP16Earth.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1155951821.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1155951821_垂翼斗翼_CharSkyKidWingAP16Earth.png`
+- [target_exists] type=wing id=1164341765 name_cn=运动会暮土队斗篷 target=1164341765_运动会暮土队斗篷_UnknownOutfit1164341765.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1164341765.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1164341765_运动会暮土队斗篷_UnknownOutfit1164341765.png`
+- [target_exists] type=wing id=1176158362 name_cn=双色系带斗 target=1176158362_双色系带斗_CharSkyKidWingAP14Jester01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1176158362.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1176158362_双色系带斗_CharSkyKidWingAP14Jester01.png`
+- [target_exists] type=wing id=1186393635 name_cn=三叉折巾斗篷 target=1186393635_三叉折巾斗篷_CharSkyKidWingAP25Detached.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1186393635.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1186393635_三叉折巾斗篷_CharSkyKidWingAP25Detached.png`
+- [target_exists] type=wing id=1205733815 name_cn=白绒斗篷 target=1205733815_白绒斗篷_CharSkyKidWingAP02Fur01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1205733815.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1205733815_白绒斗篷_CharSkyKidWingAP02Fur01.png`
+- [target_exists] type=wing id=1239792999 name_cn=彩色围布斗篷 target=1239792999_彩色围布斗篷_UnknownOutfit1239792999.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1239792999.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1239792999_彩色围布斗篷_UnknownOutfit1239792999.png`
+- [target_exists] type=wing id=1245852319 name_cn=绊爱斗篷 target=1245852319_绊爱斗篷_UnknownOutfit1245852319.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1245852319.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1245852319_绊爱斗篷_UnknownOutfit1245852319.png`
+- [target_exists] type=wing id=1254605514 name_cn=黄色毛巾 target=1254605514_黄色毛巾_CharSkyKidWingSunlightTowelYellow.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1254605514.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1254605514_黄色毛巾_CharSkyKidWingSunlightTowelYellow.png`
+- [target_exists] type=wing id=1268605695 name_cn=透明蛛丝斗 target=1268605695_透明蛛丝斗_UnknownOutfit1268605695.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1268605695.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1268605695_透明蛛丝斗_UnknownOutfit1268605695.png`
+- [target_exists] type=wing id=1358123056 name_cn=织光季荧光花瓣斗 target=1358123056_织光季荧光花瓣斗_UnknownOutfit1358123056.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1358123056.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1358123056_织光季荧光花瓣斗_UnknownOutfit1358123056.png`
+- [target_exists] type=wing id=1395019618 name_cn=绒边音韵斗 target=1395019618_绒边音韵斗_CharSkyKidWingAP20Rhythm.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1395019618.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1395019618_绒边音韵斗_CharSkyKidWingAP20Rhythm.png`
+- [target_exists] type=wing id=1428342959 name_cn=黑色镶边斗篷 target=1428342959_黑色镶边斗篷_UnknownOutfit1428342959.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1428342959.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1428342959_黑色镶边斗篷_UnknownOutfit1428342959.png`
+- [target_exists] type=wing id=1433045050 name_cn=圣诞斗篷 target=1433045050_圣诞斗篷_CharSkyKidWingXmas.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1433045050.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1433045050_圣诞斗篷_CharSkyKidWingXmas.png`
+- [target_exists] type=wing id=1462163205 name_cn=彩虹斗篷 target=1462163205_彩虹斗篷_UnknownOutfit1462163205.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1462163205.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1462163205_彩虹斗篷_UnknownOutfit1462163205.png`
+- [target_exists] type=wing id=1502325329 name_cn=单边围巾 target=1502325329_单边围巾_CharSkyKidWingAP14TatteredScarf01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1502325329.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1502325329_单边围巾_CharSkyKidWingAP14TatteredScarf01.png`
+- [target_exists] type=wing id=1516488095 name_cn=花瓣斗篷 target=1516488095_花瓣斗篷_CharSkyKidWingAP03Petal01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1516488095.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1516488095_花瓣斗篷_CharSkyKidWingAP03Petal01.png`
+- [target_exists] type=wing id=1528576593 name_cn=保暖雪人斗 target=1528576593_保暖雪人斗_UnknownOutfit1528576593.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1528576593.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1528576593_保暖雪人斗_UnknownOutfit1528576593.png`
+- [target_exists] type=wing id=1532633237 name_cn=缤纷飘带斗篷 target=1532633237_缤纷飘带斗篷_UnknownOutfit1532633237.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1532633237.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1532633237_缤纷飘带斗篷_UnknownOutfit1532633237.png`
+- [target_exists] type=wing id=1572741128 name_cn=制服斗篷 target=1572741128_制服斗篷_CharSkyKidWingAP17UniformCloak.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1572741128.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1572741128_制服斗篷_CharSkyKidWingAP17UniformCloak.png`
+- [target_exists] type=wing id=1589470987 name_cn=红色镶边斗篷 target=1589470987_红色镶边斗篷_UnknownOutfit1589470987.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1589470987.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1589470987_红色镶边斗篷_UnknownOutfit1589470987.png`
+- [target_exists] type=wing id=1607574529 name_cn=躲猫猫金穗披肩斗 target=1607574529_躲猫猫金穗披肩斗_UnknownOutfit1607574529.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1607574529.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1607574529_躲猫猫金穗披肩斗_UnknownOutfit1607574529.png`
+- [target_exists] type=wing id=1611389272 name_cn=青色斗篷 target=1611389272_青色斗篷_CharSkyKidWingClassicOneTeal.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1611389272.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1611389272_青色斗篷_CharSkyKidWingClassicOneTeal.png`
+- [target_exists] type=wing id=1619908199 name_cn=红底女巫斗 target=1619908199_红底女巫斗_UnknownOutfit1619908199.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1619908199.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1619908199_红底女巫斗_UnknownOutfit1619908199.png`
+- [target_exists] type=wing id=1632197469 name_cn=乌鸦斗篷 target=1632197469_乌鸦斗篷_UnknownOutfit1632197469.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1632197469.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1632197469_乌鸦斗篷_UnknownOutfit1632197469.png`
+- [target_exists] type=wing id=1632614382 name_cn=鲲瑶斗篷 target=1632614382_鲲瑶斗篷_CharSkyKidWingAP07Manta01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1632614382.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1632614382_鲲瑶斗篷_CharSkyKidWingAP07Manta01.png`
+- [target_exists] type=wing id=1647992111 name_cn=万圣节哥特式裙斗 target=1647992111_万圣节哥特式裙斗_CharSkyKidWingMischiefGoth.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1647992111.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1647992111_万圣节哥特式裙斗_CharSkyKidWingMischiefGoth.png`
+- [target_exists] type=wing id=1676224199 name_cn=蓝色斗篷 target=1676224199_蓝色斗篷_CharSkyKidWingClassicOneAncestor.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1676224199.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1676224199_蓝色斗篷_CharSkyKidWingClassicOneAncestor.png`
+- [target_exists] type=wing id=1685782319 name_cn=灰色破洞斗篷 target=1685782319_灰色破洞斗篷_CharSkyKidWingAP11Tattered01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1685782319.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1685782319_灰色破洞斗篷_CharSkyKidWingAP11Tattered01.png`
+- [target_exists] type=wing id=1691107894 name_cn=周年纪念燕尾服 target=1691107894_周年纪念燕尾服_UnknownOutfit1691107894.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1691107894.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1691107894_周年纪念燕尾服_UnknownOutfit1691107894.png`
+- [target_exists] type=wing id=1707773613 name_cn=残破斗篷 target=1707773613_残破斗篷_CharSkyKidWingAP17InjuredSoldier.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1707773613.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1707773613_残破斗篷_CharSkyKidWingAP17InjuredSoldier.png`
+- [target_exists] type=wing id=1740444614 name_cn=白金斗篷 target=1740444614_白金斗篷_CharSkyKidWingAP04Elder01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1740444614.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1740444614_白金斗篷_CharSkyKidWingAP04Elder01.png`
+- [target_exists] type=wing id=1867773122 name_cn=水母斗篷 target=1867773122_水母斗篷_UnknownOutfit1867773122.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1867773122.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1867773122_水母斗篷_UnknownOutfit1867773122.png`
+- [target_exists] type=wing id=1888254859 name_cn=飘带斗篷 target=1888254859_飘带斗篷_CharSkyKidWingAP21SilkSash.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1888254859.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1888254859_飘带斗篷_CharSkyKidWingAP21SilkSash.png`
+- [target_exists] type=wing id=1891246567 name_cn=披肩斗篷 target=1891246567_披肩斗篷_CharSkyKidWingAP17TiedShawl.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1891246567.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1891246567_披肩斗篷_CharSkyKidWingAP17TiedShawl.png`
+- [target_exists] type=wing id=1928253710 name_cn=献瑞披风 target=1928253710_献瑞披风_UnknownOutfit1928253710.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1928253710.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1928253710_献瑞披风_UnknownOutfit1928253710.png`
+- [target_exists] type=wing id=1973407668 name_cn=星球夹克 target=1973407668_星球夹克_UnknownOutfit1973407668.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\1973407668.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\1973407668_星球夹克_UnknownOutfit1973407668.png`
+- [target_exists] type=wing id=2008076802 name_cn=肯德基斗篷 target=2008076802_肯德基斗篷_UnknownOutfit2008076802.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2008076802.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2008076802_肯德基斗篷_UnknownOutfit2008076802.png`
+- [target_exists] type=wing id=2036428953 name_cn=紫色半透明斗 target=2036428953_紫色半透明斗_UnknownOutfit2036428953.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2036428953.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2036428953_紫色半透明斗_UnknownOutfit2036428953.png`
+- [target_exists] type=wing id=2038455273 name_cn=红色斗篷 target=2038455273_红色斗篷_CharSkyKidWingClassicOneRed.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2038455273.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2038455273_红色斗篷_CharSkyKidWingClassicOneRed.png`
+- [target_exists] type=wing id=2052290045 name_cn=薄纱斗篷 target=2052290045_薄纱斗篷_CharSkyKidWingAP21SilkShawl.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2052290045.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2052290045_薄纱斗篷_CharSkyKidWingAP21SilkShawl.png`
+- [target_exists] type=wing id=2091421626 name_cn=蝴蝶斗篷 target=2091421626_蝴蝶斗篷_CharSkyKidWingAP07Butterfly01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2091421626.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2091421626_蝴蝶斗篷_CharSkyKidWingAP07Butterfly01.png`
+- [target_exists] type=wing id=2096903675 name_cn=小王子围巾 target=2096903675_小王子围巾_CharSkyKidWingAP11Scarf01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2096903675.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2096903675_小王子围巾_CharSkyKidWingAP11Scarf01.png`
+- [target_exists] type=wing id=2153396257 name_cn=Rey斗篷 target=2153396257_Rey斗篷_CharSkyKidWingClassicRey.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2153396257.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2153396257_Rey斗篷_CharSkyKidWingClassicRey.png`
+- [target_exists] type=wing id=2181608090 name_cn=墨绿斗篷 target=2181608090_墨绿斗篷_CharSkyKidWingAP04Adult01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2181608090.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2181608090_墨绿斗篷_CharSkyKidWingAP04Adult01.png`
+- [target_exists] type=wing id=2194341542 name_cn=狂欢季披肩大衣斗 target=2194341542_狂欢季披肩大衣斗_CharSkyKidWingAP30LongCoat.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2194341542.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2194341542_狂欢季披肩大衣斗_CharSkyKidWingAP30LongCoat.png`
+- [target_exists] type=wing id=2219120716 name_cn=TGC黑底 target=2219120716_TGC黑底_CharSkyKidWingClassicOneTGCBlue$.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2219120716.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2219120716_TGC黑底_CharSkyKidWingClassicOneTGCBlue$.png`
+- [target_exists] type=wing id=2226970214 name_cn=青鸟季沙质肩斗 target=2226970214_青鸟季沙质肩斗_CharSkyKidWingAP26Hourglass.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2226970214.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2226970214_青鸟季沙质肩斗_CharSkyKidWingAP26Hourglass.png`
+- [target_exists] type=wing id=2230620057 name_cn=贝壳斗篷 target=2230620057_贝壳斗篷_CharSkyKidWingAP07Shell01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2230620057.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2230620057_贝壳斗篷_CharSkyKidWingAP07Shell01.png`
+- [target_exists] type=wing id=2245279351 name_cn=初始斗篷 target=2245279351_初始斗篷_UnknownOutfit2245279351.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2245279351.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2245279351_初始斗篷_UnknownOutfit2245279351.png`
+- [target_exists] type=wing id=2276624488 name_cn=绒毛斗篷 target=2276624488_绒毛斗篷_CharSkyKidWingAP18FurryGuard.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2276624488.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2276624488_绒毛斗篷_CharSkyKidWingAP18FurryGuard.png`
+- [target_exists] type=wing id=2279209769 name_cn=花憩节向日葵斗篷 target=2279209769_花憩节向日葵斗篷_CharSkyKidWingBloomSunflower.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2279209769.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2279209769_花憩节向日葵斗篷_CharSkyKidWingBloomSunflower.png`
+- [target_exists] type=wing id=2338894131 name_cn=花瓣云肩斗 target=2338894131_花瓣云肩斗_CharSkyKidWingAP23CellistCloak.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2338894131.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2338894131_花瓣云肩斗_CharSkyKidWingAP23CellistCloak.png`
+- [target_exists] type=wing id=2351116071 name_cn=雪花斗篷 target=2351116071_雪花斗篷_CharSkyKidWingSnowflake.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2351116071.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2351116071_雪花斗篷_CharSkyKidWingSnowflake.png`
+- [target_exists] type=wing id=2359398180 name_cn=乐队夹克斗篷 target=2359398180_乐队夹克斗篷_UnknownOutfit2359398180.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2359398180.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2359398180_乐队夹克斗篷_UnknownOutfit2359398180.png`
+- [target_exists] type=wing id=2392447482 name_cn=透明蝶翼斗篷 target=2392447482_透明蝶翼斗篷_CharSkyKidWingAP16ButterflyBlue.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2392447482.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2392447482_透明蝶翼斗篷_CharSkyKidWingAP16ButterflyBlue.png`
+- [target_exists] type=wing id=2457259628 name_cn=黄色镶边斗篷 target=2457259628_黄色镶边斗篷_UnknownOutfit2457259628.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2457259628.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2457259628_黄色镶边斗篷_UnknownOutfit2457259628.png`
+- [target_exists] type=wing id=2469511883 name_cn=郁金香斗篷 target=2469511883_郁金香斗篷_CharSkyKidWingTulip.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2469511883.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2469511883_郁金香斗篷_CharSkyKidWingTulip.png`
+- [target_exists] type=wing id=2473421893 name_cn=流苏丝绸斗篷 target=2473421893_流苏丝绸斗篷_CharSkyKidWingAP06Tassel02.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2473421893.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2473421893_流苏丝绸斗篷_CharSkyKidWingAP06Tassel02.png`
+- [target_exists] type=wing id=2496216296 name_cn=蝙蝠斗篷 target=2496216296_蝙蝠斗篷_CharSkyKidWingBat.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2496216296.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2496216296_蝙蝠斗篷_CharSkyKidWingBat.png`
+- [target_exists] type=wing id=2515602673 name_cn=吸血伯爵斗 target=2515602673_吸血伯爵斗_UnknownOutfit2515602673.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2515602673.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2515602673_吸血伯爵斗_UnknownOutfit2515602673.png`
+- [target_exists] type=wing id=2520550531 name_cn=紫蝠斗篷 target=2520550531_紫蝠斗篷_CharSkyKidWingAP08Bat01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2520550531.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2520550531_紫蝠斗篷_CharSkyKidWingAP08Bat01.png`
+- [target_exists] type=wing id=2529994785 name_cn=飞蛾斗篷 target=2529994785_飞蛾斗篷_CharSkyKidWingMoth.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2529994785.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2529994785_飞蛾斗篷_CharSkyKidWingMoth.png`
+- [target_exists] type=wing id=2597776800 name_cn=莲露斗篷 target=2597776800_莲露斗篷_CharSkyKidWingCallaLily.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2597776800.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2597776800_莲露斗篷_CharSkyKidWingCallaLily.png`
+- [target_exists] type=wing id=2605055617 name_cn=盘龙围巾 target=2605055617_盘龙围巾_UnknownOutfit2605055617.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2605055617.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2605055617_盘龙围巾_UnknownOutfit2605055617.png`
+- [target_exists] type=wing id=2635190542 name_cn=粽叶斗篷 target=2635190542_粽叶斗篷_UnknownOutfit2635190542.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2635190542.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2635190542_粽叶斗篷_UnknownOutfit2635190542.png`
+- [target_exists] type=wing id=2642234311 name_cn=白色斗篷 target=2642234311_白色斗篷_CharSkyKidWingClassicOneWhite.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2642234311.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2642234311_白色斗篷_CharSkyKidWingClassicOneWhite.png`
+- [target_exists] type=wing id=2657709608 name_cn=黑灰绒边斗篷 target=2657709608_黑灰绒边斗篷_CharSkyKidWingAP11HeavyFur01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2657709608.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2657709608_黑灰绒边斗篷_CharSkyKidWingAP11HeavyFur01.png`
+- [target_exists] type=wing id=2676410520 name_cn=运动会云野队斗篷 target=2676410520_运动会云野队斗篷_UnknownOutfit2676410520.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2676410520.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2676410520_运动会云野队斗篷_UnknownOutfit2676410520.png`
+- [target_exists] type=wing id=2683191126 name_cn=必胜客披萨斗篷 target=2683191126_必胜客披萨斗篷_UnknownOutfit2683191126.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2683191126.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2683191126_必胜客披萨斗篷_UnknownOutfit2683191126.png`
+- [target_exists] type=wing id=2698858064 name_cn=绊爱丝带蝴蝶斗篷 target=2698858064_绊爱丝带蝴蝶斗篷_UnknownOutfit2698858064.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2698858064.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2698858064_绊爱丝带蝴蝶斗篷_UnknownOutfit2698858064.png`
+- [target_exists] type=wing id=2716527852 name_cn=萤蓝斗篷 target=2716527852_萤蓝斗篷_CharSkyKidWingAP03Biolum02.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2716527852.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2716527852_萤蓝斗篷_CharSkyKidWingAP03Biolum02.png`
+- [target_exists] type=wing id=2731242012 name_cn=绿芽斗篷 target=2731242012_绿芽斗篷_CharSkyKidWingClassicOneEarthDay.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2731242012.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2731242012_绿芽斗篷_CharSkyKidWingClassicOneEarthDay.png`
+- [target_exists] type=wing id=2744408674 name_cn=领主斗篷 target=2744408674_领主斗篷_UnknownOutfit2744408674.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2744408674.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2744408674_领主斗篷_UnknownOutfit2744408674.png`
+- [target_exists] type=wing id=2766860709 name_cn=幽蓝斗篷 target=2766860709_幽蓝斗篷_CharSkyKidWingAP03Biolum01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2766860709.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2766860709_幽蓝斗篷_CharSkyKidWingAP03Biolum01.png`
+- [target_exists] type=wing id=2934152045 name_cn=海洋斗篷 target=2934152045_海洋斗篷_CharSkyKidWingOcean01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2934152045.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2934152045_海洋斗篷_CharSkyKidWingOcean01.png`
+- [target_exists] type=wing id=2955255563 name_cn=双星季士兵披风 target=2955255563_双星季士兵披风_UnknownOutfit2955255563.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2955255563.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2955255563_双星季士兵披风_UnknownOutfit2955255563.png`
+- [target_exists] type=wing id=2958465868 name_cn=狂欢季披肩卷发斗 target=2958465868_狂欢季披肩卷发斗_CharSkyKidWingAP30Curly.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2958465868.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2958465868_狂欢季披肩卷发斗_CharSkyKidWingAP30Curly.png`
+- [target_exists] type=wing id=2960015153 name_cn=海沫透明斗 target=2960015153_海沫透明斗_CharSkyKidWingSeaFoam.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2960015153.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2960015153_海沫透明斗_CharSkyKidWingSeaFoam.png`
+- [target_exists] type=wing id=2963100882 name_cn=遥鲲棉大衣 target=2963100882_遥鲲棉大衣_CharSkyKidWingLinenCover.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2963100882.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2963100882_遥鲲棉大衣_CharSkyKidWingLinenCover.png`
+- [target_exists] type=wing id=2973627634 name_cn=白雪斗篷 target=2973627634_白雪斗篷_UnknownOutfit2973627634.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\2973627634.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\2973627634_白雪斗篷_UnknownOutfit2973627634.png`
+- [target_exists] type=wing id=3006682068 name_cn=纤云披帛斗篷 target=3006682068_纤云披帛斗篷_CharSkyKidWingMoonlight.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3006682068.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3006682068_纤云披帛斗篷_CharSkyKidWingMoonlight.png`
+- [target_exists] type=wing id=3026076378 name_cn=黑绒红色绒 target=3026076378_黑绒红色绒_CharSkyKidWingAP09Fur01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3026076378.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3026076378_黑绒红色绒_CharSkyKidWingAP09Fur01.png`
+- [target_exists] type=wing id=3045512814 name_cn=五朔彩带斗 target=3045512814_五朔彩带斗_CharSkyKidWingAP20MaypoleScarf.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3045512814.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3045512814_五朔彩带斗_CharSkyKidWingAP20MaypoleScarf.png`
+- [target_exists] type=wing id=3129769633 name_cn=庞乔斗篷 target=3129769633_庞乔斗篷_CharSkyKidWingAP19Poncho.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3129769633.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3129769633_庞乔斗篷_CharSkyKidWingAP19Poncho.png`
+- [target_exists] type=wing id=3130294398 name_cn=红绒斗篷 target=3130294398_红绒斗篷_CharSkyKidWingAP02Tail01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3130294398.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3130294398_红绒斗篷_CharSkyKidWingAP02Tail01.png`
+- [target_exists] type=wing id=3167707894 name_cn=绿色斗篷 target=3167707894_绿色斗篷_CharSkyKidWingClassicOneBeige.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3167707894.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3167707894_绿色斗篷_CharSkyKidWingClassicOneBeige.png`
+- [target_exists] type=wing id=3178513084 name_cn=猎人斗篷 target=3178513084_猎人斗篷_CharSkyKidWingAP21LinenScarf.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3178513084.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3178513084_猎人斗篷_CharSkyKidWingAP21LinenScarf.png`
+- [target_exists] type=wing id=3194775469 name_cn=波纹感谢斗 target=3194775469_波纹感谢斗_CharSkyKidWingAP20Gratitude.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3194775469.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3194775469_波纹感谢斗_CharSkyKidWingAP20Gratitude.png`
+- [target_exists] type=wing id=3208071230 name_cn=粉色毛巾 target=3208071230_粉色毛巾_UnknownOutfit3208071230.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3208071230.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3208071230_粉色毛巾_UnknownOutfit3208071230.png`
+- [target_exists] type=wing id=3215804208 name_cn=黑色高领斗篷 target=3215804208_黑色高领斗篷_CharSkyKidWingAP11Uniform01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3215804208.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3215804208_黑色高领斗篷_CharSkyKidWingAP11Uniform01.png`
+- [target_exists] type=wing id=3258520588 name_cn=小浣熊斗篷 target=3258520588_小浣熊斗篷_CharSkyKidWingAP18RaccoonTail.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3258520588.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3258520588_小浣熊斗篷_CharSkyKidWingAP18RaccoonTail.png`
+- [target_exists] type=wing id=3292345242 name_cn=史力奇斗篷 target=3292345242_史力奇斗篷_CharSkyKidWingAP24Triangle.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3292345242.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3292345242_史力奇斗篷_CharSkyKidWingAP24Triangle.png`
+- [target_exists] type=wing id=3295990486 name_cn=燕尾斗篷 target=3295990486_燕尾斗篷_CharSkyKidWingAP14Tuxedo01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3295990486.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3295990486_燕尾斗篷_CharSkyKidWingAP14Tuxedo01.png`
+- [target_exists] type=wing id=3304536471 name_cn=枯叶斗篷 target=3304536471_枯叶斗篷_CharSkyKidWingWithered01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3304536471.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3304536471_枯叶斗篷_CharSkyKidWingWithered01.png`
+- [target_exists] type=wing id=3304670919 name_cn=展翼立领斗篷 target=3304670919_展翼立领斗篷_CharSkyKidWingAP16Fire.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3304670919.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3304670919_展翼立领斗篷_CharSkyKidWingAP16Fire.png`
+- [target_exists] type=wing id=3329648148 name_cn=枫叶斗篷 target=3329648148_枫叶斗篷_CharSkyKidWingClassicOneOrange.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3329648148.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3329648148_枫叶斗篷_CharSkyKidWingClassicOneOrange.png`
+- [target_exists] type=wing id=3351362719 name_cn=翎羽斗篷 target=3351362719_翎羽斗篷_CharSkyKidWingAP12TwoTone01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3351362719.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3351362719_翎羽斗篷_CharSkyKidWingAP12TwoTone01.png`
+- [target_exists] type=wing id=3362032500 name_cn=玫瑰褶边斗篷 target=3362032500_玫瑰褶边斗篷_UnknownOutfit3362032500.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3362032500.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3362032500_玫瑰褶边斗篷_UnknownOutfit3362032500.png`
+- [target_exists] type=wing id=3370586827 name_cn=青鸟季月幕斗篷 target=3370586827_青鸟季月幕斗篷_CharSkyKidWingAP26MoonCloak.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3370586827.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3370586827_青鸟季月幕斗篷_CharSkyKidWingAP26MoonCloak.png`
+- [target_exists] type=wing id=3371872468 name_cn=织光季飞跃披风斗 target=3371872468_织光季飞跃披风斗_CharSkyKidWingAP29DoubleFive.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3371872468.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3371872468_织光季飞跃披风斗_CharSkyKidWingAP29DoubleFive.png`
+- [target_exists] type=wing id=3420139902 name_cn=春之日斗篷 target=3420139902_春之日斗篷_CharSkyKidWingFortune.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3420139902.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3420139902_春之日斗篷_CharSkyKidWingFortune.png`
+- [target_exists] type=wing id=3466800656 name_cn=紫色斗篷 target=3466800656_紫色斗篷_CharSkyKidWingClassicOnePurple.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3466800656.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3466800656_紫色斗篷_CharSkyKidWingClassicOnePurple.png`
+- [target_exists] type=wing id=3506098500 name_cn=冥龙斗篷 target=3506098500_冥龙斗篷_UnknownOutfit3506098500.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3506098500.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3506098500_冥龙斗篷_UnknownOutfit3506098500.png`
+- [target_exists] type=wing id=3561435747 name_cn=红色菱纹斗篷 target=3561435747_红色菱纹斗篷_CharSkyKidWingAP09Waves01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3561435747.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3561435747_红色菱纹斗篷_CharSkyKidWingAP09Waves01.png`
+- [target_exists] type=wing id=3626103866 name_cn=花瓣领斗篷 target=3626103866_花瓣领斗篷_CharSkyKidWingAP16Water.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3626103866.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3626103866_花瓣领斗篷_CharSkyKidWingAP16Water.png`
+- [target_exists] type=wing id=3664427114 name_cn=青色镶边斗篷 target=3664427114_青色镶边斗篷_CharSkyKidWingClassicTwoTeal.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3664427114.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3664427114_青色镶边斗篷_CharSkyKidWingClassicTwoTeal.png`
+- [target_exists] type=wing id=3680491919 name_cn=妮妮斗篷 target=3680491919_妮妮斗篷_UnknownOutfit3680491919.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3680491919.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3680491919_妮妮斗篷_UnknownOutfit3680491919.png`
+- [target_exists] type=wing id=3696148119 name_cn=绿色露珠斗篷 target=3696148119_绿色露珠斗篷_CharSkyKidWingAP10GreenCape01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3696148119.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3696148119_绿色露珠斗篷_CharSkyKidWingAP10GreenCape01.png`
+- [target_exists] type=wing id=3719316709 name_cn=大耳狗斗篷 target=3719316709_大耳狗斗篷_CharSkyKidWingPastryCloud.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3719316709.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3719316709_大耳狗斗篷_CharSkyKidWingPastryCloud.png`
+- [target_exists] type=wing id=3719395356 name_cn=超凡风之旅人斗篷 target=3719395356_超凡风之旅人斗篷_UnknownOutfit3719395356.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3719395356.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3719395356_超凡风之旅人斗篷_UnknownOutfit3719395356.png`
+- [target_exists] type=wing id=3725406473 name_cn=彩虹斗篷 target=3725406473_彩虹斗篷_UnknownOutfit3725406473.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3725406473.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3725406473_彩虹斗篷_UnknownOutfit3725406473.png`
+- [target_exists] type=wing id=3738527580 name_cn=黑色菱纹斗篷 target=3738527580_黑色菱纹斗篷_CharSkyKidWingAP11Wrinkled01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3738527580.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3738527580_黑色菱纹斗篷_CharSkyKidWingAP11Wrinkled01.png`
+- [target_exists] type=wing id=3740388568 name_cn=红金斗篷 target=3740388568_红金斗篷_CharSkyKidWingAP04Child01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3740388568.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3740388568_红金斗篷_CharSkyKidWingAP04Child01.png`
+- [target_exists] type=wing id=3769728213 name_cn=风之旅人斗篷 target=3769728213_风之旅人斗篷_CharSkyKidWingTraveler02.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3769728213.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3769728213_风之旅人斗篷_CharSkyKidWingTraveler02.png`
+- [target_exists] type=wing id=3789929787 name_cn=文雀斗篷 target=3789929787_文雀斗篷_CharSkyKidWingSparrow.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3789929787.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3789929787_文雀斗篷_CharSkyKidWingSparrow.png`
+- [target_exists] type=wing id=3896224849 name_cn=宴会节围巾斗篷 target=3896224849_宴会节围巾斗篷_CharSkyKidWingFeastScarf.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3896224849.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3896224849_宴会节围巾斗篷_CharSkyKidWingFeastScarf.png`
+- [target_exists] type=wing id=3952275244 name_cn=华丽流苏斗篷 target=3952275244_华丽流苏斗篷_CharSkyKidWingAP06Layered01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3952275244.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3952275244_华丽流苏斗篷_CharSkyKidWingAP06Layered01.png`
+- [target_exists] type=wing id=3958985394 name_cn=青鸟季侧边红羽斗 target=3958985394_青鸟季侧边红羽斗_CharSkyKidWingAP26Heuke.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3958985394.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3958985394_青鸟季侧边红羽斗_CharSkyKidWingAP26Heuke.png`
+- [target_exists] type=wing id=3985580089 name_cn=迁徙季蝴蝶精灵斗 target=3985580089_迁徙季蝴蝶精灵斗_UnknownOutfit3985580089.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\3985580089.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\3985580089_迁徙季蝴蝶精灵斗_UnknownOutfit3985580089.png`
+- [target_exists] type=wing id=4001331221 name_cn=蓝色镶边斗篷 target=4001331221_蓝色镶边斗篷_UnknownOutfit4001331221.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\4001331221.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\4001331221_蓝色镶边斗篷_UnknownOutfit4001331221.png`
+- [target_exists] type=wing id=4002608101 name_cn=荒原斗篷 target=4002608101_荒原斗篷_CharSkyKidWingAP06Layered02.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\4002608101.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\4002608101_荒原斗篷_CharSkyKidWingAP06Layered02.png`
+- [target_exists] type=wing id=4009091214 name_cn=粉色斗篷 target=4009091214_粉色斗篷_CharSkyKidWingClassicOnePink.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\4009091214.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\4009091214_粉色斗篷_CharSkyKidWingClassicOnePink.png`
+- [target_exists] type=wing id=4104507832 name_cn=双星季暗黑斗篷 target=4104507832_双星季暗黑斗篷_CharSkyKidWingAP27Darkness.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\4104507832.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\4104507832_双星季暗黑斗篷_CharSkyKidWingAP27Darkness.png`
+- [target_exists] type=wing id=4132414494 name_cn=飞鸟斗篷 target=4132414494_飞鸟斗篷_CharSkyKidWingAP12BlueWing01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\4132414494.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\4132414494_飞鸟斗篷_CharSkyKidWingAP12BlueWing01.png`
+- [target_exists] type=wing id=4135571419 name_cn=流苏魔法斗 target=4135571419_流苏魔法斗_CharSkyKidWingAP20Enchantment.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\4135571419.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\4135571419_流苏魔法斗_CharSkyKidWingAP20Enchantment.png`
+- [target_exists] type=wing id=4159379134 name_cn=黑鸦斗篷 target=4159379134_黑鸦斗篷_CharSkyKidWingAP18FauxPelt.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\4159379134.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\4159379134_黑鸦斗篷_CharSkyKidWingAP18FauxPelt.png`
+- [target_exists] type=wing id=4174493120 name_cn=蓝色海龟斗篷 target=4174493120_蓝色海龟斗篷_CharSkyKidWingAP08Turtle01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\4174493120.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\4174493120_蓝色海龟斗篷_CharSkyKidWingAP08Turtle01.png`
+- [target_exists] type=wing id=4175539233 name_cn=幼鲲斗篷 target=4175539233_幼鲲斗篷_UnknownOutfit4175539233.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\4175539233.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\4175539233_幼鲲斗篷_UnknownOutfit4175539233.png`
+- [target_exists] type=wing id=4247134782 name_cn=紫色镶边斗篷 target=4247134782_紫色镶边斗篷_UnknownOutfit4247134782.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\4247134782.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\4247134782_紫色镶边斗篷_UnknownOutfit4247134782.png`
+- [target_exists] type=wing id=4267976544 name_cn=粉色镶边斗篷 target=4267976544_粉色镶边斗篷_UnknownOutfit4267976544.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\4267976544.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\4267976544_粉色镶边斗篷_UnknownOutfit4267976544.png`
+- [target_exists] type=wing id=4282852965 name_cn=黑色斗篷 target=4282852965_黑色斗篷_CharSkyKidWingClassicOneBlack.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\4282852965.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\4282852965_黑色斗篷_CharSkyKidWingClassicOneBlack.png`
+- [target_exists] type=wing id=4284898649 name_cn=宴会节毛绒披肩斗 target=4284898649_宴会节毛绒披肩斗_CharSkyKidWingFeastFluffyShawl.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\4284898649.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\4284898649_宴会节毛绒披肩斗_CharSkyKidWingFeastFluffyShawl.png`
+- [target_exists] type=wing id=4290017146 name_cn=黄色斗篷 target=4290017146_黄色斗篷_CharSkyKidWingClassicOneYellow.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\4290017146.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\4290017146_黄色斗篷_CharSkyKidWingClassicOneYellow.png`
+- [target_exists] type=wing id=4292293040 name_cn=海龟斗篷 target=4292293040_海龟斗篷_CharSkyKidWingSeaTurtle01.png
+  - reason: 目标文件已存在
+  - source: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image-id\wing\4292293040.png`
+  - target: `G:\GGames\Minecraft\shuyeyun\qq-bot\that-sky-game\qingning\skykid-height-cosmetic-image-draw-api\assets\cosmetic\image\wing\4292293040_海龟斗篷_CharSkyKidWingSeaTurtle01.png`
+
+## copy 明细
+
+## apply 结果
+- copied: 0
+- skipped: 965
