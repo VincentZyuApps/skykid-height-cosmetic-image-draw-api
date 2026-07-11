@@ -16,12 +16,18 @@
 # 🎨 资源文件默认按二进制处理，防止字节被改写
 assets/** -text
 
-# 📊 资源目录下的 JSON / HTML 恢复为文本并加入语言统计
-assets/**/*.json text eol=lf linguist-detectable=true
+# 📊 JSON 默认排除 GitHub 语言统计，只统计两个正式数据源
+*.json text eol=lf linguist-generated=true
+assets/cosmetic/json/cosmetic_data.json text eol=lf linguist-generated=false linguist-detectable=true
+assets/background/json/background_medatada.json text eol=lf linguist-generated=false linguist-detectable=true
+
+# 📊 资源目录下的 HTML 恢复为文本并加入语言统计
 assets/**/*.html text eol=lf linguist-detectable=true
 
-# 🚫 JSON 备份文件排除语言统计
-assets/**/*.bak.*.json -text linguist-detectable=false
+# 🚫 JSON 备份和归档文件排除语言统计
+assets/**/archive/** -text linguist-generated=true linguist-detectable=false
+assets/**/Archive/** -text linguist-generated=true linguist-detectable=false
+assets/**/*.bak.*.json -text linguist-generated=true linguist-detectable=false
 
 # 🖼️ 图片文件按二进制处理
 *.png binary

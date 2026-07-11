@@ -9,7 +9,7 @@ from typing import Any
 REPO_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_JSON = REPO_ROOT / "assets" / "cosmetic" / "json" / "cosmetic_data.json"
 OUTFIT_TYPES = ["body", "face", "feet", "hair", "hat", "horn", "mask", "neck", "prop", "wing"]
-DEFAULT_CN_NAME = "【待定-待人工整理】"
+DEFAULT_CN_NAME = "【待标】"
 
 
 def main() -> None:
@@ -113,7 +113,10 @@ def migrate(data: dict[str, Any], internal_index: dict[tuple[str, str], str]) ->
             id_key = str(outfit_id)
             internal_name = str(entry.get("internal_name") or internal_index.get((item_type, id_key), ""))
             name_cn = str(entry.get("name_cn") or entry.get("name") or DEFAULT_CN_NAME)
-            name_en = str(entry.get("name_en") or default_english_name(internal_name, id_key))
+            name_en = str(entry.get("name_en") or "")
+            if name_en == f"UnknownOutfit{id_key}" and not internal_name:
+                name_en = ""
+            name_en = name_en or default_english_name(internal_name, id_key)
             if internal_name:
                 internal_filled += 1
             else:
@@ -136,7 +139,7 @@ def migrate(data: dict[str, Any], internal_index: dict[tuple[str, str], str]) ->
         "internal_name_missing": internal_missing,
         "type_counts": type_counts,
         "default_cn_name": DEFAULT_CN_NAME,
-        "name_en_rule": "internal_name with underscores removed; if internal_name is missing, UnknownOutfit{id}",
+        "name_en_rule": "internal_name with underscores removed; if internal_name is missing, empty string",
     }
     return result, summary
 
@@ -144,7 +147,7 @@ def migrate(data: dict[str, Any], internal_index: dict[tuple[str, str], str]) ->
 def default_english_name(internal_name: str, outfit_id: str) -> str:
     if internal_name:
         return internal_name.replace("_", "")
-    return f"UnknownOutfit{outfit_id}"
+    return ""
 
 
 if __name__ == "__main__":

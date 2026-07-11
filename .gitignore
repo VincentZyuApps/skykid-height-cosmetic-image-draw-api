@@ -23,3 +23,8 @@ ui/logs/
 tmp/
 temp/
 ui/cache/
+
+# 🗄️ JSON 手工备份和归档目录，不提交到 git。
+assets/**/archive/
+assets/**/Archive/
+assets/**/*.bak.*.json

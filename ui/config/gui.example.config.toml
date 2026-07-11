@@ -1,25 +1,61 @@
+# ==============================
+# 🛣️📁 路径相关配置 📌✨✅
+# ==============================
 [paths]
+# 🎮 Steam 版 Sky 客户端根目录。
 sky_dir = ""
+# 🎛️ Blender 安装目录或可执行文件所在目录。
 blender_path = ""
+# 🧾 正式装扮 JSON 路径。
 cosmetic_json = "../assets/cosmetic/json/cosmetic_data.json"
+# 👁️ 预览 JSON 草稿输出路径。
 preview_json = "./output/cosmetic_data.preview.json"
+# 🖼️ 正式装扮 Icon 目录。
 cosmetic_image_dir = "../assets/cosmetic/image"
+# 🧪 预览 Icon 输出目录。
 preview_image_dir = "./output/images"
 
+# ==============================
+# 🎨🖥️ 界面显示配置 🌗✨✅
+# ==============================
 [ui]
+# 🌗 主题模式：night / day / system。
 theme_mode = "system"
 
+# ==============================
+# 🧾📥 JSON 输出和草稿配置 👁️✨✅
+# ==============================
+[json]
+# 📥 true 时分析完成后自动套用 preview_json 的 name_cn/name_en，空 name_en 也会覆盖。
+auto_apply_preview = true
+
+# ==============================
+# 🔎🧊 分析输出配置 📤✨✅
+# ==============================
+[analysis]
+# 🧊 true 时，分析完成后自动导出 mesh 为空的条目到 ui/cache/missing_mesh。
+auto_export_missing_mesh_json = true
+
+# ==============================
+# 💾⚙️ 缓存使用配置 🧩✨✅
+# ==============================
 [cache]
+# 🧩 true 时部分分析优先使用分析缓存。
 partial_analysis = true
+# 🔎 true 时全量分析优先使用分析缓存。
 full_analysis = true
+# 🎞️ true 时 3D 预览优先使用渲染缓存。
 mesh_render = true
 
+# ==============================
+# 📜🧪 日志配置 📝✨✅
+# ==============================
 [log]
-# 日志路径必须是相对 ui/ 的路径。
+# 📁 日志路径必须是相对 ui/ 的路径。
 path = "logs"
-# 最多保留多少个 .log 文件；<= 0 表示不限制数量。
+# 🧮 最多保留多少个 .log 文件，<= 0 表示不限制数量。
 max_files = 10
-# false 时完全不创建磁盘日志文件。
+# ⚡ false 时完全不创建磁盘日志文件。
 realtime_dump = true
-# 可选项：silent / error / warn / info / debug。
+# 🧪 可选项：silent / error / warn / info / debug。
 level = "info"

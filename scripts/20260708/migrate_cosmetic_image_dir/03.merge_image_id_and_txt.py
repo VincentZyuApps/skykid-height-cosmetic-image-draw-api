@@ -100,10 +100,10 @@ def iter_entries(data: dict[str, Any]) -> list[dict[str, Any]]:
             name_cn = str(entry.get("name_cn") or entry.get("name") or "")
             name_en = str(entry.get("name_en") or "")
             internal_name = str(entry.get("internal_name") or "")
+            if name_en == f"UnknownOutfit{outfit_id}" and not internal_name:
+                name_en = ""
             if not name_en and internal_name:
                 name_en = internal_name.replace("_", "")
-            if not name_en:
-                name_en = f"UnknownOutfit{outfit_id}"
             rows.append(
                 {
                     "type": str(item_type),
@@ -118,7 +118,10 @@ def iter_entries(data: dict[str, Any]) -> list[dict[str, Any]]:
 
 
 def target_name(entry: dict[str, Any]) -> str:
-    return f"{entry['id']}_{sanitize_filename_part(entry['name_cn'])}_{sanitize_filename_part(entry['name_en'])}.png"
+    parts = [entry["id"], sanitize_filename_part(entry["name_cn"])]
+    if str(entry["name_en"]).strip():
+        parts.append(sanitize_filename_part(entry["name_en"]))
+    return "_".join(parts) + ".png"
 
 
 def choose_source(entry: dict[str, Any], image_id_root: Path, image_txt_root: Path) -> tuple[Path | None, str, list[dict[str, str]]]:

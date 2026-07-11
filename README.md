@@ -1,4 +1,4 @@
-# 🌌 skykid-height-cosmetic-image-draw-api
+﻿# 🌌 skykid-height-cosmetic-image-draw-api
 
 光遇身高和装扮查询出图 API。项目已整理为 FastAPI + Uvicorn 结构，服务端代码在 `server/`，资源目录在 `assets/`，运行配置示例在 `server/config/config.example.yaml`。
 
@@ -52,7 +52,7 @@ cp ./config/config.example.yaml ./config/config.yaml
 ```bash
 uv run python -m uvicorn src.main:app --host 0.0.0.0 --port 60704
 # 如果需要 watch 文件自动重启：
-uv run python -m uvicorn src.main:app --host 0.0.0.0 --port 60704 --reload
+uv run python -m uvicorn src.main:app --host 0.0.0.0 --port 60704 --reload --reload-dir ./src
 ```
 
 启动后访问：
@@ -179,6 +179,13 @@ uv run python -m compileall ./src
 
 `compileall` 是 Python 标准库命令，只做编译检查，不等同于接口测试。
 
+检查 UI 入口模块是否可以正常导入：
+
+```bash
+cd ui
+uv run python -c "import sys; sys.path.insert(0, 'src'); import main; print('ui import ok')"
+```
+
 ## 📁 目录结构
 
 ```bash
@@ -206,33 +213,33 @@ uv run python -m compileall ./src
 │   │   ├── params_doc.html
 │   │   └── preview.html
 │   └── src/
-│       ├── assets.py
-│       ├── config.py
-│       ├── docs.py
-│       ├── draw.py
-│       ├── image.py
-│       ├── logger.py
+│       ├── asset_store.py
+│       ├── app_config.py
+│       ├── api_docs.py
+│       ├── draw_utils.py
+│       ├── image_utils.py
+│       ├── app_logging.py
 │       ├── main.py
-│       ├── params.py
-│       ├── renderer.py
-│       ├── schemas.py
-│       └── text.py
+│       ├── render_params.py
+│       ├── image_renderer.py
+│       ├── render_schema.py
+│       └── text_utils.py
 └── ui/
     ├── config/
     ├── output/
     └── src/
         ├── assets/          # 客户端图标和图片资源提取
-        │   └── icon.py
+        │   └── client_icon.py
         ├── config/          # GUI 配置读取和保存
-        │   └── settings.py
+        │   └── app_settings.py
         ├── models/          # 装扮数据模型和客户端元数据解析
-        │   └── cosmetic.py
+        │   └── cosmetic_model.py
         ├── services/        # 后台分析、3D mesh 和异步任务
-        │   ├── analysis.py
-        │   ├── mesh.py
-        │   └── task.py
+        │   ├── analysis_runner.py
+        │   ├── mesh_export.py
+        │   └── mesh_worker.py
         ├── store/           # JSON 持久化和分析缓存
-        │   ├── cache.py
-        │   └── json.py
+        │   ├── cache_actions.py
+        │   └── json_store.py
         └── main.py          # PyQt GUI 入口
 ```

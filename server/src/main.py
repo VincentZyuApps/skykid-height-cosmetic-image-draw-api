@@ -1,4 +1,4 @@
-# 本文件负责创建 FastAPI 应用、注册路由并串联参数解析和图片渲染。
+﻿# 本文件负责创建 FastAPI 应用、注册路由并串联参数解析和图片渲染。
 from __future__ import annotations
 
 from time import perf_counter
@@ -8,12 +8,12 @@ from fastapi.responses import FileResponse, HTMLResponse, PlainTextResponse, Res
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from .assets import list_fonts, random_background
-from .logger import configure_logging, logger, serialize_for_log
-from .config import BACKGROUND_DIR, CONFIG, FONT_DIR, ITEM_LABELS, ITEM_NAMES, STATIC_DIR, TEMPLATES_DIR
-from .docs import param_docs
-from .params import parse_params
-from .renderer import render_data_uri, render_jpeg
+from .asset_store import list_fonts, random_background
+from .app_logging import configure_logging, logger, serialize_for_log
+from .app_config import BACKGROUND_DIR, CONFIG, FONT_DIR, ITEM_LABELS, ITEM_NAMES, STATIC_DIR, TEMPLATES_DIR
+from .api_docs import param_docs
+from .render_params import parse_params
+from .image_renderer import render_data_uri, render_jpeg
 
 configure_logging()
 app = FastAPI(title="Skykid Height Cosmetic Image Draw API")

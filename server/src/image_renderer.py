@@ -1,0 +1,197 @@
+﻿# 本文件负责组装画布并输出预览 data URI 或最终 JPEG 图片。
+from __future__ import annotations
+
+import base64
+
+from PIL import Image, ImageDraw, ImageFilter
+
+from .asset_store import load_background, load_logo, load_selected
+from .app_config import cfg
+from .draw_utils import draw_cosmetic, draw_gradient_line, draw_text_pair, paste_rgba, paste_rgba_contain
+from .image_utils import image_to_jpeg_bytes
+from .render_schema import RenderParams, TextSpec
+from .text_utils import current_timestamp, get_font, gray, parse_color, truncate_text
+
+
+def render_image(params: RenderParams) -> Image.Image | None:
+    """🎨 根据完整参数渲染最终图片对象。"""
+    background = load_background(params.background, params.width, params.height)
+    if background is None:
+        return None
+
+    blurred = background.filter(ImageFilter.GaussianBlur(radius=params.blur_radius)).convert("RGBA")
+    overlay = Image.new("RGBA", (params.width, params.height), (0, 0, 0, 0))
+    draw_overlay = ImageDraw.Draw(overlay)
+    p = params.panel
+    alpha = int(p.opacity * 255 / 100)
+    draw_overlay.rounded_rectangle([p.x, p.y, p.x + p.width, p.y + p.height], radius=p.radius, fill=(128, 128, 128, alpha))
+    canvas = Image.alpha_composite(blurred, overlay)
+    draw = ImageDraw.Draw(canvas)
+
+    _draw_logo(canvas, params)
+    _draw_header(draw, params)
+    _draw_metrics(draw, params)
+    _draw_selected(canvas, draw, params)
+    _draw_cosmetics(canvas, params)
+    _draw_timestamp(draw, params)
+    return canvas.convert("RGB")
+
+
+def render_data_uri(params: RenderParams) -> str | None:
+    """🧬 把渲染图片编码成浏览器可直接显示的 data URI。"""
+    image = render_image(params)
+    if image is None:
+        return None
+    encoded = base64.b64encode(image_to_jpeg_bytes(image)).decode("ascii")
+    return f"data:image/jpeg;base64,{encoded}"
+
+
+def render_jpeg(params: RenderParams) -> bytes | None:
+    """📦 把渲染图片编码成 JPEG bytes。"""
+    image = render_image(params)
+    if image is None:
+        return None
+    return image_to_jpeg_bytes(image)
+
+
+def _draw_logo(canvas: Image.Image, params: RenderParams) -> None:
+    """🏷️ 绘制左上角 Logo。"""
+    if not params.logo.name:
+        return
+    logo = load_logo(params.logo.name)
+    if logo is None:
+        return
+    offset = cfg("brand", "logo_offset", 50)
+    x = params.logo.x if params.logo.x is not None else params.panel.x - offset
+    y = params.logo.y if params.logo.y is not None else params.panel.y - offset
+    paste_rgba_contain(canvas, logo, (x, y, params.logo.width, params.logo.height))
+
+
+def _draw_header(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
+    """📝 绘制标题和用户名。"""
+    p = params.panel
+    title = truncate_text(params.title.text, 10)
+    title_x = params.title.x if params.title.x is not None else p.x + int(p.width * 0.05)
+    title_y = params.title.y if params.title.y is not None else p.y + int(p.height * 0.05)
+    title_font = get_font(params.title.font, params.title.size)
+    draw.text((title_x, title_y), title, font=title_font, fill=parse_color(params.title.color))
+    bbox = draw.textbbox((title_x, title_y), title, font=title_font)
+
+    user = "@" + truncate_text(params.user.text, 10) if params.user.text else ""
+    if not user:
+        return
+    user_font = get_font(params.user.font or params.title.font, params.user.size)
+    user_x = params.user.x if params.user.x is not None else bbox[2] + int(params.user.size * 1.5)
+    user_y = params.user.y if params.user.y is not None else title_y + max(0, params.title.size - params.user.size)
+    draw.text((user_x, user_y), user, font=user_font, fill=parse_color(params.user.color, gray(90)))
+
+
+def _draw_metrics(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
+    """📏 绘制当前身高、体型值和身高范围等数值。"""
+    p = params.panel
+    current_x = params.current_height.x if params.current_height.x is not None else p.x + int(p.width * 0.08)
+    current_y = params.current_height.y if params.current_height.y is not None else p.y + int(p.height * 0.28)
+    draw_text_pair(
+        draw,
+        params.current_height_label,
+        TextSpec(
+            text=params.current_height.text,
+            font=params.current_height.font,
+            size=params.current_height.size,
+            color=params.current_height.color,
+            decimals=params.current_height.decimals,
+            max_width=params.current_height.max_width,
+        ),
+        current_x,
+        current_y - params.current_height_label.size - 4,
+    )
+
+    metrics = [
+        (params.scale_label, params.scale),
+        (params.height_label, params.height_value),
+        (params.min_height_label, params.min_height),
+        (params.max_height_label, params.max_height),
+    ]
+    start_x = p.x + int(p.width * 0.08)
+    start_y = p.y + int(p.height * 0.66)
+    gap = max(210, int(p.width * 0.18))
+    for index, (label, value) in enumerate(metrics):
+        x = value.x if value.x is not None else start_x + index * gap
+        y = value.y if value.y is not None else start_y
+        if label.x is not None:
+            x = label.x
+        if label.y is not None:
+            y = label.y
+        draw_text_pair(draw, label, value, x, y)
+
+
+def _draw_selected(canvas: Image.Image, draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
+    """🌟 绘制底部 selected 展示图和分割线。"""
+    p = params.panel
+    image1 = load_selected(params.selected.image1)
+    image2 = load_selected(params.selected.image2)
+    image1_box = None
+    if image1 is not None:
+        max_w = int(p.width * 0.16)
+        max_h = int(p.height * 0.22)
+        ratio = min(max_w / image1.width, max_h / image1.height, 1.0)
+        size = (max(1, int(image1.width * ratio)), max(1, int(image1.height * ratio)))
+        x = params.selected.image1_x if params.selected.image1_x is not None else p.x + int(p.width * 0.08)
+        y = params.selected.image1_y if params.selected.image1_y is not None else p.y + p.height - size[1] - 80
+        paste_rgba(canvas, image1, (x, y), size)
+        image1_box = (x, y, x + size[0], y + size[1])
+
+    if image1_box:
+        line_x = params.line.x if params.line.x is not None else image1_box[2] + 45
+        line_y = params.line.y if params.line.y is not None else image1_box[1]
+        line_h = params.line.height if params.line.height is not None else image1_box[3] - image1_box[1]
+        draw_gradient_line(draw, line_x, line_y, line_y + line_h, params.line.min_width, params.line.max_width, gray(85))
+
+    if image2 is not None:
+        if params.selected.image2_width and params.selected.image2_height:
+            size = (params.selected.image2_width, params.selected.image2_height)
+        else:
+            max_w = int(p.width * 0.36)
+            max_h = int(p.height * 0.18)
+            ratio = min(max_w / image2.width, max_h / image2.height, 1.0)
+            size = (max(1, int(image2.width * ratio)), max(1, int(image2.height * ratio)))
+        x = params.selected.image2_x
+        y = params.selected.image2_y
+        if x is None:
+            x = (image1_box[2] + 95) if image1_box else p.x + int(p.width * 0.28)
+        if y is None:
+            y = image1_box[1] + (image1_box[3] - image1_box[1] - size[1]) // 2 if image1_box else p.y + p.height - size[1] - 80
+        paste_rgba(canvas, image2, (x, y), size)
+
+
+def _draw_cosmetics(canvas: Image.Image, params: RenderParams) -> None:
+    """🧢 按网格布局绘制所有装扮卡片。"""
+    if not params.cosmetics:
+        return
+    p = params.panel
+    ordered = sorted(params.cosmetics.values(), key=lambda item: item.order if item.order is not None else 999)
+    cols = 5
+    spacing_x = 185
+    spacing_y = 205
+    start_x = p.x + p.width - cols * spacing_x - 35
+    start_y = p.y + int(p.height * 0.24)
+    for index, spec in enumerate(ordered):
+        row = index // cols
+        col = index % cols
+        auto_x = start_x + col * spacing_x
+        auto_y = start_y + row * spacing_y
+        draw_cosmetic(canvas, spec, auto_x, auto_y, 90, params.title.font)
+
+
+def _draw_timestamp(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
+    """🕒 绘制右下角时间戳。"""
+    p = params.panel
+    text = current_timestamp(params.timestamp_format)
+    font = get_font(params.timestamp.font, params.timestamp.size)
+    x = params.timestamp.x
+    y = params.timestamp.y
+    if x is None or y is None:
+        bbox = draw.textbbox((0, 0), text, font=font)
+        x = p.x + p.width - (bbox[2] - bbox[0]) - 45
+        y = p.y + p.height - (bbox[3] - bbox[1]) - 35
+    draw.text((x, y), text, font=font, fill=parse_color(params.timestamp.color, gray(90)))
