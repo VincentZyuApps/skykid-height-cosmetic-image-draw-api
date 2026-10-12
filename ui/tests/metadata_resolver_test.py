@@ -5,13 +5,14 @@ import unittest
 from models.cosmetic_model import OutfitRow
 from services.metadata_enrichment import apply_consensus_fields
 from services.metadata_resolver import (
+    ClientMetadataResolver,
     MetadataCandidate,
     is_auto_applicable_candidate,
     is_high_confidence_candidate,
     is_safe_direct_candidate,
     is_strict_candidate,
 )
-from services.metadata_helpers import should_replace_prop_mesh
+from services.metadata_helpers import metadata_search_tokens, should_replace_prop_mesh
 
 
 def strict_candidate(**overrides: object) -> MetadataCandidate:
@@ -72,6 +73,18 @@ class MetadataResolverTest(unittest.TestCase):
         candidate = strict_candidate(source="direct", conflict=True, reasons=["NpcDefs type+id"])
         self.assertTrue(is_safe_direct_candidate(candidate))
 
+    def test_apply_candidate_generates_default_name_en(self) -> None:
+        resolver = ClientMetadataResolver.__new__(ClientMetadataResolver)
+        resolver.used_internal_names = {}
+        resolver.used_icons = {}
+        row = OutfitRow("prop", "1", "测试道具", "", "")
+        candidate = strict_candidate()
+
+        changed = resolver.apply_to_row(row, candidate)
+
+        self.assertEqual(changed, ["internal_name", "name_en", "icon", "mesh", "season"])
+        self.assertEqual(row.name_en, "CharSkyKidPropTest")
+
     def test_prop_common_carry_is_replaced_by_representative_mesh(self) -> None:
         row = OutfitRow("prop", "1", "冰桌", "", "", mesh="Prop_Backpack")
         self.assertTrue(should_replace_prop_mesh(row, "P_StoneTableSmall", "Prop_Backpack", "P_StoneTableSmall"))
@@ -79,6 +92,14 @@ class MetadataResolverTest(unittest.TestCase):
     def test_unrelated_existing_mesh_is_not_replaced(self) -> None:
         row = OutfitRow("prop", "1", "冰桌", "", "", mesh="ManuallyReviewedMesh")
         self.assertFalse(should_replace_prop_mesh(row, "P_StoneTableSmall", "Prop_Backpack", "P_StoneTableSmall"))
+
+    def test_cap_keyword_does_not_match_cape_token(self) -> None:
+        tokens = metadata_search_tokens("UiOutfitCapeWinterPuffer", "CharSkyKid_Wing_WinterPuffer")
+        self.assertIn("cape", tokens)
+        self.assertNotIn("cap", tokens)
+
+    def test_cap_keyword_matches_real_cap_token(self) -> None:
+        self.assertIn("cap", metadata_search_tokens("UiOutfitHairWinterCap"))
 
     def test_consensus_can_fill_shared_mesh_and_season(self) -> None:
         row = OutfitRow("prop", "1", "桌子", "", "")
@@ -94,8 +115,40 @@ class MetadataResolverTest(unittest.TestCase):
             season="furniture",
             error=0.02,
         )
+        self.assertEqual(apply_consensus_fields(row, [first, second]), ["icon", "mesh", "season"])
+        self.assertEqual((row.icon, row.mesh, row.season), ("UiOutfitPropTest", "P_StoneTableSmall", "furniture"))
+
+    def test_consensus_can_fill_shared_cat_icon_without_choosing_alias(self) -> None:
+        row = OutfitRow("prop", "120659421", "猫咪背饰", "", "")
+        first = strict_candidate(
+            internal_name="CharSkyKid_Prop_MischiefCat_02",
+            icon="UiOutfitPropDOM22Cat",
+            mesh="CharSkyKid_Prop_MischiefCat",
+            season="",
+            error=0.006641,
+        )
+        second = strict_candidate(
+            internal_name="CharSkyKid_Prop_MischiefCat",
+            icon="UiOutfitPropDOM22Cat",
+            mesh="CharSkyKid_Prop_MischiefCat",
+            season="",
+            error=0.006641,
+        )
+
+        changed = apply_consensus_fields(row, [first, second])
+
+        self.assertEqual(changed, ["icon", "mesh"])
+        self.assertEqual(row.icon, "UiOutfitPropDOM22Cat")
+        self.assertEqual(row.mesh, "CharSkyKid_Prop_MischiefCat")
+        self.assertEqual((row.name_en, row.internal_name), ("", ""))
+
+    def test_consensus_does_not_fill_disputed_icon(self) -> None:
+        row = OutfitRow("prop", "1", "测试道具", "", "")
+        first = strict_candidate(icon="UiOutfitPropFirst", mesh="SharedMesh", error=0.01)
+        second = strict_candidate(icon="UiOutfitPropSecond", mesh="SharedMesh", error=0.02)
+
         self.assertEqual(apply_consensus_fields(row, [first, second]), ["mesh", "season"])
-        self.assertEqual((row.mesh, row.season), ("P_StoneTableSmall", "furniture"))
+        self.assertEqual(row.icon, "")
 
 
 if __name__ == "__main__":

@@ -18,8 +18,8 @@ from PyQt6.QtWidgets import (
     QLineEdit,
     QMainWindow,
     QPushButton,
-    QDialog,
     QPlainTextEdit,
+    QSizePolicy,
     QSplitter,
     QTabWidget,
     QTableWidget,
@@ -40,6 +40,7 @@ from services.path_config import PathMixin
 from services.app_state import StateMixin
 from services.table_view import TableMixin
 from services.mesh_worker import MeshWorker
+from services.mesh_scheduler import MeshPreviewManager
 from services.app_theme import ThemeMixin
 
 
@@ -59,7 +60,7 @@ class MainWindow(
         startup_started = perf_counter()
         super().__init__()
         self.setWindowTitle("🪽 Sky Cosmetic JSON Tool")
-        self.resize(1600, 900)
+        self.resize(1920, 1080)
         self.config = load_config()
         self.existing_rows: list[OutfitRow] = []
         self.client_rows: list[OutfitRow] = []
@@ -72,32 +73,6 @@ class MainWindow(
         self.image_export_worker: ImageExportWorker | None = None
         self.mesh_thread: QThread | None = None
         self.mesh_worker: MeshWorker | None = None
-        self.mesh_preview_threads: dict[str, QThread] = {}
-        self.mesh_preview_workers: dict[str, MeshWorker] = {}
-        self.mesh_dialog: QDialog | None = None
-        self.mesh_dialog_status: QLabel | None = None
-        self.mesh_dialog_image: QLabel | None = None
-        self.mesh_preview_status_labels: dict[str, QLabel] = {}
-        self.mesh_preview_image_labels: dict[str, QLabel] = {}
-        self.mesh_preview_buttons: dict[str, QPushButton] = {}
-        self.mesh_preview_running: set[str] = set()
-        self.mesh_preview_pending_modes: list[str] = []
-        self.mesh_preview_row: OutfitRow | None = None
-        self.mesh_preview_render_row: OutfitRow | None = None
-        self.mesh_preview_variants: dict[str, str] = {}
-        self.mesh_preview_candidates: list[dict] = []
-        self.mesh_preview_active_candidate: dict | None = None
-        self.mesh_preview_role = "main"
-        self.mesh_preview_role_combo: QComboBox | None = None
-        self.mesh_preview_mesh_label: QLabel | None = None
-        self.mesh_preview_open_button: QPushButton | None = None
-        self.mesh_preview_help_button: QPushButton | None = None
-        self.mesh_preview_help_group: QGroupBox | None = None
-        self.mesh_preview_help_label: QLabel | None = None
-        self.mesh_preview_candidate_combo: QComboBox | None = None
-        self.mesh_preview_candidate_details: QLabel | None = None
-        self.mesh_preview_candidate_button: QPushButton | None = None
-        self.mesh_preview_apply_candidate_button: QPushButton | None = None
         self.initial_button: QPushButton | None = None
         self.partial_analyze_button: QPushButton | None = None
         self.full_analyze_button: QPushButton | None = None
@@ -183,7 +158,9 @@ class MainWindow(
         self.icon_only = QCheckBox("🖼️ 仅显示有 icon 的条目")
         self.icon_only.setChecked(True)
         self.auto_apply_preview_draft = QCheckBox("📥 分析后自动套用预览草稿")
-        self.auto_apply_preview_draft.setToolTip("部分分析/全量分析完成后，自动用 preview JSON 里的 name_cn/name_en 覆盖同 type+id 的行。")
+        self.auto_apply_preview_draft.setToolTip(
+            "分析完成后同步 preview JSON 的 name_cn/name_en；internal_name 非空时，空 name_en 会保留或生成默认值。"
+        )
         self.auto_apply_preview_draft.setChecked(self.config.auto_apply_preview_draft)
         self.auto_export_missing_mesh_json = QCheckBox("🧊 分析后导出缺失 mesh JSON")
         self.auto_export_missing_mesh_json.setToolTip("部分分析/全量分析完成后，自动导出 mesh 为空的条目到 ui/cache/missing_mesh。")
@@ -194,11 +171,20 @@ class MainWindow(
         self.full_cache_enabled.setChecked(self.config.full_cache_enabled)
         self.mesh_cache_enabled = QCheckBox("🎞️ 3D 渲染图片使用缓存")
         self.mesh_cache_enabled.setChecked(self.config.mesh_cache_enabled)
+        self.mesh_preview_max_windows = self.config.mesh_preview_max_windows
+        self.mesh_preview_max_concurrent_renders = min(
+            self.config.mesh_preview_max_concurrent_renders,
+            self.mesh_preview_max_windows,
+        )
         self.partial_cache_action: QAction | None = None
         self.full_cache_action: QAction | None = None
         self.mesh_cache_action: QAction | None = None
         self.theme_mode = self.config.theme_mode
         self.theme_action_group: QActionGroup | None = None
+        self.theme_actions: dict[str, QAction] = {}
+        self.theme_mode_button = QPushButton()
+        self.theme_mode_button.setMinimumWidth(144)
+        self.theme_mode_button.clicked.connect(self.cycle_theme_mode)
         self.search_edit = QLineEdit()
         self.search_edit.setPlaceholderText("🔍 搜索 id / 名称 / internal_name")
 
@@ -247,6 +233,9 @@ class MainWindow(
         self.image_preview = QLabel("🖱️ 未选择装扮")
         self.image_preview.setAlignment(Qt.AlignmentFlag.AlignCenter)
         self.image_preview.setMinimumHeight(180)
+        self.image_preview.setMinimumWidth(0)
+        self.image_preview.setWordWrap(True)
+        self.image_preview.setSizePolicy(QSizePolicy.Policy.Ignored, QSizePolicy.Policy.Expanding)
         self.image_preview.setStyleSheet("QLabel { border: 1px solid #777; background: #262626; color: #ddd; }")
         self.current_image_path: Path | None = None
         self.current_image_reason = ""
@@ -256,6 +245,11 @@ class MainWindow(
         self.apply_style()
         self.update_sort_order_button()
         self.build_ui()
+        self.mesh_preview_manager = MeshPreviewManager(
+            self,
+            self.mesh_preview_max_windows,
+            self.mesh_preview_max_concurrent_renders,
+        )
         self.build_menu()
         self.connect_signals()
         self.initialize_file_logging()
@@ -270,9 +264,9 @@ class MainWindow(
         path_group = QGroupBox("📁 路径")
         path_layout = QHBoxLayout(path_group)
         path_layout.setContentsMargins(8, 4, 8, 4)
-        self.path_config_button = QPushButton("⚙️ 路径设置")
-        self.path_config_button.setToolTip("打开路径配置窗口。当前只支持修改 Steam 光遇路径和 Blender 路径。")
-        self.path_config_button.clicked.connect(self.show_path_config_dialog)
+        self.path_config_button = QPushButton("⚙️ 应用设置")
+        self.path_config_button.setToolTip("配置路径、3D 子窗口上限和 Blender 并发渲染数。")
+        self.path_config_button.clicked.connect(self.show_app_settings_dialog)
         path_layout.addWidget(self.path_config_button)
         state_row.addWidget(path_group)
         state_row.addSpacing(14)
@@ -308,6 +302,12 @@ class MainWindow(
         json_layout.setContentsMargins(8, 4, 8, 4)
         json_layout.addWidget(self.auto_apply_preview_draft)
         state_row.addWidget(json_group)
+
+        theme_group = QGroupBox("🎨 界面主题")
+        theme_layout = QHBoxLayout(theme_group)
+        theme_layout.setContentsMargins(8, 4, 8, 4)
+        theme_layout.addWidget(self.theme_mode_button)
+        state_row.addWidget(theme_group)
         state_row.addStretch(1)
         layout.addLayout(state_row)
 
@@ -340,6 +340,7 @@ class MainWindow(
         layout.addLayout(tools_row)
 
         bottom_panel = QSplitter(Qt.Orientation.Horizontal)
+        self.bottom_panel = bottom_panel
         image_panel = QWidget()
         image_layout = QVBoxLayout(image_panel)
         image_layout.setContentsMargins(0, 0, 0, 0)
@@ -366,6 +367,7 @@ class MainWindow(
         copy_info_button.clicked.connect(self.copy_current_info)
         info_header.addWidget(copy_info_button)
         info_layout.addLayout(info_header)
+        info_layout.addWidget(self.build_metadata_review_group())
         info_layout.addWidget(self.detail, 1)
         log_panel = QWidget()
         log_layout = QVBoxLayout(log_panel)
@@ -423,6 +425,7 @@ class MainWindow(
 
     def closeEvent(self, event) -> None:
         self.cancel_table_refresh()
+        self.mesh_preview_manager.shutdown()
         super().closeEvent(event)
 
 def main() -> int:

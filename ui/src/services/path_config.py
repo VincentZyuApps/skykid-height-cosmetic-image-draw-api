@@ -4,7 +4,19 @@ from __future__ import annotations
 import subprocess
 from pathlib import Path
 
-from PyQt6.QtWidgets import QDialog, QDialogButtonBox, QFileDialog, QHBoxLayout, QLabel, QLineEdit, QMessageBox, QPushButton, QVBoxLayout
+from PyQt6.QtWidgets import (
+    QDialog,
+    QDialogButtonBox,
+    QFileDialog,
+    QGroupBox,
+    QHBoxLayout,
+    QLabel,
+    QLineEdit,
+    QMessageBox,
+    QPushButton,
+    QSpinBox,
+    QVBoxLayout,
+)
 
 from config.app_settings import AppConfig, save_config
 
@@ -30,10 +42,10 @@ class PathMixin:
         row.addWidget(open_button)
         return row
 
-    def show_path_config_dialog(self) -> None:
+    def show_app_settings_dialog(self) -> None:
         dialog = QDialog(self)
-        dialog.setWindowTitle("⚙️ 路径配置")
-        dialog.resize(980, 360)
+        dialog.setWindowTitle("⚙️ 应用设置")
+        dialog.resize(980, 500)
         layout = QVBoxLayout(dialog)
 
         sky_edit = QLineEdit(self.sky_dir_edit.text())
@@ -49,6 +61,27 @@ class PathMixin:
         layout.addLayout(self.path_config_row("👁️ preview 输出路径", preview_edit, False))
         layout.addLayout(self.path_config_row("🖼️ 正式 Icon 目录", image_edit, False))
         layout.addLayout(self.path_config_row("🧪 预览 Icon 目录", preview_image_edit, False))
+
+        mesh_group = QGroupBox("🧊 3D Mesh Preview")
+        mesh_layout = QVBoxLayout(mesh_group)
+        max_windows = QSpinBox()
+        max_windows.setRange(1, 30)
+        max_windows.setValue(self.mesh_preview_max_windows)
+        max_windows.setSuffix(" 个窗口")
+        max_windows.setToolTip("同一物品重复点击会聚焦已有窗口，不占用新名额。")
+        mesh_layout.addLayout(self.spin_config_row("🪟 最大独立子窗口数", max_windows))
+        max_renders = QSpinBox()
+        max_renders.setRange(1, 10)
+        max_renders.setValue(self.mesh_preview_max_concurrent_renders)
+        max_renders.setSuffix(" 个 Blender")
+        max_renders.setToolTip("每个窗口同时只运行一个模式，不同窗口共享全局并发名额。")
+        max_windows.valueChanged.connect(lambda value: max_renders.setMaximum(min(10, value)))
+        max_renders.setMaximum(min(10, max_windows.value()))
+        mesh_layout.addLayout(self.spin_config_row("🧵 最大并行渲染数", max_renders))
+        mesh_note = QLabel("⏳ 超出并发上限的 Texture / Solid / Wire 会排队；降低上限不会中断已经运行的任务。")
+        mesh_note.setWordWrap(True)
+        mesh_layout.addWidget(mesh_note)
+        layout.addWidget(mesh_group)
 
         note = QLabel("🧾 当前阶段暂不支持修改正式 JSON、预览 JSON、正式 Icon 目录、预览 Icon 目录；未来可能支持。")
         note.setWordWrap(True)
@@ -70,8 +103,28 @@ class PathMixin:
 
         self.sky_dir_edit.setText(sky_edit.text().strip())
         self.blender_path_edit.setText(blender_edit.text().strip())
+        self.mesh_preview_max_windows = max_windows.value()
+        self.mesh_preview_max_concurrent_renders = min(max_renders.value(), max_windows.value())
+        self.mesh_preview_manager.update_limits(
+            self.mesh_preview_max_windows,
+            self.mesh_preview_max_concurrent_renders,
+        )
         self.persist_config()
-        self.info("路径配置已保存到 gui.config.toml")
+        self.info(
+            "应用设置已保存到 gui.config.toml："
+            f"3D windows={self.mesh_preview_max_windows} renders={self.mesh_preview_max_concurrent_renders}"
+        )
+
+    def show_path_config_dialog(self) -> None:
+        self.show_app_settings_dialog()
+
+    @staticmethod
+    def spin_config_row(label: str, spin_box: QSpinBox) -> QHBoxLayout:
+        row = QHBoxLayout()
+        row.addWidget(QLabel(label))
+        row.addWidget(spin_box)
+        row.addStretch(1)
+        return row
 
     def path_config_row(self, label: str, edit: QLineEdit, editable: bool, browse_handler=None) -> QHBoxLayout:
         row = QHBoxLayout()
@@ -148,6 +201,8 @@ class PathMixin:
             partial_cache_enabled=self.partial_cache_enabled.isChecked(),
             full_cache_enabled=self.full_cache_enabled.isChecked(),
             mesh_cache_enabled=self.mesh_cache_enabled.isChecked(),
+            mesh_preview_max_windows=self.mesh_preview_max_windows,
+            mesh_preview_max_concurrent_renders=self.mesh_preview_max_concurrent_renders,
             log_path=self.config.log_path,
             log_max_files=self.config.log_max_files,
             log_realtime_dump=self.config.log_realtime_dump,

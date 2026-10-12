@@ -47,6 +47,7 @@ class StateMixin(StateStatusMixin):
             self.client_rows = []
             self.delta_rows = []
             self.metadata_recovery_by_key = {}
+            self.update_metadata_review(None)
             self.preview_rows = merge_rows(self.existing_rows, self.delta_rows)
             self.refresh_tables()
             self.update_status()
@@ -65,6 +66,7 @@ class StateMixin(StateStatusMixin):
         self.last_analysis_seconds = None
         self.icon_available_keys.clear()
         self.metadata_recovery_by_key = {}
+        self.update_metadata_review(None)
         self.client_rows = []
         self.delta_rows = []
         self.preview_rows = merge_rows(self.existing_rows, self.delta_rows)
@@ -158,6 +160,7 @@ class StateMixin(StateStatusMixin):
             for item in recovery_items
             if isinstance(item, dict) and isinstance(item.get("row"), dict)
         }
+        self.update_metadata_review(None)
         if self.auto_export_missing_mesh_json.isChecked():
             self.export_missing_mesh_cache("分析后自动导出缺失 mesh JSON")
         self.refresh_tables()

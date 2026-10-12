@@ -2,11 +2,13 @@
 from __future__ import annotations
 
 import json
+import shutil
 import subprocess
 from dataclasses import dataclass, field
 from functools import lru_cache
 from pathlib import Path
 from time import time_ns
+from threading import Event
 from typing import Any
 
 from config.app_settings import MESH_CACHE_DIR
@@ -14,7 +16,7 @@ from models.cosmetic_model import OutfitRow
 from services.blender_script import center_preview_png, resolve_blender_exe, write_blender_preview_script
 from services.name_utils import safe_name
 from services.mesh_parser import parse_mesh, read_validation, validate_mesh, write_obj
-from services.process_runner import run_external_command
+from services.process_runner import ExternalCommandCancelled, run_external_command
 from services.mesh_texture import find_texture_file, prepare_texture_for_blender, resolve_material
 
 
@@ -107,17 +109,35 @@ def render_mesh_preview(
     force: bool = False,
     blender_path: str = "",
     mesh_role: str = "main",
+    cancel_event: Event | None = None,
 ) -> MeshExportResult:
+    if cancel_event is not None and cancel_event.is_set():
+        raise ExternalCommandCancelled("Blender 预览渲染已取消。")
     result = export_row_mesh(row, sky_dir, use_cache, mode, force, mesh_role)
     if result.preview_path.exists() and use_cache and not force and result.cached:
         return result
     blender_exe = resolve_blender_exe(blender_path)
-    output = run_external_command([str(blender_exe), "-b", "--python", str(result.script_path)], "Blender 预览渲染")
+    try:
+        output = run_external_command(
+            [str(blender_exe), "-b", "--python", str(result.script_path)],
+            "Blender 预览渲染",
+            cancel_event,
+        )
+    except ExternalCommandCancelled:
+        cleanup_incomplete_preview(result, use_cache)
+        raise
     result.process_output.extend(output)
     if any("Traceback (most recent call last):" in line for line in output) or not result.preview_path.exists():
         raise RuntimeError(f"Blender 预览渲染失败，没有生成有效 PNG：{result.preview_path}")
     center_preview_png(result.preview_path)
     return result
+
+
+def cleanup_incomplete_preview(result: MeshExportResult, use_cache: bool) -> None:
+    if use_cache:
+        result.preview_path.unlink(missing_ok=True)
+        return
+    shutil.rmtree(result.preview_path.parent, ignore_errors=True)
 
 
 def open_mesh_in_blender(

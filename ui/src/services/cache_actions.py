@@ -29,15 +29,14 @@ class CacheMixin:
     def clear_mesh_cache(self) -> None:
         if self.clear_cache_directory(MESH_CACHE_DIR, "全部 3D 渲染缓存") is None:
             return
-        if self.mesh_preview_row is not None and self.mesh_dialog is not None and self.mesh_dialog.isVisible():
-            self.info("🔄 3D 渲染缓存已清空，正在重新渲染当前预览。")
-            for mode in ("gray", "color"):
-                self.start_mesh_preview_mode(self.mesh_preview_row, mode, True, True)
+        if self.mesh_preview_manager.active_window_count:
+            self.info("🔄 3D 渲染缓存已清空，正在重新渲染全部已打开的独立预览窗口。")
+            self.mesh_preview_manager.rerender_all_open()
             return
         self.info("🔄 3D 渲染缓存已清空，当前没有打开的 3D 预览。")
 
     def clear_cache_directory(self, path: Path, label: str) -> tuple[int, int] | None:
-        if self.analyze_thread is not None or self.mesh_thread is not None or self.mesh_preview_running:
+        if self.analyze_thread is not None or self.mesh_thread is not None or self.mesh_preview_manager.has_active_renders:
             QMessageBox.warning(self, "后台任务运行中", "当前有分析或 3D 渲染任务正在运行，请任务结束后再清空缓存并刷新。")
             return None
         try:

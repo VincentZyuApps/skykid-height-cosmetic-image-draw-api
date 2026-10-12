@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from models.cosmetic_model import OutfitRow
+from models.cosmetic_model import OutfitRow, default_english_name
 from services.asset_signatures import IconSignature, binary_mask_error, grayscale_mask_error
 from services.client_asset_index import (
     RELATED_OUTFIT_TYPES,
@@ -22,6 +22,7 @@ from services.metadata_helpers import (
     is_safe_direct_candidate,
     is_strict_candidate,
     metadata_candidate_from_asset,
+    metadata_search_tokens,
     row_search_tokens,
     should_replace_prop_mesh,
 )
@@ -145,25 +146,23 @@ class ClientMetadataResolver:
     ) -> tuple[float, list[str], bool]:
         score = max(0.0, 380.0 - error * 860.0)
         reasons = [f"icon shape error={error:.4f}"]
-        haystack = " ".join(
-            [
-                candidate.internal_name,
-                candidate.icon,
-                candidate.carry_mesh,
-                candidate.placeable_mesh,
-                candidate.placeable_name,
-                candidate.season,
-                candidate.outfit_shader,
-                candidate.outfit_diffuse,
-                candidate.outfit_normal,
-                candidate.placeable_shader,
-                candidate.placeable_diffuse,
-                candidate.placeable_diffuse2,
-                candidate.placeable_normal,
-                candidate.placeable_category,
-            ]
-        ).casefold()
-        token_hits = sorted(token for token in search_tokens if token in haystack)
+        candidate_tokens = metadata_search_tokens(
+            candidate.internal_name,
+            candidate.icon,
+            candidate.carry_mesh,
+            candidate.placeable_mesh,
+            candidate.placeable_name,
+            candidate.season,
+            candidate.outfit_shader,
+            candidate.outfit_diffuse,
+            candidate.outfit_normal,
+            candidate.placeable_shader,
+            candidate.placeable_diffuse,
+            candidate.placeable_diffuse2,
+            candidate.placeable_normal,
+            candidate.placeable_category,
+        )
+        token_hits = sorted(search_tokens.intersection(candidate_tokens))
         for token in token_hits[:4]:
             score += 34.0
             reasons.append(f"token:{token}")
@@ -189,6 +188,7 @@ class ClientMetadataResolver:
         changed: list[str] = []
         for field_name, value in (
             ("internal_name", candidate.internal_name),
+            ("name_en", default_english_name(candidate.internal_name, row.id)),
             ("icon", candidate.icon),
             ("mesh", candidate.mesh),
             ("season", candidate.season),

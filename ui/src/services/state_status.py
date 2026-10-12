@@ -19,7 +19,7 @@ class StateStatusMixin:
         self.exiting = True
         self.log_message(f"🛑 {reason}，正在优雅退出...", "warning")
         self.cancel_table_refresh()
-        QApplication.quit()
+        self.close()
 
     def report_image_failure_once(self, row: OutfitRow, reason: str) -> None:
         key = f"{self.current_analysis_mode}:{row.type}:{row.id}:{reason}"
@@ -84,12 +84,6 @@ class StateStatusMixin:
             status_text = f"{self.spinner_prefix} {frame} | {stage} | 已暂停列表预览刷新"
             self.status_label.setText(status_text)
         self.set_footer_status(status_text)
-        if self.mesh_dialog_status is not None and self.spinner_prefix:
-            self.mesh_dialog_status.setText(f"{self.spinner_prefix} {frame} | {self.progress_stage or '处理中'}")
-        for mode in list(self.mesh_preview_running):
-            label = self.mesh_preview_status_labels.get(mode)
-            if label is not None:
-                label.setText(f"渲染中 {frame} | {self.progress_stage or '处理中'}")
 
     def set_footer_status(self, text: str) -> None:
         if hasattr(self, "footer_status_label"):

@@ -54,7 +54,9 @@ def enrich_missing_metadata(
                     report.resolved += 1
                     report.direct_resolved += 1
                     report.applied.append(applied_description(row, changed, direct))
-                    report.recovery_items.append(recovery_item(row, "applied_direct", None, direct, [direct]))
+                    report.recovery_items.append(
+                        recovery_item(row, "applied_direct", None, direct, [direct], applied_fields=changed)
+                    )
                     continue
             if not full_scan or not row_missing_critical_metadata(row):
                 report.skipped_no_candidate += 1
@@ -91,6 +93,7 @@ def enrich_missing_metadata(
                         image_path,
                         best,
                         ranked[:RECOVERY_CANDIDATE_LIMIT],
+                        applied_fields=changed,
                     )
                 )
                 continue
@@ -113,6 +116,7 @@ def enrich_missing_metadata(
                     image_path,
                     best,
                     ranked[:RECOVERY_CANDIDATE_LIMIT],
+                    applied_fields=changed,
                 )
             )
         except Exception as exc:
@@ -128,6 +132,7 @@ def recovery_item(
     suggested: MetadataCandidate | None,
     candidates: list[MetadataCandidate],
     error: str = "",
+    applied_fields: list[str] | None = None,
 ) -> dict[str, object]:
     return {
         "status": status,
@@ -144,6 +149,7 @@ def recovery_item(
         "image_path": str(image_path) if image_path is not None else "",
         "suggested_fields": candidate_fields(suggested),
         "top_candidates": [candidate.as_dict() for candidate in candidates],
+        "applied_fields": list(applied_fields or []),
         "error": error,
     }
 
@@ -181,6 +187,9 @@ def apply_consensus_fields(row: OutfitRow, candidates: list[MetadataCandidate]) 
     ):
         return []
     changed: list[str] = []
+    if not row.icon and first.icon and first.icon == second.icon:
+        row.icon = first.icon
+        changed.append("icon")
     if not row.mesh and first.mesh and first.mesh == second.mesh and first.mesh_exists and second.mesh_exists:
         row.mesh = first.mesh
         changed.append("mesh")

@@ -1,6 +1,7 @@
 # 本文件提供 metadata 候选转换、Icon 轮廓读取和安全判定等纯辅助逻辑。
 from __future__ import annotations
 
+import re
 from pathlib import Path
 
 from PyQt6.QtGui import QImage
@@ -21,6 +22,10 @@ from services.metadata_models import (
     STRICT_MIN_SHAPE_MARGIN,
     MetadataCandidate,
 )
+
+
+CAMEL_CASE_BOUNDARY = re.compile(r"(?<=[a-z0-9])(?=[A-Z])|(?<=[A-Z])(?=[A-Z][a-z])")
+ASCII_TOKEN = re.compile(r"[A-Za-z0-9]+")
 
 
 def metadata_candidate_from_asset(
@@ -153,14 +158,21 @@ def image_visible_signature(path: Path) -> IconSignature | None:
     return signature_from_alpha(alpha, width, height)
 
 
+def metadata_search_tokens(*values: str) -> set[str]:
+    tokens: set[str] = set()
+    for value in values:
+        expanded = CAMEL_CASE_BOUNDARY.sub(" ", value)
+        tokens.update(token.casefold() for token in ASCII_TOKEN.findall(expanded) if len(token) >= 3)
+    return tokens
+
+
 def row_search_tokens(row: OutfitRow) -> set[str]:
     tokens: set[str] = set()
     for needle, values in KEYWORD_TOKENS.items():
         if needle in row.name_cn:
             tokens.update(values)
     for value in (row.name_en, row.internal_name, row.icon, row.mesh, row.season):
-        normalized = "".join(character.casefold() if character.isalnum() else " " for character in value)
-        tokens.update(token for token in normalized.split() if len(token) >= 3 and token.isascii())
+        tokens.update(metadata_search_tokens(value))
     return tokens
 
 

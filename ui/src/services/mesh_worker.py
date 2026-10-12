@@ -2,17 +2,20 @@
 from __future__ import annotations
 
 from pathlib import Path
+from threading import Event
 from time import perf_counter
 
 from PyQt6.QtCore import QObject, pyqtSignal, pyqtSlot
 
 from models.cosmetic_model import OutfitRow
 from services.mesh_export import open_mesh_in_blender, render_mesh_preview
+from services.process_runner import ExternalCommandCancelled
 
 
 class MeshWorker(QObject):
     finished = pyqtSignal(str, object, object)
     failed = pyqtSignal(str, str)
+    canceled = pyqtSignal(str)
     progress = pyqtSignal(str)
     debug = pyqtSignal(str)
 
@@ -36,6 +39,10 @@ class MeshWorker(QObject):
         self.mode = mode
         self.force = force
         self.mesh_role = mesh_role
+        self.cancel_event = Event()
+
+    def cancel(self) -> None:
+        self.cancel_event.set()
 
     @pyqtSlot()
     def run(self) -> None:
@@ -51,6 +58,7 @@ class MeshWorker(QObject):
                     self.force,
                     self.blender_path,
                     self.mesh_role,
+                    self.cancel_event,
                 )
                 self.emit_process_output(result)
                 self.debug.emit(f"⏱️ 3D {self.mesh_role} {self.action} 后台耗时 {(perf_counter() - started) * 1000:.1f}ms")
@@ -64,6 +72,8 @@ class MeshWorker(QObject):
                 self.finished.emit(self.action, self.row, result)
                 return
             raise ValueError(f"未知 3D 操作：{self.action}")
+        except ExternalCommandCancelled:
+            self.canceled.emit(self.action)
         except Exception as exc:
             self.failed.emit(self.action, str(exc))
 

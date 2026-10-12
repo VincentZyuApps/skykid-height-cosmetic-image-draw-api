@@ -37,10 +37,11 @@ def load_existing_rows(path: Path) -> list[OutfitRow]:
             name_cn = str(entry.get("name_cn") or entry.get("name") or DEFAULT_CN_NAME)
             if "name_en" in entry:
                 name_en = str(entry.get("name_en") or "")
-                if name_en == f"UnknownOutfit{outfit_id}" and not internal_name:
+                if name_en == f"UnknownOutfit{outfit_id}":
                     name_en = ""
             else:
-                name_en = default_english_name(internal_name, outfit_id)
+                name_en = ""
+            name_en = name_en or default_english_name(internal_name, outfit_id)
             rows.append(
                 OutfitRow(
                     type=item_type,
@@ -65,7 +66,7 @@ def rows_to_json(rows: list[OutfitRow], preserve_order: bool = False) -> dict[st
             {
                 "id": int(row.id) if row.id.isdigit() else row.id,
                 "name_cn": row.name_cn or DEFAULT_CN_NAME,
-                "name_en": row.name_en,
+                "name_en": row.name_en or default_english_name(row.internal_name, row.id),
                 "internal_name": row.internal_name,
                 "icon": row.icon,
                 "mesh": row.mesh,
@@ -157,12 +158,15 @@ def apply_draft_names(target: OutfitRow, draft: OutfitRow, report: DraftSyncRepo
     if target.name_cn != draft.name_cn:
         target.name_cn = draft.name_cn
         changed = True
-    if target.name_en != draft.name_en:
-        if draft.name_en == "" and target.name_en != "":
+    draft_name_en = draft.name_en
+    if not draft_name_en and target.internal_name:
+        draft_name_en = target.name_en or default_english_name(target.internal_name, target.id)
+    if target.name_en != draft_name_en:
+        if draft_name_en == "" and target.name_en != "":
             report.empty_name_en_overwrites.append(
                 f"type={target.type} id={target.id} old_name_en={target.name_en}"
             )
-        target.name_en = draft.name_en
+        target.name_en = draft_name_en
         changed = True
     return changed
 

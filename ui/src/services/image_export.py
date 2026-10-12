@@ -97,7 +97,7 @@ class ImageExportMixin:
         if self.image_export_thread is not None:
             QMessageBox.information(self, "Icon 导出运行中", "当前已经有 Icon 导出任务在运行。")
             return
-        if self.analyze_thread is not None or self.mesh_thread is not None or self.mesh_preview_threads:
+        if self.analyze_thread is not None or self.mesh_thread is not None or self.mesh_preview_manager.has_active_renders:
             QMessageBox.information(self, "后台任务运行中", "当前已有分析或 3D 任务在运行，请任务结束后再导出 Icon。")
             return
         rows = self.collect_delta_rows()
@@ -157,7 +157,7 @@ class ImageExportMixin:
         if self.image_export_thread is not None:
             QMessageBox.information(self, "Icon 导出运行中", "当前已经有 Icon 导出任务在运行。")
             return
-        if self.analyze_thread is not None or self.mesh_thread is not None or self.mesh_preview_threads:
+        if self.analyze_thread is not None or self.mesh_thread is not None or self.mesh_preview_manager.has_active_renders:
             QMessageBox.information(self, "后台任务运行中", "当前已有分析或 3D 任务在运行，请任务结束后再补足 Icon。")
             return
         if not self.existing_rows:

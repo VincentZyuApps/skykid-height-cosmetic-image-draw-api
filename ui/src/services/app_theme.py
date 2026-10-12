@@ -5,6 +5,14 @@ from PyQt6.QtGui import QPalette
 from PyQt6.QtWidgets import QApplication, QPushButton
 
 
+THEME_MODE_ORDER = ("night", "day", "system")
+THEME_MODE_LABELS = {
+    "night": ("🌙", "黑夜"),
+    "day": ("☀️", "白天"),
+    "system": ("🖥️", "跟随系统"),
+}
+
+
 class ThemeMixin:
     def apply_style(self) -> None:
         if self.effective_theme() == "night":
@@ -68,6 +76,7 @@ class ThemeMixin:
             self.image_preview.setStyleSheet("QLabel { border: 1px solid #596273; background: #1D1F23; color: #DDE3EA; }")
             if hasattr(self, "update_sort_order_button"):
                 self.update_sort_order_button()
+            self.sync_theme_controls()
             return
         self.setStyleSheet(
             """
@@ -127,6 +136,7 @@ class ThemeMixin:
         self.image_preview.setStyleSheet("QLabel { border: 1px solid #AEBBD0; background: #FFFFFF; color: #344054; }")
         if hasattr(self, "update_sort_order_button"):
             self.update_sort_order_button()
+        self.sync_theme_controls()
 
     def effective_theme(self) -> str:
         if self.theme_mode in {"day", "night"}:
@@ -136,9 +146,52 @@ class ThemeMixin:
         return "night" if lightness < 128 else "day"
 
     def set_theme(self, mode: str) -> None:
-        self.theme_mode = mode
+        self.theme_mode = mode if mode in THEME_MODE_ORDER else "system"
         self.apply_style()
         self.persist_config()
+
+    def cycle_theme_mode(self) -> None:
+        current = self.theme_mode if self.theme_mode in THEME_MODE_ORDER else "system"
+        index = THEME_MODE_ORDER.index(current)
+        self.set_theme(THEME_MODE_ORDER[(index + 1) % len(THEME_MODE_ORDER)])
+
+    def sync_theme_controls(self) -> None:
+        mode = self.theme_mode if self.theme_mode in THEME_MODE_ORDER else "system"
+        button = getattr(self, "theme_mode_button", None)
+        if button is not None:
+            icon, label = THEME_MODE_LABELS[mode]
+            button.setText(f"{icon} 当前：{label}")
+            button.setToolTip("点击循环切换：黑夜 → 白天 → 跟随系统")
+            button.setProperty("theme_mode", mode)
+            self.apply_theme_button_style(button, mode)
+        actions = getattr(self, "theme_actions", {})
+        if isinstance(actions, dict):
+            for action_mode, action in actions.items():
+                action.setChecked(action_mode == mode)
+
+    @staticmethod
+    def apply_theme_button_style(button: QPushButton, mode: str) -> None:
+        colors = {
+            "night": ("#343A40", "#F8F9FA", "#868E96"),
+            "day": ("#FFD43B", "#212529", "#FAB005"),
+            "system": ("#1971C2", "#FFFFFF", "#74C0FC"),
+        }
+        background, text, border = colors.get(mode, colors["system"])
+        button.setStyleSheet(
+            f"""
+            QPushButton {{
+                background: {background};
+                color: {text};
+                border: 1px solid {border};
+                border-radius: 4px;
+                font-weight: 700;
+                padding: 5px 10px;
+            }}
+            QPushButton:hover {{
+                border-color: #FFFFFF;
+            }}
+            """
+        )
 
     def apply_state_button_style(self, button: QPushButton, mode: str, running: bool) -> None:
         active = mode == self.current_analysis_mode

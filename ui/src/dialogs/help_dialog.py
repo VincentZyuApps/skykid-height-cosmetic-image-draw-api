@@ -109,6 +109,7 @@ def workflow_sections() -> list[tuple[str, list[str]]]:
                 "✅ 严格匹配只更新当前 GUI 内存和预览数据，不会在后台直接改写正式 JSON。",
                 "💾 勾选全量缓存时，会复用已有分析缓存和已生成的临时 Icon。",
                 "📊 分析完成后会刷新表格、统计、缺失 mesh JSON、metadata recovery cache 和左下角状态。",
+                "🎨 顶部“界面主题”按钮按黑夜、白天、跟随系统循环切换，并与菜单栏“界面”选项和配置文件双向同步。",
             ],
         ),
         (
@@ -116,7 +117,7 @@ def workflow_sections() -> list[tuple[str, list[str]]]:
             [
                 "🧾 勾选“分析后自动套用预览草稿”后，分析完成会读取 preview JSON。",
                 "✍️ 只同步 name_cn 和 name_en，不覆盖 internal_name、icon、mesh、season。",
-                "⚠️ name_en 空字符串也会覆盖非空值，日志会明确提示，方便你排查草稿来源。",
+                "🧩 internal_name 非空时，空 name_en 会自动使用去掉下划线的默认值，不会覆盖已有人工英文名。",
             ],
         ),
     ]
@@ -189,10 +190,23 @@ def mesh_sections() -> list[tuple[str, list[str]]]:
         (
             "🧊 3D 预览窗口",
             [
+                "🪟 每个物品拥有独立子窗口；同一物品重复点击 3D 会聚焦已有窗口，不会重复创建。",
                 "🎛️ 顶部 mesh role 下拉可以在 main mesh、placeable mesh、carry mesh 之间切换。",
                 "🌈 Texture 检查候选材质与贴图，⚪ Solid 检查轮廓和尺度，🕸️ Wire 覆盖多边形边缘检查拓扑。",
                 "🔎 候选下拉只改变待预览候选；点击“预览当前候选”才生成三张图，点击“应用”才更新表格内存。",
                 "🧡 Open current in Blender 会打开当前选中的 mesh role，而不是固定打开表格 mesh。",
+            ],
+        ),
+        (
+            "🧵 多窗口并发调度",
+            [
+                "⚙️ “应用设置”中的 max_windows 控制最多保留多少个独立 3D 子窗口，默认 10。",
+                "🧵 max_concurrent_renders 控制全局同时运行的 Blender 预览进程，默认 3。",
+                "⚖️ 单个窗口一次只渲染一个模式，不同窗口轮流取得并发名额，避免一个窗口独占 Texture / Solid / Wire 三个进程。",
+                "⏳ 达到并发上限后会显示排队状态，左下角状态栏只显示最新的窗口数、运行数和排队数。",
+                "🛑 关闭窗口会移除它尚未开始的任务，并终止该窗口正在运行的 Blender。",
+                "🧹 取消时会删除未完成的稳定 PNG；未启用缓存时会清理整个临时任务目录。",
+                "📉 运行中降低并发上限不会强杀已有任务，只会暂停派发，直到运行数量自然回落。",
             ],
         ),
         (
@@ -232,6 +246,7 @@ def cache_sections() -> list[tuple[str, list[str]]]:
                 "📁 3D 缓存位于 ui/cache/mesh/stable/v19，包含 mesh role、三种预览模式和候选材质维度。",
                 "🧱 每次渲染会生成 model.obj、render_mesh_preview.py、render_preview.png 和 report.json。",
                 "🔄 重新渲染按钮只忽略当前 role + 当前模式的缓存并覆盖生成。",
+                "🪟 多个子窗口共享同一稳定缓存，但目录包含物品、role、mode、mesh 和材质身份，不会互相覆盖。",
             ],
         ),
         (
@@ -249,6 +264,12 @@ def cache_sections() -> list[tuple[str, list[str]]]:
                 "✅ applied_strict 保存已通过严格轮廓、候选差距和 mesh 存在性检查的结果。",
                 "🎯 applied_high_confidence 表示绝对轮廓误差略高，但第一名明显胜出、二值轮廓接近且没有字段冲突，已自动应用到 GUI 内存。",
                 "🟡 needs_review 保存前五名候选、误差、carry mesh 和 placeable mesh，不会自动应用。",
+                "🟠 needs_review_consensus 表示前两名仍打平，但会安全恢复双方完全一致的 icon、mesh 和非空 season。",
+                "🧩 底部“客户端候选”区域可以切换前五名、查看字段与置信指标，并把当前候选送入 3D 子窗口预览。",
+                "✅ 点击“应用”会人工确认并填充 name_en、internal_name、icon、mesh、season；非空字段不一致时会先询问是否覆盖。",
+                "↩️ “撤销”只恢复当前条目最近一次候选应用；applied_manual / applied_manual_partial 用于区分完整应用和保留冲突字段。",
+                "🧾 人工结果先进入 GUI 内存和预览数据，不会绕过现有预览 JSON 与正式 JSON 写入流程。",
+                "🔤 英文关键词按 CamelCase 和下划线拆词后精确匹配，例如 cap 不会再误命中 Cape。",
                 "❌ no_image 表示没有可用于客户端 Icon 反查的正式 PNG。",
                 "📋 底部详情中的 _client_metadata_recovery 只解释候选状态，不属于正式 cosmetic JSON 字段。",
             ],

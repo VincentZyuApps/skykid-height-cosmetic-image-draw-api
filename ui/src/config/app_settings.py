@@ -34,6 +34,8 @@ class AppConfig:
     partial_cache_enabled: bool = True
     full_cache_enabled: bool = True
     mesh_cache_enabled: bool = True
+    mesh_preview_max_windows: int = 10
+    mesh_preview_max_concurrent_renders: int = 3
     log_path: str = "logs"
     log_max_files: int = 10
     log_realtime_dump: bool = True
@@ -54,6 +56,7 @@ def load_config() -> AppConfig:
     json_config = raw.get("json", {}) if isinstance(raw, dict) else {}
     analysis = raw.get("analysis", {}) if isinstance(raw, dict) else {}
     cache = raw.get("cache", {}) if isinstance(raw, dict) else {}
+    mesh_preview = raw.get("3d_mesh_preview", {}) if isinstance(raw, dict) else {}
     log = raw.get("log", {}) if isinstance(raw, dict) else {}
     return AppConfig(
         sky_dir=str(paths.get("sky_dir", "")),
@@ -70,6 +73,15 @@ def load_config() -> AppConfig:
         partial_cache_enabled=parse_bool(cache.get("partial_analysis", AppConfig().partial_cache_enabled)),
         full_cache_enabled=parse_bool(cache.get("full_analysis", AppConfig().full_cache_enabled)),
         mesh_cache_enabled=parse_bool(cache.get("mesh_render", AppConfig().mesh_cache_enabled)),
+        mesh_preview_max_windows=clamp_int(
+            mesh_preview.get("max_windows"), AppConfig().mesh_preview_max_windows, 1, 30
+        ),
+        mesh_preview_max_concurrent_renders=clamp_int(
+            mesh_preview.get("max_concurrent_renders"),
+            AppConfig().mesh_preview_max_concurrent_renders,
+            1,
+            10,
+        ),
         log_path=str(log.get("path", AppConfig().log_path)),
         log_max_files=parse_int(log.get("max_files", AppConfig().log_max_files), AppConfig().log_max_files),
         log_realtime_dump=parse_bool(log.get("realtime_dump", AppConfig().log_realtime_dump)),
@@ -109,7 +121,7 @@ def save_config(config: AppConfig, path: Path = CONFIG_FILE) -> None:
                 "# 🧾📥 JSON 输出和草稿配置 👁️✨✅",
                 "# ==============================",
                 "[json]",
-                "# 📥 true 时分析完成后自动套用 preview_json 的 name_cn/name_en，空 name_en 也会覆盖。",
+                "# 📥 true 时分析完成后自动套用 preview_json 的 name_cn/name_en；有 internal_name 时空 name_en 会保留或生成默认值。",
                 f"auto_apply_preview = {toml_bool(config.auto_apply_preview_draft)}",
                 "",
                 "# ==============================",
@@ -129,6 +141,15 @@ def save_config(config: AppConfig, path: Path = CONFIG_FILE) -> None:
                 f"full_analysis = {toml_bool(config.full_cache_enabled)}",
                 "# 🎞️ true 时 3D 预览优先使用渲染缓存。",
                 f"mesh_render = {toml_bool(config.mesh_cache_enabled)}",
+                "",
+                "# ==============================",
+                "# 🧊🧵 3D Mesh Preview 配置 🎞️✨✅",
+                "# ==============================",
+                "[3d_mesh_preview]",
+                "# 🪟 最多同时保留多少个独立 3D 子窗口。",
+                f"max_windows = {config.mesh_preview_max_windows}",
+                "# 🧵 全局最多同时运行多少个 Blender 预览进程。",
+                f"max_concurrent_renders = {min(config.mesh_preview_max_concurrent_renders, config.mesh_preview_max_windows)}",
                 "",
                 "# ==============================",
                 "# 📜🧪 日志配置 📝✨✅",
@@ -179,3 +200,7 @@ def parse_int(value: object, default: int) -> int:
         return int(value)
     except (TypeError, ValueError):
         return default
+
+
+def clamp_int(value: object, default: int, minimum: int, maximum: int) -> int:
+    return max(minimum, min(maximum, parse_int(value, default)))

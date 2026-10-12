@@ -27,7 +27,7 @@ class MenuMixin:
 
         file_menu = menu_bar.addMenu("📁 文件▼")
         self.add_action(file_menu, "💾 保存配置", self.save_current_config)
-        self.add_action(file_menu, "⚙️ 打开路径配置", self.show_path_config_dialog)
+        self.add_action(file_menu, "⚙️ 打开应用设置", self.show_app_settings_dialog)
         self.add_action(file_menu, "🧩 VS Code 打开配置文件", lambda: self.open_in_vscode(Path("config/gui.config.toml")))
         self.add_action(file_menu, "📝 Notepad 打开配置文件", lambda: self.open_in_notepad(Path("config/gui.config.toml")))
         file_menu.addSeparator()
@@ -92,6 +92,7 @@ class MenuMixin:
         self.add_theme_action(theme_menu, "🌙 黑夜", "night", checked=self.theme_mode == "night")
         self.add_theme_action(theme_menu, "☀️ 白天", "day", checked=self.theme_mode == "day")
         self.add_theme_action(theme_menu, "🖥️ 跟随系统", "system", checked=self.theme_mode == "system")
+        self.sync_theme_controls()
 
         about_menu = menu_bar.addMenu("❓ 关于▼")
         self.add_action(about_menu, "📘 帮助", self.show_help_dialog)
@@ -116,7 +117,9 @@ class MenuMixin:
         action = QAction(text, self)
         action.setCheckable(True)
         action.setChecked(checked)
+        action.setData(mode)
         action.triggered.connect(lambda _checked=False, target=mode: self.set_theme(target))
+        self.theme_actions[mode] = action
         if self.theme_action_group is not None:
             self.theme_action_group.addAction(action)
         menu.addAction(action)
@@ -169,6 +172,8 @@ class MenuMixin:
                     ("🧩 部分分析缓存", str(self.partial_cache_enabled.isChecked())),
                     ("🔎 全量分析缓存", str(self.full_cache_enabled.isChecked())),
                     ("🎞️ 3D 渲染缓存", str(self.mesh_cache_enabled.isChecked())),
+                    ("🪟 3D 子窗口上限", str(self.mesh_preview_max_windows)),
+                    ("🧵 Blender 并发上限", str(self.mesh_preview_max_concurrent_renders)),
                     ("📊 当前分析状态", self.current_analysis_mode),
                 ],
             ),
@@ -195,6 +200,8 @@ class MenuMixin:
                 f"partial_cache_enabled = {config.partial_cache_enabled}",
                 f"full_cache_enabled = {config.full_cache_enabled}",
                 f"mesh_cache_enabled = {config.mesh_cache_enabled}",
+                f"mesh_preview_max_windows = {config.mesh_preview_max_windows}",
+                f"mesh_preview_max_concurrent_renders = {config.mesh_preview_max_concurrent_renders}",
                 f"log_path = {config.log_path}",
                 f"log_max_files = {config.log_max_files}",
                 f"log_realtime_dump = {config.log_realtime_dump}",

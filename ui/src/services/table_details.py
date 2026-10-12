@@ -11,11 +11,12 @@ from PyQt6.QtWidgets import QApplication, QHBoxLayout, QMessageBox, QPushButton,
 from config.app_settings import CACHE_IMAGE_DIR
 from models.table_columns import COLUMNS
 from models.cosmetic_model import DEFAULT_CN_NAME, OutfitRow, count_by_type
+from services.metadata_review import APPLIED_RECOVERY_STATUSES, MetadataReviewMixin, recovery_status_text
 from services.table_helpers import ACTION_WIDGET_WIDTH, row_key, split_detail_values
 from store.json_store import merge_rows
 
 
-class TableDetailsMixin:
+class TableDetailsMixin(MetadataReviewMixin):
     def make_row_action_widget(self, row: OutfitRow) -> QWidget:
         panel = QWidget()
         panel.setMinimumWidth(ACTION_WIDGET_WIDTH)
@@ -66,6 +67,10 @@ class TableDetailsMixin:
             row.name_cn = item.text()
         else:
             row.name_en = item.text()
+            undo = getattr(self, "metadata_review_undo", None)
+            if isinstance(undo, dict) and undo.get("key") == row_key(row):
+                self.metadata_review_undo = None
+                self.update_metadata_review_candidate_display()
         if row_key(row) in {row_key(existing) for existing in self.existing_rows}:
             self.draft_existing_update_keys.add((row.type, row.id))
         self.preview_rows = merge_rows(self.existing_rows, self.delta_rows)
@@ -77,6 +82,7 @@ class TableDetailsMixin:
             return
         table = self.current_table()
         if not table.selectedItems():
+            self.update_metadata_review(None)
             return
         row_index = table.selectedItems()[0].row()
         item = table.item(row_index, 0)
@@ -89,6 +95,7 @@ class TableDetailsMixin:
         if image_path is None:
             self.report_image_failure_once(row, image_reason)
         self.update_image_preview(image_path, image_reason)
+        self.update_metadata_review(row)
         self.detail.setPlainText(self.row_detail_json(row, image_path))
 
     def current_table(self) -> QTableWidget:
@@ -121,24 +128,18 @@ class TableDetailsMixin:
         if not isinstance(recovery, dict):
             return None
         status = str(recovery.get("status") or "")
-        status_text = {
-            "applied_direct": "已通过客户端定义直接关联，并应用到当前 GUI 内存。",
-            "applied_strict": "已通过严格 Icon 匹配，并应用到当前 GUI 内存。",
-            "applied_high_confidence": "第一候选明显胜出，已作为高可信结果应用到当前 GUI 内存。",
-            "needs_review": "客户端已有候选，但尚未达到自动应用条件。",
-            "needs_review_consensus": "共享 mesh/season 已部分恢复，完整候选仍待复核。",
-            "no_image": "没有正式 Icon，无法执行客户端 Icon 轮廓匹配。",
-            "image_load_failed": "正式 Icon 无法读取，未执行客户端候选匹配。",
-            "no_candidate": "客户端索引中没有找到可用候选。",
-            "failed": "客户端 metadata 恢复过程失败。",
-        }.get(status, "客户端 metadata 候选状态未知。")
+        status_text = recovery_status_text(status)
         candidates = recovery.get("top_candidates", [])
         top = candidates[0] if isinstance(candidates, list) and candidates and isinstance(candidates[0], dict) else None
+        applied_fields = recovery.get("applied_fields", [])
+        applied_fields = [str(field) for field in applied_fields] if isinstance(applied_fields, list) else []
         detail: dict[str, object] = {
             "note": "仅用于 GUI 解释客户端候选，不属于正式 cosmetic JSON 字段。",
             "status": status,
             "status_text": status_text,
-            "applied_to_current_row": status in {"applied_direct", "applied_strict", "applied_high_confidence"},
+            "applied_to_current_row": status in APPLIED_RECOVERY_STATUSES,
+            "partially_applied_to_current_row": status == "needs_review_consensus" and bool(applied_fields),
+            "applied_fields": applied_fields,
             "suggested_fields": dict(recovery.get("suggested_fields", {}))
             if isinstance(recovery.get("suggested_fields"), dict)
             else {},
@@ -156,6 +157,15 @@ class TableDetailsMixin:
                 "score_margin": top.get("score_margin"),
                 "mesh_exists": bool(top.get("mesh_exists")),
                 "conflict": bool(top.get("conflict")),
+            }
+        manual_candidate = recovery.get("manual_candidate")
+        if isinstance(manual_candidate, dict):
+            detail["applied_candidate"] = {
+                "internal_name": str(manual_candidate.get("internal_name") or ""),
+                "icon": str(manual_candidate.get("icon") or ""),
+                "mesh": str(manual_candidate.get("mesh") or ""),
+                "season": str(manual_candidate.get("season") or ""),
+                "rank": manual_candidate.get("rank"),
             }
         return detail
 
@@ -186,7 +196,8 @@ class TableDetailsMixin:
         self.current_image_reason = reason
         if path is None:
             self.image_preview.setPixmap(QPixmap())
-            self.image_preview.setText(f"🖼️ 没有可预览 Icon\n{reason}")
+            self.image_preview.setText(f"🖼️ 没有可预览 Icon\n{self.compact_image_reason(reason)}")
+            self.image_preview.setToolTip(reason)
             return
         pixmap = QPixmap(str(path))
         if pixmap.isNull():
@@ -201,6 +212,30 @@ class TableDetailsMixin:
             )
         )
         self.image_preview.setToolTip(str(path))
+
+    @staticmethod
+    def compact_image_reason(reason: str) -> str:
+        if len(reason) <= 180:
+            return reason
+        mode, separator, details = reason.partition("。")
+        summary = [mode.strip() + "。"] if separator and mode.strip() else []
+        patterns: list[str] = []
+        missing_directories = 0
+        for detail in details.split("；"):
+            detail = detail.strip()
+            if "没有匹配 " in detail:
+                pattern = detail.split("没有匹配 ", 1)[1].split("：", 1)[0].strip()
+                if pattern and pattern not in patterns:
+                    patterns.append(pattern)
+            if "目录不存在：" in detail:
+                missing_directories += 1
+        if patterns:
+            summary.append(f"未找到匹配文件：{'、'.join(patterns)}")
+        if missing_directories:
+            summary.append(f"{missing_directories} 个检查目录不存在。")
+        if summary:
+            return "\n".join(summary)
+        return reason[:177] + "..."
 
     def copy_current_image_path(self) -> None:
         if self.current_image_path is None:
