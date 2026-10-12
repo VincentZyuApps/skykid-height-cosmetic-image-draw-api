@@ -1,0 +1,61 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "cmcontinue": "page|4d41534b53|11986",
+    "continue": "-||"
+  },
+  "query": {
+    "categorymembers": [
+      {
+        "pageid": 21076,
+        "ns": 0,
+        "title": "Accessories"
+      },
+      {
+        "pageid": 11997,
+        "ns": 0,
+        "title": "Capes"
+      },
+      {
+        "pageid": 108,
+        "ns": 0,
+        "title": "Cosmetics"
+      },
+      {
+        "pageid": 16230,
+        "ns": 0,
+        "title": "Face Accessories"
+      },
+      {
+        "pageid": 11988,
+        "ns": 0,
+        "title": "Hair"
+      },
+      {
+        "pageid": 11990,
+        "ns": 0,
+        "title": "Hair Accessories"
+      },
+      {
+        "pageid": 20801,
+        "ns": 0,
+        "title": "Head Accessories"
+      },
+      {
+        "pageid": 25199,
+        "ns": 0,
+        "title": "Held Props"
+      },
+      {
+        "pageid": 11492,
+        "ns": 0,
+        "title": "Instruments"
+      },
+      {
+        "pageid": 25200,
+        "ns": 0,
+        "title": "Large Props"
+      }
+    ]
+  }
+}

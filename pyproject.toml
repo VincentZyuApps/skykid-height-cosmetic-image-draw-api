@@ -1,0 +1,23 @@
+[project]
+name = "skykid-height-cosmetic-image-draw-api"
+version = "0.2.1-beta.1+20261013"
+description = "Sky: Children of the Light avatar height and cosmetic drawing API suite"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "jinja2>=3.1",
+    "pillow>=10.4",
+    "requests>=2.32",
+    "PyYAML>=6.0",
+    "httpx>=0.27.0",
+    "rich>=13.7",
+]
+
+[tool.uv.workspace]
+members = ["ui", "cli"]
+
+[tool.uv.sources]
+ui = { workspace = true }
+cli = { workspace = true }

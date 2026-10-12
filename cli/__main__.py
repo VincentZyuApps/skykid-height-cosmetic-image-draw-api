@@ -1,0 +1,31 @@
+"""
+cli/__main__.py
+CLI 工具主入口
+"""
+from __future__ import annotations
+import argparse
+import sys
+from cli.commands import scan, diff, sync
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(
+        prog="sky-cosmetic-cli",
+        description="光遇装扮数据提取、分析、比对与同步 CLI 工具集",
+    )
+    subparsers = parser.add_subparsers(dest="command", required=True)
+
+    scan.register_subcommand(subparsers)
+    diff.register_subcommand(subparsers)
+    sync.register_subcommand(subparsers)
+
+    args = parser.parse_args()
+    if hasattr(args, "handler"):
+        return args.handler(args)
+
+    parser.print_help()
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

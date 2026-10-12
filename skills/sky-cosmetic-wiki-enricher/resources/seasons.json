@@ -1,0 +1,22 @@
+{
+  "ap31": { "name_en": "Season of Radiance", "name_cn": "画境季", "keywords": ["almond", "starry", "wheat", "postman", "van gogh", "dear"] },
+  "ap30": { "name_en": "Season of the Blue Bird", "name_cn": "狂欢季/青鸟季", "keywords": ["blue bird", "carnival", "romper", "ruffled"] },
+  "ap29": { "name_en": "Season of Duets", "name_cn": "织光季/二重奏季", "keywords": ["duet", "cellist", "pianist"] },
+  "ap28": { "name_en": "Season of Migration", "name_cn": "迁徙季", "keywords": ["migration", "nesting"] },
+  "ap27": { "name_en": "Season of Revival", "name_cn": "归巢季", "keywords": ["revival", "aviary"] },
+  "ap24": { "name_en": "Season of Moments", "name_cn": "拾光季", "keywords": ["moments", "camera"] },
+  "ap23": { "name_en": "Season of Passage", "name_cn": "夜行季", "keywords": ["passage"] },
+  "ap21": { "name_en": "Season of the Nine-Colored Deer", "name_cn": "九色鹿季", "keywords": ["nine-colored deer", "deer"] },
+  "ap20": { "name_en": "Season of Abyss", "name_cn": "潜海季", "keywords": ["abyss"] },
+  "ap18": { "name_en": "Season of Performance", "name_cn": "表演季", "keywords": ["performance"] },
+  "ap17": { "name_en": "Season of AURORA", "name_cn": "欧若拉季", "keywords": ["aurora"] },
+  "ap16": { "name_en": "Season of Shattering", "name_cn": "破晓季", "keywords": ["shattering"] },
+  "ap12": { "name_en": "Season of Assembly", "name_cn": "重组季", "keywords": ["assembly"] },
+  "ap11": { "name_en": "Season of The Little Prince", "name_cn": "小王子季", "keywords": ["little prince"] },
+  "ap10": { "name_en": "Season of Flight", "name_cn": "集结季/羽翼季", "keywords": ["flight"] },
+  "ap08": { "name_en": "Season of Prophecy", "name_cn": "预言季", "keywords": ["prophecy"] },
+  "ap07": { "name_en": "Season of Sanctuary", "name_cn": "圣岛季", "keywords": ["sanctuary"] },
+  "ap04": { "name_en": "Season of Belonging", "name_cn": "归属季", "keywords": ["belonging"] },
+  "ap03": { "name_en": "Season of Lightseekers", "name_cn": "追光季", "keywords": ["lightseekers"] },
+  "ap02": { "name_en": "Season of Gratitude", "name_cn": "感恩季", "keywords": ["gratitude"] }
+}
