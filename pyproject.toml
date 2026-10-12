@@ -15,9 +15,10 @@ dependencies = [
     "rich>=13.7",
 ]
 
-[tool.uv.workspace]
-members = ["ui", "cli"]
+[dependency-groups]
+ui = [
+    "PyQt6>=6.7",
+]
 
-[tool.uv.sources]
-ui = { workspace = true }
-cli = { workspace = true }
+[project.scripts]
+sky-cli = "cli.__main__:main"

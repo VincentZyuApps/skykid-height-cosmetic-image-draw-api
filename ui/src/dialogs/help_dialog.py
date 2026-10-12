@@ -65,7 +65,7 @@ def show_about_window(parent: QWidget, context: AboutContext) -> None:
     panel_layout.addWidget(make_lines_group("🧊 Mesh 语义", mesh_about_lines()))
     panel_layout.addWidget(make_lines_group("🛠️ 维护提示", maintenance_lines()))
     panel_layout.addWidget(make_plain_group("🧭 运行配置快照", context.runtime_config, 150))
-    panel_layout.addWidget(make_plain_group("📄 metadata.toml", read_text(context.project_dir / "metadata.toml"), 120))
+    panel_layout.addWidget(make_plain_group("📄 pyproject.toml", read_text(context.project_dir / "pyproject.toml"), 120))
     panel_layout.addWidget(make_plain_group("⚙️ gui.config.toml", read_text(context.ui_dir / "config" / "gui.config.toml"), 170))
     panel_layout.addStretch(1)
     scroll.setWidget(panel)
