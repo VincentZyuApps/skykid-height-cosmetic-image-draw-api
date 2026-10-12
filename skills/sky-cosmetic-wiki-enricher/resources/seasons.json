@@ -1,22 +1,250 @@
 {
-  "ap31": { "name_en": "Season of Radiance", "name_cn": "画境季", "keywords": ["almond", "starry", "wheat", "postman", "van gogh", "dear"] },
-  "ap30": { "name_en": "Season of the Blue Bird", "name_cn": "狂欢季/青鸟季", "keywords": ["blue bird", "carnival", "romper", "ruffled"] },
-  "ap29": { "name_en": "Season of Duets", "name_cn": "织光季/二重奏季", "keywords": ["duet", "cellist", "pianist"] },
-  "ap28": { "name_en": "Season of Migration", "name_cn": "迁徙季", "keywords": ["migration", "nesting"] },
-  "ap27": { "name_en": "Season of Revival", "name_cn": "归巢季", "keywords": ["revival", "aviary"] },
-  "ap24": { "name_en": "Season of Moments", "name_cn": "拾光季", "keywords": ["moments", "camera"] },
-  "ap23": { "name_en": "Season of Passage", "name_cn": "夜行季", "keywords": ["passage"] },
-  "ap21": { "name_en": "Season of the Nine-Colored Deer", "name_cn": "九色鹿季", "keywords": ["nine-colored deer", "deer"] },
-  "ap20": { "name_en": "Season of Abyss", "name_cn": "潜海季", "keywords": ["abyss"] },
-  "ap18": { "name_en": "Season of Performance", "name_cn": "表演季", "keywords": ["performance"] },
-  "ap17": { "name_en": "Season of AURORA", "name_cn": "欧若拉季", "keywords": ["aurora"] },
-  "ap16": { "name_en": "Season of Shattering", "name_cn": "破晓季", "keywords": ["shattering"] },
-  "ap12": { "name_en": "Season of Assembly", "name_cn": "重组季", "keywords": ["assembly"] },
-  "ap11": { "name_en": "Season of The Little Prince", "name_cn": "小王子季", "keywords": ["little prince"] },
-  "ap10": { "name_en": "Season of Flight", "name_cn": "集结季/羽翼季", "keywords": ["flight"] },
-  "ap08": { "name_en": "Season of Prophecy", "name_cn": "预言季", "keywords": ["prophecy"] },
-  "ap07": { "name_en": "Season of Sanctuary", "name_cn": "圣岛季", "keywords": ["sanctuary"] },
-  "ap04": { "name_en": "Season of Belonging", "name_cn": "归属季", "keywords": ["belonging"] },
-  "ap03": { "name_en": "Season of Lightseekers", "name_cn": "追光季", "keywords": ["lightseekers"] },
-  "ap02": { "name_en": "Season of Gratitude", "name_cn": "感恩季", "keywords": ["gratitude"] }
+  "ap01": {
+    "order": 1,
+    "name_cn": "感恩季",
+    "name_tw": "感恩季",
+    "name_en": "Season of Gratitude",
+    "year": 2019,
+    "keywords": ["gratitude", "感恩"]
+  },
+  "ap02": {
+    "order": 2,
+    "name_cn": "追光季",
+    "name_tw": "追光季",
+    "name_en": "Season of Lightseekers",
+    "year": 2019,
+    "keywords": ["lightseekers", "追光", "flute", "umbrella"]
+  },
+  "ap03": {
+    "order": 3,
+    "name_cn": "归属季",
+    "name_tw": "歸屬季",
+    "name_en": "Season of Belonging",
+    "year": 2019,
+    "keywords": ["belonging", "归属", "guitar", "campfire"]
+  },
+  "ap04": {
+    "order": 4,
+    "name_cn": "音韵季",
+    "name_tw": "音韻季",
+    "name_en": "Season of Rhythm",
+    "year": 2020,
+    "keywords": ["rhythm", "音韵", "director", "musician"]
+  },
+  "ap05": {
+    "order": 5,
+    "name_cn": "魔法季",
+    "name_tw": "魔法季",
+    "name_en": "Season of Enchantment",
+    "year": 2020,
+    "keywords": ["enchantment", "魔法", "turban", "alchemist"]
+  },
+  "ap06": {
+    "order": 6,
+    "name_cn": "圣岛季",
+    "name_tw": "聖島季",
+    "name_en": "Season of Sanctuary",
+    "year": 2020,
+    "keywords": ["sanctuary", "圣岛", "handpan", "sunglasses"]
+  },
+  "ap07": {
+    "order": 7,
+    "name_cn": "预言季",
+    "name_tw": "預言季",
+    "name_en": "Season of Prophecy",
+    "year": 2020,
+    "keywords": ["prophecy", "预言", "dundun", "drum"]
+  },
+  "ap08": {
+    "order": 8,
+    "name_cn": "梦想季",
+    "name_tw": "夢想季",
+    "name_en": "Season of Dreams",
+    "year": 2021,
+    "keywords": ["dreams", "梦想", "skater", "yeti"]
+  },
+  "ap09": {
+    "order": 9,
+    "name_cn": "重组季/集结季",
+    "name_tw": "集結季",
+    "name_en": "Season of Assembly",
+    "year": 2021,
+    "keywords": ["assembly", "集结", "重组", "bugle", "tent"]
+  },
+  "ap10": {
+    "order": 10,
+    "name_cn": "小王子季",
+    "name_tw": "小王子季",
+    "name_en": "Season of The Little Prince",
+    "year": 2021,
+    "keywords": ["little prince", "小王子", "fox", "rose", "sword"]
+  },
+  "ap11": {
+    "order": 11,
+    "name_cn": "风行季",
+    "name_tw": "風行季",
+    "name_en": "Season of Flight",
+    "year": 2021,
+    "keywords": ["flight", "风行", "feather", "kalimba"]
+  },
+  "ap12": {
+    "order": 12,
+    "name_cn": "潜海季",
+    "name_tw": "潛海季",
+    "name_en": "Season of Abyss",
+    "year": 2022,
+    "keywords": ["abyss", "潜海", "braids", "mask"]
+  },
+  "ap13": {
+    "order": 13,
+    "name_cn": "表演季",
+    "name_tw": "表演季",
+    "name_en": "Season of Performance",
+    "year": 2022,
+    "keywords": ["performance", "表演", "penguin", "guitar"]
+  },
+  "ap14": {
+    "order": 14,
+    "name_cn": "破晓季",
+    "name_tw": "破曉季",
+    "name_en": "Season of Shattering",
+    "year": 2022,
+    "keywords": ["shattering", "破晓", "darkness", "light", "shard"]
+  },
+  "ap15": {
+    "order": 15,
+    "name_cn": "欧若拉季",
+    "name_tw": "極光季",
+    "name_en": "Season of AURORA",
+    "year": 2022,
+    "keywords": ["aurora", "欧若拉", "极光", "cureforme", "runaway"]
+  },
+  "ap16": {
+    "order": 16,
+    "name_cn": "追忆季",
+    "name_tw": "追憶季",
+    "name_en": "Season of Remembrance",
+    "year": 2023,
+    "keywords": ["remembrance", "追忆", "bereft", "pleading"]
+  },
+  "ap17": {
+    "order": 17,
+    "name_cn": "夜行季",
+    "name_tw": "夜行季",
+    "name_en": "Season of Passage",
+    "year": 2023,
+    "keywords": ["passage", "夜行", "mask", "bandana"]
+  },
+  "ap18": {
+    "order": 18,
+    "name_cn": "拾光季",
+    "name_tw": "拾光季",
+    "name_en": "Season of Moments",
+    "year": 2023,
+    "keywords": ["moments", "拾光", "camera", "boots"]
+  },
+  "ap19": {
+    "order": 19,
+    "name_cn": "归巢季",
+    "name_tw": "歸巢季",
+    "name_en": "Season of Revival",
+    "year": 2023,
+    "keywords": ["revival", "归巢", "aviary", "hopeful"]
+  },
+  "ap20": {
+    "order": 20,
+    "name_cn": "九色鹿季",
+    "name_tw": "九色鹿季",
+    "name_en": "Season of the Nine-Colored Deer",
+    "year": 2024,
+    "keywords": ["nine-colored deer", "nine colored deer", "九色鹿", "deer"]
+  },
+  "ap21": {
+    "order": 21,
+    "name_cn": "筑巢季",
+    "name_tw": "築巢季",
+    "name_en": "Season of Nesting",
+    "year": 2024,
+    "keywords": ["nesting", "筑巢", "workshop", "furniture"]
+  },
+  "ap22": {
+    "order": 22,
+    "name_cn": "二重奏季/双子季",
+    "name_tw": "二重奏季",
+    "name_en": "Season of Duets",
+    "year": 2024,
+    "keywords": ["duets", "二重奏", "双子", "pianist", "cello"]
+  },
+  "ap23": {
+    "order": 23,
+    "name_cn": "姆明季",
+    "name_tw": "姆明季",
+    "name_en": "Season of Moomin",
+    "year": 2024,
+    "keywords": ["moomin", "姆明", "snufkin", "little my"]
+  },
+  "ap24": {
+    "order": 23,
+    "name_cn": "姆明季",
+    "name_tw": "姆明季",
+    "name_en": "Season of Moomin",
+    "year": 2024,
+    "keywords": ["moomin", "classic plush", "姆明玩偶"]
+  },
+  "ap25": {
+    "order": 24,
+    "name_cn": "彩染季",
+    "name_tw": "彩染季",
+    "name_en": "Season of Radiance",
+    "year": 2025,
+    "keywords": ["radiance", "彩染", "color"]
+  },
+  "ap26": {
+    "order": 25,
+    "name_cn": "青鸟季",
+    "name_tw": "青鳥季",
+    "name_en": "Season of the Blue Bird",
+    "year": 2025,
+    "keywords": ["blue bird", "青鸟", "feather"]
+  },
+  "ap27": {
+    "order": 26,
+    "name_cn": "双星季：暮星篇",
+    "name_tw": "雙星季：暮星篇",
+    "name_en": "Season of The Two Embers - Part 1",
+    "year": 2025,
+    "keywords": ["two embers", "双星", "ember", "part 1"]
+  },
+  "ap28": {
+    "order": 27,
+    "name_cn": "迁徙季",
+    "name_tw": "遷徙季",
+    "name_en": "Season of Migration",
+    "year": 2025,
+    "keywords": ["migration", "迁徙"]
+  },
+  "ap29": {
+    "order": 28,
+    "name_cn": "织光季",
+    "name_tw": "織光季",
+    "name_en": "Season of Lightmending",
+    "year": 2026,
+    "keywords": ["lightmending", "织光"]
+  },
+  "ap30": {
+    "order": 29,
+    "name_cn": "狂欢季",
+    "name_tw": "狂歡季",
+    "name_en": "Season of Carnival",
+    "year": 2026,
+    "keywords": ["carnival", "狂欢", "ruffled", "romper"]
+  },
+  "ap31": {
+    "order": 30,
+    "name_cn": "梵高季/画境季/致梵高季",
+    "name_tw": "梵谷季/致梵谷",
+    "name_en": "Dear Van Gogh",
+    "year": 2026,
+    "keywords": ["dear van gogh", "van gogh", "梵高", "梵谷", "画境", "starry", "almond", "wheat"]
+  }
 }

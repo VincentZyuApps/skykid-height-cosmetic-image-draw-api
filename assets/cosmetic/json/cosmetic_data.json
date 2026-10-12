@@ -1678,7 +1678,7 @@
       "id": 3684928532,
       "name_cn": "躲猫猫流苏星长袍",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Body_MageRobe",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -1705,7 +1705,7 @@
       "id": 3094687844,
       "name_cn": "七夕礼服",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Body_QixiDress",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -1759,7 +1759,7 @@
       "id": 2243774867,
       "name_cn": "必胜客连衣裙",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Body_Pizzahut",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -1831,7 +1831,7 @@
       "id": 1506189699,
       "name_cn": "肯德基套装",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Body_KFCGrandpa",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -1952,6 +1952,87 @@
       "icon": "",
       "mesh": "",
       "season": ""
+    },
+    {
+      "id": 4178856893,
+      "name_cn": "经典平民长袍",
+      "name_en": "CharSkyKidBodyClassicCivilian",
+      "internal_name": "CharSkyKid_Body_ClassicCivilian",
+      "icon": "UiWip",
+      "mesh": "Body_ClassicCivilian",
+      "season": ""
+    },
+    {
+      "id": 1502671700,
+      "name_cn": "美术馆展览服",
+      "name_en": "CharSkyKidBodyMuseum",
+      "internal_name": "CharSkyKid_Body_Museum",
+      "icon": "UiMenuSpellVoid",
+      "mesh": "Outfit_None",
+      "season": ""
+    },
+    {
+      "id": 3547429853,
+      "name_cn": "常青节庆长袍",
+      "name_en": "CharSkyKidBodyEvergreenRobe",
+      "internal_name": "CharSkyKid_Body_EvergreenRobe",
+      "icon": "UiOutfitBodyEvergreenRobe",
+      "mesh": "Body_EvergreenRobe",
+      "season": ""
+    },
+    {
+      "id": 3198588208,
+      "name_cn": "狂欢季褶边衬衫",
+      "name_en": "CharSkyKidBodyAP30RuffledShirt",
+      "internal_name": "CharSkyKid_Body_AP30RuffledShirt",
+      "icon": "UiOutfitBodyAP30RuffledShirt",
+      "mesh": "Body_AP30RuffledShirt",
+      "season": "season_30"
+    },
+    {
+      "id": 159630415,
+      "name_cn": "狂欢季工装连体裤",
+      "name_en": "CharSkyKidBodyAP30Romper",
+      "internal_name": "CharSkyKid_Body_AP30Romper",
+      "icon": "UiOutfitBodyAP30Romper",
+      "mesh": "Body_AP30Romper",
+      "season": "season_30"
+    },
+    {
+      "id": 1326990699,
+      "name_cn": "狂欢季蓬蓬礼裙",
+      "name_en": "CharSkyKidBodyAP30PuffyDress",
+      "internal_name": "CharSkyKid_Body_AP30PuffyDress",
+      "icon": "UiOutfitBodyAP30PuffyDress",
+      "mesh": "Body_AP30PuffyDress",
+      "season": "season_30"
+    },
+    {
+      "id": 4283498658,
+      "name_cn": "梵高季画匠工装",
+      "name_en": "CharSkyKidBodyAP31WorkerDress",
+      "internal_name": "CharSkyKid_Body_AP31WorkerDress",
+      "icon": "UiOutfitBodyAP31WorkerDress",
+      "mesh": "Body_AP31WorkerDress",
+      "season": "season_31"
+    },
+    {
+      "id": 1804954203,
+      "name_cn": "夏之日潜水服",
+      "name_en": "CharSkyKidBodySunlightWetsuit",
+      "internal_name": "CharSkyKid_Body_SunlightWetsuit",
+      "icon": "UiOutfitBodySunlightWetsuit",
+      "mesh": "Body_SunlightWetsuit",
+      "season": "sunlight_26"
+    },
+    {
+      "id": 1394056393,
+      "name_cn": "月光中秋节流云阔腿长裤",
+      "name_en": "CharSkyKidBodyMoonlightTrouser",
+      "internal_name": "CharSkyKid_Body_MoonlightTrouser",
+      "icon": "UiOutfitBodyMoonlightTrouser",
+      "mesh": "Body_MoonlightTrouser",
+      "season": "_moonlight_26"
     }
   ],
   "face": [
@@ -2211,7 +2292,7 @@
       "id": 4273954144,
       "name_cn": "单框眼镜",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Horn_KFCGrandpa",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -2247,7 +2328,7 @@
       "id": 3406101908,
       "name_cn": "必胜客披萨面饰",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Face_Pizzahut",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -2314,6 +2395,15 @@
       "icon": "",
       "mesh": "",
       "season": ""
+    },
+    {
+      "id": 651891067,
+      "name_cn": "扑翼飞行员护目镜",
+      "name_en": "CharSkyKidFaceAviatorMoth",
+      "internal_name": "CharSkyKid_Face_AviatorMoth",
+      "icon": "UiOutfitFaceAviatorMoth",
+      "mesh": "Face_AviatorMoth",
+      "season": "test"
     }
   ],
   "feet": [
@@ -2645,7 +2735,7 @@
       "id": 630821616,
       "name_cn": "红色芭蕾舞鞋",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Feet_BalletFlats_Red",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -2654,7 +2744,7 @@
       "id": 537125579,
       "name_cn": "七夕平底鞋",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Feet_Qixiflats",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -2663,7 +2753,7 @@
       "id": 88286199,
       "name_cn": "黑皮鞋",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Feet_KFCGrandpa",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -2672,10 +2762,28 @@
       "id": 74506959,
       "name_cn": "绊爱彩带平底鞋",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Feet_RibbonShoe",
       "icon": "",
       "mesh": "",
       "season": ""
+    },
+    {
+      "id": 1097954141,
+      "name_cn": "梵高季荷兰木鞋",
+      "name_en": "CharSkyKidFeetAP31Clogs",
+      "internal_name": "CharSkyKid_Feet_AP31Clogs",
+      "icon": "UiOutfitFeetAP31Clogs",
+      "mesh": "Feet_AP31Clogs",
+      "season": "season_31"
+    },
+    {
+      "id": 2956216488,
+      "name_cn": "夏之日小黄鸭脚蹼",
+      "name_en": "CharSkyKidFeetSunlightDuckFlippers",
+      "internal_name": "CharSkyKid_Feet_SunlightDuckFlippers",
+      "icon": "UiOutfitFeetSunlightDuckFlippers",
+      "mesh": "Feet_SunlightDuckFlippers",
+      "season": "sunlight_26"
     }
   ],
   "hair": [
@@ -4213,7 +4321,7 @@
       "id": 4157562857,
       "name_cn": "绘梦节落拓发型",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Hair_Design01",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -4222,7 +4330,7 @@
       "id": 4087827384,
       "name_cn": "兜帽女巫发",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Hair_WerewolfWitch",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -4357,7 +4465,7 @@
       "id": 1547187937,
       "name_cn": "七夕双辫发型",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Hair_QixiTwoBraid",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -4433,6 +4541,69 @@
       "icon": "",
       "mesh": "",
       "season": ""
+    },
+    {
+      "id": 2471339479,
+      "name_cn": "慵懒蓬松碎短发",
+      "name_en": "CharSkyKidHairShaggyShort",
+      "internal_name": "CharSkyKid_Hair_ShaggyShort",
+      "icon": "UiWip",
+      "mesh": "Hair_ShaggyShort",
+      "season": "unused"
+    },
+    {
+      "id": 3116507635,
+      "name_cn": "梵高季复古软帽发",
+      "name_en": "CharSkyKidHairAP31Bonnet",
+      "internal_name": "CharSkyKid_Hair_AP31Bonnet",
+      "icon": "UiOutfitHairAP31Bonnet",
+      "mesh": "Hair_AP31Bonnet",
+      "season": "season_31"
+    },
+    {
+      "id": 1022613391,
+      "name_cn": "梵高季盛放杏花发型",
+      "name_en": "CharSkyKidHairAP31AlmondBlossom",
+      "internal_name": "CharSkyKid_Hair_AP31AlmondBlossom",
+      "icon": "UiOutfitHairAP31AlmondBlossom",
+      "mesh": "Hair_AP31AlmondBlossom",
+      "season": "season_31"
+    },
+    {
+      "id": 1704083768,
+      "name_cn": "梵高季夜幕卷发",
+      "name_en": "CharSkyKidHairAP31Starry",
+      "internal_name": "CharSkyKid_Hair_AP31Starry",
+      "icon": "UiOutfitHairAP31Starry",
+      "mesh": "Hair_AP31Starry",
+      "season": "season_31"
+    },
+    {
+      "id": 3846767637,
+      "name_cn": "夏之日冲浪浪花发",
+      "name_en": "CharSkyKidHairSunlightSurfer",
+      "internal_name": "CharSkyKid_Hair_SunlightSurfer",
+      "icon": "UiOutfitHairSunlightSurfer",
+      "mesh": "Hair_SunlightSurfer",
+      "season": "sunlight_26"
+    },
+    {
+      "id": 1109294427,
+      "name_cn": "万圣节烟熏微卷发",
+      "name_en": "CharSkyKidHairMischiefSmoked",
+      "internal_name": "CharSkyKid_Hair_MischiefSmoked",
+      "icon": "",
+      "mesh": "Hair_MischiefSmoked",
+      "season": "mischief_"
+    },
+    {
+      "id": 3607057365,
+      "name_cn": "宴会节小雪人发型",
+      "name_en": "CharSkyKidHairSnowman",
+      "internal_name": "CharSkyKid_Hair_Snowman",
+      "icon": "",
+      "mesh": "Hair_SnowmanHead",
+      "season": "feast_22"
     }
   ],
   "hat": [
@@ -5079,7 +5250,7 @@
       "id": 3169058899,
       "name_cn": "热心指路帽",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Hat_EggPartyGuideHat",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -5088,7 +5259,7 @@
       "id": 3144882392,
       "name_cn": "合服同心发饰",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Horn_Heartpin",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -5124,7 +5295,7 @@
       "id": 2832286661,
       "name_cn": "向日葵发饰",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Horn_SunflowerHeadband",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -5142,7 +5313,7 @@
       "id": 2584959970,
       "name_cn": "四叶草发饰",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Horn_Sprout",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -5151,7 +5322,7 @@
       "id": 2458747781,
       "name_cn": "单片羽毛",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Horn_AP12SideFeather_Red",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -5196,7 +5367,7 @@
       "id": 1828965424,
       "name_cn": "躲猫猫鎏金魔法帽",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Hat_PixieCap",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -5232,7 +5403,7 @@
       "id": 1448801278,
       "name_cn": "必胜客披萨斜帽",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Hat_Pizzahut",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -5241,7 +5412,7 @@
       "id": 1329825593,
       "name_cn": "向日葵帽",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Horn_SunflowerHat",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -5250,7 +5421,7 @@
       "id": 1249084204,
       "name_cn": "鼠标发饰",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Horn_CursorHairpin",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -5286,7 +5457,7 @@
       "id": 490921073,
       "name_cn": "粽子发饰",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Horn_BoatRaceZongzi",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -5299,6 +5470,177 @@
       "icon": "",
       "mesh": "",
       "season": ""
+    },
+    {
+      "id": 1162605695,
+      "name_cn": "梵高季宽檐软草帽",
+      "name_en": "CharSkyKidHatAP31FloppyHat",
+      "internal_name": "CharSkyKid_Hat_AP31FloppyHat",
+      "icon": "UiOutfitHatAP31FloppyHat",
+      "mesh": "Hat_AP31FloppyHat",
+      "season": "season_31"
+    },
+    {
+      "id": 4167120338,
+      "name_cn": "梵高季邮差制服帽",
+      "name_en": "CharSkyKidHatAP31Postman",
+      "internal_name": "CharSkyKid_Hat_AP31Postman",
+      "icon": "UiOutfitHatAP31Postman",
+      "mesh": "Hat_AP31Postman",
+      "season": "season_31"
+    },
+    {
+      "id": 2337376020,
+      "name_cn": "圣岛季清凉遮阳草帽",
+      "name_en": "CharSkyKidHatAP07StrawHatNoCrab",
+      "internal_name": "CharSkyKid_Hat_AP07StrawHatNoCrab",
+      "icon": "UiOutfitHairAP07StrawHat",
+      "mesh": "Hat_AP07StrawHatNoCrab",
+      "season": "season_31"
+    },
+    {
+      "id": 1744347437,
+      "name_cn": "梵高季湛蓝毛绒冬帽",
+      "name_en": "CharSkyKidHatAP31BlueFur",
+      "internal_name": "CharSkyKid_Hat_AP31BlueFur",
+      "icon": "UiOutfitHatAP31BlueFur",
+      "mesh": "Hat_AP31BlueFur",
+      "season": "season_31"
+    },
+    {
+      "id": 3986227568,
+      "name_cn": "彩虹日缤纷虞美人发饰",
+      "name_en": "CharSkyKidHornRainbowPoppy02",
+      "internal_name": "CharSkyKid_Horn_RainbowPoppy_02",
+      "icon": "UiOutfitHornRainbowPoppy02",
+      "mesh": "Hat_PoppyRainbowSmall",
+      "season": "color_22"
+    },
+    {
+      "id": 1499641684,
+      "name_cn": "七周年庆典礼帽 (黑色)",
+      "name_en": "CharSkyKidHatAwardShowHat07",
+      "internal_name": "CharSkyKid_Hat_AwardShowHat_07",
+      "icon": "UiOutfitHatAwardShowHat",
+      "mesh": "Hat_AwardShowHat_07",
+      "season": "anniv_26"
+    },
+    {
+      "id": 2735883801,
+      "name_cn": "遥鲲气球帽",
+      "name_en": "CharSkyKidHornBalloonManta",
+      "internal_name": "CharSkyKid_Horn_BalloonManta",
+      "icon": "UiOutfitHornBalloonManta",
+      "mesh": "Hat_BalloonManta",
+      "season": "anniv_23"
+    },
+    {
+      "id": 2853146456,
+      "name_cn": "螃蟹气球帽",
+      "name_en": "CharSkyKidHornBalloonCrab",
+      "internal_name": "CharSkyKid_Horn_BalloonCrab",
+      "icon": "UiOutfitHornBalloonCrab",
+      "mesh": "Hat_BalloonCrab",
+      "season": "anniv_23"
+    },
+    {
+      "id": 93665472,
+      "name_cn": "水母气球帽",
+      "name_en": "CharSkyKidHornBalloonJellyfish",
+      "internal_name": "CharSkyKid_Horn_BalloonJellyfish",
+      "icon": "UiOutfitHornBalloonJellyfish",
+      "mesh": "Hat_BalloonJellyfish",
+      "season": "anniv_23"
+    },
+    {
+      "id": 4196286465,
+      "name_cn": "气球王冠",
+      "name_en": "CharSkyKidHornBalloonCrown",
+      "internal_name": "CharSkyKid_Horn_BalloonCrown",
+      "icon": "UiOutfitHornBalloonCrown",
+      "mesh": "Hat_BalloonCrown",
+      "season": "anniv_23"
+    },
+    {
+      "id": 520528143,
+      "name_cn": "万圣节巫师尖顶帽",
+      "name_en": "CharSkyKidHornWitchHat01",
+      "internal_name": "CharSkyKid_Horn_WitchHat_01",
+      "icon": "UiOutfitHornWitchHat",
+      "mesh": "Hat_WitchHat",
+      "season": "mischief_20"
+    },
+    {
+      "id": 247978469,
+      "name_cn": "夏之日太阳镜",
+      "name_en": "CharSkyKidHatSunlightSunglasses",
+      "internal_name": "CharSkyKid_Hat_SunlightSunglasses",
+      "icon": "UiOutfitHatSunlightSunglasses",
+      "mesh": "Hat_SunlightSunglasses",
+      "season": "sunlight_26"
+    },
+    {
+      "id": 3406718056,
+      "name_cn": "幸运节嫩绿幼苗发饰",
+      "name_en": "CharSkyKidHatSprout",
+      "internal_name": "CharSkyKid_Hat_Sprout",
+      "icon": "UiOutfitHornSprout",
+      "mesh": "Hat_Sprout",
+      "season": ""
+    },
+    {
+      "id": 1824849394,
+      "name_cn": "白色虞美人发饰",
+      "name_en": "CharSkyKidHornFlowerPoppy01",
+      "internal_name": "CharSkyKid_Horn_FlowerPoppy_01",
+      "icon": "UiOutfitHornFlowerPoppy",
+      "mesh": "Hat_PoppyWhite",
+      "season": ""
+    },
+    {
+      "id": 3289428108,
+      "name_cn": "金色音符发饰",
+      "name_en": "CharSkyKidHornMusicNote01",
+      "internal_name": "CharSkyKid_Horn_MusicNote_01",
+      "icon": "UiOutfitHornMusicNote",
+      "mesh": "Hat_MusicNoteGold",
+      "season": ""
+    },
+    {
+      "id": 4217919963,
+      "name_cn": "向日葵大草帽",
+      "name_en": "CharSkyKidHatSunflowerHat",
+      "internal_name": "CharSkyKid_Hat_SunflowerHat",
+      "icon": "UiOutfitHatSunflowerHat",
+      "mesh": "Hat_SunflowerHat",
+      "season": ""
+    },
+    {
+      "id": 4171595851,
+      "name_cn": "向日葵花环发带",
+      "name_en": "CharSkyKidHatSunflowerHeadband",
+      "internal_name": "CharSkyKid_Hat_SunflowerHeadband",
+      "icon": "UiOutfitHatSunflowerHeadband",
+      "mesh": "Hat_SunflowerHeadband",
+      "season": ""
+    },
+    {
+      "id": 865503898,
+      "name_cn": "月光中秋节流光头饰",
+      "name_en": "CharSkyKidHatMoonlightHalo",
+      "internal_name": "CharSkyKid_Hat_MoonlightHalo",
+      "icon": "UiOutfitHatMoonlightHalo",
+      "mesh": "Hat_MoonlightHalo",
+      "season": "_moonlight_26"
+    },
+    {
+      "id": 209812194,
+      "name_cn": "金苹果发饰",
+      "name_en": "CharSkyKidHornMCGoldenApple",
+      "internal_name": "CharSkyKid_Horn_MCGoldenApple",
+      "icon": "UiOutfitHornMCGoldenApple",
+      "mesh": "Horn_MCGoldenApple",
+      "season": "minecraft"
     }
   ],
   "horn": [
@@ -5612,10 +5954,82 @@
       "id": 3622638528,
       "name_cn": "网易耳机",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Horn_CloudMusicHeadphones",
       "icon": "",
       "mesh": "",
       "season": ""
+    },
+    {
+      "id": 2668348,
+      "name_cn": "梵高季艺术绑带耳饰",
+      "name_en": "CharSkyKidHornAP31Bandage",
+      "internal_name": "CharSkyKid_Horn_AP31Bandage",
+      "icon": "UiOutfitHornAP31Bandage",
+      "mesh": "Horn_AP31Bandage",
+      "season": "season_31"
+    },
+    {
+      "id": 2640433851,
+      "name_cn": "梵高季星月耳坠",
+      "name_en": "CharSkyKidHornAP31StarryEarring",
+      "internal_name": "CharSkyKid_Horn_AP31StarryEarring",
+      "icon": "UiOutfitHornAP31StarryEarrings",
+      "mesh": "Horn_AP31StarryEarring",
+      "season": "season_31"
+    },
+    {
+      "id": 2723403312,
+      "name_cn": "梵高季星夜油画耳坠",
+      "name_en": "CharSkyKidHornAP31StarryEarringStrokes",
+      "internal_name": "CharSkyKid_Horn_AP31StarryEarringStrokes",
+      "icon": "UiWip",
+      "mesh": "Horn_AP31StarryEarringStrokes",
+      "season": "season_31"
+    },
+    {
+      "id": 1940570727,
+      "name_cn": "乐团纯白领夹麦克风",
+      "name_en": "CharSkyKidHornTuneBandMicWhite",
+      "internal_name": "CharSkyKid_Horn_TuneBandMic_White",
+      "icon": "UiWip",
+      "mesh": "Horn_TuneBandMic_White",
+      "season": ""
+    },
+    {
+      "id": 4095552664,
+      "name_cn": "乐团璀璨金色麦克风",
+      "name_en": "CharSkyKidHornTuneBandMicGold",
+      "internal_name": "CharSkyKid_Horn_TuneBandMic_Gold",
+      "icon": "UiOutfitHornTuneBandMicGold",
+      "mesh": "Horn_TuneBandMic_Gold",
+      "season": ""
+    },
+    {
+      "id": 1212530495,
+      "name_cn": "乐团优雅银色麦克风",
+      "name_en": "CharSkyKidHornTuneBandMicSilver",
+      "internal_name": "CharSkyKid_Horn_TuneBandMic_Silver",
+      "icon": "UiOutfitHornTuneBandMicSilver",
+      "mesh": "Horn_TuneBandMic_Silver",
+      "season": ""
+    },
+    {
+      "id": 2988639574,
+      "name_cn": "乐团复古古铜麦克风",
+      "name_en": "CharSkyKidHornTuneBandMicBronze",
+      "internal_name": "CharSkyKid_Horn_TuneBandMic_Bronze",
+      "icon": "UiOutfitHornTuneBandMicBronze",
+      "mesh": "Horn_TuneBandMic_Bronze",
+      "season": ""
+    },
+    {
+      "id": 852200715,
+      "name_cn": "月光中秋节玉兔绒毛耳坠",
+      "name_en": "CharSkyKidHornMoonlightEarlobes",
+      "internal_name": "CharSkyKid_Horn_MoonlightEarlobes",
+      "icon": "UiOutfitHornMoonlightEarlobes",
+      "mesh": "Horn_MoonlightEarlobes",
+      "season": "_moonlight_26"
     }
   ],
   "mask": [
@@ -6671,6 +7085,177 @@
       "icon": "",
       "mesh": "",
       "season": ""
+    },
+    {
+      "id": 3995763436,
+      "name_cn": "破晓季治愈雀跃面具",
+      "name_en": "CharSkyKidMaskAP16CureForMe",
+      "internal_name": "CharSkyKid_Mask_AP16CureForMe",
+      "icon": "UiOutfitMaskAP16CureForMe",
+      "mesh": "Mask_AP16CureForMe",
+      "season": "season_16"
+    },
+    {
+      "id": 2350742964,
+      "name_cn": "表演季悬崖鬣羚面具",
+      "name_en": "CharSkyKidMaskAP18Serow",
+      "internal_name": "CharSkyKid_Mask_AP18Serow",
+      "icon": "UiOutfitMaskAP18Serow",
+      "mesh": "Mask_AP18Serow",
+      "season": "season_18"
+    },
+    {
+      "id": 4176974961,
+      "name_cn": "表演季呆萌浣熊面具",
+      "name_en": "CharSkyKidMaskAP18Raccoon",
+      "internal_name": "CharSkyKid_Mask_AP18Raccoon",
+      "icon": "UiOutfitMaskAP18Raccoon",
+      "mesh": "Mask_AP18Raccoon",
+      "season": "season_18"
+    },
+    {
+      "id": 1994876029,
+      "name_cn": "表演季机敏灵猴面具",
+      "name_en": "CharSkyKidMaskAP18Monkey",
+      "internal_name": "CharSkyKid_Mask_AP18Monkey",
+      "icon": "UiOutfitMaskAP18Monkey",
+      "mesh": "Mask_AP18Monkey",
+      "season": "season_18"
+    },
+    {
+      "id": 2674587204,
+      "name_cn": "九色鹿季灵鹿面具",
+      "name_en": "CharSkyKidMaskAP21Deer",
+      "internal_name": "CharSkyKid_Mask_AP21Deer",
+      "icon": "UiOutfitMaskAP21Deer",
+      "mesh": "Mask_AP21Deer",
+      "season": "season_21"
+    },
+    {
+      "id": 389783918,
+      "name_cn": "归巢季领主华丽面具",
+      "name_en": "CharSkyKidMaskAP27RulerMask",
+      "internal_name": "CharSkyKid_Mask_AP27RulerMask",
+      "icon": "UiOutfitMaskAP27Ruler",
+      "mesh": "Mask_AP27RulerMask",
+      "season": "season_27"
+    },
+    {
+      "id": 2473432644,
+      "name_cn": "梵高季星流面具",
+      "name_en": "CharSkyKidMaskAP31Starry",
+      "internal_name": "CharSkyKid_Mask_AP31Starry",
+      "icon": "UiOutfitMaskAP31Starry",
+      "mesh": "Mask_AP31Starry",
+      "season": "season_31"
+    },
+    {
+      "id": 3603611889,
+      "name_cn": "梵高季笔触星夜面具",
+      "name_en": "CharSkyKidMaskAP31StarryStrokes",
+      "internal_name": "CharSkyKid_Mask_AP31StarryStrokes",
+      "icon": "UiWip",
+      "mesh": "Mask_AP31StarryStrokes",
+      "season": "season_31"
+    },
+    {
+      "id": 1125212215,
+      "name_cn": "春节猛虎生威面具",
+      "name_en": "CharSkyKidMaskTiger01",
+      "internal_name": "CharSkyKid_Mask_Tiger_01",
+      "icon": "UiOutfitMaskTiger",
+      "mesh": "Mask_FortuneTiger",
+      "season": "fortune_22"
+    },
+    {
+      "id": 2674531115,
+      "name_cn": "春节灵蛇衔珠面具",
+      "name_en": "CharSkyKidMaskFortuneSnake",
+      "internal_name": "CharSkyKid_Mask_FortuneSnake",
+      "icon": "UiOutfitMaskFortuneSnake",
+      "mesh": "Mask_FortuneSnake",
+      "season": "fortune_25"
+    },
+    {
+      "id": 3571233086,
+      "name_cn": "彩虹日七彩条纹面纹",
+      "name_en": "CharSkyKidMaskColorFacepaint",
+      "internal_name": "CharSkyKid_Mask_ColorFacepaint",
+      "icon": "UiOutfitMaskColorFacepaint",
+      "mesh": "Mask_ColorFacepaint",
+      "season": "color_25"
+    },
+    {
+      "id": 290370708,
+      "name_cn": "万圣节狡黠黑猫面具",
+      "name_en": "CharSkyKidMaskMischiefCat",
+      "internal_name": "CharSkyKid_Mask_MischiefCat",
+      "icon": "UiOutfitMaskDOM22Cat",
+      "mesh": "Mask_MischiefCat",
+      "season": "mischief_22"
+    },
+    {
+      "id": 4263557558,
+      "name_cn": "万圣节螃蟹伯爵面具",
+      "name_en": "CharSkyKidMaskCrabula",
+      "internal_name": "CharSkyKid_Mask_Crabula",
+      "icon": "UiOutfitMaskCrabula",
+      "mesh": "Mask_Crabula",
+      "season": "mischief_23"
+    },
+    {
+      "id": 2565689942,
+      "name_cn": "春节神驹飞扬面具",
+      "name_en": "CharSkyKidMaskFortuneHorse",
+      "internal_name": "CharSkyKid_Mask_FortuneHorse",
+      "icon": "UiOutfitMaskFortuneHorse",
+      "mesh": "Mask_FortuneHorse",
+      "season": "fortune_26"
+    },
+    {
+      "id": 1586765002,
+      "name_cn": "夏之日潜水换气面罩",
+      "name_en": "CharSkyKidMaskSunlightSnorkel",
+      "internal_name": "CharSkyKid_Mask_SunlightSnorkel",
+      "icon": "UiOutfitMaskSunlightSnorkel",
+      "mesh": "Mask_SunlightSnorkel",
+      "season": "sunlight_26"
+    },
+    {
+      "id": 1105594441,
+      "name_cn": "圣洁白睫毛面饰",
+      "name_en": "CharSkyKidMaskChildrenWhiteEyelash",
+      "internal_name": "CharSkyKid_Mask_ChildrenWhiteEyelash",
+      "icon": "UiOutfitMaskChildrenWhiteEyelash",
+      "mesh": "Mask_ChildrenWhiteEyelash",
+      "season": "_camping_26"
+    },
+    {
+      "id": 313890291,
+      "name_cn": "追光旅人红纹面具",
+      "name_en": "CharSkyKidMaskTraveler01",
+      "internal_name": "CharSkyKid_Mask_Traveler_01",
+      "icon": "UiOutfitMaskPSTravelerRed",
+      "mesh": "Mask_TravelerRed",
+      "season": ""
+    },
+    {
+      "id": 1014923903,
+      "name_cn": "月光节流云轻纱面纱",
+      "name_en": "CharSkyKidMaskMoonlightVeil",
+      "internal_name": "CharSkyKid_Mask_MoonlightVeil",
+      "icon": "UiOutfitMaskMoonlightVeil",
+      "mesh": "Mask_MoonlightVeil",
+      "season": "_moonlight_26"
+    },
+    {
+      "id": 578857470,
+      "name_cn": "村民方块面具",
+      "name_en": "CharSkyKidMaskMCVillager",
+      "internal_name": "CharSkyKid_Mask_MCVillager",
+      "icon": "UiOutfitMaskMCVillager",
+      "mesh": "Mask_MCVillager",
+      "season": "minecraft"
     }
   ],
   "neck": [
@@ -7245,7 +7830,7 @@
       "id": 2521694302,
       "name_cn": "必胜客纪念围巾",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Neck_Pizzahut",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -7254,7 +7839,7 @@
       "id": 2407281930,
       "name_cn": "黑色领巾",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Neck_KFCGrandpa",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -7263,7 +7848,7 @@
       "id": 1885187190,
       "name_cn": "红色领结",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Neck_AP07BowTie_02",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -7275,6 +7860,159 @@
       "internal_name": "",
       "icon": "",
       "mesh": "",
+      "season": ""
+    },
+    {
+      "id": 3253349514,
+      "name_cn": "梵高季季卡项链",
+      "name_en": "CharSkyKidNeckAP31Pendant",
+      "internal_name": "CharSkyKid_Neck_AP31Pendant",
+      "icon": "UiOutfitPendantAP31",
+      "mesh": "Neck_AP31Pendant",
+      "season": "season_31"
+    },
+    {
+      "id": 508096697,
+      "name_cn": "梵高季星夜项链",
+      "name_en": "CharSkyKidNeckAP31Starry",
+      "internal_name": "CharSkyKid_Neck_AP31Starry",
+      "icon": "UiOutfitNeckAP31Starry",
+      "mesh": "Neck_AP31Starry",
+      "season": "season_31"
+    },
+    {
+      "id": 2998705414,
+      "name_cn": "梵高季笔触星夜项链",
+      "name_en": "CharSkyKidNeckAP31StarryStrokes",
+      "internal_name": "CharSkyKid_Neck_AP31StarryStrokes",
+      "icon": "UiWip",
+      "mesh": "Neck_AP31StarryStrokes",
+      "season": "season_31"
+    },
+    {
+      "id": 940537212,
+      "name_cn": "梵高季草帽项链",
+      "name_en": "CharSkyKidNeckAP31StrawHat",
+      "internal_name": "CharSkyKid_Neck_AP31StrawHat",
+      "icon": "UiWip",
+      "mesh": "Neck_AP31StrawHat",
+      "season": "season_31"
+    },
+    {
+      "id": 3507584533,
+      "name_cn": "春节舞龙狮身 (黑色)",
+      "name_en": "CharSkyKidNeckDragonBodyBlack",
+      "internal_name": "CharSkyKid_Neck_DragonBodyBlack",
+      "icon": "UiSocialJoinDragonDance",
+      "mesh": "Neck_DragonBodyBlack",
+      "season": "fortune_24"
+    },
+    {
+      "id": 2842816931,
+      "name_cn": "春节舞龙狮头 (黑色)",
+      "name_en": "CharSkyKidNeckDragonHeadBlack",
+      "internal_name": "CharSkyKid_Neck_DragonHeadBlack",
+      "icon": "UiSocialJoinDragonDance",
+      "mesh": "Neck_DragonHeadBlack",
+      "season": "fortune_24"
+    },
+    {
+      "id": 39449835,
+      "name_cn": "春节舞龙狮尾 (黑色)",
+      "name_en": "CharSkyKidNeckDragonTailBlack",
+      "internal_name": "CharSkyKid_Neck_DragonTailBlack",
+      "icon": "UiSocialJoinDragonDance",
+      "mesh": "Neck_DragonTailBlack",
+      "season": "fortune_24"
+    },
+    {
+      "id": 10057527,
+      "name_cn": "春节舞龙狮身 (白色)",
+      "name_en": "CharSkyKidNeckDragonBodyWhite",
+      "internal_name": "CharSkyKid_Neck_DragonBodyWhite",
+      "icon": "UiSocialJoinDragonDance",
+      "mesh": "Neck_DragonBodyWhite",
+      "season": "fortune_24"
+    },
+    {
+      "id": 31003581,
+      "name_cn": "春节舞龙狮头 (白色)",
+      "name_en": "CharSkyKidNeckDragonHeadWhite",
+      "internal_name": "CharSkyKid_Neck_DragonHeadWhite",
+      "icon": "UiSocialJoinDragonDance",
+      "mesh": "Neck_DragonHeadWhite",
+      "season": "fortune_24"
+    },
+    {
+      "id": 3876501733,
+      "name_cn": "春节舞龙狮尾 (白色)",
+      "name_en": "CharSkyKidNeckDragonTailWhite",
+      "internal_name": "CharSkyKid_Neck_DragonTailWhite",
+      "icon": "UiSocialJoinDragonDance",
+      "mesh": "Neck_DragonTailWhite",
+      "season": "fortune_24"
+    },
+    {
+      "id": 444212788,
+      "name_cn": "自然日肩头停蝶",
+      "name_en": "CharSkyKidNeckShoulderButterfly",
+      "internal_name": "CharSkyKid_Neck_ShoulderButterfly",
+      "icon": "UiWip",
+      "mesh": "Neck_ShoulderButterfly",
+      "season": "nature_25"
+    },
+    {
+      "id": 638459030,
+      "name_cn": "周年庆典丝带领结",
+      "name_en": "CharSkyKidNeckRibbonBib",
+      "internal_name": "CharSkyKid_Neck_RibbonBib",
+      "icon": "UiOutfitNeckRibbonBib",
+      "mesh": "Neck_RibbonBib",
+      "season": "anniv_23"
+    },
+    {
+      "id": 1561380173,
+      "name_cn": "宴会节蓝白暖冬围巾",
+      "name_en": "CharSkyKidNeckWinterScarfBlue",
+      "internal_name": "CharSkyKid_Neck_WinterScarfBlue",
+      "icon": "UiOutfitNeckWinterScarfBlue",
+      "mesh": "Neck_WinterScarfBlue",
+      "season": "feast_25"
+    },
+    {
+      "id": 624845066,
+      "name_cn": "盛宴节金色奖牌项链",
+      "name_en": "CharSkyKidNeckMedalGold",
+      "internal_name": "CharSkyKid_Neck_MedalGold",
+      "icon": "UiMenuMedalGold",
+      "mesh": "Neck_MedalGold",
+      "season": "feast_23"
+    },
+    {
+      "id": 181601037,
+      "name_cn": "盛宴节银色奖牌项链",
+      "name_en": "CharSkyKidNeckMedalSilver",
+      "internal_name": "CharSkyKid_Neck_MedalSilver",
+      "icon": "UiMenuMedalSilver",
+      "mesh": "Neck_MedalSilver",
+      "season": "feast_23"
+    },
+    {
+      "id": 2120110468,
+      "name_cn": "盛宴节青铜奖牌项链",
+      "name_en": "CharSkyKidNeckMedalBronze",
+      "internal_name": "CharSkyKid_Neck_MedalBronze",
+      "icon": "UiMenuMedalBronze",
+      "mesh": "Neck_MedalBronze",
+      "season": "feast_23"
+    },
+    {
+      "id": 947873621,
+      "name_cn": "宴会节幽灵暖冬围巾",
+      "name_en": "CharSkyKidNeckWinterScarfGhost",
+      "internal_name": "CharSkyKid_Neck_WinterScarf_Ghost",
+      "icon": "UiOutfitNeckWinterScarfGhost",
+      "mesh": "Neck_WinterScarf",
       "season": ""
     }
   ],
@@ -8345,7 +9083,7 @@
       "id": 4130525092,
       "name_cn": "向日葵屏风",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Prop_SunflowerScreen",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -8669,7 +9407,7 @@
       "id": 2480996679,
       "name_cn": "向日葵小床",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Prop_SunflowerBed",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -8678,7 +9416,7 @@
       "id": 2475350032,
       "name_cn": "必胜客分享披萨",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Prop_Pizzahut",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -8885,7 +9623,7 @@
       "id": 1800739927,
       "name_cn": "向日葵花圈",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Prop_SunflowerWreath",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -8903,7 +9641,7 @@
       "id": 1792913618,
       "name_cn": "向日葵灯",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Prop_SunflowerLamp",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -9020,7 +9758,7 @@
       "id": 1101767308,
       "name_cn": "粽叶吊床",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Prop_BoatRaceHammock",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -9101,7 +9839,7 @@
       "id": 817549769,
       "name_cn": "留声机",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Prop_CloudMusicTable",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -9119,7 +9857,7 @@
       "id": 664718346,
       "name_cn": "七夕伞道具",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Prop_QixiUmbrella",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -9321,6 +10059,2553 @@
       "icon": "",
       "mesh": "",
       "season": ""
+    },
+    {
+      "id": 1060478515,
+      "name_cn": "预言季毕业礼手鼓",
+      "name_en": "CharSkyKidPropAP08Dundun02",
+      "internal_name": "CharSkyKid_Prop_AP08Dundun_02",
+      "icon": "UiOutfitPropReskinDundun",
+      "mesh": "CharSkyKid_Prop_AP08Dundun_02",
+      "season": ""
+    },
+    {
+      "id": 3382086879,
+      "name_cn": "集结季毕业礼军号",
+      "name_en": "CharSkyKidPropAP10Bugle02",
+      "internal_name": "CharSkyKid_Prop_AP10Bugle_02",
+      "icon": "UiOutfitPropReskinBugle",
+      "mesh": "CharSkyKid_Prop_AP10Bugle_02",
+      "season": ""
+    },
+    {
+      "id": 1522004767,
+      "name_cn": "Aurora人声乐器",
+      "name_en": "CharSkyKidPropMicrophone",
+      "internal_name": "CharSkyKid_Prop_Microphone",
+      "icon": "UiOutfitPropAP16Microphone",
+      "mesh": "CharSkyKid_Prop_Microphone",
+      "season": "TwinRibbon"
+    },
+    {
+      "id": 2937613724,
+      "name_cn": "二重季钢琴",
+      "name_en": "CharSkyKidPropAP23PianoAnims",
+      "internal_name": "CharSkyKid_Prop_AP23PianoAnims",
+      "icon": "UiOutfitPropAP23PianoBasic",
+      "mesh": "CharSkyKid_Prop_Piano",
+      "season": "season_23"
+    },
+    {
+      "id": 3617250847,
+      "name_cn": "追光季雨伞",
+      "name_en": "CharSkyKidPropAP03Umbrella01",
+      "internal_name": "CharSkyKid_Prop_AP03Umbrella_01",
+      "icon": "UiOutfitPropAP03UmbrellaA",
+      "mesh": "Prop_AP03UmbrellaPurple",
+      "season": "season_03"
+    },
+    {
+      "id": 3954012883,
+      "name_cn": "相机无人机升级版",
+      "name_en": "CharSkyKidPropCameraDroneUpgrade",
+      "internal_name": "CharSkyKid_Prop_Camera_DroneUpgrade",
+      "icon": "UiOutfitPropDroneCamera",
+      "mesh": "Outfit_None",
+      "season": "anniv_26"
+    },
+    {
+      "id": 2617044669,
+      "name_cn": "祥蛇",
+      "name_en": "CharSkyKidPropSnakeGameHead",
+      "internal_name": "CharSkyKid_Prop_SnakeGameHead",
+      "icon": "UiOutfitPropSnakeGameHead",
+      "mesh": "Prop_SnakeGameHead",
+      "season": "fortune_25"
+    },
+    {
+      "id": 3650806085,
+      "name_cn": "追光季雨伞",
+      "name_en": "CharSkyKidPropAP03Umbrella03",
+      "internal_name": "CharSkyKid_Prop_AP03Umbrella_03",
+      "icon": "UiOutfitPropAP03UmbrellaC",
+      "mesh": "Prop_AP03UmbrellaTeal",
+      "season": ""
+    },
+    {
+      "id": 141496362,
+      "name_cn": "牧羊人法杖",
+      "name_en": "CharSkyKidPropShepherdStaff",
+      "internal_name": "CharSkyKid_Prop_ShepherdStaff",
+      "icon": "UiOutfitPropScepterWand",
+      "mesh": "Prop_ScepterWand",
+      "season": ""
+    },
+    {
+      "id": 131890888,
+      "name_cn": "水桶",
+      "name_en": "CharSkyKidPropWaterBucket",
+      "internal_name": "CharSkyKid_Prop_WaterBucket",
+      "icon": "UiOutfitPropWaterBucket",
+      "mesh": "Prop_WaterBucket",
+      "season": "bloom_25"
+    },
+    {
+      "id": 3638329901,
+      "name_cn": "周年庆笔记本电脑",
+      "name_en": "CharSkyKidPropClosedAnnivLaptop",
+      "internal_name": "CharSkyKid_Prop_ClosedAnnivLaptop",
+      "icon": "UiOutfitPropClosedAnnivLaptop",
+      "mesh": "Prop_AnnivLaptopRigged",
+      "season": "anniv_26"
+    },
+    {
+      "id": 3702492309,
+      "name_cn": "桌子青铜",
+      "name_en": "CharSkyKidPropTableBronze",
+      "internal_name": "CharSkyKid_Prop_TableBronze",
+      "icon": "UiOutfitPropTableBronze",
+      "mesh": "Prop_TableBronzeBackpack",
+      "season": ""
+    },
+    {
+      "id": 3458219220,
+      "name_cn": "桌子银色",
+      "name_en": "CharSkyKidPropTableSilver",
+      "internal_name": "CharSkyKid_Prop_TableSilver",
+      "icon": "UiOutfitPropTableSilver",
+      "mesh": "Prop_TableSilverBackpack",
+      "season": ""
+    },
+    {
+      "id": 1874807599,
+      "name_cn": "桌子金色",
+      "name_en": "CharSkyKidPropTableGold",
+      "internal_name": "CharSkyKid_Prop_TableGold",
+      "icon": "UiOutfitPropTableGold",
+      "mesh": "Prop_TableGoldBackpack",
+      "season": ""
+    },
+    {
+      "id": 2403746432,
+      "name_cn": "圆罐子",
+      "name_en": "CharSkyKidPropJarRound",
+      "internal_name": "CharSkyKid_Prop_JarRound",
+      "icon": "UiOutfitPropRoundJar",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 2564803619,
+      "name_cn": "立式庭院路灯",
+      "name_en": "CharSkyKidPropLanternPost",
+      "internal_name": "CharSkyKid_Prop_LanternPost",
+      "icon": "UiOutfitPropLanternStand",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 1210172296,
+      "name_cn": "积木",
+      "name_en": "CharSkyKidPropBrick",
+      "internal_name": "CharSkyKid_Prop_Brick",
+      "icon": "UiOutfitPropBrick",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 3166511624,
+      "name_cn": "方块",
+      "name_en": "CharSkyKidPropUnitCube",
+      "internal_name": "CharSkyKid_Prop_UnitCube",
+      "icon": "UiOutfitPropBrick",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 400649815,
+      "name_cn": "圆柱",
+      "name_en": "CharSkyKidPropUnitCylinder",
+      "internal_name": "CharSkyKid_Prop_UnitCylinder",
+      "icon": "UiOutfitPropPipeBroken",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 85297904,
+      "name_cn": "球体",
+      "name_en": "CharSkyKidPropUnitSphere",
+      "internal_name": "CharSkyKid_Prop_UnitSphere",
+      "icon": "UiOutfitPropAP18Ball",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 230517294,
+      "name_cn": "小凳",
+      "name_en": "CharSkyKidPropStool",
+      "internal_name": "CharSkyKid_Prop_Stool",
+      "icon": "UiOutfitPropStool",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 1241127007,
+      "name_cn": "高罐子",
+      "name_en": "CharSkyKidPropJarTall",
+      "internal_name": "CharSkyKid_Prop_JarTall",
+      "icon": "UiOutfitPropTallJar",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 3772092866,
+      "name_cn": "夜行魔法书",
+      "name_en": "CharSkyKidPropNightBook",
+      "internal_name": "CharSkyKid_Prop_NightBook",
+      "icon": "UiOutfitPropNightBook",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 3791491815,
+      "name_cn": "花火棒",
+      "name_en": "CharSkyKidPropSparkler",
+      "internal_name": "CharSkyKid_Prop_Sparkler",
+      "icon": "UiOutfitPropSparkler",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 3813675315,
+      "name_cn": "壁画",
+      "name_en": "CharSkyKidPropMuralWater",
+      "internal_name": "CharSkyKid_Prop_MuralWater",
+      "icon": "UiMenuSpellWater",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 1713655968,
+      "name_cn": "壁画",
+      "name_en": "CharSkyKidPropMuralEarth",
+      "internal_name": "CharSkyKid_Prop_MuralEarth",
+      "icon": "UiMenuSpellEarth",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 4011187760,
+      "name_cn": "壁画",
+      "name_en": "CharSkyKidPropMuralAir",
+      "internal_name": "CharSkyKid_Prop_MuralAir",
+      "icon": "UiMenuSpellWind",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 2026179880,
+      "name_cn": "壁画",
+      "name_en": "CharSkyKidPropMuralFire",
+      "internal_name": "CharSkyKid_Prop_MuralFire",
+      "icon": "UiMenuSpellFire",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 1209963222,
+      "name_cn": "壁画",
+      "name_en": "CharSkyKidPropMuralVoid",
+      "internal_name": "CharSkyKid_Prop_MuralVoid",
+      "icon": "UiMenuSpellVoid",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 3863666964,
+      "name_cn": "壁画",
+      "name_en": "CharSkyKidPropMuralMind",
+      "internal_name": "CharSkyKid_Prop_MuralMind",
+      "icon": "UiMenuSpellMind",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 3871711624,
+      "name_cn": "壁画",
+      "name_en": "CharSkyKidPropMuralDark",
+      "internal_name": "CharSkyKid_Prop_MuralDark",
+      "icon": "UiMenuCurrencyColorBlackSymbol",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 983280232,
+      "name_cn": "壁画",
+      "name_en": "CharSkyKidPropMuralLight",
+      "internal_name": "CharSkyKid_Prop_MuralLight",
+      "icon": "UiMenuCurrencyColorWhiteSymbol",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 858492530,
+      "name_cn": "集结季陶罐",
+      "name_en": "CharSkyKidPropAP10Jar01",
+      "internal_name": "CharSkyKid_Prop_AP10Jar_01",
+      "icon": "UiOutfitPropAP10Jar",
+      "mesh": "Prop_Backpack",
+      "season": "season_10"
+    },
+    {
+      "id": 1748930676,
+      "name_cn": "集结季抱枕",
+      "name_en": "CharSkyKidPropAP10Pillow01",
+      "internal_name": "CharSkyKid_Prop_AP10Pillow_01",
+      "icon": "UiOutfitPropAP10Pillow",
+      "mesh": "Prop_Backpack",
+      "season": "season_10"
+    },
+    {
+      "id": 351343999,
+      "name_cn": "小王子季小王子玫瑰",
+      "name_en": "CharSkyKidPropAP11Rose01",
+      "internal_name": "CharSkyKid_Prop_AP11Rose_01",
+      "icon": "UiOutfitPropAP11Rose",
+      "mesh": "Prop_Backpack",
+      "season": "season_11"
+    },
+    {
+      "id": 586956707,
+      "name_cn": "追忆季风铃",
+      "name_en": "CharSkyKidPropAP17Chimes",
+      "internal_name": "CharSkyKid_Prop_AP17Chimes",
+      "icon": "UiOutfitPropAP17Chimes",
+      "mesh": "CharSkyKid_Prop_AP17Chimes_01",
+      "season": "season_17"
+    },
+    {
+      "id": 562440888,
+      "name_cn": "姆明季经典毛绒玩偶",
+      "name_en": "CharSkyKidPropAP24ClassicPlush",
+      "internal_name": "CharSkyKid_Prop_AP24ClassicPlush",
+      "icon": "UiOutfitPropAP24ClassicPlush",
+      "mesh": "Prop_AP24ClassicPlushBack",
+      "season": "season_24"
+    },
+    {
+      "id": 3206083539,
+      "name_cn": "姆明季毛绒玩偶 (变体)",
+      "name_en": "CharSkyKidPropAP24ClassicPlushAlt",
+      "internal_name": "CharSkyKid_Prop_AP24ClassicPlushAlt",
+      "icon": "UiOutfitPropAP24ClassicPlush",
+      "mesh": "Prop_AP24ClassicPlushBack",
+      "season": "season_24"
+    },
+    {
+      "id": 1207553616,
+      "name_cn": "双星季玩具",
+      "name_en": "CharSkyKidPropAP27ButterflyToy",
+      "internal_name": "CharSkyKid_Prop_AP27ButterflyToy",
+      "icon": "UiOutfitPropAP27ButterflyToy",
+      "mesh": "Prop_AP27ButterflyToy",
+      "season": "season_27"
+    },
+    {
+      "id": 1396819174,
+      "name_cn": "双星季螃蟹小摆件",
+      "name_en": "CharSkyKidPropAP27CrabFigurine",
+      "internal_name": "CharSkyKid_Prop_AP27CrabFigurine",
+      "icon": "UiOutfitPropAP27CrabFigurine",
+      "mesh": "Prop_AP27CrabFigurine",
+      "season": "season_27"
+    },
+    {
+      "id": 1344768504,
+      "name_cn": "双星季海报",
+      "name_en": "CharSkyKidPropAP27Poster",
+      "internal_name": "CharSkyKid_Prop_AP27Poster",
+      "icon": "UiOutfitPropAP27Poster",
+      "mesh": "Prop_Backpack",
+      "season": "season_27"
+    },
+    {
+      "id": 3783391418,
+      "name_cn": "狂欢季毛绒玩偶",
+      "name_en": "CharSkyKidPropAP30BirdPlush",
+      "internal_name": "CharSkyKid_Prop_AP30BirdPlush",
+      "icon": "UiOutfitPropAP30BirdPlush",
+      "mesh": "Prop_AP30BirdPlush",
+      "season": "season_30"
+    },
+    {
+      "id": 364559279,
+      "name_cn": "梵高季茶具",
+      "name_en": "CharSkyKidPropAP31BlossomTea",
+      "internal_name": "CharSkyKid_Prop_AP31BlossomTea",
+      "icon": "UiOutfitPropAP31BlossomTea",
+      "mesh": "Prop_AP31BlossomTea_Backpack",
+      "season": "season_31"
+    },
+    {
+      "id": 2036900608,
+      "name_cn": "梵高季花瓶",
+      "name_en": "CharSkyKidPropAP31IrisVase",
+      "internal_name": "CharSkyKid_Prop_AP31IrisVase",
+      "icon": "UiOutfitPropAP31IrisVase",
+      "mesh": "Prop_Backpack",
+      "season": "season_31"
+    },
+    {
+      "id": 932421922,
+      "name_cn": "梵高季花瓶向日葵",
+      "name_en": "CharSkyKidPropAP31SunflowerVase",
+      "internal_name": "CharSkyKid_Prop_AP31SunflowerVase",
+      "icon": "UiOutfitPropAP31SunflowerVase",
+      "mesh": "Prop_Backpack",
+      "season": "season_31"
+    },
+    {
+      "id": 3635742134,
+      "name_cn": "夏之日沙堡",
+      "name_en": "CharSkyKidPropSunlightSandcastleA",
+      "internal_name": "CharSkyKid_Prop_SunlightSandcastleA",
+      "icon": "UiOutfitPropSunlightSandcastleA",
+      "mesh": "Prop_Backpack",
+      "season": "sunlight_25"
+    },
+    {
+      "id": 3618964515,
+      "name_cn": "夏之日沙堡",
+      "name_en": "CharSkyKidPropSunlightSandcastleB",
+      "internal_name": "CharSkyKid_Prop_SunlightSandcastleB",
+      "icon": "UiOutfitPropSunlightSandcastleB",
+      "mesh": "Prop_Backpack",
+      "season": "sunlight_25"
+    },
+    {
+      "id": 3602186896,
+      "name_cn": "夏之日沙堡",
+      "name_en": "CharSkyKidPropSunlightSandcastleC",
+      "internal_name": "CharSkyKid_Prop_SunlightSandcastleC",
+      "icon": "UiOutfitPropSunlightSandcastleC",
+      "mesh": "Prop_Backpack",
+      "season": "sunlight_25"
+    },
+    {
+      "id": 3719630229,
+      "name_cn": "夏之日沙堡",
+      "name_en": "CharSkyKidPropSunlightSandcastleD",
+      "internal_name": "CharSkyKid_Prop_SunlightSandcastleD",
+      "icon": "UiOutfitPropSunlightSandcastleD",
+      "mesh": "Prop_Backpack",
+      "season": "sunlight_25"
+    },
+    {
+      "id": 3702852610,
+      "name_cn": "夏之日沙堡",
+      "name_en": "CharSkyKidPropSunlightSandcastleE",
+      "internal_name": "CharSkyKid_Prop_SunlightSandcastleE",
+      "icon": "UiOutfitPropSunlightSandcastleE",
+      "mesh": "Prop_Backpack",
+      "season": "sunlight_25"
+    },
+    {
+      "id": 3686074991,
+      "name_cn": "夏之日沙堡",
+      "name_en": "CharSkyKidPropSunlightSandcastleF",
+      "internal_name": "CharSkyKid_Prop_SunlightSandcastleF",
+      "icon": "UiOutfitPropSunlightSandcastleF",
+      "mesh": "Prop_Backpack",
+      "season": "sunlight_25"
+    },
+    {
+      "id": 3669297372,
+      "name_cn": "夏之日沙堡",
+      "name_en": "CharSkyKidPropSunlightSandcastleG",
+      "internal_name": "CharSkyKid_Prop_SunlightSandcastleG",
+      "icon": "UiOutfitPropSunlightSandcastleG",
+      "mesh": "Prop_Backpack",
+      "season": "sunlight_25"
+    },
+    {
+      "id": 2438433644,
+      "name_cn": "雪人",
+      "name_en": "CharSkyKidPropSnowmanArm01",
+      "internal_name": "CharSkyKid_Prop_SnowmanArm_01",
+      "icon": "UiOutfitPropSnowmanArm01",
+      "mesh": "Prop_Backpack",
+      "season": "feast_25"
+    },
+    {
+      "id": 2488766501,
+      "name_cn": "雪人",
+      "name_en": "CharSkyKidPropSnowmanArm02",
+      "internal_name": "CharSkyKid_Prop_SnowmanArm_02",
+      "icon": "UiOutfitPropSnowmanArm02",
+      "mesh": "Prop_Backpack",
+      "season": "feast_25"
+    },
+    {
+      "id": 971519645,
+      "name_cn": "雪人",
+      "name_en": "CharSkyKidPropSnowmanEye",
+      "internal_name": "CharSkyKid_Prop_SnowmanEye",
+      "icon": "UiOutfitPropSnowmanEye",
+      "mesh": "Prop_Backpack",
+      "season": "feast_25"
+    },
+    {
+      "id": 2606723355,
+      "name_cn": "雪人",
+      "name_en": "CharSkyKidPropSnowmanMouth",
+      "internal_name": "CharSkyKid_Prop_SnowmanMouth",
+      "icon": "UiOutfitPropSnowmanMouth",
+      "mesh": "Prop_Backpack",
+      "season": "feast_25"
+    },
+    {
+      "id": 922827644,
+      "name_cn": "雪人",
+      "name_en": "CharSkyKidPropSnowmanButton",
+      "internal_name": "CharSkyKid_Prop_SnowmanButton",
+      "icon": "UiOutfitPropSnowmanButton",
+      "mesh": "Prop_Backpack",
+      "season": "feast_25"
+    },
+    {
+      "id": 2370729467,
+      "name_cn": "雪人",
+      "name_en": "CharSkyKidPropSnowmanNose",
+      "internal_name": "CharSkyKid_Prop_SnowmanNose",
+      "icon": "UiOutfitPropSnowmanNose",
+      "mesh": "Prop_Backpack",
+      "season": "feast_25"
+    },
+    {
+      "id": 1792023002,
+      "name_cn": "雪人",
+      "name_en": "CharSkyKidPropSnowmanHead",
+      "internal_name": "CharSkyKid_Prop_SnowmanHead",
+      "icon": "UiOutfitPropSnowmanHead",
+      "mesh": "Prop_Backpack",
+      "season": "feast_25"
+    },
+    {
+      "id": 878008923,
+      "name_cn": "雪人",
+      "name_en": "CharSkyKidPropSnowmanBodySmall",
+      "internal_name": "CharSkyKid_Prop_SnowmanBodySmall",
+      "icon": "UiOutfitPropSnowmanBodySmall",
+      "mesh": "Prop_Backpack",
+      "season": "feast_25"
+    },
+    {
+      "id": 2456901755,
+      "name_cn": "雪人",
+      "name_en": "CharSkyKidPropSnowmanBodyMedium",
+      "internal_name": "CharSkyKid_Prop_SnowmanBodyMedium",
+      "icon": "UiOutfitPropSnowmanBodyMedium",
+      "mesh": "Prop_Backpack",
+      "season": "feast_25"
+    },
+    {
+      "id": 3523789315,
+      "name_cn": "雪人",
+      "name_en": "CharSkyKidPropSnowmanBodyLarge",
+      "internal_name": "CharSkyKid_Prop_SnowmanBodyLarge",
+      "icon": "UiOutfitPropSnowmanBodyLarge",
+      "mesh": "Prop_Backpack",
+      "season": "feast_25"
+    },
+    {
+      "id": 738751550,
+      "name_cn": "雪人",
+      "name_en": "CharSkyKidPropSnowmanElk",
+      "internal_name": "CharSkyKid_Prop_SnowmanElk",
+      "icon": "UiOutfitHornElk",
+      "mesh": "Prop_Backpack",
+      "season": "feast_25"
+    },
+    {
+      "id": 3590033004,
+      "name_cn": "雪人",
+      "name_en": "CharSkyKidPropSnowmanHolly",
+      "internal_name": "CharSkyKid_Prop_SnowmanHolly",
+      "icon": "UiOutfitNeckXmas",
+      "mesh": "Prop_Backpack",
+      "season": "feast_25"
+    },
+    {
+      "id": 3373923966,
+      "name_cn": "雪人",
+      "name_en": "CharSkyKidPropSnowmanSantaHat",
+      "internal_name": "CharSkyKid_Prop_SnowmanSantaHat",
+      "icon": "UiOutfitHairSantaHat",
+      "mesh": "Prop_Backpack",
+      "season": "feast_25"
+    },
+    {
+      "id": 1456440257,
+      "name_cn": "雪人",
+      "name_en": "CharSkyKidPropSnowmanYeti",
+      "internal_name": "CharSkyKid_Prop_SnowmanYeti",
+      "icon": "UiOutfitHornAP09Yeti",
+      "mesh": "Prop_Backpack",
+      "season": "feast_25"
+    },
+    {
+      "id": 3672936969,
+      "name_cn": "雪人",
+      "name_en": "CharSkyKidPropSnowmanScarf",
+      "internal_name": "CharSkyKid_Prop_SnowmanScarf",
+      "icon": "UiOutfitPropSnowmanScarf",
+      "mesh": "Prop_Backpack",
+      "season": "feast_25"
+    },
+    {
+      "id": 1249988630,
+      "name_cn": "雪人",
+      "name_en": "CharSkyKidPropSnowmanBeard",
+      "internal_name": "CharSkyKid_Prop_SnowmanBeard",
+      "icon": "UiOutfitPropSnowmanBeard",
+      "mesh": "Prop_Backpack",
+      "season": "feast_25"
+    },
+    {
+      "id": 868326091,
+      "name_cn": "月光中秋节海报",
+      "name_en": "CharSkyKidPropMoonlightPoster",
+      "internal_name": "CharSkyKid_Prop_MoonlightPoster",
+      "icon": "UiOutfitPropMoonlightPoster",
+      "mesh": "Prop_Backpack",
+      "season": "moonlight_25"
+    },
+    {
+      "id": 2243781039,
+      "name_cn": "周年庆奖杯",
+      "name_en": "CharSkyKidPropAnniversaryTrophyG00",
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyG_00",
+      "icon": "UiOutfitPropAnniversaryTrophy",
+      "mesh": "Prop_AnniversaryTrophy",
+      "season": "anniv_25"
+    },
+    {
+      "id": 2227003420,
+      "name_cn": "周年庆奖杯",
+      "name_en": "CharSkyKidPropAnniversaryTrophyG01",
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyG_01",
+      "icon": "UiOutfitPropAnniversaryTrophy",
+      "mesh": "Prop_AnniversaryTrophy",
+      "season": "anniv_25"
+    },
+    {
+      "id": 2277336277,
+      "name_cn": "周年庆奖杯",
+      "name_en": "CharSkyKidPropAnniversaryTrophyG02",
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyG_02",
+      "icon": "UiOutfitPropAnniversaryTrophy",
+      "mesh": "Prop_AnniversaryTrophy",
+      "season": "anniv_25"
+    },
+    {
+      "id": 2260558658,
+      "name_cn": "周年庆奖杯",
+      "name_en": "CharSkyKidPropAnniversaryTrophyG03",
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyG_03",
+      "icon": "UiOutfitPropAnniversaryTrophy",
+      "mesh": "Prop_AnniversaryTrophy",
+      "season": "anniv_25"
+    },
+    {
+      "id": 2176670563,
+      "name_cn": "周年庆奖杯",
+      "name_en": "CharSkyKidPropAnniversaryTrophyG04",
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyG_04",
+      "icon": "UiOutfitPropAnniversaryTrophy",
+      "mesh": "Prop_AnniversaryTrophy",
+      "season": "anniv_25"
+    },
+    {
+      "id": 2159892944,
+      "name_cn": "周年庆奖杯",
+      "name_en": "CharSkyKidPropAnniversaryTrophyG05",
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyG_05",
+      "icon": "UiOutfitPropAnniversaryTrophy",
+      "mesh": "Prop_AnniversaryTrophy",
+      "season": "anniv_25"
+    },
+    {
+      "id": 2210225801,
+      "name_cn": "周年庆奖杯",
+      "name_en": "CharSkyKidPropAnniversaryTrophyG06",
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyG_06",
+      "icon": "UiOutfitPropAnniversaryTrophy",
+      "mesh": "Prop_AnniversaryTrophy",
+      "season": "anniv_25"
+    },
+    {
+      "id": 2193448182,
+      "name_cn": "周年庆奖杯",
+      "name_en": "CharSkyKidPropAnniversaryTrophyG07",
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyG_07",
+      "icon": "UiOutfitPropAnniversaryTrophy",
+      "mesh": "Prop_AnniversaryTrophy",
+      "season": "anniv_25"
+    },
+    {
+      "id": 2378001991,
+      "name_cn": "周年庆奖杯",
+      "name_en": "CharSkyKidPropAnniversaryTrophyG08",
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyG_08",
+      "icon": "UiOutfitPropAnniversaryTrophy",
+      "mesh": "Prop_AnniversaryTrophy",
+      "season": "anniv_25"
+    },
+    {
+      "id": 2361224372,
+      "name_cn": "周年庆奖杯",
+      "name_en": "CharSkyKidPropAnniversaryTrophyG09",
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyG_09",
+      "icon": "UiOutfitPropAnniversaryTrophy",
+      "mesh": "Prop_AnniversaryTrophy",
+      "season": "anniv_25"
+    },
+    {
+      "id": 3303138371,
+      "name_cn": "周年庆奖杯",
+      "name_en": "CharSkyKidPropAnniversaryTrophyS00",
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyS_00",
+      "icon": "UiOutfitPropAnniversaryTrophy",
+      "mesh": "Prop_AnniversaryTrophyIndie",
+      "season": "anniv_25"
+    },
+    {
+      "id": 3286360752,
+      "name_cn": "周年庆奖杯",
+      "name_en": "CharSkyKidPropAnniversaryTrophyS01",
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyS_01",
+      "icon": "UiOutfitPropAnniversaryTrophy",
+      "mesh": "Prop_AnniversaryTrophyIndie",
+      "season": "anniv_25"
+    },
+    {
+      "id": 3336693609,
+      "name_cn": "周年庆奖杯",
+      "name_en": "CharSkyKidPropAnniversaryTrophyS02",
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyS_02",
+      "icon": "UiOutfitPropAnniversaryTrophy",
+      "mesh": "Prop_AnniversaryTrophyIndie",
+      "season": "anniv_25"
+    },
+    {
+      "id": 3319915990,
+      "name_cn": "周年庆奖杯",
+      "name_en": "CharSkyKidPropAnniversaryTrophyS03",
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyS_03",
+      "icon": "UiOutfitPropAnniversaryTrophy",
+      "mesh": "Prop_AnniversaryTrophyIndie",
+      "season": "anniv_25"
+    },
+    {
+      "id": 3370248847,
+      "name_cn": "周年庆奖杯",
+      "name_en": "CharSkyKidPropAnniversaryTrophyS04",
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyS_04",
+      "icon": "UiOutfitPropAnniversaryTrophy",
+      "mesh": "Prop_AnniversaryTrophyIndie",
+      "season": "anniv_25"
+    },
+    {
+      "id": 3353471228,
+      "name_cn": "周年庆奖杯",
+      "name_en": "CharSkyKidPropAnniversaryTrophyS05",
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyS_05",
+      "icon": "UiOutfitPropAnniversaryTrophy",
+      "mesh": "Prop_AnniversaryTrophyIndie",
+      "season": "anniv_25"
+    },
+    {
+      "id": 3403804085,
+      "name_cn": "周年庆奖杯",
+      "name_en": "CharSkyKidPropAnniversaryTrophyS06",
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyS_06",
+      "icon": "UiOutfitPropAnniversaryTrophy",
+      "mesh": "Prop_AnniversaryTrophyIndie",
+      "season": "anniv_25"
+    },
+    {
+      "id": 3387026466,
+      "name_cn": "周年庆奖杯",
+      "name_en": "CharSkyKidPropAnniversaryTrophyS07",
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyS_07",
+      "icon": "UiOutfitPropAnniversaryTrophy",
+      "mesh": "Prop_AnniversaryTrophyIndie",
+      "season": "anniv_25"
+    },
+    {
+      "id": 3437359323,
+      "name_cn": "周年庆奖杯",
+      "name_en": "CharSkyKidPropAnniversaryTrophyS08",
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyS_08",
+      "icon": "UiOutfitPropAnniversaryTrophy",
+      "mesh": "Prop_AnniversaryTrophyIndie",
+      "season": "anniv_25"
+    },
+    {
+      "id": 3420581704,
+      "name_cn": "周年庆奖杯",
+      "name_en": "CharSkyKidPropAnniversaryTrophyS09",
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyS_09",
+      "icon": "UiOutfitPropAnniversaryTrophy",
+      "mesh": "Prop_AnniversaryTrophyIndie",
+      "season": "anniv_25"
+    },
+    {
+      "id": 3739209370,
+      "name_cn": "周年庆奖杯",
+      "name_en": "CharSkyKidPropAnniversaryTrophyS10",
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyS_10",
+      "icon": "UiOutfitPropAnniversaryTrophy",
+      "mesh": "Prop_AnniversaryTrophyIndie",
+      "season": "anniv_25"
+    },
+    {
+      "id": 525012104,
+      "name_cn": "周年庆奖杯",
+      "name_en": "CharSkyKidPropAnniversaryTrophyGGeneric",
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyG_Generic",
+      "icon": "UiOutfitPropAnniversaryTrophy",
+      "mesh": "Prop_AnniversaryTrophy",
+      "season": "anniv_25"
+    },
+    {
+      "id": 1561206052,
+      "name_cn": "周年庆奖杯",
+      "name_en": "CharSkyKidPropAnniversaryTrophySGeneric",
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyS_Generic",
+      "icon": "UiOutfitPropAnniversaryTrophy",
+      "mesh": "Prop_AnniversaryTrophyIndie",
+      "season": "anniv_25"
+    },
+    {
+      "id": 1229210180,
+      "name_cn": "周年庆典红毯",
+      "name_en": "CharSkyKidPropAnniversaryCarpet",
+      "internal_name": "CharSkyKid_Prop_AnniversaryCarpet",
+      "icon": "UiOutfitPropAnniversaryCarpet",
+      "mesh": "Prop_BackpackFabric",
+      "season": "anniv_25"
+    },
+    {
+      "id": 2067569217,
+      "name_cn": "手持游戏手柄",
+      "name_en": "CharSkyKidPropHandheldController",
+      "internal_name": "CharSkyKid_Prop_HandheldController",
+      "icon": "UiOutfitPropHandheldController",
+      "mesh": "Prop_HandheldController",
+      "season": "anniv_26"
+    },
+    {
+      "id": 3257174271,
+      "name_cn": "万圣节南瓜烛灯",
+      "name_en": "CharSkyKidPropMischiefPumpkinLamp",
+      "internal_name": "CharSkyKid_Prop_MischiefPumpkinLamp",
+      "icon": "UiOutfitPropPumpkinLamp",
+      "mesh": "Prop_Backpack",
+      "season": "mischief_25"
+    },
+    {
+      "id": 1663911379,
+      "name_cn": "万圣节蛛网装饰",
+      "name_en": "CharSkyKidPropMischiefWeb",
+      "internal_name": "CharSkyKid_Prop_MischiefWeb",
+      "icon": "UiOutfitPropSpiderWeb",
+      "mesh": "Prop_Backpack",
+      "season": "mischief_25"
+    },
+    {
+      "id": 1847959152,
+      "name_cn": "Robin双胞胎海报",
+      "name_en": "CharSkyKidPropTwinRibbonPoster",
+      "internal_name": "CharSkyKid_Prop_TwinRibbonPoster",
+      "icon": "UiOutfitPropTwinRibbonPoster",
+      "mesh": "Prop_Backpack",
+      "season": "ribbon_25"
+    },
+    {
+      "id": 1642254357,
+      "name_cn": "庆典彩旗串",
+      "name_en": "CharSkyKidPropTriumphHangingFlags",
+      "internal_name": "CharSkyKid_Prop_TriumphHangingFlags",
+      "icon": "UiWip",
+      "mesh": "Prop_Backpack",
+      "season": "tot_25"
+    },
+    {
+      "id": 1128415142,
+      "name_cn": "日落霞谷击剑先祖长老旗帜",
+      "name_en": "CharSkyKidPropTriumphFlagSunset",
+      "internal_name": "CharSkyKid_Prop_TriumphFlagSunset",
+      "icon": "UiOutfitPropTriumphFlagSunset",
+      "mesh": "Prop_Backpack",
+      "season": "tot_25"
+    },
+    {
+      "id": 4226158713,
+      "name_cn": "黄昏墓土先祖长老旗帜",
+      "name_en": "CharSkyKidPropTriumphFlagDusk",
+      "internal_name": "CharSkyKid_Prop_TriumphFlagDusk",
+      "icon": "UiOutfitPropTriumphFlagDusk",
+      "mesh": "Prop_Backpack",
+      "season": "tot_25"
+    },
+    {
+      "id": 4123511998,
+      "name_cn": "雨林铁砧雨妈先祖长老旗帜",
+      "name_en": "CharSkyKidPropTriumphFlagRain",
+      "internal_name": "CharSkyKid_Prop_TriumphFlagRain",
+      "icon": "UiOutfitPropTriumphFlagRain",
+      "mesh": "Prop_Backpack",
+      "season": "tot_25"
+    },
+    {
+      "id": 1018998892,
+      "name_cn": "云野蝴蝶罐子先祖长老旗帜",
+      "name_en": "CharSkyKidPropTriumphFlagPrairie",
+      "internal_name": "CharSkyKid_Prop_TriumphFlagPrairie",
+      "icon": "UiOutfitPropTriumphFlagPrairie",
+      "mesh": "Prop_Backpack",
+      "season": "tot_25"
+    },
+    {
+      "id": 282739272,
+      "name_cn": "光遇艺术画集",
+      "name_en": "CharSkyKidPropSkyArtBook01Closed",
+      "internal_name": "CharSkyKid_Prop_SkyArtBook01_Closed",
+      "icon": "UiOutfitPropSkyArtBook",
+      "mesh": "Prop_SkyArtBook01_Closed",
+      "season": ""
+    },
+    {
+      "id": 1621771123,
+      "name_cn": "光遇艺术画集",
+      "name_en": "CharSkyKidPropSkyArtBook02Closed",
+      "internal_name": "CharSkyKid_Prop_SkyArtBook02_Closed",
+      "icon": "UiOutfitPropSkyArtBook",
+      "mesh": "Prop_SkyArtBook03_Closed",
+      "season": ""
+    },
+    {
+      "id": 3860809539,
+      "name_cn": "双人秋千",
+      "name_en": "CharSkyKidPropBlueSwing",
+      "internal_name": "CharSkyKid_Prop_BlueSwing",
+      "icon": "UiOutfitPropSwing",
+      "mesh": "Prop_BlueSwingSeat",
+      "season": ""
+    },
+    {
+      "id": 3300553109,
+      "name_cn": "庆典彩旗串",
+      "name_en": "CharSkyKidPropBirthdayFlags01",
+      "internal_name": "CharSkyKid_Prop_BirthdayFlags_01",
+      "icon": "UiOutfitPropBirthdayFlags",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 2472280620,
+      "name_cn": "气球",
+      "name_en": "CharSkyKidPropBalloon01",
+      "internal_name": "CharSkyKid_Prop_Balloon_01",
+      "icon": "UiOutfitPropBalloon",
+      "mesh": "Prop_BackpackDefault",
+      "season": ""
+    },
+    {
+      "id": 3118441214,
+      "name_cn": "大炮徽章",
+      "name_en": "CharSkyKidPropCannonPin",
+      "internal_name": "CharSkyKid_Prop_Cannon_Pin",
+      "icon": "UiOutfitPropCannon",
+      "mesh": "CharSkyKid_Prop_Cannon_01",
+      "season": ""
+    },
+    {
+      "id": 2555302612,
+      "name_cn": "巨型生日蛋糕徽章",
+      "name_en": "CharSkyKidPropBirthdayCakeGiant",
+      "internal_name": "CharSkyKid_Prop_BirthdayCake_Giant",
+      "icon": "UiOutfitPropBirthdayCakeL",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 2623105999,
+      "name_cn": "泡泡机",
+      "name_en": "CharSkyKidPropJarBubbleMachine",
+      "internal_name": "CharSkyKid_Prop_JarBubbleMachine",
+      "icon": "UiOutfitPropJarBubbleMachine",
+      "mesh": "CharSkyKid_Prop_JarBubbleMachine",
+      "season": ""
+    },
+    {
+      "id": 9427151,
+      "name_cn": "沙滩排球",
+      "name_en": "CharSkyKidPropBeachBall",
+      "internal_name": "CharSkyKid_Prop_BeachBall",
+      "icon": "UiOutfitPropBeachBall",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 4289316912,
+      "name_cn": "万圣节黑猫",
+      "name_en": "CharSkyKidPropMischiefCat02",
+      "internal_name": "CharSkyKid_Prop_MischiefCat_02",
+      "icon": "UiOutfitPropDOM22Cat",
+      "mesh": "CharSkyKid_Prop_MischiefCat",
+      "season": ""
+    },
+    {
+      "id": 3595700561,
+      "name_cn": "抱枕",
+      "name_en": "CharSkyKidPropPillowXmas",
+      "internal_name": "CharSkyKid_Prop_PillowXmas",
+      "icon": "UiOutfitPropWinterPillow",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 300610386,
+      "name_cn": "音乐音序合成器",
+      "name_en": "CharSkyKidPropSequencerAnni",
+      "internal_name": "CharSkyKid_Prop_SequencerAnni",
+      "icon": "UiOutfitPropSequencerAnni",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 1931354705,
+      "name_cn": "水晶雪花球",
+      "name_en": "CharSkyKidPropSnowGlobe",
+      "internal_name": "CharSkyKid_Prop_SnowGlobe",
+      "icon": "UiOutfitPropSnowGlobe",
+      "mesh": "CharSkyKid_Prop_VelvetBag_01",
+      "season": ""
+    },
+    {
+      "id": 3861349446,
+      "name_cn": "烤棉花糖架",
+      "name_en": "CharSkyKidPropMarshmallowSet",
+      "internal_name": "CharSkyKid_Prop_MarshmallowSet",
+      "icon": "UiOutfitPropDOS22MarshmallowSet",
+      "mesh": "CharSkyKid_Prop_MarshmallowBundle",
+      "season": "sunlight_22"
+    },
+    {
+      "id": 3345812070,
+      "name_cn": "烤棉花糖架",
+      "name_en": "CharSkyKidPropMarshmallowStick",
+      "internal_name": "CharSkyKid_Prop_MarshmallowStick",
+      "icon": "UiOutfitPropDOS22Marshmallow",
+      "mesh": "CharSkyKid_Prop_MarshmallowStick",
+      "season": "sunlight_22"
+    },
+    {
+      "id": 210900213,
+      "name_cn": "追光寺庙古钟",
+      "name_en": "CharSkyKidPropStupaBell",
+      "internal_name": "CharSkyKid_Prop_StupaBell",
+      "icon": "UiWip",
+      "mesh": "Prop_StupaBell",
+      "season": "test"
+    },
+    {
+      "id": 888954010,
+      "name_cn": "喷泉",
+      "name_en": "CharSkyKidPropButterflyFountain",
+      "internal_name": "CharSkyKid_Prop_ButterflyFountain",
+      "icon": "UiOutfitPropButterflyFountain",
+      "mesh": "CharSkyKid_Prop_ButterflyFountain",
+      "season": ""
+    },
+    {
+      "id": 1026150557,
+      "name_cn": "手提桶",
+      "name_en": "CharSkyKidPropBucket",
+      "internal_name": "CharSkyKid_Prop_Bucket",
+      "icon": "UiOutfitPropBucket",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 1566446132,
+      "name_cn": "悬挂串灯",
+      "name_en": "CharSkyKidPropHangingLights",
+      "internal_name": "CharSkyKid_Prop_HangingLights",
+      "icon": "UiWip",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 3872219060,
+      "name_cn": "冰晶",
+      "name_en": "CharSkyKidPropMusicShellOffice",
+      "internal_name": "CharSkyKid_Prop_MusicShellOffice",
+      "icon": "UiOutfitPropMusicShellOffice",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 1216836155,
+      "name_cn": "贝壳八音盒",
+      "name_en": "CharSkyKidPropShellMusicBox",
+      "internal_name": "CharSkyKid_Prop_ShellMusicBox",
+      "icon": "UiOutfitPropShellMusicBox",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 3127747591,
+      "name_cn": "毛绒玩偶",
+      "name_en": "CharSkyKidPropHeartPlush",
+      "internal_name": "CharSkyKid_Prop_HeartPlush",
+      "icon": "UiOutfitPropHeartPlush",
+      "mesh": "Prop_Backpack",
+      "season": "love_24"
+    },
+    {
+      "id": 383870159,
+      "name_cn": "冰晶茶杯饰品",
+      "name_en": "CharSkyKidPropJuiceCup",
+      "internal_name": "CharSkyKid_Prop_JuiceCup",
+      "icon": "UiOutfitPropTea",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 3194797259,
+      "name_cn": "便携测试箱",
+      "name_en": "CharSkyKidPropPickupTest",
+      "internal_name": "CharSkyKid_Prop_PickupTest",
+      "icon": "UiOutfitPropAP10Pillow",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 1009654894,
+      "name_cn": "夏之日冲浪板",
+      "name_en": "CharSkyKidPropSunlightSurfboardSporty",
+      "internal_name": "CharSkyKid_Prop_SunlightSurfboardSporty",
+      "icon": "UiOutfitPropSunlightSurfboardSporty",
+      "mesh": "Prop_Backpack",
+      "season": "sunlight_26"
+    },
+    {
+      "id": 3615674701,
+      "name_cn": "夏之日滑板跳台",
+      "name_en": "CharSkyKidPropSunlightRamp",
+      "internal_name": "CharSkyKid_Prop_SunlightRamp",
+      "icon": "UiOutfitPropSunlightRamp",
+      "mesh": "Prop_Backpack",
+      "season": "sunlight_26"
+    },
+    {
+      "id": 2958781753,
+      "name_cn": "螃蟹",
+      "name_en": "CharSkyKidPropCrabFloat",
+      "internal_name": "CharSkyKid_Prop_CrabFloat",
+      "icon": "UiOutfitPropCrabFloat",
+      "mesh": "Prop_CrabFloat",
+      "season": "sunlight_26"
+    },
+    {
+      "id": 3056648015,
+      "name_cn": "竞速挑战起跑线",
+      "name_en": "CharSkyKidPropPlaceableRace",
+      "internal_name": "CharSkyKid_Prop_PlaceableRace",
+      "icon": "UiOutfitPropPlaceableRace",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 1877873726,
+      "name_cn": "解谜机关钥匙",
+      "name_en": "CharSkyKidPropPuzzleKey",
+      "internal_name": "CharSkyKid_Prop_PuzzleKey",
+      "icon": "UiOutfitPropPuzzleKey",
+      "mesh": "Prop_Backpack",
+      "season": "mischief_25"
+    },
+    {
+      "id": 965050096,
+      "name_cn": "解谜踩压机关踏板",
+      "name_en": "CharSkyKidPropPuzzlePressurePlate",
+      "internal_name": "CharSkyKid_Prop_PuzzlePressurePlate",
+      "icon": "UiOutfitPropPuzzlePressurePlate",
+      "mesh": "Prop_PlaceablePressurePlate",
+      "season": "mischief_25"
+    },
+    {
+      "id": 891667449,
+      "name_cn": "共享空间留言水晶",
+      "name_en": "CharSkyKidPropPlaceableMessage",
+      "internal_name": "CharSkyKid_Prop_PlaceableMessage",
+      "icon": "UiOutfitPropPlaceableMessage",
+      "mesh": "Prop_Backpack",
+      "season": "mischief_25"
+    },
+    {
+      "id": 2562133754,
+      "name_cn": "花憩节花树幼苗",
+      "name_en": "CharSkyKidPropBloomSapling",
+      "internal_name": "CharSkyKid_Prop_BloomSapling",
+      "icon": "UiOutfitPropBloomSapling",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 1207265702,
+      "name_cn": "柠檬水小摊",
+      "name_en": "CharSkyKidPropLemonadeStand",
+      "internal_name": "CharSkyKid_Prop_LemonadeStand",
+      "icon": "UiOutfitPropTea",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 3221410629,
+      "name_cn": "大篝火",
+      "name_en": "CharSkyKidPropLargeBonfire",
+      "internal_name": "CharSkyKid_Prop_LargeBonfire",
+      "icon": "UiOutfitPropLargeBonfire",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 3885697879,
+      "name_cn": "隔断屏风",
+      "name_en": "CharSkyKidPropScreenBlue",
+      "internal_name": "CharSkyKid_Prop_ScreenBlue",
+      "icon": "UiOutfitPropScreenBlue",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 3048255671,
+      "name_cn": "隔断屏风",
+      "name_en": "CharSkyKidPropScreenYellow",
+      "internal_name": "CharSkyKid_Prop_ScreenYellow",
+      "icon": "UiOutfitPropScreenYellow",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 2748979522,
+      "name_cn": "隔断屏风",
+      "name_en": "CharSkyKidPropScreenGreen",
+      "internal_name": "CharSkyKid_Prop_ScreenGreen",
+      "icon": "UiOutfitPropScreenGreen",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 637470210,
+      "name_cn": "红色隔断屏风",
+      "name_en": "CharSkyKidPropScreenRed",
+      "internal_name": "CharSkyKid_Prop_ScreenRed",
+      "icon": "UiOutfitPropScreenRed",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 1455986951,
+      "name_cn": "布艺门帘",
+      "name_en": "CharSkyKidPropCurtainDoorYellow",
+      "internal_name": "CharSkyKid_Prop_CurtainDoorYellow",
+      "icon": "UiOutfitPropCurtainDoorYellow",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 2252136235,
+      "name_cn": "壁饰窗户",
+      "name_en": "CharSkyKidPropWindowYellow",
+      "internal_name": "CharSkyKid_Prop_WindowYellow",
+      "icon": "UiOutfitPropWindowYellow",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 1314404890,
+      "name_cn": "吊顶吸顶灯",
+      "name_en": "CharSkyKidPropCeilingYellow",
+      "internal_name": "CharSkyKid_Prop_CeilingYellow",
+      "icon": "UiOutfitPropCeilingYellow",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 354637946,
+      "name_cn": "长款梳妆台",
+      "name_en": "CharSkyKidPropStoneDresserLong",
+      "internal_name": "CharSkyKid_Prop_StoneDresserLong",
+      "icon": "UiOutfitPropStoneDresserLong",
+      "mesh": "Prop_Backpack",
+      "season": "furniture"
+    },
+    {
+      "id": 4009626867,
+      "name_cn": "石质壁镜",
+      "name_en": "CharSkyKidPropStoneWallMirror",
+      "internal_name": "CharSkyKid_Prop_StoneWallMirror",
+      "icon": "UiOutfitPropStoneWallMirror",
+      "mesh": "Prop_Backpack",
+      "season": "furniture"
+    },
+    {
+      "id": 3222813724,
+      "name_cn": "毛巾架",
+      "name_en": "CharSkyKidPropStoneWallTowelRack",
+      "internal_name": "CharSkyKid_Prop_StoneWallTowelRack",
+      "icon": "UiOutfitPropStoneWallTowelRack",
+      "mesh": "Prop_Backpack",
+      "season": "furniture"
+    },
+    {
+      "id": 1281080148,
+      "name_cn": "炊具挂架",
+      "name_en": "CharSkyKidPropStoneWallPotRack",
+      "internal_name": "CharSkyKid_Prop_StoneWallPotRack",
+      "icon": "UiOutfitPropStoneWallPotRack",
+      "mesh": "Prop_Backpack",
+      "season": "furniture"
+    },
+    {
+      "id": 2945636444,
+      "name_cn": "杯架",
+      "name_en": "CharSkyKidPropStoneWallMugRack",
+      "internal_name": "CharSkyKid_Prop_StoneWallMugRack",
+      "icon": "UiOutfitPropStoneWallMugRack",
+      "mesh": "Prop_Backpack",
+      "season": "furniture"
+    },
+    {
+      "id": 3563533798,
+      "name_cn": "收纳空箱",
+      "name_en": "CharSkyKidPropStoneBoxEmpty",
+      "internal_name": "CharSkyKid_Prop_StoneBoxEmpty",
+      "icon": "UiOutfitPropStoneBoxEmpty",
+      "mesh": "Prop_Backpack",
+      "season": "furniture"
+    },
+    {
+      "id": 2099106125,
+      "name_cn": "封闭式储物箱",
+      "name_en": "CharSkyKidPropStoneBoxClosed",
+      "internal_name": "CharSkyKid_Prop_StoneBoxClosed",
+      "icon": "UiOutfitPropStoneBoxClosed",
+      "mesh": "Prop_Backpack",
+      "season": "furniture"
+    },
+    {
+      "id": 953697696,
+      "name_cn": "方块",
+      "name_en": "CharSkyKidPropStoneCubeSmall",
+      "internal_name": "CharSkyKid_Prop_StoneCubeSmall",
+      "icon": "UiOutfitPropStoneCubeSmall",
+      "mesh": "Prop_Backpack",
+      "season": "furniture"
+    },
+    {
+      "id": 2915092340,
+      "name_cn": "壁挂置物架",
+      "name_en": "CharSkyKidPropStoneWallShelf",
+      "internal_name": "CharSkyKid_Prop_StoneWallShelf",
+      "icon": "UiOutfitPropStoneWallShelf",
+      "mesh": "Prop_Backpack",
+      "season": "furniture"
+    },
+    {
+      "id": 4200042372,
+      "name_cn": "抱枕",
+      "name_en": "CharSkyKidPropDecorPillowA",
+      "internal_name": "CharSkyKid_Prop_DecorPillowA",
+      "icon": "UiOutfitPropDecorPillowA",
+      "mesh": "Prop_Backpack",
+      "season": "furniture"
+    },
+    {
+      "id": 4250375229,
+      "name_cn": "抱枕",
+      "name_en": "CharSkyKidPropDecorPillowB",
+      "internal_name": "CharSkyKid_Prop_DecorPillowB",
+      "icon": "UiOutfitPropDecorPillowB",
+      "mesh": "Prop_Backpack",
+      "season": "furniture"
+    },
+    {
+      "id": 1184087298,
+      "name_cn": "折叠织物饰件",
+      "name_en": "CharSkyKidPropDecorFoldedCloth",
+      "internal_name": "CharSkyKid_Prop_DecorFoldedCloth",
+      "icon": "UiOutfitPropDecorFoldedCloth",
+      "mesh": "Prop_Backpack",
+      "season": "furniture"
+    },
+    {
+      "id": 2082042811,
+      "name_cn": "石制烛台",
+      "name_en": "CharSkyKidPropStoneCandleHolder",
+      "internal_name": "CharSkyKid_Prop_StoneCandleHolder",
+      "icon": "UiOutfitPropStoneCandleHolder",
+      "mesh": "Prop_Backpack",
+      "season": "furniture"
+    },
+    {
+      "id": 1469117611,
+      "name_cn": "壁挂烛台灯",
+      "name_en": "CharSkyKidPropStoneWallSconce",
+      "internal_name": "CharSkyKid_Prop_StoneWallSconce",
+      "icon": "UiOutfitPropStoneWallSconce",
+      "mesh": "Prop_Backpack",
+      "season": "furniture"
+    },
+    {
+      "id": 3751258725,
+      "name_cn": "地毯",
+      "name_en": "CharSkyKidPropRugSmallSolid",
+      "internal_name": "CharSkyKid_Prop_RugSmallSolid",
+      "icon": "UiOutfitPropRugSmallSolid",
+      "mesh": "Prop_BackpackFabric",
+      "season": "furniture"
+    },
+    {
+      "id": 1125519288,
+      "name_cn": "地毯",
+      "name_en": "CharSkyKidPropRugSmallStripes",
+      "internal_name": "CharSkyKid_Prop_RugSmallStripes",
+      "icon": "UiOutfitPropRugSmallStripes",
+      "mesh": "Prop_BackpackFabric",
+      "season": "furniture"
+    },
+    {
+      "id": 1228281990,
+      "name_cn": "经典地毯",
+      "name_en": "CharSkyKidPropRugSmallClassic",
+      "internal_name": "CharSkyKid_Prop_RugSmallClassic",
+      "icon": "UiOutfitPropRugSmallClassic",
+      "mesh": "Prop_BackpackFabric",
+      "season": "furniture"
+    },
+    {
+      "id": 1511211735,
+      "name_cn": "地毯",
+      "name_en": "CharSkyKidPropRugSmallHalfCircle",
+      "internal_name": "CharSkyKid_Prop_RugSmallHalfCircle",
+      "icon": "UiOutfitPropRugSmallHalfCircle",
+      "mesh": "Prop_BackpackFabric",
+      "season": "furniture"
+    },
+    {
+      "id": 123883635,
+      "name_cn": "地毯",
+      "name_en": "CharSkyKidPropRugMediumSolid",
+      "internal_name": "CharSkyKid_Prop_RugMediumSolid",
+      "icon": "UiOutfitPropRugMediumSolid",
+      "mesh": "Prop_BackpackFabric",
+      "season": "furniture"
+    },
+    {
+      "id": 3344563218,
+      "name_cn": "地毯",
+      "name_en": "CharSkyKidPropRugMediumStripes",
+      "internal_name": "CharSkyKid_Prop_RugMediumStripes",
+      "icon": "UiOutfitPropRugMediumStripes",
+      "mesh": "Prop_BackpackFabric",
+      "season": "furniture"
+    },
+    {
+      "id": 1557278257,
+      "name_cn": "地毯",
+      "name_en": "CharSkyKidPropRugMediumDiamonds",
+      "internal_name": "CharSkyKid_Prop_RugMediumDiamonds",
+      "icon": "UiOutfitPropRugMediumDiamonds",
+      "mesh": "Prop_BackpackFabric",
+      "season": "furniture"
+    },
+    {
+      "id": 1105326296,
+      "name_cn": "地毯",
+      "name_en": "CharSkyKidPropRugMediumArgyle",
+      "internal_name": "CharSkyKid_Prop_RugMediumArgyle",
+      "icon": "UiOutfitPropRugMediumArgyle",
+      "mesh": "Prop_BackpackFabric",
+      "season": "furniture"
+    },
+    {
+      "id": 1527229968,
+      "name_cn": "地毯",
+      "name_en": "CharSkyKidPropRugMediumCircle",
+      "internal_name": "CharSkyKid_Prop_RugMediumCircle",
+      "icon": "UiOutfitPropRugMediumCircle",
+      "mesh": "Prop_BackpackFabric",
+      "season": "furniture"
+    },
+    {
+      "id": 3914935526,
+      "name_cn": "地毯",
+      "name_en": "CharSkyKidPropRugLargeCircle",
+      "internal_name": "CharSkyKid_Prop_RugLargeCircle",
+      "icon": "UiOutfitPropRugLargeCircle",
+      "mesh": "Prop_BackpackFabric",
+      "season": "furniture"
+    },
+    {
+      "id": 3687773613,
+      "name_cn": "冰晶",
+      "name_en": "CharSkyKidPropIceBathtubLarge",
+      "internal_name": "CharSkyKid_Prop_IceBathtubLarge",
+      "icon": "UiOutfitPropStoneBathtubLarge",
+      "mesh": "Prop_Backpack",
+      "season": "furniture"
+    },
+    {
+      "id": 1057545173,
+      "name_cn": "冰晶",
+      "name_en": "CharSkyKidPropIceBedSingle",
+      "internal_name": "CharSkyKid_Prop_IceBedSingle",
+      "icon": "UiOutfitPropStoneBedSingle",
+      "mesh": "Prop_Backpack",
+      "season": "furniture"
+    },
+    {
+      "id": 4246706221,
+      "name_cn": "桌子冰晶",
+      "name_en": "CharSkyKidPropIceConsoleTable",
+      "internal_name": "CharSkyKid_Prop_IceConsoleTable",
+      "icon": "UiOutfitPropConsoleTable",
+      "mesh": "Prop_Backpack",
+      "season": "furniture"
+    },
+    {
+      "id": 970968741,
+      "name_cn": "冰晶长款梳妆台",
+      "name_en": "CharSkyKidPropIceDresserTall",
+      "internal_name": "CharSkyKid_Prop_IceDresserTall",
+      "icon": "UiOutfitPropStoneDresserTall",
+      "mesh": "Prop_Backpack",
+      "season": "furniture"
+    },
+    {
+      "id": 3844212672,
+      "name_cn": "冰晶",
+      "name_en": "CharSkyKidPropIceKitchenDrawers",
+      "internal_name": "CharSkyKid_Prop_IceKitchenDrawers",
+      "icon": "UiOutfitPropStoneKitchenDrawers",
+      "mesh": "Prop_Backpack",
+      "season": "furniture"
+    },
+    {
+      "id": 2684484732,
+      "name_cn": "冰晶",
+      "name_en": "CharSkyKidPropIceKitchenOven",
+      "internal_name": "CharSkyKid_Prop_IceKitchenOven",
+      "icon": "UiOutfitPropStoneKitchenOven",
+      "mesh": "Prop_Backpack",
+      "season": "furniture"
+    },
+    {
+      "id": 3266082415,
+      "name_cn": "冰晶",
+      "name_en": "CharSkyKidPropIceKitchenStove",
+      "internal_name": "CharSkyKid_Prop_IceKitchenStove",
+      "icon": "UiOutfitPropStoneKitchenStove",
+      "mesh": "Prop_Backpack",
+      "season": "furniture"
+    },
+    {
+      "id": 190240622,
+      "name_cn": "冰晶",
+      "name_en": "CharSkyKidPropIceSofaSide",
+      "internal_name": "CharSkyKid_Prop_IceSofaSide",
+      "icon": "UiOutfitPropStoneSofaSide",
+      "mesh": "Prop_Backpack",
+      "season": "furniture"
+    },
+    {
+      "id": 3126396576,
+      "name_cn": "石制假人模特",
+      "name_en": "CharSkyKidPropStoneMannequin",
+      "internal_name": "CharSkyKid_Prop_StoneMannequin",
+      "icon": "UiOutfitPropStoneMannequin",
+      "mesh": "CharSkyKid_Prop_StoneMannequin",
+      "season": "season_22"
+    },
+    {
+      "id": 3095120585,
+      "name_cn": "壁挂面具饰品",
+      "name_en": "CharSkyKidPropHangingMask",
+      "internal_name": "CharSkyKid_Prop_HangingMask",
+      "icon": "UiOutfitPropHangingMask",
+      "mesh": "Prop_Backpack",
+      "season": "season_22"
+    },
+    {
+      "id": 2781485867,
+      "name_cn": "筑巢季小凳",
+      "name_en": "CharSkyKidPropAP22StepStool",
+      "internal_name": "CharSkyKid_Prop_AP22StepStool",
+      "icon": "UiOutfitPropAP22StepStool",
+      "mesh": "Prop_Backpack",
+      "season": "season_22"
+    },
+    {
+      "id": 2224069802,
+      "name_cn": "筑巢季画作",
+      "name_en": "CharSkyKidPropAP22WallPaintingSet",
+      "internal_name": "CharSkyKid_Prop_AP22WallPaintingSet",
+      "icon": "UiOutfitPropAP22WallPaintingSet",
+      "mesh": "Prop_Backpack",
+      "season": "season_22"
+    },
+    {
+      "id": 3879001162,
+      "name_cn": "筑巢季画作",
+      "name_en": "CharSkyKidPropAP22WallPainting",
+      "internal_name": "CharSkyKid_Prop_AP22WallPainting",
+      "icon": "UiOutfitPropAP22WallPainting",
+      "mesh": "Prop_Backpack",
+      "season": "season_22"
+    },
+    {
+      "id": 1614627079,
+      "name_cn": "筑巢季冰晶",
+      "name_en": "CharSkyKidPropAP22WallSpiceRack",
+      "internal_name": "CharSkyKid_Prop_AP22WallSpiceRack",
+      "icon": "UiOutfitPropAP22WallSpiceRack",
+      "mesh": "Prop_Backpack",
+      "season": "season_22"
+    },
+    {
+      "id": 3647861724,
+      "name_cn": "筑巢季落地灯",
+      "name_en": "CharSkyKidPropAP22Lamp",
+      "internal_name": "CharSkyKid_Prop_AP22Lamp",
+      "icon": "UiOutfitPropAP22Lamp",
+      "mesh": "Prop_Backpack",
+      "season": "season_22"
+    },
+    {
+      "id": 4065041958,
+      "name_cn": "二重季海报",
+      "name_en": "CharSkyKidPropAP23WallPosterDuet",
+      "internal_name": "CharSkyKid_Prop_AP23WallPosterDuet",
+      "icon": "UiOutfitPropAP23WallPosterDuet",
+      "mesh": "Prop_Backpack",
+      "season": "season_23"
+    },
+    {
+      "id": 2142899329,
+      "name_cn": "二重季钢琴海报",
+      "name_en": "CharSkyKidPropAP23WallPosterPiano",
+      "internal_name": "CharSkyKid_Prop_AP23WallPosterPiano",
+      "icon": "UiOutfitPropAP23WallPosterPiano",
+      "mesh": "Prop_Backpack",
+      "season": "season_23"
+    },
+    {
+      "id": 3560476573,
+      "name_cn": "二重季大提琴海报",
+      "name_en": "CharSkyKidPropAP23WallPosterCello",
+      "internal_name": "CharSkyKid_Prop_AP23WallPosterCello",
+      "icon": "UiOutfitPropAP23WallPosterCello",
+      "mesh": "Prop_Backpack",
+      "season": "season_23"
+    },
+    {
+      "id": 532493211,
+      "name_cn": "二重季海螺海报",
+      "name_en": "CharSkyKidPropAP23WallPosterConch",
+      "internal_name": "CharSkyKid_Prop_AP23WallPosterConch",
+      "icon": "UiOutfitPropAP23WallPosterConch",
+      "mesh": "Prop_Backpack",
+      "season": "season_23"
+    },
+    {
+      "id": 2720507649,
+      "name_cn": "二重季黑白琴键海报",
+      "name_en": "CharSkyKidPropAP23WallPosterPianoKeys",
+      "internal_name": "CharSkyKid_Prop_AP23WallPosterPianoKeys",
+      "icon": "UiOutfitPropAP23WallPosterPianoKeys",
+      "mesh": "Prop_Backpack",
+      "season": "season_23"
+    },
+    {
+      "id": 2516417270,
+      "name_cn": "二重季地毯半圆地毯",
+      "name_en": "CharSkyKidPropAP23HalfRug",
+      "internal_name": "CharSkyKid_Prop_AP23HalfRug",
+      "icon": "UiOutfitPropAP23HalfRug",
+      "mesh": "Prop_Backpack",
+      "season": "season_23"
+    },
+    {
+      "id": 1796823004,
+      "name_cn": "二重季花瓶",
+      "name_en": "CharSkyKidPropAP23Vase",
+      "internal_name": "CharSkyKid_Prop_AP23Vase",
+      "icon": "UiOutfitPropAP23Vase",
+      "mesh": "Prop_AP23Vase",
+      "season": "season_23"
+    },
+    {
+      "id": 3692695254,
+      "name_cn": "二重季茶杯饰品",
+      "name_en": "CharSkyKidPropAP23DecorCup",
+      "internal_name": "CharSkyKid_Prop_AP23DecorCup",
+      "icon": "UiOutfitPropAP23DecorCup",
+      "mesh": "Prop_AP23DecorCup",
+      "season": "season_23"
+    },
+    {
+      "id": 2374525542,
+      "name_cn": "二重季钢琴",
+      "name_en": "CharSkyKidPropAP23PlaceablePianoUpright",
+      "internal_name": "CharSkyKid_Prop_AP23PlaceablePianoUpright",
+      "icon": "UiOutfitPropAP23PianoUpright",
+      "mesh": "Prop_AP23PianoUprightBack",
+      "season": "season_23"
+    },
+    {
+      "id": 2495179760,
+      "name_cn": "二重季地毯",
+      "name_en": "CharSkyKidPropRugSmallSolidAP23Pianist",
+      "internal_name": "CharSkyKid_Prop_RugSmallSolid_AP23Pianist",
+      "icon": "UiOutfitPropRugSmallSolidAP23Pianist",
+      "mesh": "Prop_BackpackFabric",
+      "season": "season_23"
+    },
+    {
+      "id": 4167329804,
+      "name_cn": "二重季地毯",
+      "name_en": "CharSkyKidPropRugSmallSolidAP23Cellist",
+      "internal_name": "CharSkyKid_Prop_RugSmallSolid_AP23Cellist",
+      "icon": "UiOutfitPropRugSmallSolidAP23Cellist",
+      "mesh": "Prop_BackpackFabric",
+      "season": "season_23"
+    },
+    {
+      "id": 1316031635,
+      "name_cn": "姆明季肖像画",
+      "name_en": "CharSkyKidPropAP24Portrait",
+      "internal_name": "CharSkyKid_Prop_AP24Portrait",
+      "icon": "UiOutfitPropAP24Portrait",
+      "mesh": "Prop_Backpack",
+      "season": "season_24"
+    },
+    {
+      "id": 3589738269,
+      "name_cn": "姆明季相框照片",
+      "name_en": "CharSkyKidPropAP24WallPhotos01",
+      "internal_name": "CharSkyKid_Prop_AP24WallPhotos_01",
+      "icon": "UiOutfitPropAP24WallPhoto01",
+      "mesh": "Prop_Backpack",
+      "season": "season_24"
+    },
+    {
+      "id": 3539405412,
+      "name_cn": "姆明季相框照片",
+      "name_en": "CharSkyKidPropAP24WallPhotos02",
+      "internal_name": "CharSkyKid_Prop_AP24WallPhotos_02",
+      "icon": "UiOutfitPropAP24WallPhoto02",
+      "mesh": "Prop_Backpack",
+      "season": "season_24"
+    },
+    {
+      "id": 3622569633,
+      "name_cn": "乐器陈列架",
+      "name_en": "CharSkyKidPropInstrumentRack",
+      "internal_name": "CharSkyKid_Prop_InstrumentRack",
+      "icon": "UiOutfitPropInstrumentRack",
+      "mesh": "Prop_InstrumentRackBack",
+      "season": ""
+    },
+    {
+      "id": 3484125105,
+      "name_cn": "运动会螃蟹",
+      "name_en": "CharSkyKidPropCrabOfCompetitionStone",
+      "internal_name": "CharSkyKid_Prop_CrabOfCompetition_Stone",
+      "icon": "UiOutfitPropCrabOfCompetitionStone",
+      "mesh": "Prop_Backpack",
+      "season": "tot_24"
+    },
+    {
+      "id": 990352394,
+      "name_cn": "运动会螃蟹金色",
+      "name_en": "CharSkyKidPropCrabOfCompetitionGold",
+      "internal_name": "CharSkyKid_Prop_CrabOfCompetition_Gold",
+      "icon": "UiOutfitPropCrabOfCompetitionGold",
+      "mesh": "Prop_Backpack",
+      "season": "tot_24"
+    },
+    {
+      "id": 2322576113,
+      "name_cn": "小王子玫瑰",
+      "name_en": "CharSkyKidPropRoseJar",
+      "internal_name": "CharSkyKid_Prop_RoseJar",
+      "icon": "UiOutfitPropRoseJar",
+      "mesh": "Prop_Backpack",
+      "season": "bloom_25"
+    },
+    {
+      "id": 2282352471,
+      "name_cn": "豆袋懒人沙发",
+      "name_en": "CharSkyKidPropBubbleBeanBag",
+      "internal_name": "CharSkyKid_Prop_BubbleBeanBag",
+      "icon": "UiWip",
+      "mesh": "BubbleBeanBag",
+      "season": "color_24"
+    },
+    {
+      "id": 4032918033,
+      "name_cn": "节日饰品",
+      "name_en": "CharSkyKidPropTwinRibbonOrnament",
+      "internal_name": "CharSkyKid_Prop_TwinRibbonOrnament",
+      "icon": "UiOutfitPropTwinRibbonOrnament",
+      "mesh": "TwinRibbon",
+      "season": "ribbon_25"
+    },
+    {
+      "id": 1701939759,
+      "name_cn": "流沙沙漏",
+      "name_en": "CharSkyKidPropRibbonHourglass",
+      "internal_name": "CharSkyKid_Prop_RibbonHourglass",
+      "icon": "UiOutfitPropRibbonHourglass",
+      "mesh": "Prop_RibbonHourglassBack",
+      "season": "ribbon_25"
+    },
+    {
+      "id": 4167684785,
+      "name_cn": "抱枕向日葵",
+      "name_en": "CharSkyKidPropSunflowerPillow",
+      "internal_name": "CharSkyKid_Prop_SunflowerPillow",
+      "icon": "UiOutfitPropSunflowerPlush",
+      "mesh": "P_SunflowerPillow",
+      "season": "bloom_26"
+    },
+    {
+      "id": 1066013135,
+      "name_cn": "向日葵地毯",
+      "name_en": "CharSkyKidPropSunflowerRugHalfCircle",
+      "internal_name": "CharSkyKid_Prop_SunflowerRugHalfCircle",
+      "icon": "UiOutfitPropSunflowerRugHalfCircle",
+      "mesh": "Prop_BackpackFabric",
+      "season": "bloom_26"
+    },
+    {
+      "id": 674107192,
+      "name_cn": "向日葵壁挂置物架",
+      "name_en": "CharSkyKidPropSunflowerWallShelf",
+      "internal_name": "CharSkyKid_Prop_SunflowerWallShelf",
+      "icon": "UiOutfitPropSunflowerWallShelf",
+      "mesh": "P_SunflowerWallShelf",
+      "season": "bloom_26"
+    },
+    {
+      "id": 1319283910,
+      "name_cn": "寻宝日藏宝图海盗主题床",
+      "name_en": "CharSkyKidPropTreasurePirateBed",
+      "internal_name": "CharSkyKid_Prop_TreasurePirateBed",
+      "icon": "UiOutfitPropTreasurePirateBed",
+      "mesh": "Prop_TreasurePirateBed_Backpack",
+      "season": "treasure_26"
+    },
+    {
+      "id": 1792897832,
+      "name_cn": "自然日艺术雕塑",
+      "name_en": "CharSkyKidPropNatureSculptureC",
+      "internal_name": "CharSkyKid_Prop_NatureSculptureC",
+      "icon": "UiOutfitPropNatureSculptureC",
+      "mesh": "P_SculpturePiece_03",
+      "season": "nature_26"
+    },
+    {
+      "id": 1809675451,
+      "name_cn": "自然日艺术雕塑",
+      "name_en": "CharSkyKidPropNatureSculptureB",
+      "internal_name": "CharSkyKid_Prop_NatureSculptureB",
+      "icon": "UiOutfitPropNatureSculptureB",
+      "mesh": "P_SculpturePiece_02",
+      "season": "nature_26"
+    },
+    {
+      "id": 1826453070,
+      "name_cn": "自然日艺术雕塑",
+      "name_en": "CharSkyKidPropNatureSculptureA",
+      "internal_name": "CharSkyKid_Prop_NatureSculptureA",
+      "icon": "UiOutfitPropNatureSculptureA",
+      "mesh": "P_SculpturePiece_01",
+      "season": "nature_26"
+    },
+    {
+      "id": 47028381,
+      "name_cn": "自然日贝壳",
+      "name_en": "CharSkyKidPropNatureClamShell",
+      "internal_name": "CharSkyKid_Prop_NatureClamShell",
+      "icon": "UiOutfitPropNatureClamShell",
+      "mesh": "Prop_Backpack",
+      "season": "nature_26"
+    },
+    {
+      "id": 867290899,
+      "name_cn": "彩虹日螃蟹风筝",
+      "name_en": "CharSkyKidPropColorKiteCrab",
+      "internal_name": "CharSkyKid_Prop_ColorKiteCrab",
+      "icon": "UiOutfitPropColorKiteCrab",
+      "mesh": "Prop_ColorKiteCrabBack",
+      "season": "color_26"
+    },
+    {
+      "id": 361641378,
+      "name_cn": "彩虹日风筝",
+      "name_en": "CharSkyKidPropColorKiteBird",
+      "internal_name": "CharSkyKid_Prop_ColorKiteBird",
+      "icon": "UiOutfitPropColorKiteBird",
+      "mesh": "Prop_ColorKiteBirdBack",
+      "season": "color_26"
+    },
+    {
+      "id": 3868947248,
+      "name_cn": "彩虹日遥鲲风筝",
+      "name_en": "CharSkyKidPropColorKiteManta",
+      "internal_name": "CharSkyKid_Prop_ColorKiteManta",
+      "icon": "UiOutfitPropColorKiteManta",
+      "mesh": "Prop_ColorKiteMantaBack",
+      "season": "color_26"
+    },
+    {
+      "id": 2511558411,
+      "name_cn": "彩虹日风筝",
+      "name_en": "CharSkyKidPropColorKiteJelly",
+      "internal_name": "CharSkyKid_Prop_ColorKiteJelly",
+      "icon": "UiOutfitPropColorKiteJelly",
+      "mesh": "Prop_ColorKiteJellyBack",
+      "season": "color_26"
+    },
+    {
+      "id": 3818807855,
+      "name_cn": "彩虹日风筝",
+      "name_en": "CharSkyKidPropColorKiteTurtle",
+      "internal_name": "CharSkyKid_Prop_ColorKiteTurtle",
+      "icon": "UiOutfitPropColorKiteTurtle",
+      "mesh": "Prop_ColorKiteTurtleBack",
+      "season": "color_26"
+    },
+    {
+      "id": 2184312680,
+      "name_cn": "彩虹日风筝",
+      "name_en": "CharSkyKidPropColorKiteManatee",
+      "internal_name": "CharSkyKid_Prop_ColorKiteManatee",
+      "icon": "UiOutfitPropColorKiteManatee",
+      "mesh": "Prop_ColorKiteManateeBack",
+      "season": "color_26"
+    },
+    {
+      "id": 1544370636,
+      "name_cn": "彩虹日风筝",
+      "name_en": "CharSkyKidPropColorKiteTunaKing",
+      "internal_name": "CharSkyKid_Prop_ColorKiteTunaKing",
+      "icon": "UiOutfitPropColorKiteTunaKing",
+      "mesh": "Prop_ColorKiteTunaKingBack",
+      "season": "color_26"
+    },
+    {
+      "id": 2959318222,
+      "name_cn": "彩虹日风筝",
+      "name_en": "CharSkyKidPropColorKiteLighthorn",
+      "internal_name": "CharSkyKid_Prop_ColorKiteLighthorn",
+      "icon": "UiOutfitPropColorKiteLighthorn",
+      "mesh": "Prop_ColorKiteLighthornBack",
+      "season": "color_26"
+    },
+    {
+      "id": 3121838750,
+      "name_cn": "梵高季画作",
+      "name_en": "CharSkyKidPropAP31PaintingTree",
+      "internal_name": "CharSkyKid_Prop_AP31PaintingTree",
+      "icon": "UiOutfitPropAP31PaintingTree",
+      "mesh": "Prop_AP31PaintingTreeBack",
+      "season": "season_31"
+    },
+    {
+      "id": 3769340502,
+      "name_cn": "梵高季画作",
+      "name_en": "CharSkyKidPropAP31PaintingFarm",
+      "internal_name": "CharSkyKid_Prop_AP31PaintingFarm",
+      "icon": "UiOutfitPropAP31PaintingFarm",
+      "mesh": "Prop_AP31PaintingFarmBack",
+      "season": "season_31"
+    },
+    {
+      "id": 1634149594,
+      "name_cn": "梵高季画作",
+      "name_en": "CharSkyKidPropAP31PaintingWindmill",
+      "internal_name": "CharSkyKid_Prop_AP31PaintingWindmill",
+      "icon": "UiOutfitPropAP31PaintingWindmill",
+      "mesh": "Prop_AP31PaintingWindmillBack",
+      "season": "season_31"
+    },
+    {
+      "id": 2866930142,
+      "name_cn": "梵高季画作",
+      "name_en": "CharSkyKidPropAP31PaintingBedroom",
+      "internal_name": "CharSkyKid_Prop_AP31PaintingBedroom",
+      "icon": "UiOutfitPropAP31PaintingBedroom",
+      "mesh": "Prop_AP31PaintingBedroomBack",
+      "season": "season_31"
+    },
+    {
+      "id": 1566166073,
+      "name_cn": "梵高季画作肖像画",
+      "name_en": "CharSkyKidPropAP31PaintingPortrait",
+      "internal_name": "CharSkyKid_Prop_AP31PaintingPortrait",
+      "icon": "UiOutfitPropAP31PaintingPortrait",
+      "mesh": "Prop_AP31PaintingPortraitBack",
+      "season": "season_31"
+    },
+    {
+      "id": 2546187851,
+      "name_cn": "梵高季向日葵画作",
+      "name_en": "CharSkyKidPropAP31PaintingSunflower",
+      "internal_name": "CharSkyKid_Prop_AP31PaintingSunflower",
+      "icon": "UiOutfitPropAP31PaintingSunflowers",
+      "mesh": "Prop_AP31PaintingSunflowerBack",
+      "season": "season_31"
+    },
+    {
+      "id": 428290162,
+      "name_cn": "梵高季画作",
+      "name_en": "CharSkyKidPropAP31PaintingHouse",
+      "internal_name": "CharSkyKid_Prop_AP31PaintingHouse",
+      "icon": "UiOutfitPropAP31PaintingHouse",
+      "mesh": "Prop_AP31PaintingHouseBack",
+      "season": "season_31"
+    },
+    {
+      "id": 3379080678,
+      "name_cn": "梵高季画作",
+      "name_en": "CharSkyKidPropAP31PaintingField",
+      "internal_name": "CharSkyKid_Prop_AP31PaintingField",
+      "icon": "UiOutfitPropAP31PaintingField",
+      "mesh": "Prop_AP31PaintingFieldBack",
+      "season": "season_31"
+    },
+    {
+      "id": 1432050083,
+      "name_cn": "梵高季星夜画作",
+      "name_en": "CharSkyKidPropAP31PaintingStarry",
+      "internal_name": "CharSkyKid_Prop_AP31PaintingStarry",
+      "icon": "UiOutfitPropAP31PaintingStarry",
+      "mesh": "Prop_AP31PaintingStarryBack",
+      "season": "season_31"
+    },
+    {
+      "id": 945835400,
+      "name_cn": "先祖圆盾",
+      "name_en": "CharSkyKidPropShield01",
+      "internal_name": "CharSkyKid_Prop_Shield_01",
+      "icon": "",
+      "mesh": "CharSkyKid_Prop_Shield_01",
+      "season": ""
+    },
+    {
+      "id": 1667533187,
+      "name_cn": "梵高季星夜雨伞",
+      "name_en": "CharSkyKidPropAP31StarryUmbrella",
+      "internal_name": "CharSkyKid_Prop_AP31StarryUmbrella",
+      "icon": "UiOutfitPropAP31StarryUmbrella",
+      "mesh": "Prop_AP31StarryUmbrella",
+      "season": "season_31"
+    },
+    {
+      "id": 3307270684,
+      "name_cn": "梵高季画架",
+      "name_en": "CharSkyKidPropAP31Easel",
+      "internal_name": "CharSkyKid_Prop_AP31Easel",
+      "icon": "UiOutfitPropAP31Easel",
+      "mesh": "Prop_AP31PaintPack",
+      "season": "season_31"
+    },
+    {
+      "id": 337228654,
+      "name_cn": "梵高季画笔",
+      "name_en": "CharSkyKidPropAP31PaintBrush",
+      "internal_name": "CharSkyKid_Prop_AP31PaintBrush",
+      "icon": "UiWip",
+      "mesh": "Prop_AP31PaintBrush",
+      "season": "season_31"
+    },
+    {
+      "id": 2411428763,
+      "name_cn": "白色",
+      "name_en": "CharSkyKidPropMicStandWhite",
+      "internal_name": "CharSkyKid_Prop_MicStandWhite",
+      "icon": "UiWip",
+      "mesh": "Prop_MicStandWhite",
+      "season": ""
+    },
+    {
+      "id": 1218692684,
+      "name_cn": "金色",
+      "name_en": "CharSkyKidPropMicStandGold",
+      "internal_name": "CharSkyKid_Prop_MicStandGold",
+      "icon": "UiOutfitPropMicStandGold",
+      "mesh": "Prop_MicStandGold",
+      "season": ""
+    },
+    {
+      "id": 326904091,
+      "name_cn": "银色",
+      "name_en": "CharSkyKidPropMicStandSilver",
+      "internal_name": "CharSkyKid_Prop_MicStandSilver",
+      "icon": "UiOutfitPropMicStandSilver",
+      "mesh": "Prop_MicStandSilver",
+      "season": ""
+    },
+    {
+      "id": 2362214946,
+      "name_cn": "青铜",
+      "name_en": "CharSkyKidPropMicStandBronze",
+      "internal_name": "CharSkyKid_Prop_MicStandBronze",
+      "icon": "UiOutfitPropMicStandBronze",
+      "mesh": "Prop_MicStandBronze",
+      "season": ""
+    },
+    {
+      "id": 1775293343,
+      "name_cn": "狂欢季弹跳蹦床",
+      "name_en": "CharSkyKidPropAP30ChallengeBouncePad",
+      "internal_name": "CharSkyKid_Prop_AP30ChallengeBouncePad",
+      "icon": "UiOutfitPropAP30ChallengeBouncePad",
+      "mesh": "Prop_Backpack",
+      "season": "season_30"
+    },
+    {
+      "id": 1158719606,
+      "name_cn": "狂欢季弹跳蹦床",
+      "name_en": "CharSkyKidPropAP30ChallengeBouncePad2",
+      "internal_name": "CharSkyKid_Prop_AP30ChallengeBouncePad_2",
+      "icon": "UiOutfitPropAP30ChallengeBouncePad2",
+      "mesh": "Prop_Backpack",
+      "season": "season_30"
+    },
+    {
+      "id": 1175497225,
+      "name_cn": "狂欢季弹跳蹦床",
+      "name_en": "CharSkyKidPropAP30ChallengeBouncePad3",
+      "internal_name": "CharSkyKid_Prop_AP30ChallengeBouncePad_3",
+      "icon": "UiOutfitPropAP30ChallengeBouncePad3",
+      "mesh": "Prop_Backpack",
+      "season": "season_30"
+    },
+    {
+      "id": 4001389262,
+      "name_cn": "狂欢季挑战提灯",
+      "name_en": "CharSkyKidPropAP30ChallengeLantern",
+      "internal_name": "CharSkyKid_Prop_AP30ChallengeLantern",
+      "icon": "UiOutfitPropLantern",
+      "mesh": "Prop_Backpack",
+      "season": "season_30"
+    },
+    {
+      "id": 3366526331,
+      "name_cn": "狂欢季挑战纪念币",
+      "name_en": "CharSkyKidPropAP30ChallengeToken",
+      "internal_name": "CharSkyKid_Prop_AP30ChallengeToken",
+      "icon": "UiOutfitPropAP30ChallengeToken",
+      "mesh": "Prop_Backpack",
+      "season": "season_30"
+    },
+    {
+      "id": 4180409510,
+      "name_cn": "狂欢季投球发球机",
+      "name_en": "CharSkyKidPropAP30ChallengeBallDispenser",
+      "internal_name": "CharSkyKid_Prop_AP30ChallengeBallDispenser",
+      "icon": "UiOutfitPropAP30ChallengeBallDispenser",
+      "mesh": "Prop_Backpack",
+      "season": "season_30"
+    },
+    {
+      "id": 826142239,
+      "name_cn": "狂欢季射击靶标",
+      "name_en": "CharSkyKidPropAP30ChallengeTarget",
+      "internal_name": "CharSkyKid_Prop_AP30ChallengeTarget",
+      "icon": "UiOutfitPropAP30ChallengeTarget",
+      "mesh": "Prop_Backpack",
+      "season": "season_30"
+    },
+    {
+      "id": 634715293,
+      "name_cn": "狂欢季跳跃挑战台",
+      "name_en": "CharSkyKidPropAP30ChallengePlatform",
+      "internal_name": "CharSkyKid_Prop_AP30ChallengePlatform",
+      "icon": "UiOutfitPropAP30ChallengePlatform",
+      "mesh": "Prop_Backpack",
+      "season": "season_30"
+    },
+    {
+      "id": 3954884592,
+      "name_cn": "寻宝日旗帜藏宝图",
+      "name_en": "CharSkyKidPropTreasureSeekersBanner",
+      "internal_name": "CharSkyKid_Prop_TreasureSeekersBanner",
+      "icon": "UiMenuXTreasure",
+      "mesh": "Prop_Backpack",
+      "season": "treasure_26"
+    },
+    {
+      "id": 3318272121,
+      "name_cn": "寻宝日藏宝图",
+      "name_en": "CharSkyKidPropChallengeTreasure",
+      "internal_name": "CharSkyKid_Prop_ChallengeTreasure",
+      "icon": "UiMenuXTreasure",
+      "mesh": "Prop_Backpack",
+      "season": ""
+    },
+    {
+      "id": 2906865010,
+      "name_cn": "月光中秋节月琴",
+      "name_en": "CharSkyKidPropMoonlightLute",
+      "internal_name": "CharSkyKid_Prop_MoonlightLute",
+      "icon": "UiOutfitPropMoonlightLute",
+      "mesh": "Prop_MoonlightLute",
+      "season": "_moonlight_26"
+    },
+    {
+      "id": 3005219648,
+      "name_cn": "月光中秋节莲花坐垫软垫",
+      "name_en": "CharSkyKidPropMoonlightLotusCushion",
+      "internal_name": "CharSkyKid_Prop_MoonlightLotusCushion",
+      "icon": "UiOutfitPropMoonlightLotusCushion",
+      "mesh": "Prop_MoonlightLotusCushion",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 2199859636,
+      "name_cn": "月光中秋节壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralButterfly01",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Butterfly01",
+      "icon": "UiOutfitPropMoonlightMuralButterfly01",
+      "mesh": "Prop_MoonlightMural_Butterfly01",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 296544696,
+      "name_cn": "月光中秋节壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralStar04",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Star04",
+      "icon": "UiOutfitPropMoonlightMuralStar04",
+      "mesh": "Prop_MoonlightMural_Star04",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 413988029,
+      "name_cn": "月光中秋节壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralStar03",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Star03",
+      "icon": "UiOutfitPropMoonlightMuralStar03",
+      "mesh": "Prop_MoonlightMural_Star03",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 397210410,
+      "name_cn": "月光中秋节壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralStar02",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Star02",
+      "icon": "UiOutfitPropMoonlightMuralStar02",
+      "mesh": "Prop_MoonlightMural_Star02",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 380432791,
+      "name_cn": "月光中秋节壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralStar01",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Star01",
+      "icon": "UiOutfitPropMoonlightMuralStar01",
+      "mesh": "Prop_MoonlightMural_Star01",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 2116589682,
+      "name_cn": "月光中秋节壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralMountain03",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Mountain03",
+      "icon": "UiOutfitPropMoonlightMuralMountain03",
+      "mesh": "Prop_MoonlightMural_Mountain03",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 2133367301,
+      "name_cn": "月光中秋节壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralMountain02",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Mountain02",
+      "icon": "UiOutfitPropMoonlightMuralMountain02",
+      "mesh": "Prop_MoonlightMural_Mountain02",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 2083034444,
+      "name_cn": "月光中秋节壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralMountain01",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Mountain01",
+      "icon": "UiOutfitPropMoonlightMuralMountain01",
+      "mesh": "Prop_MoonlightMural_Mountain01",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 2112013965,
+      "name_cn": "月光中秋节壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralMoon",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Moon",
+      "icon": "UiOutfitPropMoonlightMuralMoon",
+      "mesh": "Prop_MoonlightMural_Moon",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 878482776,
+      "name_cn": "月光中秋节遥鲲壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralManta05",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Manta05",
+      "icon": "UiOutfitPropMoonlightMuralManta05",
+      "mesh": "Prop_MoonlightMural_Manta05",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 895260395,
+      "name_cn": "月光中秋节遥鲲壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralManta04",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Manta04",
+      "icon": "UiOutfitPropMoonlightMuralManta04",
+      "mesh": "Prop_MoonlightMural_Manta04",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 979148490,
+      "name_cn": "月光中秋节遥鲲壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralManta03",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Manta03",
+      "icon": "UiOutfitPropMoonlightMuralManta03",
+      "mesh": "Prop_MoonlightMural_Manta03",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 995926109,
+      "name_cn": "月光中秋节遥鲲壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralManta02",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Manta02",
+      "icon": "UiOutfitPropMoonlightMuralManta02",
+      "mesh": "Prop_MoonlightMural_Manta02",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 945593252,
+      "name_cn": "月光中秋节遥鲲壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralManta01",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Manta01",
+      "icon": "UiOutfitPropMoonlightMuralManta01",
+      "mesh": "Prop_MoonlightMural_Manta01",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 1149433595,
+      "name_cn": "月光中秋节壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralLine03",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Line03",
+      "icon": "UiOutfitPropMoonlightMuralLine03",
+      "mesh": "Prop_MoonlightMural_Line03",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 1132655976,
+      "name_cn": "月光中秋节壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralLine02",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Line02",
+      "icon": "UiOutfitPropMoonlightMuralLine02",
+      "mesh": "Prop_MoonlightMural_Line02",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 1182988833,
+      "name_cn": "月光中秋节壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralLine01",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Line01",
+      "icon": "UiOutfitPropMoonlightMuralLine01",
+      "mesh": "Prop_MoonlightMural_Line01",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 1814669523,
+      "name_cn": "月光中秋节水母壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralJellyfish03",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Jellyfish03",
+      "icon": "UiOutfitPropMoonlightMuralJellyfish03",
+      "mesh": "Prop_MoonlightMural_Jellyfish03",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 1797891904,
+      "name_cn": "月光中秋节水母壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralJellyfish02",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Jellyfish02",
+      "icon": "UiOutfitPropMoonlightMuralJellyfish02",
+      "mesh": "Prop_MoonlightMural_Jellyfish02",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 1848224761,
+      "name_cn": "月光中秋节水母壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralJellyfish01",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Jellyfish01",
+      "icon": "UiOutfitPropMoonlightMuralJellyfish01",
+      "mesh": "Prop_MoonlightMural_Jellyfish01",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 186426586,
+      "name_cn": "月光中秋节壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralHalo",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Halo",
+      "icon": "UiOutfitPropMoonlightMuralHalo",
+      "mesh": "Prop_MoonlightMural_Halo",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 907661423,
+      "name_cn": "月光中秋节壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralFly02",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Fly02",
+      "icon": "UiOutfitPropMoonlightMuralFly02",
+      "mesh": "Prop_MoonlightMural_Fly02",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 924439042,
+      "name_cn": "月光中秋节壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralFly01",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Fly01",
+      "icon": "UiOutfitPropMoonlightMuralFly01",
+      "mesh": "Prop_MoonlightMural_Fly01",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 911814663,
+      "name_cn": "月光中秋节壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralFlower04",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Flower04",
+      "icon": "UiOutfitPropMoonlightMuralFlower04",
+      "mesh": "Prop_MoonlightMural_Flower04",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 861481806,
+      "name_cn": "月光中秋节壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralFlower03",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Flower03",
+      "icon": "UiOutfitPropMoonlightMuralFlower03",
+      "mesh": "Prop_MoonlightMural_Flower03",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 878259425,
+      "name_cn": "月光中秋节壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralFlower02",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Flower02",
+      "icon": "UiOutfitPropMoonlightMuralFlower02",
+      "mesh": "Prop_MoonlightMural_Flower02",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 827926568,
+      "name_cn": "月光中秋节壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralFlower01",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Flower01",
+      "icon": "UiOutfitPropMoonlightMuralFlower01",
+      "mesh": "Prop_MoonlightMural_Flower01",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 1342609733,
+      "name_cn": "月光中秋节壁画九色鹿面具",
+      "name_en": "CharSkyKidPropMoonlightMuralDeer03",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Deer03",
+      "icon": "UiOutfitPropMoonlightMuralDeer03",
+      "mesh": "Prop_MoonlightMural_Deer03",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 1325832114,
+      "name_cn": "月光中秋节壁画九色鹿面具",
+      "name_en": "CharSkyKidPropMoonlightMuralDeer02",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Deer02",
+      "icon": "UiOutfitPropMoonlightMuralDeer02",
+      "mesh": "Prop_MoonlightMural_Deer02",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 1309054495,
+      "name_cn": "月光中秋节壁画九色鹿面具",
+      "name_en": "CharSkyKidPropMoonlightMuralDeer01",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Deer01",
+      "icon": "UiOutfitPropMoonlightMuralDeer01",
+      "mesh": "Prop_MoonlightMural_Deer01",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 2170755121,
+      "name_cn": "月光中秋节壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralCloud04",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Cloud04",
+      "icon": "UiOutfitPropMoonlightMuralCloud04",
+      "mesh": "Prop_MoonlightMural_Cloud04",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 2187532740,
+      "name_cn": "月光中秋节壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralCloud03",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Cloud03",
+      "icon": "UiOutfitPropMoonlightMuralCloud03",
+      "mesh": "Prop_MoonlightMural_Cloud03",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 2204310359,
+      "name_cn": "月光中秋节壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralCloud02",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Cloud02",
+      "icon": "UiOutfitPropMoonlightMuralCloud02",
+      "mesh": "Prop_MoonlightMural_Cloud02",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 2221087978,
+      "name_cn": "月光中秋节壁画",
+      "name_en": "CharSkyKidPropMoonlightMuralCloud01",
+      "internal_name": "CharSkyKid_Prop_MoonlightMural_Cloud01",
+      "icon": "UiOutfitPropMoonlightMuralCloud01",
+      "mesh": "Prop_MoonlightMural_Cloud01",
+      "season": "moonlight_26"
+    },
+    {
+      "id": 1312009238,
+      "name_cn": "美西螈背饰",
+      "name_en": "CharSkyKidPropMCAxolotl",
+      "internal_name": "CharSkyKid_Prop_MCAxolotl",
+      "icon": "UiOutfitPropMCAxolotl",
+      "mesh": "Prop_MCAxolotl",
+      "season": "minecraft"
     }
   ],
   "wing": [
@@ -9605,7 +12890,7 @@
     },
     {
       "id": 3664427114,
-      "name_cn": "青色镶边斗篷",
+      "name_cn": "青色二级镶边斗篷",
       "name_en": "CharSkyKidWingClassicTwoTeal",
       "internal_name": "CharSkyKid_Wing_ClassicTwo_Teal",
       "icon": "UiOutfitCapeTrim",
@@ -10622,7 +13907,7 @@
     },
     {
       "id": 4267976544,
-      "name_cn": "粉色镶边斗篷",
+      "name_cn": "粉色二级镶边斗篷",
       "name_en": "",
       "internal_name": "",
       "icon": "",
@@ -10631,7 +13916,7 @@
     },
     {
       "id": 4247134782,
-      "name_cn": "紫色镶边斗篷",
+      "name_cn": "紫色二级镶边斗篷",
       "name_en": "",
       "internal_name": "",
       "icon": "",
@@ -10649,7 +13934,7 @@
     },
     {
       "id": 4001331221,
-      "name_cn": "蓝色镶边斗篷",
+      "name_cn": "蓝色二级镶边斗篷",
       "name_en": "",
       "internal_name": "",
       "icon": "",
@@ -10768,7 +14053,7 @@
       "id": 2683191126,
       "name_cn": "必胜客披萨斗篷",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Wing_Pizzahut",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -10786,7 +14071,7 @@
       "id": 2635190542,
       "name_cn": "粽叶斗篷",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Wing_Dragonboat_01",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -10811,7 +14096,7 @@
     },
     {
       "id": 2457259628,
-      "name_cn": "黄色镶边斗篷",
+      "name_cn": "黄色二级镶边斗篷",
       "name_en": "",
       "internal_name": "",
       "icon": "",
@@ -10849,7 +14134,7 @@
       "id": 2008076802,
       "name_cn": "肯德基斗篷",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Wing_KFCGrandpa",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -10912,7 +14197,7 @@
       "id": 1619908199,
       "name_cn": "红底女巫斗",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Wing_WerewolfWitch",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -10921,14 +14206,14 @@
       "id": 1607574529,
       "name_cn": "躲猫猫金穗披肩斗",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Wing_MageCloak",
       "icon": "",
       "mesh": "",
       "season": ""
     },
     {
       "id": 1589470987,
-      "name_cn": "红色镶边斗篷",
+      "name_cn": "红色二级镶边斗篷",
       "name_en": "",
       "internal_name": "",
       "icon": "",
@@ -10964,7 +14249,7 @@
     },
     {
       "id": 1428342959,
-      "name_cn": "黑色镶边斗篷",
+      "name_cn": "黑色二级镶边斗篷",
       "name_en": "",
       "internal_name": "",
       "icon": "",
@@ -11047,7 +14332,7 @@
       "id": 1057666324,
       "name_cn": "绘梦节青衫斗篷",
       "name_en": "",
-      "internal_name": "",
+      "internal_name": "CharSkyKid_Wing_Design01",
       "icon": "",
       "mesh": "",
       "season": ""
@@ -11063,7 +14348,7 @@
     },
     {
       "id": 928886892,
-      "name_cn": "绿色镶边斗篷",
+      "name_cn": "绿色二级镶边斗篷",
       "name_en": "",
       "internal_name": "",
       "icon": "",
@@ -11144,7 +14429,7 @@
     },
     {
       "id": 338030121,
-      "name_cn": "白色镶边斗篷",
+      "name_cn": "白色二级镶边斗篷",
       "name_en": "",
       "internal_name": "",
       "icon": "",
@@ -11186,6 +14471,168 @@
       "icon": "",
       "mesh": "",
       "season": ""
+    },
+    {
+      "id": 1572254977,
+      "name_cn": "初始二级镶边斗篷",
+      "name_en": "CharSkyKidWingClassicTwoDefault",
+      "internal_name": "CharSkyKid_Wing_ClassicTwo_Default",
+      "icon": "UiOutfitCapeTrim",
+      "mesh": "Wing_ClassicTrim",
+      "season": ""
+    },
+    {
+      "id": 2538528582,
+      "name_cn": "橙色二级镶边斗篷",
+      "name_en": "CharSkyKidWingClassicTwoOrange",
+      "internal_name": "CharSkyKid_Wing_ClassicTwo_Orange",
+      "icon": "UiOutfitCapeTrim",
+      "mesh": "Wing_ClassicTrim",
+      "season": ""
+    },
+    {
+      "id": 3821532566,
+      "name_cn": "经典菱纹点缀斗篷",
+      "name_en": "CharSkyKidWingClassicDiamonds",
+      "internal_name": "CharSkyKid_Wing_ClassicDiamonds",
+      "icon": "UiOutfitCapeClassicDiamonds",
+      "mesh": "Wing_ClassicDiamonds",
+      "season": "test"
+    },
+    {
+      "id": 3507079841,
+      "name_cn": "梵高季星夜星云斗篷",
+      "name_en": "CharSkyKidWingAP31Starry",
+      "internal_name": "CharSkyKid_Wing_AP31Starry",
+      "icon": "UiOutfitCapeAP31Starry",
+      "mesh": "Wing_AP31Starry",
+      "season": "season_31"
+    },
+    {
+      "id": 992040684,
+      "name_cn": "梵高季落瓣杏花斗篷",
+      "name_en": "CharSkyKidWingAP31AlmondBlossom",
+      "internal_name": "CharSkyKid_Wing_AP31AlmondBlossom",
+      "icon": "UiOutfitCapeAP31AlmondBlossom",
+      "mesh": "Wing_AP31AlmondBlossom",
+      "season": "season_31"
+    },
+    {
+      "id": 2843350282,
+      "name_cn": "梵高季信使邮差披风",
+      "name_en": "CharSkyKidWingAP31Postman",
+      "internal_name": "CharSkyKid_Wing_AP31Postman",
+      "icon": "UiOutfitCapeAP31Postman",
+      "mesh": "Wing_AP31Postman",
+      "season": "season_31"
+    },
+    {
+      "id": 3717712495,
+      "name_cn": "梵高季麦浪披风",
+      "name_en": "CharSkyKidWingAP31Wheat",
+      "internal_name": "CharSkyKid_Wing_AP31Wheat",
+      "icon": "UiOutfitCapeAP31Wheat",
+      "mesh": "Wing_AP31Wheat",
+      "season": "season_31"
+    },
+    {
+      "id": 4161251844,
+      "name_cn": "梵高季麦草编织斗篷",
+      "name_en": "CharSkyKidWingAP31StrawHat",
+      "internal_name": "CharSkyKid_Wing_AP31StrawHat",
+      "icon": "UiOutfitCapeAP31StrawHat",
+      "mesh": "Wing_AP31StrawHat",
+      "season": "season_31"
+    },
+    {
+      "id": 1464666850,
+      "name_cn": "梵高季轻纱透光披肩",
+      "name_en": "CharSkyKidWingAP31SheerShawl",
+      "internal_name": "CharSkyKid_Wing_AP31SheerShawl",
+      "icon": "UiOutfitCapeAP31SheerShawl",
+      "mesh": "Wing_AP31SheerShawl",
+      "season": "season_31"
+    },
+    {
+      "id": 2662727052,
+      "name_cn": "梵高季画家绯红短斗",
+      "name_en": "CharSkyKidWingAP31RedCape",
+      "internal_name": "CharSkyKid_Wing_AP31RedCape",
+      "icon": "UiOutfitCapeAP31RedCape",
+      "mesh": "Wing_AP31RedCape",
+      "season": "season_31"
+    },
+    {
+      "id": 3505106371,
+      "name_cn": "TGC蓝底夜行蝙蝠斗篷",
+      "name_en": "CharSkyKidWingClassicOneTGCBlueBat",
+      "internal_name": "CharSkyKid_Wing_ClassicOne_TGCBlueBat",
+      "icon": "UiOutfitCapeBat",
+      "mesh": "Wing_MischiefBat",
+      "season": "mischief_24"
+    },
+    {
+      "id": 4236701988,
+      "name_cn": "暮土泥沼螃蟹斗篷",
+      "name_en": "CharSkyKidWingClassicOneCrab",
+      "internal_name": "CharSkyKid_Wing_ClassicOne_Crab",
+      "icon": "UiOutfitCapeCrab",
+      "mesh": "Wing_Classic",
+      "season": "mischief_23"
+    },
+    {
+      "id": 692626208,
+      "name_cn": "自然日瀑布斗篷",
+      "name_en": "CharSkyKidWingNatureWaterfall",
+      "internal_name": "CharSkyKid_Wing_NatureWaterfall",
+      "icon": "UiOutfitCapeNatureWaterfall",
+      "mesh": "Wing_NatureWaterfall",
+      "season": "nature_26"
+    },
+    {
+      "id": 320385458,
+      "name_cn": "任天堂NS红斗篷",
+      "name_en": "CharSkyKidWingSwitchRed01",
+      "internal_name": "CharSkyKid_Wing_SwitchRed_01",
+      "icon": "UiOutfitCapeSwitchRed",
+      "mesh": "Wing_Switch",
+      "season": ""
+    },
+    {
+      "id": 496297629,
+      "name_cn": "任天堂NS蓝斗篷",
+      "name_en": "CharSkyKidWingSwitchBlue01",
+      "internal_name": "CharSkyKid_Wing_SwitchBlue_01",
+      "icon": "UiOutfitCapeSwitchBlue",
+      "mesh": "Wing_Switch",
+      "season": ""
+    },
+    {
+      "id": 1553660885,
+      "name_cn": "流光溢彩斗篷",
+      "name_en": "CharSkyKidWingFlow",
+      "internal_name": "CharSkyKid_Wing_Flow",
+      "icon": "UiOutfitCapeFlow",
+      "mesh": "Wing_Flow",
+      "season": ""
+    },
+    {
+      "id": 143015909,
+      "name_cn": "夜幕长者斗篷",
+      "name_en": "CharSkyKidWingMaskRampEffects",
+      "internal_name": "CharSkyKid_Wing_MaskRampEffects",
+      "icon": "UiOutfitCapeAP27NightElder",
+      "mesh": "Wing_MaskRampEffects",
+      "season": "season_27"
+    },
+    {
+      "id": 2789095970,
+      "name_cn": "美西螈斗篷",
+      "name_en": "CharSkyKidWingCapeMC",
+      "internal_name": "CharSkyKid_Wing_CapeMC",
+      "icon": "UiOutfitWingCapeMC",
+      "mesh": "Wing_CapeMC",
+      "season": "minecraft"
     }
   ]
 }
