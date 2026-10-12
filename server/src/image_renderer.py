@@ -1,4 +1,4 @@
-﻿# 本文件负责组装画布并输出预览 data URI 或最终 JPEG 图片。
+# 本文件负责组装画布并输出预览 data URI 或最终 JPEG 图片。
 from __future__ import annotations
 
 import base64
@@ -68,28 +68,46 @@ def _draw_logo(canvas: Image.Image, params: RenderParams) -> None:
 
 
 def _draw_header(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
-    """📝 绘制标题和用户名。"""
+    """📝 绘制标题和双行用户名（左移对齐，上方 @VincentZyu，下方 @青柠）。"""
     p = params.panel
     title = truncate_text(params.title.text, 10)
-    title_x = params.title.x if params.title.x is not None else p.x + int(p.width * 0.05)
+    title_x = params.title.x if params.title.x is not None else p.x + 40
     title_y = params.title.y if params.title.y is not None else p.y + int(p.height * 0.05)
     title_font = get_font(params.title.font, params.title.size)
     draw.text((title_x, title_y), title, font=title_font, fill=parse_color(params.title.color))
     bbox = draw.textbbox((title_x, title_y), title, font=title_font)
 
-    user = "@" + truncate_text(params.user.text, 10) if params.user.text else ""
-    if not user:
-        return
+    author_text = "@" + truncate_text(params.author.text, 20) if params.author.text else ""
+    user_text = "@" + truncate_text(params.user.text, 20) if params.user.text else ""
     user_font = get_font(params.user.font or params.title.font, params.user.size)
-    user_x = params.user.x if params.user.x is not None else bbox[2] + int(params.user.size * 1.5)
-    user_y = params.user.y if params.user.y is not None else title_y + max(0, params.title.size - params.user.size)
-    draw.text((user_x, user_y), user, font=user_font, fill=parse_color(params.user.color, gray(90)))
+    author_font = get_font(params.author.font or params.title.font, params.author.size)
+    name_x = bbox[2] + int(params.user.size * 1.5)
+
+    line_gap = 8
+    if author_text and user_text:
+        total_h = params.author.size + line_gap + params.user.size
+        base_y = title_y + (params.title.size - total_h) // 2
+
+        ax = params.author.x if params.author.x is not None else name_x
+        ay = params.author.y if params.author.y is not None else base_y
+        draw.text((ax, ay), author_text, font=author_font, fill=parse_color(params.author.color, gray(90)))
+
+        ux = params.user.x if params.user.x is not None else name_x
+        uy = params.user.y if params.user.y is not None else ay + params.author.size + line_gap
+        draw.text((ux, uy), user_text, font=user_font, fill=parse_color(params.user.color, gray(90)))
+    elif author_text or user_text:
+        single_text = author_text or user_text
+        single_spec = params.author if author_text else params.user
+        single_font = author_font if author_text else user_font
+        sx = single_spec.x if single_spec.x is not None else name_x
+        sy = single_spec.y if single_spec.y is not None else title_y + max(0, params.title.size - single_spec.size)
+        draw.text((sx, sy), single_text, font=single_font, fill=parse_color(single_spec.color, gray(90)))
 
 
 def _draw_metrics(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
-    """📏 绘制当前身高、体型值和身高范围等数值。"""
+    """📏 绘制当前身高（左移）、体型值和身高范围等数值（微微下移）。"""
     p = params.panel
-    current_x = params.current_height.x if params.current_height.x is not None else p.x + int(p.width * 0.08)
+    current_x = params.current_height.x if params.current_height.x is not None else p.x + 40
     current_y = params.current_height.y if params.current_height.y is not None else p.y + int(p.height * 0.28)
     draw_text_pair(
         draw,
@@ -112,9 +130,9 @@ def _draw_metrics(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
         (params.min_height_label, params.min_height),
         (params.max_height_label, params.max_height),
     ]
-    start_x = p.x + int(p.width * 0.08)
-    start_y = p.y + int(p.height * 0.66)
-    gap = max(210, int(p.width * 0.18))
+    start_x = p.x + 40
+    start_y = p.y + int(p.height * 0.70)
+    gap = max(190, int(p.width * 0.14))
     for index, (label, value) in enumerate(metrics):
         x = value.x if value.x is not None else start_x + index * gap
         y = value.y if value.y is not None else start_y
@@ -126,7 +144,7 @@ def _draw_metrics(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
 
 
 def _draw_selected(canvas: Image.Image, draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
-    """🌟 绘制底部 selected 展示图和分割线。"""
+    """🌟 绘制底部 selected 展示图和分割线（左移且微微下移）。"""
     p = params.panel
     image1 = load_selected(params.selected.image1)
     image2 = load_selected(params.selected.image2)
@@ -136,8 +154,8 @@ def _draw_selected(canvas: Image.Image, draw: ImageDraw.ImageDraw, params: Rende
         max_h = int(p.height * 0.22)
         ratio = min(max_w / image1.width, max_h / image1.height, 1.0)
         size = (max(1, int(image1.width * ratio)), max(1, int(image1.height * ratio)))
-        x = params.selected.image1_x if params.selected.image1_x is not None else p.x + int(p.width * 0.08)
-        y = params.selected.image1_y if params.selected.image1_y is not None else p.y + p.height - size[1] - 80
+        x = params.selected.image1_x if params.selected.image1_x is not None else p.x + 40
+        y = params.selected.image1_y if params.selected.image1_y is not None else p.y + p.height - size[1] - 45
         paste_rgba(canvas, image1, (x, y), size)
         image1_box = (x, y, x + size[0], y + size[1])
 
@@ -158,23 +176,26 @@ def _draw_selected(canvas: Image.Image, draw: ImageDraw.ImageDraw, params: Rende
         x = params.selected.image2_x
         y = params.selected.image2_y
         if x is None:
-            x = (image1_box[2] + 95) if image1_box else p.x + int(p.width * 0.28)
+            x = (image1_box[2] + 85) if image1_box else p.x + 260
         if y is None:
-            y = image1_box[1] + (image1_box[3] - image1_box[1] - size[1]) // 2 if image1_box else p.y + p.height - size[1] - 80
+            y = image1_box[1] + (image1_box[3] - image1_box[1] - size[1]) // 2 if image1_box else p.y + p.height - size[1] - 45
         paste_rgba(canvas, image2, (x, y), size)
 
 
 def _draw_cosmetics(canvas: Image.Image, params: RenderParams) -> None:
-    """🧢 按网格布局绘制所有装扮卡片。"""
+    """🧢 按网格布局绘制所有装扮卡片（四向扩张：下 > 左 > 上 > 右）。"""
     if not params.cosmetics:
         return
     p = params.panel
     ordered = sorted(params.cosmetics.values(), key=lambda item: item.order if item.order is not None else 999)
     cols = 5
-    spacing_x = 185
-    spacing_y = 205
-    start_x = p.x + p.width - cols * spacing_x - 35
-    start_y = p.y + int(p.height * 0.24)
+    spacing_x = 230
+    spacing_y = 304
+    card_half_w = 106
+    card_half_h = 143
+    margin_right = 35
+    start_x = p.x + p.width - margin_right - card_half_w - (cols - 1) * spacing_x
+    start_y = p.y + 30 + card_half_h
     for index, spec in enumerate(ordered):
         row = index // cols
         col = index % cols

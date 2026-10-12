@@ -1,4 +1,4 @@
-﻿# 本文件负责把 URL 查询参数解析成渲染所需的数据结构。
+# 本文件负责把 URL 查询参数解析成渲染所需的数据结构。
 from __future__ import annotations
 
 from starlette.datastructures import QueryParams
@@ -81,7 +81,7 @@ def _cosmetics(query: QueryParams) -> dict[str, CosmeticSpec]:
         if not has_any:
             continue
         size = cfg("style", "item_size", 150)
-        label_size = cfg("style", "item_label_size", 24)
+        label_size = cfg("style", "item_label_size", 19)
         result[item] = CosmeticSpec(
             item=item,
             name=name,
@@ -110,10 +110,10 @@ def parse_params(query: QueryParams) -> RenderParams:
     """🧭 把 URL query 统一解析成渲染参数对象。"""
     width = _int(query, "bg_x", cfg("render", "width", 1920), 1, 3840) or 1920
     height = _int(query, "bg_y", cfg("render", "height", 1080), 1, 2160) or 1080
-    panel_x = _int(query, "x", cfg("render", "panel_x", 125), 0, width - 1) or 0
-    panel_y = _int(query, "y", cfg("render", "panel_y", 85), 0, height - 1) or 0
-    panel_width = _int(query, "w", cfg("render", "panel_width", 1670), 1, width) or 1
-    panel_height = _int(query, "h", cfg("render", "panel_height", 900), 1, height) or 1
+    panel_x = _int(query, "x", cfg("render", "panel_x", 110), 0, width - 1) or 0
+    panel_y = _int(query, "y", cfg("render", "panel_y", 60), 0, height - 1) or 0
+    panel_width = _int(query, "w", cfg("render", "panel_width", 1740), 1, width) or 1
+    panel_height = _int(query, "h", cfg("render", "panel_height", 940), 1, height) or 1
     panel_width = min(panel_width, width - panel_x)
     panel_height = min(panel_height, height - panel_y)
 
@@ -161,6 +161,14 @@ def parse_params(query: QueryParams) -> RenderParams:
             color=_raw(query, "title_color", "(255,255,255)"),
             x=_int(query, "title_x", None),
             y=_int(query, "title_y", None),
+        ),
+        author=TextSpec(
+            text=_raw(query, "author_name", cfg("brand", "author_name", "VincentZyu")),
+            font=_raw(query, "author_font", None),
+            size=_int(query, "author_size", cfg("style", "user_size", 24), 8, 200) or 24,
+            color=_raw(query, "author_color", None),
+            x=_int(query, "author_x", None),
+            y=_int(query, "author_y", None),
         ),
         user=TextSpec(
             text=_raw(query, "user_name", cfg("brand", "user_name", "青柠")),

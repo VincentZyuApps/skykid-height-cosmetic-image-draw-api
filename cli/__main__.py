@@ -5,7 +5,7 @@ CLI 工具主入口
 from __future__ import annotations
 import argparse
 import sys
-from cli.commands import scan, diff, sync
+from cli.commands import scan, diff, sync, clean_icons
 
 
 def main() -> int:
@@ -18,6 +18,7 @@ def main() -> int:
     scan.register_subcommand(subparsers)
     diff.register_subcommand(subparsers)
     sync.register_subcommand(subparsers)
+    clean_icons.register_subcommand(subparsers)
 
     args = parser.parse_args()
     if hasattr(args, "handler"):

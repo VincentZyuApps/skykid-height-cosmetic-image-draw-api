@@ -1,4 +1,4 @@
-﻿# 本文件负责绘制装扮、文字组合、分割线和图片贴入逻辑。
+# 本文件负责绘制装扮、文字组合、分割线和图片贴入逻辑。
 from __future__ import annotations
 
 import math
@@ -69,43 +69,93 @@ def draw_gradient_line(draw: ImageDraw.ImageDraw, x: int, y_start: int, y_end: i
 
 
 def draw_cosmetic(base: Image.Image, spec: CosmeticSpec, auto_x: int, auto_y: int, user_gray: int, title_font: str | None) -> None:
-    """🧢 绘制单个装扮图标、背景框和文字标签。"""
+    """🧢 绘制单个装扮卡片（双层圆角矩形：外层卡片、顶部【分类】、内层深色框+图标、底部装扮名）。"""
     center_x = spec.x if spec.x is not None else auto_x
     center_y = spec.y if spec.y is not None else auto_y
     image = load_cosmetic(spec.item, spec.name) or load_no_image()
     if image is None:
         return
 
-    bg_x = spec.bg_x if spec.bg_x is not None else center_x - spec.bg_width // 2
-    bg_y = spec.bg_y if spec.bg_y is not None else center_y - spec.bg_height // 2
     draw = ImageDraw.Draw(base)
-    color_value = max(0, min(255, int(spec.bg_opacity * 255 / 100)))
-    bg_color = (color_value, color_value, color_value, 180)
-    box = [bg_x, bg_y, bg_x + spec.bg_width, bg_y + spec.bg_height]
-    if spec.bg_square:
-        draw.rectangle(box, fill=bg_color)
-    else:
-        draw.rounded_rectangle(box, radius=spec.bg_radius, fill=bg_color)
 
-    img_x = center_x - spec.width // 2
-    img_y = center_y - spec.height // 2
-    paste_rgba(base, image, (img_x, img_y), (spec.width, spec.height))
+    # 1. 后面一个更大的圆角矩形（外面的灰色变得比现在更浅，透亮通透）
+    outer_w = 212
+    outer_h = 286
+    outer_r = 18
+    card_x = center_x - outer_w // 2
+    card_y = center_y - outer_h // 2
+    outer_alpha = max(15, min(120, int(spec.bg_opacity * 255 / 100 * 0.9)))
+    outer_color = (165, 165, 165, outer_alpha)
+    draw.rounded_rectangle([card_x, card_y, card_x + outer_w, card_y + outer_h], radius=outer_r, fill=outer_color)
 
-    label = spec.label or ITEM_LABELS.get(spec.item, spec.item)
-    if spec.label_full_name:
-        label = _full_cosmetic_label(label, spec.item, spec.name)
-    label = truncate_text(label, 24)
-    font = get_font(spec.label_font or title_font, spec.label_size)
-    label_color = parse_color(spec.label_color, gray(user_gray))
-    if spec.label_x is None or spec.label_y is None:
-        bbox = draw.textbbox((0, 0), label, font=font)
-        text_width = bbox[2] - bbox[0]
-        text_x = img_x + (spec.width - text_width) // 2
-        text_y = img_y + spec.height + 8
+    # 2. 顶部【分类】文本（字号进一步增大到 27px，粗全角方括号，高亮醒目）
+    raw_label = spec.label or ITEM_LABELS.get(spec.item, spec.item)
+    category_text = f"【{raw_label}】"
+    category_size = 27
+    cat_font = get_font(spec.label_font or title_font, category_size)
+    cat_color = parse_color(spec.label_color, (245, 245, 245))
+    cat_bbox = draw.textbbox((0, 0), category_text, font=cat_font)
+    cat_w = cat_bbox[2] - cat_bbox[0]
+    cat_x = center_x - cat_w // 2
+    cat_y = card_y + 8
+    draw.text((cat_x, cat_y), category_text, font=cat_font, fill=cat_color)
+
+    # 3. 内层圆角矩形（里面的颜色变成原来外面的更浅的灰色，柔和衬托图标）+ 图标
+    inner_w = 180
+    inner_h = 172
+    inner_r = 16
+    inner_x = center_x - inner_w // 2
+    inner_y = card_y + 44
+    inner_alpha = max(20, min(160, int(spec.bg_opacity * 255 / 100 * 1.2)))
+    inner_color = (70, 70, 70, inner_alpha)
+    draw.rounded_rectangle([inner_x, inner_y, inner_x + inner_w, inner_y + inner_h], radius=inner_r, fill=inner_color)
+
+    icon_w = min(spec.width, 160)
+    icon_h = min(spec.height, 160)
+    icon_x = center_x - icon_w // 2
+    icon_y = inner_y + (inner_h - icon_h) // 2
+    paste_rgba(base, image, (icon_x, icon_y), (icon_w, icon_h))
+
+    # 4. 底部装扮名称（8字及以内单行完整显示；超长时第一行最多显示 7 个字，第 8 个字起显示在第二行）
+    name_text = _cosmetic_specific_name(spec.item, spec.name)
+    name_base_size = max(23, spec.label_size or 23) if (spec.label_size and spec.label_size not in (19, 24)) else 23
+    name_font = get_font(spec.label_font or title_font, name_base_size)
+    max_name_w = outer_w - 20
+    bottom_area_h = outer_h - (inner_y - card_y + inner_h)
+
+    single_bbox = draw.textbbox((0, 0), name_text, font=name_font)
+    single_w = single_bbox[2] - single_bbox[0]
+    single_h = single_bbox[3] - single_bbox[1]
+
+    if len(name_text) <= 8 and single_w <= max_name_w:
+        # 8 个字及以内单行放得下（如“周年庆笔记本电脑”、“连体紧身衣（橘）”）：单行大字居中展示，不拆行
+        name_x = spec.label_x if spec.label_x is not None else (center_x - single_w // 2)
+        name_y = spec.label_y if spec.label_y is not None else (inner_y + inner_h + max(4, (bottom_area_h - single_h) // 2))
+        draw.text((name_x, name_y), name_text, font=name_font, fill=(255, 255, 255))
     else:
-        text_x = spec.label_x
-        text_y = spec.label_y
-    draw.text((text_x, text_y), label, font=font, fill=label_color)
+        # 超过 8 个字或超宽：第一行最多显示 7 个字，第 8 个字起在第二行展示
+        line1 = name_text[:7]
+        line2 = name_text[7:]
+        if len(line2) == 1 and line2 in "）)]}":
+            line1 = name_text[:6]
+            line2 = name_text[6:]
+        line_base_size = 21
+        l_font = get_font(spec.label_font or title_font, line_base_size)
+        f1 = fit_font(draw, line1, l_font, max_name_w)
+        f2 = fit_font(draw, line2, l_font, max_name_w)
+        chosen_size = min(getattr(f1, "size", line_base_size), getattr(f2, "size", line_base_size))
+        line_font = get_font(spec.label_font or title_font, chosen_size)
+        b1 = draw.textbbox((0, 0), line1, font=line_font)
+        b2 = draw.textbbox((0, 0), line2, font=line_font)
+        h1 = b1[3] - b1[1]
+        h2 = b2[3] - b2[1]
+        line_gap = 4
+        total_h = h1 + line_gap + h2
+        start_ly = inner_y + inner_h + max(2, (bottom_area_h - total_h) // 2)
+        w1 = b1[2] - b1[0]
+        w2 = b2[2] - b2[0]
+        draw.text((center_x - w1 // 2, start_ly), line1, font=line_font, fill=(255, 255, 255))
+        draw.text((center_x - w2 // 2, start_ly + h1 + line_gap), line2, font=line_font, fill=(255, 255, 255))
 
 
 def _full_cosmetic_label(label: str, item: str, name: str | None) -> str:

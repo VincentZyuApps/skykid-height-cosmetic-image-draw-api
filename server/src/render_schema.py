@@ -74,7 +74,7 @@ class CosmeticSpec:
     bg_height: int = 160
     label: str | None = None
     label_color: str | None = None
-    label_size: int = 24
+    label_size: int = 19
     label_font: str | None = None
     label_full_name: bool = False
     label_x: int | None = None
@@ -90,6 +90,7 @@ class RenderParams:
     panel: Rect
     logo: LogoSpec
     title: TextSpec
+    author: TextSpec
     user: TextSpec
     current_height: TextSpec
     current_height_label: TextSpec

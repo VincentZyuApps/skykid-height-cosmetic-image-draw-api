@@ -1,4 +1,4 @@
-﻿# 本文件负责加载背景、Logo、装扮图片和装扮 JSON 数据。
+# 本文件负责加载背景、Logo、装扮图片和装扮 JSON 数据。
 from __future__ import annotations
 
 import json
@@ -184,15 +184,27 @@ def resolve_outfit_entry(item: str, value: str | None) -> dict[str, Any] | None:
     return None
 
 
-def _match_cosmetic_image_by_id(item: str, outfit_id: str) -> Path | None:
-    """🖼️ 在合并后的图片目录中按 ID 前缀查找图片。"""
+def _match_cosmetic_image_by_id(item: str, outfit_id: str, preferred_name: str | None = None) -> Path | None:
+    """🖼️ 在合并后的图片目录中按 ID 前缀查找图片，优先匹配官方正名与非待标图片。"""
     folder = COSMETIC_IMAGE_DIR / item
     if not folder.exists():
         return None
-    for path in sorted(folder.glob(f"{outfit_id}_*"), key=lambda item: item.name.lower()):
-        if path.is_file() and path.suffix.lower() in IMAGE_EXTENSIONS:
-            return path
-    return None
+    candidates = [
+        path for path in folder.glob(f"{outfit_id}_*")
+        if path.is_file() and path.suffix.lower() in IMAGE_EXTENSIONS
+    ]
+    if not candidates:
+        return None
+    # 1. 优先匹配包含 preferred_name（且不含【待标】）的文件
+    if preferred_name and preferred_name != "【待标】":
+        for path in candidates:
+            if preferred_name in path.name and "【待标】" not in path.name:
+                return path
+    # 2. 排除任何包含【待标】的文件
+    formal_candidates = [p for p in candidates if "【待标】" not in p.name]
+    if formal_candidates:
+        return sorted(formal_candidates, key=lambda item: item.name.lower())[0]
+    return sorted(candidates, key=lambda item: item.name.lower())[0]
 
 
 def _match_cosmetic_image(item: str, value: str) -> Path | None:
@@ -206,7 +218,11 @@ def _match_cosmetic_image(item: str, value: str) -> Path | None:
 
     entry = resolve_outfit_entry(item, wanted)
     if entry is not None:
-        path = _match_cosmetic_image_by_id(item, str(entry.get("id", "")).strip())
+        path = _match_cosmetic_image_by_id(
+            item,
+            str(entry.get("id", "")).strip(),
+            str(entry.get("name_cn", "")).strip(),
+        )
         if path is not None:
             return path
 

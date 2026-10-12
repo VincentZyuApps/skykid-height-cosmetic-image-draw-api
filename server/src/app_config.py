@@ -53,10 +53,10 @@ DEFAULT_CONFIG: dict[str, Any] = {
     "render": {
         "width": 1920,
         "height": 1080,
-        "panel_x": 125,
-        "panel_y": 85,
-        "panel_width": 1670,
-        "panel_height": 900,
+        "panel_x": 110,
+        "panel_y": 60,
+        "panel_width": 1740,
+        "panel_height": 940,
         "panel_radius": 60,
         "panel_opacity": 40,
         "blur_radius": 30,
@@ -68,6 +68,7 @@ DEFAULT_CONFIG: dict[str, Any] = {
         "logo_height": 120,
         "logo_offset": 50,
         "title": "光崽档案",
+        "author_name": "VincentZyu",
         "user_name": "青柠",
     },
     "selected": {
@@ -82,7 +83,7 @@ DEFAULT_CONFIG: dict[str, Any] = {
         "current_height_size": 120,
         "label_size": 30,
         "item_size": 150,
-        "item_label_size": 24,
+        "item_label_size": 19,
     },
 }
 
