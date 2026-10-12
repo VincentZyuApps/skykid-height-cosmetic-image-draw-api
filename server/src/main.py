@@ -1,14 +1,14 @@
-﻿# 本文件负责创建 FastAPI 应用、注册路由并串联参数解析和图片渲染。
+# 本文件负责创建 FastAPI 应用、注册路由并串联参数解析和图片渲染。
 from __future__ import annotations
 
 from time import perf_counter
 
 from fastapi import FastAPI, Request
-from fastapi.responses import FileResponse, HTMLResponse, PlainTextResponse, Response
+from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, PlainTextResponse, Response
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from .asset_store import list_fonts, random_background
+from .asset_store import list_fonts, outfit_name, random_background
 from .app_logging import configure_logging, logger, serialize_for_log
 from .app_config import BACKGROUND_DIR, CONFIG, FONT_DIR, ITEM_LABELS, ITEM_NAMES, STATIC_DIR, TEMPLATES_DIR
 from .api_docs import param_docs
@@ -122,6 +122,29 @@ def image_background(request: Request):
     if not name:
         return PlainTextResponse("没有找到背景图片", status_code=404)
     return FileResponse(str(BACKGROUND_DIR / name))
+
+
+@app.post("/api/v1/resolve-outfits", summary="批量解析装扮ID为中文名称")
+async def resolve_outfits_endpoint(request: Request):
+    """🏷️ 批量解析装扮 ID，返回装扮中文名称字典。"""
+    try:
+        body = await request.json()
+    except Exception:
+        return JSONResponse({"code": 400, "message": "请求体必须为合法 JSON", "data": {}}, status_code=400)
+
+    items = body.get("items") if isinstance(body, dict) else None
+    if not isinstance(items, dict):
+        return JSONResponse({"code": 400, "message": "items 必须为字典对象", "data": {}}, status_code=400)
+
+    resolved: dict[str, str | None] = {}
+    for item_key, raw_val in items.items():
+        if raw_val is None or str(raw_val).strip() == "":
+            resolved[str(item_key)] = None
+            continue
+        cn_name = outfit_name(str(item_key), str(raw_val))
+        resolved[str(item_key)] = cn_name
+
+    return JSONResponse({"code": 200, "message": "ok", "data": resolved})
 
 
 def _doc_context(request: Request) -> dict:
