@@ -36,7 +36,7 @@ ITEM_LABELS = {
     "feet": "脚部",
     "hair": "头发",
     "hat": "帽子",
-    "horn": "角",
+    "horn": "角饰",
     "mask": "面具",
     "neck": "颈部",
     "prop": "道具",
