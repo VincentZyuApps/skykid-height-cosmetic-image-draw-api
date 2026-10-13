@@ -306,13 +306,32 @@ def get_cosmetic_image(item: str, outfit_id: str | None) -> Image.Image:
 
 @lru_cache(maxsize=2048)
 def render_cosmetic_thumbnail_bytes(item: str, outfit_id: str | None, size_name: str = "minimal") -> bytes:
-    """🖼️ 获取并缓存指定尺寸的装扮 PNG 图片字节流。"""
-    img = get_cosmetic_image(item, outfit_id)
+    """🖼️ 获取并缓存指定尺寸的装扮 PNG 图片字节流（带深灰色圆角衬底，保持 RGBA 透明度）。"""
+    img = get_cosmetic_image(item, outfit_id).convert("RGBA")
     target_size = COSMETIC_THUMBNAIL_SIZES.get(size_name.lower(), (10, 10))
-    if target_size is not None and (img.width, img.height) != target_size:
-        img = resize_and_crop(img, target_size[0], target_size[1])
+
+    if target_size is not None:
+        target_w, target_h = target_size
+        scale = 4
+        big_w, big_h = target_w * scale, target_h * scale
+        canvas = Image.new("RGBA", (big_w, big_h), (0, 0, 0, 0))
+        from PIL import ImageDraw
+        draw = ImageDraw.Draw(canvas)
+        radius = int(min(big_w, big_h) * 0.16)
+        draw.rounded_rectangle([0, 0, big_w - 1, big_h - 1], radius=radius, fill=(70, 70, 70, 230))
+
+        padding_x = int(big_w * 0.10)
+        padding_y = int(big_h * 0.10)
+        icon_w = big_w - padding_x * 2
+        icon_h = big_h - padding_y * 2
+        resized_icon = img.resize((icon_w, icon_h), Image.Resampling.LANCZOS)
+        canvas.alpha_composite(resized_icon, (padding_x, padding_y))
+
+        out_img = canvas.resize((target_w, target_h), Image.Resampling.LANCZOS)
+    else:
+        out_img = img
 
     import io
     bio = io.BytesIO()
-    img.save(bio, format="PNG", optimize=True)
+    out_img.save(bio, format="PNG", optimize=True)
     return bio.getvalue()
