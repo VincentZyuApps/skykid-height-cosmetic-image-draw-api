@@ -1,7 +1,7 @@
 [project]
 name = "skykid-height-cosmetic-image-draw-api"
-version = "0.2.2-beta.2+20261013"
-description = "Sky: Children of the Light avatar height and cosmetic drawing API suite"
+version = "0.2.3-beta.3+20261013"
+description = "🎨《光·遇》光崽档案卡全能套件：支持身高参数测量与装扮参数穿搭渲染，集成 FastAPI 绘图与解析 Server API、桌面端 GUI 🖥️，以及客户端资产解包同步 CLI 🚀"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [

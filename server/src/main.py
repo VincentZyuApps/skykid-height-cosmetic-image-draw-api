@@ -8,7 +8,7 @@ from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, PlainTex
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from .asset_store import list_fonts, outfit_name, random_background
+from .asset_store import list_fonts, outfit_name, random_background, render_cosmetic_thumbnail_bytes
 from .app_logging import configure_logging, logger, serialize_for_log
 from .app_config import BACKGROUND_DIR, CONFIG, FONT_DIR, ITEM_LABELS, ITEM_NAMES, STATIC_DIR, TEMPLATES_DIR
 from .api_docs import param_docs
@@ -145,6 +145,22 @@ async def resolve_outfits_endpoint(request: Request):
         resolved[str(item_key)] = cn_name
 
     return JSONResponse({"code": 200, "message": "ok", "data": resolved})
+
+
+@app.get(
+    "/img/cosmetic/{item}/{outfit_id}",
+    summary="获取装扮部件缩略图",
+    description="根据装扮类型（如 body/hair/mask）和装扮 ID/名称获取指定尺寸的透明底 PNG 小图标。",
+    response_description="透明底 PNG 小图标",
+)
+def image_cosmetic(item: str, outfit_id: str, size: str = "minimal"):
+    """🧢 渲染并返回装扮单品缩略图。"""
+    data = render_cosmetic_thumbnail_bytes(item, outfit_id, size)
+    return Response(
+        content=data,
+        media_type="image/png",
+        headers={"Cache-Control": "public, max-age=604800, immutable"},
+    )
 
 
 def _doc_context(request: Request) -> dict:

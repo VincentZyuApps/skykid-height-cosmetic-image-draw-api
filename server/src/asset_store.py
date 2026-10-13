@@ -260,3 +260,59 @@ def outfit_name(item: str, value: str | None) -> str | None:
     if entry is None:
         return None
     return entry.get("name_cn") or entry.get("name") or entry.get("name_en")
+
+
+COSMETIC_THUMBNAIL_SIZES: dict[str, tuple[int, int] | None] = {
+    "minimal": (10, 10),
+    "small": (36, 36),
+    "medium": (48, 48),
+    "large": (96, 96),
+    "xlarge": (192, 192),
+    "original": None,
+}
+
+
+@lru_cache(maxsize=1)
+def load_unknown_image() -> Image.Image:
+    """❓ 生成或返回未知/待标装扮的占位图（深灰底白色问号）。"""
+    img = Image.new("RGBA", (256, 256), (0, 0, 0, 0))
+    from PIL import ImageDraw
+    draw = ImageDraw.Draw(img)
+    draw.rounded_rectangle((24, 24, 232, 232), radius=48, fill=(90, 100, 115, 180))
+    try:
+        from .text_utils import get_font
+        font = get_font(None, 140)
+        bbox = draw.textbbox((0, 0), "?", font=font)
+        tw = bbox[2] - bbox[0]
+        th = bbox[3] - bbox[1]
+        draw.text(((256 - tw) / 2 - bbox[0], (256 - th) / 2 - bbox[1]), "?", fill=(255, 255, 255, 240), font=font)
+    except Exception:
+        pass
+    return img
+
+
+def get_cosmetic_image(item: str, outfit_id: str | None) -> Image.Image:
+    """🔎 获取装扮图像，严格区分：正常装扮 / 未佩戴 (∅) / 未知装扮 (?)。"""
+    raw_val = (outfit_id or "").strip()
+    if not raw_val or raw_val.lower() in {"none", "null", "0", "-1", "empty", "未穿戴", "未佩戴"}:
+        return load_no_image() or load_unknown_image()
+
+    matched = load_cosmetic(item, raw_val)
+    if matched is not None:
+        return matched
+
+    return load_unknown_image()
+
+
+@lru_cache(maxsize=2048)
+def render_cosmetic_thumbnail_bytes(item: str, outfit_id: str | None, size_name: str = "minimal") -> bytes:
+    """🖼️ 获取并缓存指定尺寸的装扮 PNG 图片字节流。"""
+    img = get_cosmetic_image(item, outfit_id)
+    target_size = COSMETIC_THUMBNAIL_SIZES.get(size_name.lower(), (10, 10))
+    if target_size is not None and (img.width, img.height) != target_size:
+        img = resize_and_crop(img, target_size[0], target_size[1])
+
+    import io
+    bio = io.BytesIO()
+    img.save(bio, format="PNG", optimize=True)
+    return bio.getvalue()
