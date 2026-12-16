@@ -16,6 +16,16 @@
 > 💡 图方便可以直接调用作者的公开 API，建议走 CF 线路（有缓存）；有能力的话更建议自行部署 API 自用。
 > 📖 接口参数与调用示例见 [光遇身高与装扮出图 API 文档](https://vincentzyuapps.github.io/skykid-height-cosmetic-image-query-vitepress-doc-page/docs/api)，更多生态项目见 [生态项目介绍](https://vincentzyuapps.github.io/skykid-height-cosmetic-image-query-vitepress-doc-page/docs/ecosystem)。
 
+## 🖼️ 效果预览
+
+### 🖥️ Server 服务端
+
+<p align="center">
+  <img src="docs/images/preview/server/preview.render.0.测试数据.png" width="280" alt="render 0 测试数据">
+  <img src="docs/images/preview/server/preview.render.1.樱花白鸟斗音韵季紧身裤.png" width="280" alt="render 1 樱花白鸟斗音韵季紧身裤">
+  <img src="docs/images/preview/server/preview.render.2.平菇白斗篷圣岛季白丝.png" width="280" alt="render 2 平菇白斗篷圣岛季白丝">
+</p>
+
 ## 🐍 Python 版本
 
 `Python >= 3.10`，推荐 `3.13.x`。
