@@ -1,5 +1,15 @@
 ﻿# 🌌 skykid-height-cosmetic-image-draw-api
 
+[![GitHub - FastAPI项目](https://img.shields.io/badge/GitHub-FastAPI%E9%A1%B9%E7%9B%AE-3776AB?logo=github&style=for-the-badge&labelColor=181717)](https://github.com/VincentZyuApps/skykid-height-cosmetic-image-draw-api)
+[![GitHub - WinUI & WebUI项目](https://img.shields.io/badge/GitHub-WinUI%20%26%20WebUI%E9%A1%B9%E7%9B%AE-F7DF1E?logo=github&style=for-the-badge&labelColor=181717)](https://github.com/VincentZyuApps/SkyModelViewerWinuiAndWebui)
+[![GitHub - Koishi插件](https://img.shields.io/badge/GitHub-Koishi%E6%8F%92%E4%BB%B6-5546A3?logo=github&style=for-the-badge&labelColor=181717)](https://github.com/VincentZyuApps/koishi-plugin-skykid-height-cosmetic-query)
+[![GitHub - VitePress文档页](https://img.shields.io/badge/GitHub-VitePress%E6%96%87%E6%A1%A3%E9%A1%B5-646CFF?logo=github&style=for-the-badge&labelColor=181717)](https://github.com/VincentZyuApps/skykid-height-cosmetic-image-query-vitepress-doc-page)
+<br>
+[![Gitee - FastAPI项目](https://img.shields.io/badge/Gitee-FastAPI%E9%A1%B9%E7%9B%AE-3776AB?logo=gitee&style=for-the-badge&labelColor=C71D23)](https://gitee.com/vincent-zyu/skykid-height-cosmetic-image-draw-api)
+[![Gitee - WinUI & WebUI项目](https://img.shields.io/badge/Gitee-WinUI%20%26%20WebUI%E9%A1%B9%E7%9B%AE-F7DF1E?logo=gitee&style=for-the-badge&labelColor=C71D23)](https://gitee.com/vincent-zyu/SkyModelViewerWinuiAndWebui)
+[![Gitee - Koishi插件](https://img.shields.io/badge/Gitee-Koishi%E6%8F%92%E4%BB%B6-5546A3?logo=gitee&style=for-the-badge&labelColor=C71D23)](https://gitee.com/vincent-zyu/koishi-plugin-skykid-height-cosmetic-query)
+[![Gitee - VitePress文档页](https://img.shields.io/badge/Gitee-VitePress%E6%96%87%E6%A1%A3%E9%A1%B5-646CFF?logo=gitee&style=for-the-badge&labelColor=C71D23)](https://gitee.com/vincent-zyu/skykid-height-cosmetic-image-query-vitepress-doc-page)
+
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![uv](https://img.shields.io/badge/uv-managed-DE5FE9?logo=uv&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115%2B-009688?logo=fastapi&logoColor=white)
@@ -7,6 +17,9 @@
 ![Pillow](https://img.shields.io/badge/Pillow-10.4%2B-3776AB?logo=python&logoColor=white)
 
 光遇身高和装扮查询出图 API。项目已整理为 FastAPI + Uvicorn 结构，服务端代码在 `server/`，资源目录在 `assets/`，运行配置示例在 `server/config/config.example.yaml`。
+
+> 💡 图方便可以直接调用作者的公开 API，建议走 CF 线路（有缓存）；有能力的话更建议自行部署 API 自用。
+> 📖 接口参数与调用示例见 [光遇身高与装扮出图 API 文档](https://vincentzyuapps.github.io/skykid-height-cosmetic-image-query-vitepress-doc-page/docs/api)，更多生态项目见 [生态项目介绍](https://vincentzyuapps.github.io/skykid-height-cosmetic-image-query-vitepress-doc-page/docs/ecosystem)。
 
 ## 🐍 Python 版本
 
@@ -324,3 +337,7 @@ uv run python -c "import sys; sys.path.insert(0, 'src'); import main; print('ui 
         │   └── json_store.py
         └── main.py          # PyQt GUI 入口
 ```
+
+## 💬 问题反馈与贡献
+
+如果发现装扮中文翻译、Logo / 装扮图标显示不准确或错误，或新物品还没来得及更新，以及其他使用问题，欢迎提交 [Issue](https://github.com/VincentZyuApps/skykid-height-cosmetic-image-draw-api/issues) 或 [Pull Request](https://github.com/VincentZyuApps/skykid-height-cosmetic-image-draw-api/pulls)。
