@@ -1,9 +1,11 @@
 # 2026-12-16 配置 FRP 公网转发、Nginx 与 Cloudflare 反代
 
 > **适用服务**：`skykid-height-cosmetic-image-draw-api`（光遇身高与装扮出图 API）
-> **公网入口**：
+> **公网入口（以下两个域名均为作者搭建并对外提供的 Server，可直接使用）**：
 > - Cloudflare 保护主线（推荐）：`https://cf-skykid-height-cosmetic-image.vincentzyu233.cn`
 > - 国内直连备用线：`https://skykid-height-cosmetic-image.vincentzyu233.cn`
+>
+> **域名示例说明**：自行部署时可替换成自己的域名；下文配置、命令与验收统一使用含 `example` 的示范域名 `cf-skykid-height-cosmetic-image.example.com`、`skykid-height-cosmetic-image.example.com`（主域 `example.com`）。
 >
 > **脱敏说明**：本文不记录公网服务器真实 IP、内网主机地址、SSH 账号密码、FRP Token、Cloudflare API Token、Zone ID、TLS 私钥等敏感信息；相关位置统一使用 `<...>` 占位。
 
@@ -11,10 +13,12 @@
 
 ## 一、整体架构
 
+下图使用示范域名，自行部署时可替换为你自己的域名：
+
 ```text
 客户端 / Koishi 插件 / VitePress 文档站
- ├─ https://cf-skykid-height-cosmetic-image.vincentzyu233.cn   （Cloudflare 代理，橙云）
- └─ https://skykid-height-cosmetic-image.vincentzyu233.cn      （DNS Only，直连）
+ ├─ https://cf-skykid-height-cosmetic-image.example.com   （示例：Cloudflare 代理，橙云）
+ └─ https://skykid-height-cosmetic-image.example.com      （示例：DNS Only，直连）
         │
         ▼
 公网中转机（qingshan）Nginx :443
@@ -46,9 +50,9 @@ FastAPI + Uvicorn + Pillow（MCSManager 托管，监听 60704）
 | FastAPI 服务 | 内网部署机 | 监听 `0.0.0.0:60704`，由 MCSManager 启动与重启 |
 | FRP 客户端 `frpc` | 内网部署机 | 规则 `local_port = 60704` → `remote_port = 60705` |
 | FRP 服务端 `frps` | 公网中转机 | `bind_port = 7121`，Token 鉴权（不写入本文） |
-| Nginx 站点 | 公网中转机 | `/etc/nginx/sites-available/skykid-height-cosmetic-image.vincentzyu233.cn` |
+| Nginx 站点 | 公网中转机 | `/etc/nginx/sites-available/skykid-height-cosmetic-image.example.com` |
 | Nginx 上游 | 公网中转机 | `http://127.0.0.1:60705` |
-| TLS 证书 | 公网中转机 | Let's Encrypt，证书名 `skykid-height-cosmetic-image.vincentzyu233.cn`，SAN 覆盖两个域名 |
+| TLS 证书 | 公网中转机 | Let's Encrypt，证书名 `skykid-height-cosmetic-image.example.com`，SAN 覆盖两个域名 |
 | Cloudflare 记录 | Cloudflare DNS | `cf-` 子域开启 Proxied（橙云），直连子域 DNS Only（灰云） |
 
 ---
@@ -125,8 +129,8 @@ token = <FRP_TOKEN>
 配置文件：
 
 ```text
-/etc/nginx/sites-available/skykid-height-cosmetic-image.vincentzyu233.cn
-/etc/nginx/sites-enabled/skykid-height-cosmetic-image.vincentzyu233.cn -> 上面的软链
+/etc/nginx/sites-available/skykid-height-cosmetic-image.example.com
+/etc/nginx/sites-enabled/skykid-height-cosmetic-image.example.com -> 上面的软链
 ```
 
 脱敏后的完整配置如下：
@@ -135,10 +139,10 @@ token = <FRP_TOKEN>
 server {
     listen [::]:443 ssl http2;
     listen 443 ssl http2;
-    server_name skykid-height-cosmetic-image.vincentzyu233.cn cf-skykid-height-cosmetic-image.vincentzyu233.cn;
+    server_name skykid-height-cosmetic-image.example.com cf-skykid-height-cosmetic-image.example.com;
 
-    ssl_certificate /etc/letsencrypt/live/skykid-height-cosmetic-image.vincentzyu233.cn/fullchain.pem;
-    ssl_certificate_key /etc/letsencrypt/live/skykid-height-cosmetic-image.vincentzyu233.cn/privkey.pem;
+    ssl_certificate /etc/letsencrypt/live/skykid-height-cosmetic-image.example.com/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/skykid-height-cosmetic-image.example.com/privkey.pem;
     include /etc/letsencrypt/options-ssl-nginx.conf;
     ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem;
 
@@ -172,7 +176,7 @@ server {
 server {
     listen 80;
     listen [::]:80;
-    server_name skykid-height-cosmetic-image.vincentzyu233.cn cf-skykid-height-cosmetic-image.vincentzyu233.cn;
+    server_name skykid-height-cosmetic-image.example.com cf-skykid-height-cosmetic-image.example.com;
     return 301 https://$host$request_uri;
 }
 ```
@@ -185,8 +189,8 @@ server {
 - 修改配置前先备份，例如：
 
 ```bash
-cp /etc/nginx/sites-available/skykid-height-cosmetic-image.vincentzyu233.cn \
-   /etc/nginx/sites-available/skykid-height-cosmetic-image.vincentzyu233.cn.bak.$(date +%Y%m%d_%H%M%S)
+cp /etc/nginx/sites-available/skykid-height-cosmetic-image.example.com \
+   /etc/nginx/sites-available/skykid-height-cosmetic-image.example.com.bak.$(date +%Y%m%d_%H%M%S)
 nginx -t && systemctl reload nginx
 ```
 
@@ -196,8 +200,8 @@ nginx -t && systemctl reload nginx
 
 ```bash
 certbot certonly --nginx \
-  -d skykid-height-cosmetic-image.vincentzyu233.cn \
-  -d cf-skykid-height-cosmetic-image.vincentzyu233.cn
+  -d skykid-height-cosmetic-image.example.com \
+  -d cf-skykid-height-cosmetic-image.example.com
 ```
 
 查看与续期：
@@ -210,7 +214,7 @@ certbot renew --dry-run
 签发后确认证书 SAN 包含两个域名：
 
 ```bash
-openssl x509 -in /etc/letsencrypt/live/skykid-height-cosmetic-image.vincentzyu233.cn/cert.pem \
+openssl x509 -in /etc/letsencrypt/live/skykid-height-cosmetic-image.example.com/cert.pem \
   -noout -ext subjectAltName
 ```
 
@@ -220,7 +224,7 @@ openssl x509 -in /etc/letsencrypt/live/skykid-height-cosmetic-image.vincentzyu23
 
 ### 6.1 DNS 记录规划
 
-在 Cloudflare 的 `vincentzyu233.cn` 区域中添加两条 A 记录，均指向公网中转机公网 IP（脱敏为 `<QINGSHAN_PUBLIC_IP>`）：
+在 Cloudflare 的 `example.com` 区域中添加两条 A 记录，均指向公网中转机公网 IP（脱敏为 `<QINGSHAN_PUBLIC_IP>`）：
 
 | 类型 | 名称 | 内容 | 代理状态 | 用途 |
 | :--- | :--- | :--- | :--- | :--- |
@@ -244,14 +248,14 @@ openssl x509 -in /etc/letsencrypt/live/skykid-height-cosmetic-image.vincentzyu23
 4. 按下面配置权限：
    - **Token name**：例如 `skykid-dns-edit`
    - **Permissions**：`Zone` → `DNS` → `Edit`（模板默认即为该项）
-   - **Zone Resources**：`Include` → `Specific zone` → 选择 `vincentzyu233.cn`
+   - **Zone Resources**：`Include` → `Specific zone` → 选择 `example.com`
    - 其他 TTL / IP 限制保持默认或按需配置
 5. 点击 **Continue to summary**，确认只对目标域名有 DNS 编辑权限后点击 **Create Token**。
 6. 页面只展示一次 Token，立即复制保存，**不要提交到 Git、不要粘贴进 README 或聊天记录**。
 
 同时获取 **Zone ID**：
 
-- Cloudflare 控制台 → 进入域名 `vincentzyu233.cn` 概览页 → 右侧 **API** 区域 → **Zone ID / 区域 ID**（32 位字符串）。
+- Cloudflare 控制台 → 进入域名 `example.com` 概览页 → 右侧 **API** 区域 → **Zone ID / 区域 ID**（32 位字符串）。
 
 将凭据交给 Agent 时建议：
 
@@ -302,17 +306,17 @@ curl -sS -X POST "https://api.cloudflare.com/client/v4/zones/${CF_ZONE_ID}/dns_r
 curl -sS -o /dev/null -w '%{http_code}\n' http://127.0.0.1:60704/
 
 # 公网直连备用线（应返回 200，Server 为 nginx）
-curl -sS -o /dev/null -w '%{http_code}\n' https://skykid-height-cosmetic-image.vincentzyu233.cn/
+curl -sS -o /dev/null -w '%{http_code}\n' https://skykid-height-cosmetic-image.example.com/
 
 # 公网 Cloudflare 主线（应返回 200，响应头含 Server: cloudflare 与 cf-ray）
-curl -sS -o /dev/null -w '%{http_code}\n' https://cf-skykid-height-cosmetic-image.vincentzyu233.cn/
+curl -sS -o /dev/null -w '%{http_code}\n' https://cf-skykid-height-cosmetic-image.example.com/
 
 # 敏感路径应被 Nginx 拦截返回 403
-curl -sS -o /dev/null -w '%{http_code}\n' https://skykid-height-cosmetic-image.vincentzyu233.cn/img/background
-curl -sS -o /dev/null -w '%{http_code}\n' https://cf-skykid-height-cosmetic-image.vincentzyu233.cn/img/background
+curl -sS -o /dev/null -w '%{http_code}\n' https://skykid-height-cosmetic-image.example.com/img/background
+curl -sS -o /dev/null -w '%{http_code}\n' https://cf-skykid-height-cosmetic-image.example.com/img/background
 
 # 查看 CF 线路响应头
-curl -sS -I https://cf-skykid-height-cosmetic-image.vincentzyu233.cn/ | tr -d '\r' | grep -iE 'HTTP/|server:|cf-ray|cf-cache-status'
+curl -sS -I https://cf-skykid-height-cosmetic-image.example.com/ | tr -d '\r' | grep -iE 'HTTP/|server:|cf-ray|cf-cache-status'
 ```
 
 确认项：
@@ -321,7 +325,7 @@ curl -sS -I https://cf-skykid-height-cosmetic-image.vincentzyu233.cn/ | tr -d '\
 - `cf-` 域名响应包含 `Server: cloudflare` 与 `cf-ray`；直连域名响应来自 Nginx。
 - `/img/background`、`/assets/background`、`/assets/cosmetic`、`/assets/logo` 均返回 `403`。
 - Nginx 证书 SAN 同时包含两个域名，且 `certbot renew --dry-run` 成功。
-- VitePress 文档站与 Koishi 插件中的默认 API 地址继续使用 `https://cf-skykid-height-cosmetic-image.vincentzyu233.cn`。
+- 作者线上默认 API 地址为 `https://cf-skykid-height-cosmetic-image.vincentzyu233.cn`，VitePress 文档站与 Koishi 插件默认使用该地址；自行部署时按自己的域名调整客户端配置。
 
 ---
 
