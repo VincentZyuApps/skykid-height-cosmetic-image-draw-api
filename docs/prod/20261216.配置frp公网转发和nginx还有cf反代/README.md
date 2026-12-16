@@ -250,6 +250,16 @@ openssl x509 -in /etc/letsencrypt/live/skykid-height-cosmetic-image.example.com/
 | FastAPI 自动文档 `/docs`、`/redoc`、`/openapi.json` | 当前公开 | 反向代理到后端 | FastAPI 默认开启 | 若不想公开，可在 FastAPI 初始化时关闭 docs/redoc/openapi |
 | 其他未注册路径 | 禁止 | 反向代理到后端 | 返回 404 | 没有兜底静态目录 |
 
+对外效果是统一的：
+
+| 类别 | Nginx | FastAPI | 结果 |
+| :--- | :--- | :--- | :--- |
+| 公开业务接口 / 文档页 / 静态资源 | 放行 | 有对应路由 | 一致 |
+| 公开单文件 `cosmetic_data.json` | 精确放行 | 有精确路由 | 一致（重启 FastAPI 后生效） |
+| 背景原图、素材目录、字体、Logo | 403 拦截 | 未挂载，返回 404 | 两边都拦截，状态码不同但都不放行 |
+| `/img/background` | 403 | 只允许本机访问 | 两边都限制公网访问 |
+| 未注册路径 | 转给 FastAPI | 返回 404 | 无兜底静态目录 |
+
 说明：
 
 - Nginx 是公网入口的第一层白名单/黑名单；FastAPI 只挂载了 `server/static`，没有把 `assets/` 下任何目录挂载为静态目录，只有 `/assets/cosmetic/json/cosmetic_data.json` 的精确文件路由和 `/img/background` 的本机访问限制，形成第二层保险。
