@@ -341,3 +341,12 @@ uv run python -c "import sys; sys.path.insert(0, 'src'); import main; print('ui 
 ## 💬 问题反馈与贡献
 
 如果发现装扮中文翻译、Logo / 装扮图标显示不准确或错误，或新物品还没来得及更新，以及其他使用问题，欢迎提交 [Issue](https://github.com/VincentZyuApps/skykid-height-cosmetic-image-draw-api/issues) 或 [Pull Request](https://github.com/VincentZyuApps/skykid-height-cosmetic-image-draw-api/pulls)。
+
+## ⚠️ 使用风险提示
+
+> [!WARNING]
+> 本项目采用 MIT 许可证，软件按“现状”提供，不附带任何明示或暗示的担保。
+>
+> **不建议将本项目用于任何盈利目的。** 使用本项目产生的风险与后果由使用者自行承担，出问题作者不承担责任、不负责处理。
+>
+> 正如 [MIT 许可证](LICENSE) 所述，作者不对使用或无法使用本软件造成的任何索赔、损害或其他责任负责。
