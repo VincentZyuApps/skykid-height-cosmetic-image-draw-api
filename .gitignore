@@ -28,3 +28,6 @@ ui/cache/
 assets/**/archive/
 assets/**/Archive/
 assets/**/*.bak.*.json
+
+# 🔐 本机部署信息（含真实 IP、路径与运维方式），不提交到 git。
+AGENTS.LOCAL.md
