@@ -534,7 +534,7 @@
         <section class="section">
             <div class="section-head">
                 <h2>📁 资源访问</h2>
-                <span class="badge">仅公开字体</span>
+                <span class="badge">仅服务端读取</span>
             </div>
             <div class="resource-grid">
                 <div class="resource-panel wide">
@@ -553,26 +553,12 @@
                     <p>Logo 和 selected 图片只在服务器内部使用。需要指定时请填写后端已有文件名或可访问 URL。</p>
                 </div>
 
-                <div class="resource-panel">
+                <div class="resource-panel wide">
                     <div class="resource-label">
                         <span>🧩 装扮素材</span>
                         <code class="resource-path">assets/cosmetic</code>
                     </div>
                     <p>装扮 JSON 和图片不在文档页公开。Koishi 会自动传入装扮信息，服务端只返回合成后的图片。</p>
-                </div>
-
-                <div class="resource-panel">
-                    <div class="resource-label">
-                        <span>🔤 字体</span>
-                        <code class="resource-path">assets/fonts</code>
-                    </div>
-                    <div class="resource-tags">
-                        {% for font in fonts %}
-                        <span class="resource-tag highlight">{{ font }}</span>
-                        {% else %}
-                        <span class="resource-tag empty-tag">暂无字体文件</span>
-                        {% endfor %}
-                    </div>
                 </div>
             </div>
         </section>

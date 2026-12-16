@@ -10,14 +10,13 @@ from fastapi.templating import Jinja2Templates
 
 from .asset_store import list_fonts, outfit_name, random_background, render_cosmetic_thumbnail_bytes
 from .app_logging import configure_logging, logger, serialize_for_log
-from .app_config import BACKGROUND_DIR, CONFIG, FONT_DIR, ITEM_LABELS, ITEM_NAMES, STATIC_DIR, TEMPLATES_DIR
+from .app_config import BACKGROUND_DIR, CONFIG, ITEM_LABELS, ITEM_NAMES, STATIC_DIR, TEMPLATES_DIR
 from .api_docs import param_docs
 from .render_params import parse_params
 from .image_renderer import render_data_uri, render_jpeg
 
 configure_logging()
 app = FastAPI(title="Skykid Height Cosmetic Image Draw API")
-app.mount("/assets/fonts", StaticFiles(directory=str(FONT_DIR)), name="fonts")
 app.mount("/static", StaticFiles(directory=str(STATIC_DIR)), name="static")
 templates = Jinja2Templates(directory=str(TEMPLATES_DIR))
 LOCAL_CLIENT_HOSTS = {"127.0.0.1", "::1", "localhost"}
@@ -25,12 +24,10 @@ LOCAL_REQUEST_HOSTS = {"127.0.0.1", "::1", "localhost"}
 
 
 @app.middleware("http")
-async def cache_font_assets(request: Request, call_next):
-    """🔤 给公开字体资源追加长期缓存响应头。"""
+async def request_logging_middleware(request: Request, call_next):
+    """🪵 记录每个 HTTP 请求的耗时和状态码。"""
     started = perf_counter()
     response = await call_next(request)
-    if request.url.path.startswith("/assets/fonts/"):
-        response.headers["Cache-Control"] = "public, max-age=31536000, immutable"
     elapsed_ms = (perf_counter() - started) * 1000
     logger.info(
         "request method=%s path=%s status=%s elapsed_ms=%.2f client=%s",
