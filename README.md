@@ -111,6 +111,47 @@ GET /assets/cosmetic/json/cosmetic_data.json
 http://127.0.0.1:60704/img/render?bg_x=640&bg_y=360&body_name=9501707&body-txt_name=true
 ```
 
+## 🛠️ CLI 工具
+
+仓库还提供了一套用于客户端更新后维护装扮映射的命令行工具，支持 Steam 国际服与网易国服客户端。在仓库根目录执行：
+
+```bash
+uv run python -m cli --help
+```
+
+主要子命令：
+
+| 命令 | 用途 |
+| --- | --- |
+| `scan` | 扫描客户端资产，统计 `OutfitDefs`、`PlaceableDefs`、`NpcDefs`、`Localizable.strings` 等数量 |
+| `diff` | 对比客户端定义与生产 `cosmetic_data.json` 差量，辅助推导中文名，可导出 JSON 报告 |
+| `sync` | 将客户端新装扮安全合并到生产 `cosmetic_data.json`，并补全历史 `internal_name` |
+| `clean-icons` | 清理图标库中同 ID 的冗余【待标】图片，并与生产 JSON 对齐 |
+
+常用示例：
+
+```bash
+# 扫描客户端
+uv run python -m cli scan -g "path/to/Sky Children of the Light"
+
+# 查看差量并导出报告
+uv run python -m cli diff -g "path/to/Sky Children of the Light" -o diff_report.json
+
+# 仅生成预览 JSON，不触碰生产文件
+uv run python -m cli sync -g "path/to/Sky Children of the Light" --preview-only
+
+# 写入生产 JSON（交互确认；脚本/Agent 自动化需显式 --confirm）
+uv run python -m cli sync -g "path/to/Sky Children of the Light"
+
+# 清理冗余【待标】图标（先演练，确认后再实际删除）
+uv run python -m cli clean-icons --dry-run
+```
+
+> [!IMPORTANT]
+> 写入生产 `assets/cosmetic/json/cosmetic_data.json` 前会自动备份到 `assets/cosmetic/json/archive/cosmetic_data.bak.<时间戳>.json`。Agent 或自动化脚本使用 `--confirm` 前必须展示 diff 并等待用户明确同意；日常检查优先使用 `diff` 或 `sync --preview-only`。
+
+更详细的 CLI 说明见 [cli/README.md](./cli/README.md)。
+
 ## 🧰 PyQt 图形工具
 
 `ui/` 里是一个 PyQt 图形工具，用来扫描 Steam 版《光·遇》国际服客户端资源，对比本项目的 `assets/cosmetic/json/cosmetic_data.json`，编辑缺失装扮名称，预览 `assets/cosmetic/image` 中的装扮图片，导出预览 JSON，并把确认后的差量追加写入正式 JSON。
@@ -206,6 +247,12 @@ uv run python -c "import sys; sys.path.insert(0, 'src'); import main; print('ui 
 │   │   └── LXGWWenKaiMono-Regular.ttf
 │   └── logo/
 │       └── selected/        # 原 lastimage，现在叫 selected
+├── cli/
+│   ├── commands/            # scan / diff / sync / clean-icons 子命令
+│   ├── providers/           # Steam 国际服与网易国服客户端读取器
+│   ├── README.md
+│   ├── __main__.py
+│   └── utils.py
 ├── server/
 │   ├── config/
 │   │   ├── config.example.yaml  # 示例配置，提交到 git
