@@ -2,43 +2,42 @@
 
 ## 核心原则
 
-本仓库是 private 仓库，但 FastAPI 出图后端可能部署到公网，供开源 Koishi 插件调用。
+本仓库为公开仓库，FastAPI 出图及查询后端可能部署到公网，供客户端 API 调用者使用。
 
-公网客户端只能通过 API 获取最终渲染结果，不能直接获取、枚举、下载上游作者整理的原始资源。
+服务端采用“按需、最小暴露”原则：
 
-## 受保护资源
+- 服务端只提供渲染结果、装扮缩略图、名称查询和明确列出的公开数据文件接口；
+- 不挂载 `assets/` 下的图片、字体等素材目录，不提供整目录枚举或批量下载入口；
+- 原始素材如需查阅或二次开发，可从公开仓库获取；
+- 客户端 API 调用者（例如开源 Koishi 插件）应调用公开渲染与查询接口，不应依赖服务端提供其他 `/assets/...` 静态路径。
 
-`assets` 目录中，除了 `assets/fonts` 以外，其他目录都视为上游作者私有整理资源：
+公开仓库不等于允许任意修改生产映射；生产数据写入仍必须遵守后文的备份与确认流程。
+
+## 素材目录与静态挂载约束
+
+以下目录由服务端内部读取，不得挂载为 FastAPI 静态目录：
 
 - `assets/background`
-- `assets/cosmetic`
+- `assets/cosmetic/image`
+- `assets/fonts`
 - `assets/logo`
 
-这些目录中的文件名、JSON 内容、图片原图和可枚举路径都不能公开泄露。
+禁止：
 
-`assets/fonts` 可以公开访问，因为当前字体资源是开放字体。
+- 把整个 `assets/`、`assets/cosmetic/` 或任一上述目录挂载为静态目录；
+- 新增 `/assets/background/...`、`/assets/cosmetic/image/...`、`/assets/fonts/...`、`/assets/logo/...` 静态访问路由；
+- 把 `server/templates/` 直接作为静态目录公开。
 
-## 静态文件规则
+允许公开访问：
 
-禁止把整个 `assets` 目录挂载为静态目录。
+- `/static/...`（仅 `server/static` 下的 JS/CSS 等前端静态文件）；
+- `/assets/cosmetic/json/cosmetic_data.json`（仅此单个 JSON 文件，通过 FastAPI 文档中注册的只读接口返回，并设置缓存头）。
 
-允许公开：
-
-- `/assets/fonts/...`
-- `/static/...`
-
-禁止公开：
-
-- `/assets/background/...`
-- `/assets/cosmetic/...`
-- `/assets/logo/...`
-- `/assets/cosmetic/json/cosmetic_data.json`
-
-如果前端需要公开 JS/CSS 文件，应放在 `server/static/` 目录，不要放进 `assets/`，也不要公开 `server/templates/`。
+`cosmetic_data.json` 只允许通过单文件接口读取，不能因此放开整个 `assets/cosmetic/json/` 目录挂载。
 
 ## 文档和前端规则
 
-文档页、参数生成器、README、日志、示例和截图中，不能展示受保护资源的文件名列表、JSON 内容、图片列表或可枚举路径。
+运行中的文档页、参数生成器和前端界面应避免变成素材目录索引或批量下载入口，减少服务端带宽压力和热链风险；即使仓库公开，也不提供素材文件名枚举列表。
 
 允许做参数生成器，但只能提供文本框、复选框、自定义 key/value 等不枚举资源的控件。
 
@@ -50,33 +49,38 @@
 - 装扮图片下拉框
 - cosmetic JSON 搜索
 - 资源文件名自动补全
+- 服务端素材目录浏览或批量下载入口
 
 ## API 对接规则
 
-开源 Koishi 插件应只调用公开渲染接口，例如：
+客户端 API 调用者（例如开源 Koishi 插件）应调用公开渲染与查询接口，例如：
 
 - `/img/render`
+- `/img/cosmetic/{item}/{outfit_id}`
+- `/api/v1/resolve-outfits`
+- `/assets/cosmetic/json/cosmetic_data.json`
 
-服务端可以在内部读取 `assets/background`、`assets/cosmetic`、`assets/logo` 来生成最终图片。
-
-公网客户端只能拿到最终图片，不能拿到原始素材。
+服务端在内部读取 `assets/background`、`assets/cosmetic`、`assets/logo`、`assets/fonts` 来生成结果或响应查询；调用方不应依赖其他 `/assets/...` 路径。
 
 ## 调试接口规则
 
-返回原始资源的调试接口必须谨慎处理。
+返回随机背景原图的调试接口仅允许本机访问，且不能出现在首页、公开文档或 OpenAPI schema 中：
 
-例如 `/img/background` 如果保留，只能允许本机调试访问，不能出现在首页、公开文档或 OpenAPI schema 中。
+- `/img/background`
 
 ## 修改后检查
 
 涉及静态文件、文档、前端 UI、API 路由时，必须确认：
 
-- `/assets/fonts/...` 可以访问
 - `/static/...` 可以访问
-- `/assets/cosmetic/json/cosmetic_data.json` 不能访问
+- `/assets/cosmetic/json/cosmetic_data.json` 可以访问，并出现在 FastAPI 文档/OpenAPI 中
+- `/assets/fonts/...` 不能访问
 - `/assets/background/...` 不能访问
+- `/assets/cosmetic/image/...` 不能访问
 - `/assets/logo/...` 不能访问
 - `/img/render` 仍然能正常给 Koishi 返回图片
+- `/img/cosmetic/{item}/{outfit_id}` 与 `/api/v1/resolve-outfits` 正常工作
+- `/img/background` 仅允许本机访问
 
 ## 装扮映射更新规则 (CLI 与 Agent 协作安全规范)
 
@@ -90,4 +94,3 @@
    - 严禁在未经用户许可的情况下，直接使用 `--confirm` 静默篡改 `assets/cosmetic/json/cosmetic_data.json`。
 3. **强制自动备份机制**：
    - 获得授权后执行写入时，工具必须自动将原生产文件完整备份到 `assets/cosmetic/json/archive/cosmetic_data.bak.<时间戳>.json`，保证任何误操作可无损回滚。
-

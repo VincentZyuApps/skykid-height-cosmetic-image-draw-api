@@ -522,7 +522,7 @@
                 </div>
                 <div class="stat-card">
                     <div class="stat-label">原始素材</div>
-                    <div class="stat-value">不公开</div>
+                    <div class="stat-value">按需读取</div>
                 </div>
                 <div class="stat-card">
                     <div class="stat-label">字体</div>
@@ -542,7 +542,7 @@
                         <span>🖼️ 背景图</span>
                         <code class="resource-path">assets/background</code>
                     </div>
-                    <p>背景文件只由服务端渲染流程读取，网页不公开列出文件名，也不提供静态下载入口。</p>
+                    <p>背景文件由服务端渲染流程内部读取，不提供静态目录挂载或批量下载入口。</p>
                 </div>
 
                 <div class="resource-panel wide">
@@ -558,7 +558,7 @@
                         <span>🧩 装扮素材</span>
                         <code class="resource-path">assets/cosmetic</code>
                     </div>
-                    <p>装扮 JSON 和图片不在文档页公开。Koishi 会自动传入装扮信息，服务端只返回合成后的图片。</p>
+                    <p>装扮图片不提供静态目录挂载，服务端按接口返回缩略图或合成图；<code>cosmetic_data.json</code> 通过公开只读接口提供。</p>
                 </div>
             </div>
         </section>

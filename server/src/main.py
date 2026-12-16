@@ -11,7 +11,15 @@ from fastapi.templating import Jinja2Templates
 
 from .asset_store import list_fonts, outfit_name, random_background, render_cosmetic_thumbnail_bytes
 from .app_logging import configure_logging, logger, serialize_for_log
-from .app_config import BACKGROUND_DIR, CONFIG, ITEM_LABELS, ITEM_NAMES, STATIC_DIR, TEMPLATES_DIR
+from .app_config import (
+    BACKGROUND_DIR,
+    CONFIG,
+    COSMETIC_DATA_FILE,
+    ITEM_LABELS,
+    ITEM_NAMES,
+    STATIC_DIR,
+    TEMPLATES_DIR,
+)
 from .api_docs import param_docs
 from .render_params import parse_params
 from .image_renderer import render_data_uri, render_jpeg
@@ -126,6 +134,24 @@ def image_background(request: Request):
     if not name:
         return PlainTextResponse("没有找到背景图片", status_code=404)
     return FileResponse(str(BACKGROUND_DIR / name))
+
+
+@app.get(
+    "/assets/cosmetic/json/cosmetic_data.json",
+    summary="获取装扮映射 JSON",
+    description="公开返回 assets/cosmetic/json/cosmetic_data.json 装扮映射数据，供 API 调用方按需读取。",
+    response_description="装扮映射 JSON 文件",
+    response_class=FileResponse,
+)
+def cosmetic_data_json():
+    """📦 公开返回装扮映射 JSON 数据文件。"""
+    if not COSMETIC_DATA_FILE.exists():
+        return PlainTextResponse("没有找到装扮映射文件 cosmetic_data.json", status_code=404)
+    return FileResponse(
+        str(COSMETIC_DATA_FILE),
+        media_type="application/json",
+        headers={"Cache-Control": "public, max-age=300"},
+    )
 
 
 @app.post("/api/v1/resolve-outfits", summary="批量解析装扮ID为中文名称")

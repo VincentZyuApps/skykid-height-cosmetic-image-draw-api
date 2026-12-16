@@ -93,10 +93,16 @@ GET /preview-html
 GET /img/render
 ```
 
-随机返回一张背景原图：
+随机返回一张背景原图（仅本机调试访问）：
 
 ```bash
 GET /img/background
+```
+
+获取装扮映射 JSON（公开只读）：
+
+```bash
+GET /assets/cosmetic/json/cosmetic_data.json
 ```
 
 示例：
