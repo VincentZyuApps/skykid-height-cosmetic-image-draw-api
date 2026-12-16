@@ -325,7 +325,7 @@ curl -sS -I https://cf-skykid-height-cosmetic-image.example.com/ | tr -d '\r' | 
 - `cf-` 域名响应包含 `Server: cloudflare` 与 `cf-ray`；直连域名响应来自 Nginx。
 - `/img/background`、`/assets/background`、`/assets/cosmetic`、`/assets/logo` 均返回 `403`。
 - Nginx 证书 SAN 同时包含两个域名，且 `certbot renew --dry-run` 成功。
-- 作者线上默认 API 地址为 `https://cf-skykid-height-cosmetic-image.vincentzyu233.cn`，VitePress 文档站与 Koishi 插件默认使用该地址；自行部署时按自己的域名调整客户端配置。
+- 作者线上默认 API 地址即开头列出的 Cloudflare 主线域名，VitePress 文档站与 Koishi 插件默认使用该地址；自行部署时按自己的域名调整客户端配置。
 
 ---
 
