@@ -1,12 +1,29 @@
 ﻿# 🌌 skykid-height-cosmetic-image-draw-api
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![uv](https://img.shields.io/badge/uv-managed-DE5FE9?logo=uv&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.115%2B-009688?logo=fastapi&logoColor=white)
+![PyQt6](https://img.shields.io/badge/PyQt6-6.7%2B-41CD52?logo=qt&logoColor=white)
+![Pillow](https://img.shields.io/badge/Pillow-10.4%2B-3776AB?logo=python&logoColor=white)
+
 光遇身高和装扮查询出图 API。项目已整理为 FastAPI + Uvicorn 结构，服务端代码在 `server/`，资源目录在 `assets/`，运行配置示例在 `server/config/config.example.yaml`。
 
 ## 🐍 Python 版本
 
-`Python >= 3.11`，推荐 `3.13.x`。
+`Python >= 3.10`，推荐 `3.13.x`。
 
 ## 🚀 服务端使用步骤
+
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![uv](https://img.shields.io/badge/uv-managed-DE5FE9?logo=uv&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.115%2B-009688?logo=fastapi&logoColor=white)
+![Uvicorn](https://img.shields.io/badge/Uvicorn-0.30%2B-4B5563)
+![Jinja2](https://img.shields.io/badge/Jinja2-3.1%2B-B41717?logo=jinja&logoColor=white)
+![Pillow](https://img.shields.io/badge/Pillow-10.4%2B-3776AB?logo=python&logoColor=white)
+![PyYAML](https://img.shields.io/badge/PyYAML-6.0%2B-CB171E?logo=yaml&logoColor=white)
+![Requests](https://img.shields.io/badge/Requests-2.32%2B-2B5B84)
+![HTTPX](https://img.shields.io/badge/HTTPX-0.27%2B-2B5B84)
+![Rich](https://img.shields.io/badge/Rich-13.7%2B-6B46C1?logo=rich&logoColor=white)
 
 服务端使用独立虚拟环境，所有命令都在 `server/` 目录下执行。
 
@@ -113,6 +130,11 @@ http://127.0.0.1:60704/img/render?bg_x=640&bg_y=360&body_name=9501707&body-txt_n
 
 ## 🛠️ CLI 工具
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![uv](https://img.shields.io/badge/uv-managed-DE5FE9?logo=uv&logoColor=white)
+![Standard Library](https://img.shields.io/badge/Dependencies-stdlib-3776AB?logo=python&logoColor=white)
+![CLI](https://img.shields.io/badge/CLI-sky--cli-4B5563?logo=gnubash&logoColor=white)
+
 仓库还提供了一套用于客户端更新后维护装扮映射的命令行工具，支持 Steam 国际服与网易国服客户端。在仓库根目录执行：
 
 ```bash
@@ -153,6 +175,12 @@ uv run python -m cli clean-icons --dry-run
 更详细的 CLI 说明见 [cli/README.md](./cli/README.md)。
 
 ## 🧰 PyQt 图形工具
+
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![uv](https://img.shields.io/badge/uv-managed-DE5FE9?logo=uv&logoColor=white)
+![PyQt6](https://img.shields.io/badge/PyQt6-6.7%2B-41CD52?logo=qt&logoColor=white)
+![Pillow](https://img.shields.io/badge/Pillow-10.4%2B-3776AB?logo=python&logoColor=white)
+![Rich](https://img.shields.io/badge/Rich-13.7%2B-6B46C1?logo=rich&logoColor=white)
 
 `ui/` 里是一个 PyQt 图形工具，用来扫描 Steam 版《光·遇》国际服客户端资源，对比本项目的 `assets/cosmetic/json/cosmetic_data.json`，编辑缺失装扮名称，预览 `assets/cosmetic/image` 中的装扮图片，导出预览 JSON，并把确认后的差量追加写入正式 JSON。
 
