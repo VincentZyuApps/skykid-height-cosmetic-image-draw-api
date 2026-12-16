@@ -7,6 +7,8 @@
 >
 > **域名示例说明**：自行部署时可替换成自己的域名；下文配置、命令与验收统一使用含 `example` 的示范域名 `cf-skykid-height-cosmetic-image.example.com`、`skykid-height-cosmetic-image.example.com`（主域 `example.com`）。
 >
+> **线路可选说明**：直连 HTTPS 与 Cloudflare 反代都是可选的，可根据自己的需要二选一（也可以两条都保留，作为主备线路）；两种方式最终都回源到同一台 Nginx，后端 FastAPI 与 FRP 配置完全相同。
+>
 > **脱敏说明**：本文不记录公网服务器真实 IP、内网主机地址、SSH 账号密码、FRP Token、Cloudflare API Token、Zone ID、TLS 私钥等敏感信息；相关位置统一使用 `<...>` 占位。
 
 ---
@@ -224,7 +226,7 @@ openssl x509 -in /etc/letsencrypt/live/skykid-height-cosmetic-image.example.com/
 
 ### 6.1 DNS 记录规划
 
-在 Cloudflare 的 `example.com` 区域中添加两条 A 记录，均指向公网中转机公网 IP（脱敏为 `<QINGSHAN_PUBLIC_IP>`）：
+在 Cloudflare 的 `example.com` 区域中按需添加一条或两条 A 记录，均指向公网中转机公网 IP（脱敏为 `<QINGSHAN_PUBLIC_IP>`）：
 
 | 类型 | 名称 | 内容 | 代理状态 | 用途 |
 | :--- | :--- | :--- | :--- | :--- |
@@ -233,7 +235,11 @@ openssl x509 -in /etc/letsencrypt/live/skykid-height-cosmetic-image.example.com/
 
 补充建议：
 
-- Cloudflare SSL/TLS 模式建议选择 **Full (strict)**，源站使用上面签发并覆盖双域名的 Let's Encrypt 证书。
+- 直连 HTTPS 与 Cloudflare 反代可按需二选一：
+  - 只用直连 HTTPS：只需灰云（DNS Only）记录或普通 A 记录，Nginx 与 Let's Encrypt 证书仍按本文配置，不需要 Cloudflare 代理。
+  - 只用 Cloudflare 反代：只需橙云（Proxied）记录，真实源站 IP 不直接暴露，但仍需源站 Nginx HTTPS 与证书，Cloudflare SSL/TLS 选择 **Full (strict)**。
+  - 两条都用：按上表同时添加两条记录，主线推荐 `cf-` 域名，直连域名作为备用。
+- Cloudflare SSL/TLS 模式建议选择 **Full (strict)**，源站使用上面签发并覆盖所用域名的 Let's Encrypt 证书。
 - 直连域名设置为灰云后，真实源站 IP 会暴露在 DNS 中；主要对外推荐使用 `cf-` 域名，直连域名作为备用线路。
 - 若使用 `certbot` HTTP-01 验证遇到 Cloudflare 代理影响，可保留直连域名灰云用于验证，或改用 Cloudflare DNS-01（`certbot-dns-cloudflare`）签发。
 
@@ -305,10 +311,10 @@ curl -sS -X POST "https://api.cloudflare.com/client/v4/zones/${CF_ZONE_ID}/dns_r
 # 内网本机 FastAPI
 curl -sS -o /dev/null -w '%{http_code}\n' http://127.0.0.1:60704/
 
-# 公网直连备用线（应返回 200，Server 为 nginx）
+# 公网直连备用线（启用时检查，应返回 200，Server 为 nginx）
 curl -sS -o /dev/null -w '%{http_code}\n' https://skykid-height-cosmetic-image.example.com/
 
-# 公网 Cloudflare 主线（应返回 200，响应头含 Server: cloudflare 与 cf-ray）
+# 公网 Cloudflare 主线（启用时检查，应返回 200，响应头含 Server: cloudflare 与 cf-ray）
 curl -sS -o /dev/null -w '%{http_code}\n' https://cf-skykid-height-cosmetic-image.example.com/
 
 # 敏感路径应被 Nginx 拦截返回 403
@@ -321,10 +327,10 @@ curl -sS -I https://cf-skykid-height-cosmetic-image.example.com/ | tr -d '\r' | 
 
 确认项：
 
-- 两个域名 HTTPS 均正常返回 `200`。
+- 已启用线路的域名 HTTPS 均正常返回 `200`（直连与 CF 反代二选一时，只检查对应域名即可）。
 - `cf-` 域名响应包含 `Server: cloudflare` 与 `cf-ray`；直连域名响应来自 Nginx。
 - `/img/background`、`/assets/background`、`/assets/cosmetic`、`/assets/logo` 均返回 `403`。
-- Nginx 证书 SAN 同时包含两个域名，且 `certbot renew --dry-run` 成功。
+- Nginx 证书 SAN 包含已启用的域名（两条线路都启用时同时覆盖两个域名），且 `certbot renew --dry-run` 成功。
 - 作者线上默认 API 地址即开头列出的 Cloudflare 主线域名，VitePress 文档站与 Koishi 插件默认使用该地址；自行部署时按自己的域名调整客户端配置。
 
 ---
