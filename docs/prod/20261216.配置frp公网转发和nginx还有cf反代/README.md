@@ -1,0 +1,333 @@
+# 2026-12-16 配置 FRP 公网转发、Nginx 与 Cloudflare 反代
+
+> **适用服务**：`skykid-height-cosmetic-image-draw-api`（光遇身高与装扮出图 API）
+> **公网入口**：
+> - Cloudflare 保护主线（推荐）：`https://cf-skykid-height-cosmetic-image.vincentzyu233.cn`
+> - 国内直连备用线：`https://skykid-height-cosmetic-image.vincentzyu233.cn`
+>
+> **脱敏说明**：本文不记录公网服务器真实 IP、内网主机地址、SSH 账号密码、FRP Token、Cloudflare API Token、Zone ID、TLS 私钥等敏感信息；相关位置统一使用 `<...>` 占位。
+
+---
+
+## 一、整体架构
+
+```text
+客户端 / Koishi 插件 / VitePress 文档站
+ ├─ https://cf-skykid-height-cosmetic-image.vincentzyu233.cn   （Cloudflare 代理，橙云）
+ └─ https://skykid-height-cosmetic-image.vincentzyu233.cn      （DNS Only，直连）
+        │
+        ▼
+公网中转机（qingshan）Nginx :443
+ ├─ Let's Encrypt 证书（SAN 同时覆盖上面两个域名）
+ ├─ 屏蔽 /img/background、/assets/background、/assets/cosmetic、/assets/logo
+ └─ proxy_pass http://127.0.0.1:60705
+        │
+        ▼
+公网中转机 frps（控制端口 7121，远端转发端口 60705）
+        ↕  FRP 隧道
+内网部署机 frpc（MCSManager 托管）
+        │  127.0.0.1:60704
+        ▼
+FastAPI + Uvicorn + Pillow（MCSManager 托管，监听 60704）
+```
+
+请求链路说明：
+
+- 浏览器或机器人访问公网域名 → Cloudflare（仅 `cf-` 域名）或直连公网中转机 → Nginx HTTPS → 本机 FRP 端口 `60705` → 内网 frpc → 内网 FastAPI `60704`。
+- 两个域名最终都由同一台公网中转机的同一份 Nginx 配置承接，区别只是 DNS 是否经过 Cloudflare 代理。
+- CORS 由 FastAPI 自身处理（响应头 `access-control-allow-origin` 由后端返回），Nginx 不重复添加，避免出现重复 CORS 头。
+
+---
+
+## 二、关键参数速查
+
+| 组件 | 位置 | 配置 / 说明 |
+| :--- | :--- | :--- |
+| FastAPI 服务 | 内网部署机 | 监听 `0.0.0.0:60704`，由 MCSManager 启动与重启 |
+| FRP 客户端 `frpc` | 内网部署机 | 规则 `local_port = 60704` → `remote_port = 60705` |
+| FRP 服务端 `frps` | 公网中转机 | `bind_port = 7121`，Token 鉴权（不写入本文） |
+| Nginx 站点 | 公网中转机 | `/etc/nginx/sites-available/skykid-height-cosmetic-image.vincentzyu233.cn` |
+| Nginx 上游 | 公网中转机 | `http://127.0.0.1:60705` |
+| TLS 证书 | 公网中转机 | Let's Encrypt，证书名 `skykid-height-cosmetic-image.vincentzyu233.cn`，SAN 覆盖两个域名 |
+| Cloudflare 记录 | Cloudflare DNS | `cf-` 子域开启 Proxied（橙云），直连子域 DNS Only（灰云） |
+
+---
+
+## 三、内网机：启动 FastAPI 与配置 frpc
+
+### 3.1 启动 FastAPI
+
+内网机通过 MCSManager 托管 FastAPI，启动命令示例（路径与 Python 环境以实际部署为准）：
+
+```bash
+uv run --project /path/to/skykid-height-cosmetic-image-draw-api \
+  python -m uvicorn src.main:app \
+  --app-dir /path/to/skykid-height-cosmetic-image-draw-api/server \
+  --host 0.0.0.0 --port 60704
+```
+
+确认本机服务正常：
+
+```bash
+curl -sS -o /dev/null -w '%{http_code}\n' http://127.0.0.1:60704/
+```
+
+### 3.2 配置 frpc
+
+`frpc.ini` 位于内网机 FRP 目录中（由 MCSManager 托管运行），在 `[common]` 下保持与公网 `frps` 一致的连接参数与 Token，并新增以下规则：
+
+```ini
+[common]
+server_addr = <公网中转机公网地址>
+server_port = 7121
+token = <FRP_TOKEN>
+
+[skykid-cosmetic-height-image]
+type = tcp
+local_ip = 127.0.0.1
+local_port = 60704
+remote_port = 60705
+```
+
+注意事项：
+
+- `token` 必须与公网中转机 `frps.ini` 中的 Token 一致，**不要提交到 Git 或写入文档**。
+- 修改 `frpc.ini` 前先备份，例如 `frpc.ini.bak.YYYYMMDD_HHMMSS`。
+- 公网入口有两条历史 FRP 隧道时（旧线路 / qingshan 线路），只修改 qingshan 线路对应配置，不要动旧线路。
+- 客户端配置由维护者在 MCSManager 中手动重启生效，Agent 不自动重启线上服务。
+- 规则名沿用现有 `skykid-cosmetic-height-image` 即可；若改名需同步重启 frpc 并确认线上端口正常。
+
+---
+
+## 四、公网中转机：配置 frps
+
+公网中转机上的 `frps.ini` 最小配置示例：
+
+```ini
+[common]
+bind_port = 7121
+token = <FRP_TOKEN>
+```
+
+说明：
+
+- `bind_port = 7121` 是 `frpc` 连接 `frps` 的控制端口。
+- 内网 `frpc` 申请 `remote_port = 60705` 后，`frps` 在本机监听 `60705`，供 Nginx 作为上游访问。
+- 安全建议：云服务器安全组只对公网开放必要的 `80`、`443` 和需要访问的 FRP 控制端口；`60705` 仅作为 Nginx 回源端口，不建议直接暴露给公网。如果云主机安全组是全端口放行，建议用防火墙或 frps 的 `proxyBindAddr` / 云安全组限制 `60705` 只允许本机 Nginx 使用。
+- 修改 `frps.ini` 前按 `.bak.YYYYMMDD_HHMMSS` 备份，并确认已有隧道（如 SSH 急救通道）不受影响。
+
+---
+
+## 五、公网中转机：配置 Nginx 与 HTTPS
+
+### 5.1 Nginx 站点配置
+
+配置文件：
+
+```text
+/etc/nginx/sites-available/skykid-height-cosmetic-image.vincentzyu233.cn
+/etc/nginx/sites-enabled/skykid-height-cosmetic-image.vincentzyu233.cn -> 上面的软链
+```
+
+脱敏后的完整配置如下：
+
+```nginx
+server {
+    listen [::]:443 ssl http2;
+    listen 443 ssl http2;
+    server_name skykid-height-cosmetic-image.vincentzyu233.cn cf-skykid-height-cosmetic-image.vincentzyu233.cn;
+
+    ssl_certificate /etc/letsencrypt/live/skykid-height-cosmetic-image.vincentzyu233.cn/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/skykid-height-cosmetic-image.vincentzyu233.cn/privkey.pem;
+    include /etc/letsencrypt/options-ssl-nginx.conf;
+    ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem;
+
+    client_max_body_size 2m;
+
+    location = /img/background {
+        return 403;
+    }
+    location ^~ /assets/background {
+        return 403;
+    }
+    location ^~ /assets/cosmetic {
+        return 403;
+    }
+    location ^~ /assets/logo {
+        return 403;
+    }
+
+    location / {
+        proxy_pass http://127.0.0.1:60705;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_connect_timeout 10s;
+        proxy_read_timeout 120s;
+        proxy_send_timeout 120s;
+    }
+}
+
+server {
+    listen 80;
+    listen [::]:80;
+    server_name skykid-height-cosmetic-image.vincentzyu233.cn cf-skykid-height-cosmetic-image.vincentzyu233.cn;
+    return 301 https://$host$request_uri;
+}
+```
+
+关键点：
+
+- 两个域名共用同一个 `server` 块和同一份证书。
+- Nginx 层显式屏蔽 `/img/background` 与素材目录 `/assets/background`、`/assets/cosmetic`、`/assets/logo`，即使 FRP 转发到内网，也不允许公网绕过限制读取原始素材。
+- `proxy_pass` 指向本机 `127.0.0.1:60705`（即 `frps` 为当前规则开放的回源端口）。
+- 修改配置前先备份，例如：
+
+```bash
+cp /etc/nginx/sites-available/skykid-height-cosmetic-image.vincentzyu233.cn \
+   /etc/nginx/sites-available/skykid-height-cosmetic-image.vincentzyu233.cn.bak.$(date +%Y%m%d_%H%M%S)
+nginx -t && systemctl reload nginx
+```
+
+### 5.2 申请 / 续期 Let's Encrypt 证书
+
+证书需同时覆盖直连域名和 `cf-` 域名。示例签发命令（优先使用 DNS-01 或可用的 HTTP-01 方式，以实际环境为准）：
+
+```bash
+certbot certonly --nginx \
+  -d skykid-height-cosmetic-image.vincentzyu233.cn \
+  -d cf-skykid-height-cosmetic-image.vincentzyu233.cn
+```
+
+查看与续期：
+
+```bash
+certbot certificates | grep -A8 'skykid-height-cosmetic-image'
+certbot renew --dry-run
+```
+
+签发后确认证书 SAN 包含两个域名：
+
+```bash
+openssl x509 -in /etc/letsencrypt/live/skykid-height-cosmetic-image.vincentzyu233.cn/cert.pem \
+  -noout -ext subjectAltName
+```
+
+---
+
+## 六、Cloudflare DNS 与反代配置
+
+### 6.1 DNS 记录规划
+
+在 Cloudflare 的 `vincentzyu233.cn` 区域中添加两条 A 记录，均指向公网中转机公网 IP（脱敏为 `<QINGSHAN_PUBLIC_IP>`）：
+
+| 类型 | 名称 | 内容 | 代理状态 | 用途 |
+| :--- | :--- | :--- | :--- | :--- |
+| A | `skykid-height-cosmetic-image` | `<QINGSHAN_PUBLIC_IP>` | DNS Only（灰云，`proxied: false`） | 国内直连低延迟备用线，TTL 可设 60 秒 |
+| A | `cf-skykid-height-cosmetic-image` | `<QINGSHAN_PUBLIC_IP>` | Proxied（橙云，`proxied: true`） | Cloudflare 保护主线，隐藏源站 IP |
+
+补充建议：
+
+- Cloudflare SSL/TLS 模式建议选择 **Full (strict)**，源站使用上面签发并覆盖双域名的 Let's Encrypt 证书。
+- 直连域名设置为灰云后，真实源站 IP 会暴露在 DNS 中；主要对外推荐使用 `cf-` 域名，直连域名作为备用线路。
+- 若使用 `certbot` HTTP-01 验证遇到 Cloudflare 代理影响，可保留直连域名灰云用于验证，或改用 Cloudflare DNS-01（`certbot-dns-cloudflare`）签发。
+
+### 6.2 如何申请 Cloudflare API Token 让 Agent 协助配置域名 / CF
+
+推荐创建**最小权限的 API Token**，不要使用拥有账号全权限的 Global API Key。流程如下：
+
+1. 打开 Cloudflare 控制台 → 右上角头像 → **My Profile / 我的个人资料** → **API Tokens**，或直接访问：
+   <https://dash.cloudflare.com/profile/api-tokens>
+2. 点击 **Create Token / 创建令牌**。
+3. 选择模板 **Edit zone DNS / 编辑区域 DNS**，点击 **Use template / 使用模板**。
+4. 按下面配置权限：
+   - **Token name**：例如 `skykid-dns-edit`
+   - **Permissions**：`Zone` → `DNS` → `Edit`（模板默认即为该项）
+   - **Zone Resources**：`Include` → `Specific zone` → 选择 `vincentzyu233.cn`
+   - 其他 TTL / IP 限制保持默认或按需配置
+5. 点击 **Continue to summary**，确认只对目标域名有 DNS 编辑权限后点击 **Create Token**。
+6. 页面只展示一次 Token，立即复制保存，**不要提交到 Git、不要粘贴进 README 或聊天记录**。
+
+同时获取 **Zone ID**：
+
+- Cloudflare 控制台 → 进入域名 `vincentzyu233.cn` 概览页 → 右侧 **API** 区域 → **Zone ID / 区域 ID**（32 位字符串）。
+
+将凭据交给 Agent 时建议：
+
+- 用临时环境变量传入，例如 PowerShell：
+  ```powershell
+  $env:CLOUDFLARE_API_TOKEN = "<你的API_Token>"
+  $env:CF_ZONE_ID = "<你的Zone_ID>"
+  ```
+  或让 Agent 读取本机被 `.gitignore` 忽略的临时凭据文件；不要把 Token 写进仓库、脚本或文档。
+- 任务完成后可在 Cloudflare 控制台撤销或轮换该 Token。
+
+Agent 可通过 Cloudflare API 幂等创建 / 更新 DNS 记录，例如：
+
+```bash
+# 创建 cf- 域名（橙云代理）
+curl -sS -X POST "https://api.cloudflare.com/client/v4/zones/${CF_ZONE_ID}/dns_records" \
+  -H "Authorization: Bearer ${CLOUDFLARE_API_TOKEN}" \
+  -H "Content-Type: application/json" \
+  --data '{
+    "type": "A",
+    "name": "cf-skykid-height-cosmetic-image",
+    "content": "<QINGSHAN_PUBLIC_IP>",
+    "ttl": 1,
+    "proxied": true
+  }'
+
+# 创建直连域名（灰云，DNS Only）
+curl -sS -X POST "https://api.cloudflare.com/client/v4/zones/${CF_ZONE_ID}/dns_records" \
+  -H "Authorization: Bearer ${CLOUDFLARE_API_TOKEN}" \
+  -H "Content-Type: application/json" \
+  --data '{
+    "type": "A",
+    "name": "skykid-height-cosmetic-image",
+    "content": "<QINGSHAN_PUBLIC_IP>",
+    "ttl": 60,
+    "proxied": false
+  }'
+```
+
+如果记录已存在，先查询记录 ID 再走 `PUT/PATCH /zones/${CF_ZONE_ID}/dns_records/<RECORD_ID>` 更新，避免重复创建。
+
+---
+
+## 七、验收检查
+
+```bash
+# 内网本机 FastAPI
+curl -sS -o /dev/null -w '%{http_code}\n' http://127.0.0.1:60704/
+
+# 公网直连备用线（应返回 200，Server 为 nginx）
+curl -sS -o /dev/null -w '%{http_code}\n' https://skykid-height-cosmetic-image.vincentzyu233.cn/
+
+# 公网 Cloudflare 主线（应返回 200，响应头含 Server: cloudflare 与 cf-ray）
+curl -sS -o /dev/null -w '%{http_code}\n' https://cf-skykid-height-cosmetic-image.vincentzyu233.cn/
+
+# 敏感路径应被 Nginx 拦截返回 403
+curl -sS -o /dev/null -w '%{http_code}\n' https://skykid-height-cosmetic-image.vincentzyu233.cn/img/background
+curl -sS -o /dev/null -w '%{http_code}\n' https://cf-skykid-height-cosmetic-image.vincentzyu233.cn/img/background
+
+# 查看 CF 线路响应头
+curl -sS -I https://cf-skykid-height-cosmetic-image.vincentzyu233.cn/ | tr -d '\r' | grep -iE 'HTTP/|server:|cf-ray|cf-cache-status'
+```
+
+确认项：
+
+- 两个域名 HTTPS 均正常返回 `200`。
+- `cf-` 域名响应包含 `Server: cloudflare` 与 `cf-ray`；直连域名响应来自 Nginx。
+- `/img/background`、`/assets/background`、`/assets/cosmetic`、`/assets/logo` 均返回 `403`。
+- Nginx 证书 SAN 同时包含两个域名，且 `certbot renew --dry-run` 成功。
+- VitePress 文档站与 Koishi 插件中的默认 API 地址继续使用 `https://cf-skykid-height-cosmetic-image.vincentzyu233.cn`。
+
+---
+
+## 八、维护与回滚备忘
+
+- 修改 Nginx、`frpc.ini`、`frps.ini` 前均先做精确到秒的备份：`xxx.bak.YYYYMMDD_HHMMSS`。
+- 变更顺序建议：先确认内网 `60704` 正常 → 确认 FRP `60705` 连通 → 改 Nginx 并 `nginx -t` 重载 → 最后调整 Cloudflare DNS / 代理开关。
+- 回滚时恢复对应备份配置并重载 Nginx / 重启对应 FRP 实例；涉及 FRP 旧线路时不要影响其他端口的既有隧道。
+- 不在文档、提交或日志中写入任何 Token、密码、私钥、Cloudflare 凭据或公网服务器真实 IP。

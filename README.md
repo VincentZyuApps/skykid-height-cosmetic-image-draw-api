@@ -43,6 +43,8 @@
 ![HTTPX](https://img.shields.io/badge/HTTPX-0.27%2B-2B5B84?logo=python&logoColor=white)
 ![Rich](https://img.shields.io/badge/Rich-13.7%2B-6B46C1?logo=rich&logoColor=white)
 
+> 📡 公网部署与反代配置（FRP + Nginx + Cloudflare）见 [FRP / Nginx / Cloudflare 配置文档](./docs/prod/20261216.配置frp公网转发和nginx还有cf反代/README.md)。
+
 服务端使用独立虚拟环境，所有命令都在 `server/` 目录下执行。
 
 步骤一：进入服务端目录并创建虚拟环境
