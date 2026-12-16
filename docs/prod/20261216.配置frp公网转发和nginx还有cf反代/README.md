@@ -41,7 +41,7 @@ FastAPI + Uvicorn + Pillow（MCSManager 托管，监听 60704）
 
 - 浏览器或机器人访问公网域名 → Cloudflare（仅 `cf-` 域名）或直连公网中转机 → Nginx HTTPS → 本机 FRP 端口 `60705` → 内网 frpc → 内网 FastAPI `60704`。
 - 两个域名最终都由同一台公网中转机的同一份 Nginx 配置承接，区别只是 DNS 是否经过 Cloudflare 代理。
-- CORS 由 FastAPI 自身处理（响应头 `access-control-allow-origin` 由后端返回），Nginx 不重复添加，避免出现重复 CORS 头。
+- CORS 由 FastAPI 自身处理：仅对允许的 Origin（如文档站来源）返回 `access-control-allow-origin`；Nginx 不重复添加，避免出现重复 CORS 头。
 
 ---
 
@@ -107,7 +107,7 @@ remote_port = 60705
 
 ## 四、公网中转机：配置 frps
 
-公网中转机上的 `frps.ini` 最小配置示例：
+公网中转机上的 `frps.ini` 最小配置示例（作者当前使用 frp `0.51.3`，实际配置字段与完整示例请以 [fatedier/frp v0.51.3](https://github.com/fatedier/frp/tree/v0.51.3) 源码仓库中的配置说明为准）：
 
 ```ini
 [common]
@@ -119,7 +119,7 @@ token = <FRP_TOKEN>
 
 - `bind_port = 7121` 是 `frpc` 连接 `frps` 的控制端口。
 - 内网 `frpc` 申请 `remote_port = 60705` 后，`frps` 在本机监听 `60705`，供 Nginx 作为上游访问。
-- 安全建议：云服务器安全组只对公网开放必要的 `80`、`443` 和需要访问的 FRP 控制端口；`60705` 仅作为 Nginx 回源端口，不建议直接暴露给公网。如果云主机安全组是全端口放行，建议用防火墙或 frps 的 `proxyBindAddr` / 云安全组限制 `60705` 只允许本机 Nginx 使用。
+- 安全建议：云服务器安全组只对公网开放必要的 `80`、`443` 和需要访问的 FRP 控制端口；`60705` 仅作为 Nginx 回源端口，不建议直接暴露给公网。frp `0.51.3` 的 INI 字段名是 `proxy_bind_addr`（不是 `proxyBindAddr`）；当前配置未设置该项，因此 frps 默认监听 `*:60705`，如主机防火墙未启用，务必在云安全组/防火墙禁止公网访问 `60705`。注意全局 `proxy_bind_addr` 会影响同一 frps 上的所有转发端口，若该 frps 还承载其他隧道，不要贸然全局修改，优先按端口在安全组/防火墙做限制。
 - 修改 `frps.ini` 前按 `.bak.YYYYMMDD_HHMMSS` 备份，并确认已有隧道（如 SSH 急救通道）不受影响。
 
 ---
@@ -162,6 +162,20 @@ server {
     location ^~ /assets/logo {
         return 403;
     }
+    location ^~ /assets/fonts {
+        return 403;
+    }
+
+    location = /assets/cosmetic/json/cosmetic_data.json {
+        proxy_pass http://127.0.0.1:60705;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_connect_timeout 10s;
+        proxy_read_timeout 120s;
+        proxy_send_timeout 120s;
+    }
 
     location / {
         proxy_pass http://127.0.0.1:60705;
@@ -186,7 +200,8 @@ server {
 关键点：
 
 - 两个域名共用同一个 `server` 块和同一份证书。
-- Nginx 层显式屏蔽 `/img/background` 与素材目录 `/assets/background`、`/assets/cosmetic`、`/assets/logo`，即使 FRP 转发到内网，也不允许公网绕过限制读取原始素材。
+- Nginx 层显式屏蔽 `/img/background` 与素材目录 `/assets/background`、`/assets/cosmetic`、`/assets/logo`、`/assets/fonts`，即使 FRP 转发到内网，也不允许公网绕过限制读取原始素材。
+- `location = /assets/cosmetic/json/cosmetic_data.json` 是精确匹配，优先级高于 `location ^~ /assets/cosmetic`，仅放行这一个公开 JSON 文件；其余 `/assets/cosmetic/...` 仍返回 `403`。
 - `proxy_pass` 指向本机 `127.0.0.1:60705`（即 `frps` 为当前规则开放的回源端口）。
 - 修改配置前先备份，例如：
 
@@ -206,7 +221,7 @@ certbot certonly --nginx \
   -d cf-skykid-height-cosmetic-image.example.com
 ```
 
-查看与续期：
+查看与续期（当前部署由 `certbot.timer` 自动续期，可用 `--dry-run` 做验证）：
 
 ```bash
 certbot certificates | grep -A8 'skykid-height-cosmetic-image'
@@ -219,6 +234,27 @@ certbot renew --dry-run
 openssl x509 -in /etc/letsencrypt/live/skykid-height-cosmetic-image.example.com/cert.pem \
   -noout -ext subjectAltName
 ```
+
+### 5.3 公开 / 禁止公开路径清单（Nginx + FastAPI 双层策略）
+
+| 路径 | 策略 | Nginx 层 | FastAPI 后端层 | 说明 |
+| :--- | :--- | :--- | :--- | :--- |
+| `/`、`/params-doc`、`/koishi-query-doc`、`/preview-html`、`/img/render`、`/api/v1/resolve-outfits`、`/img/cosmetic/{item}/{outfit_id}`、`/static/*` | 公开 | 反向代理到 `127.0.0.1:60705` | 对应页面/渲染/API 路由，`/static` 仅挂载 `server/static` | 业务接口与前端静态资源 |
+| `/assets/cosmetic/json/cosmetic_data.json` | 公开（仅此单文件） | `location = ...` 精确放行并反代 | 仅注册该精确路由，返回 JSON 文件并带 `Cache-Control: public, max-age=300` | 需后端已加载最新代码；若仍返回 404，请在 MCSManager 重启 FastAPI |
+| `/img/background` | 禁止公网访问 | `location = /img/background` 返回 403 | 仅允许本机 client/host 调试，公网请求返回 404 | 本地调试请直连 `127.0.0.1:60704`，不要暴露 `60705` |
+| `/assets/background/*` | 禁止 | `location ^~ /assets/background` 返回 403 | 未挂载静态目录，返回 404 | 原始素材仅由后端内部读取 |
+| `/assets/cosmetic/*`（除上面的 JSON 精确路径外） | 禁止 | `location ^~ /assets/cosmetic` 返回 403 | 未挂载静态目录，仅精确 JSON 路由，其余返回 404 | 包括 `/assets/cosmetic/image/...`、`/assets/cosmetic/json/other.json` 等 |
+| `/assets/logo/*` | 禁止 | `location ^~ /assets/logo` 返回 403 | 未挂载静态目录，返回 404 | 原始 Logo / selected 资源仅内部使用 |
+| `/assets/fonts/*` | 禁止 | `location ^~ /assets/fonts` 返回 403 | 未挂载静态目录，字体只由服务端内部加载，返回 404 | 双层保险，避免字体资源被直接下载 |
+| `/server/*`、`server/templates/*` 等源码/模板路径 | 禁止 | 反向代理到后端 | 未注册路由/未挂载目录，返回 404 | 模板只通过页面路由渲染输出 |
+| FastAPI 自动文档 `/docs`、`/redoc`、`/openapi.json` | 当前公开 | 反向代理到后端 | FastAPI 默认开启 | 若不想公开，可在 FastAPI 初始化时关闭 docs/redoc/openapi |
+| 其他未注册路径 | 禁止 | 反向代理到后端 | 返回 404 | 没有兜底静态目录 |
+
+说明：
+
+- Nginx 是公网入口的第一层白名单/黑名单；FastAPI 只挂载了 `server/static`，没有把 `assets/` 下任何目录挂载为静态目录，只有 `/assets/cosmetic/json/cosmetic_data.json` 的精确文件路由和 `/img/background` 的本机访问限制，形成第二层保险。
+- `/img/background` 的本机判断依赖客户端地址和 Host；由于经过 FRP 后后端看到的客户端地址可能是本机回源，务必同时确保云安全组/防火墙不对外暴露 `60705`。
+- 当前部署若后端尚未重启加载最新路由，公开 JSON 路径会先返回 `404`；Nginx 改动生效后，其余敏感路径应立即返回 `403`。
 
 ---
 
@@ -311,15 +347,24 @@ curl -sS -X POST "https://api.cloudflare.com/client/v4/zones/${CF_ZONE_ID}/dns_r
 # 内网本机 FastAPI
 curl -sS -o /dev/null -w '%{http_code}\n' http://127.0.0.1:60704/
 
-# 公网直连备用线（启用时检查，应返回 200，Server 为 nginx）
+# 公开装扮映射 JSON（应返回 200 且 Content-Type 为 application/json；若返回 404 请先重启 FastAPI 加载路由）
+curl -sS -o /dev/null -w '%{http_code}\n' https://skykid-height-cosmetic-image.example.com/assets/cosmetic/json/cosmetic_data.json
+curl -sS -o /dev/null -w '%{http_code}\n' https://cf-skykid-height-cosmetic-image.example.com/assets/cosmetic/json/cosmetic_data.json
+
+# 公网直连备用线（启用时检查，应返回 200，响应头 Server 包含 nginx）
 curl -sS -o /dev/null -w '%{http_code}\n' https://skykid-height-cosmetic-image.example.com/
 
 # 公网 Cloudflare 主线（启用时检查，应返回 200，响应头含 Server: cloudflare 与 cf-ray）
 curl -sS -o /dev/null -w '%{http_code}\n' https://cf-skykid-height-cosmetic-image.example.com/
 
-# 敏感路径应被 Nginx 拦截返回 403
-curl -sS -o /dev/null -w '%{http_code}\n' https://skykid-height-cosmetic-image.example.com/img/background
-curl -sS -o /dev/null -w '%{http_code}\n' https://cf-skykid-height-cosmetic-image.example.com/img/background
+# 敏感路径应被 Nginx 拦截返回 403（两条线路都启用时两个域名都检查）
+for p in /img/background /assets/background/ /assets/cosmetic/image/ /assets/cosmetic/json/other.json /assets/logo/ /assets/fonts/LXGWWenKaiMono-Regular.ttf; do
+  echo "$p -> $(curl -sS -o /dev/null -w '%{http_code}' https://skykid-height-cosmetic-image.example.com$p)"
+done
+
+# 检查允许来源的 CORS 响应头
+curl -sS -D - -o /dev/null -H 'Origin: https://vincentzyuapps.github.io' \
+  https://cf-skykid-height-cosmetic-image.example.com/ | tr -d '\r' | grep -iE '^HTTP/|^access-control|^vary:'
 
 # 查看 CF 线路响应头
 curl -sS -I https://cf-skykid-height-cosmetic-image.example.com/ | tr -d '\r' | grep -iE 'HTTP/|server:|cf-ray|cf-cache-status'
@@ -328,9 +373,11 @@ curl -sS -I https://cf-skykid-height-cosmetic-image.example.com/ | tr -d '\r' | 
 确认项：
 
 - 已启用线路的域名 HTTPS 均正常返回 `200`（直连与 CF 反代二选一时，只检查对应域名即可）。
-- `cf-` 域名响应包含 `Server: cloudflare` 与 `cf-ray`；直连域名响应来自 Nginx。
-- `/img/background`、`/assets/background`、`/assets/cosmetic`、`/assets/logo` 均返回 `403`。
-- Nginx 证书 SAN 包含已启用的域名（两条线路都启用时同时覆盖两个域名），且 `certbot renew --dry-run` 成功。
+- 公开 JSON 路径返回 `200` 且为 `application/json`；其余 `/assets/cosmetic/...` 返回 `403`。
+- `cf-` 域名响应包含 `Server: cloudflare` 与 `cf-ray`；直连域名响应来自 Nginx（当前会显示 `nginx/1.22.1`）。
+- `/img/background`、`/assets/background`、`/assets/cosmetic`（除精确 JSON）、`/assets/logo`、`/assets/fonts` 均返回 `403`。
+- 允许的 Origin（如 `https://vincentzyuapps.github.io`）才会返回 `access-control-allow-origin`，且 Nginx 不重复添加 CORS 头。
+- Nginx 证书 SAN 包含已启用的域名（两条线路都启用时同时覆盖两个域名）；`certbot.timer` 正常启用，建议以 `certbot renew --dry-run` 验证续期。
 - 作者线上默认 API 地址即开头列出的 Cloudflare 主线域名，VitePress 文档站与 Koishi 插件默认使用该地址；自行部署时按自己的域名调整客户端配置。
 
 ---
