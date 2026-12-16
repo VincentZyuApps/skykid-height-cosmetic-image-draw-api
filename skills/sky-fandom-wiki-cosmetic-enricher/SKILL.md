@@ -1,9 +1,9 @@
 ---
-name: sky-cosmetic-wiki-enricher
+name: sky-fandom-wiki-cosmetic-enricher
 description: 爬取光遇 Fandom Wiki 资讯与攻略，提取先祖背景、物品英文名、兑换树及国服官方定名，辅助确定待标装扮的中文名称
 ---
 
-# Sky Cosmetic Wiki Enricher
+# Sky Fandom Wiki Cosmetic Enricher
 
 本 Skill 旨在协助 Agent 和开发者处理光遇游戏新客户端解包中尚未确定中文译名（显示为 `【待标】` 或只有 `internal_name`）的装扮。
 通过抓取全球权威资料库 **Sky: Children of the Light Fandom Wiki**，提取物品背景、所属先祖（Spirit）、活动归属与实机描述，推导符合光遇国服官方命名规约的中文名称。
@@ -12,7 +12,7 @@ description: 爬取光遇 Fandom Wiki 资讯与攻略，提取先祖背景、物
 
 ## 核心能力与工具链
 
-位于 `skills/sky-cosmetic-wiki-enricher/scripts/`：
+位于 `skills/sky-fandom-wiki-cosmetic-enricher/scripts/`：
 - `wiki_crawler.py`: 通过 Fandom MediaWiki API (`api.php`) 抓取分类或页面数据，支持 HTTP 代理与本地 JSON 缓存。
 - `wiki_matcher.py`: 根据装备 `internal_name` 中的代码（如 `AP31`、`Sunlight`、`Mischief`）自动对齐所属赛季/节日与对应 Wiki 链接。
 
