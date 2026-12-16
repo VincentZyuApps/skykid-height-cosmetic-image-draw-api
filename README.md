@@ -22,7 +22,13 @@
 
 <p align="center">
   <img src="docs/images/preview/server/preview.render.0.测试数据.png" width="280" alt="render 0 测试数据">
+</p>
+
+<p align="center">
   <img src="docs/images/preview/server/preview.render.1.樱花白鸟斗音韵季紧身裤.png" width="280" alt="render 1 樱花白鸟斗音韵季紧身裤">
+</p>
+
+<p align="center">
   <img src="docs/images/preview/server/preview.render.2.平菇白斗篷圣岛季白丝.png" width="280" alt="render 2 平菇白斗篷圣岛季白丝">
 </p>
 
