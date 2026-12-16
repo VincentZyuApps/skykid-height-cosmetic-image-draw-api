@@ -20,17 +20,17 @@
 
 `Python >= 3.10`，推荐 `3.13.x`。
 
-## 🚀 服务端使用步骤
+## 🚀 Server 服务端使用步骤
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![uv](https://img.shields.io/badge/uv-managed-DE5FE9?logo=uv&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115%2B-009688?logo=fastapi&logoColor=white)
-![Uvicorn](https://img.shields.io/badge/Uvicorn-0.30%2B-4B5563)
+![Uvicorn](https://img.shields.io/badge/Uvicorn-0.30%2B-4B5563?logo=python&logoColor=white)
 ![Jinja2](https://img.shields.io/badge/Jinja2-3.1%2B-B41717?logo=jinja&logoColor=white)
 ![Pillow](https://img.shields.io/badge/Pillow-10.4%2B-3776AB?logo=python&logoColor=white)
 ![PyYAML](https://img.shields.io/badge/PyYAML-6.0%2B-CB171E?logo=yaml&logoColor=white)
-![Requests](https://img.shields.io/badge/Requests-2.32%2B-2B5B84)
-![HTTPX](https://img.shields.io/badge/HTTPX-0.27%2B-2B5B84)
+![Requests](https://img.shields.io/badge/Requests-2.32%2B-2B5B84?logo=python&logoColor=white)
+![HTTPX](https://img.shields.io/badge/HTTPX-0.27%2B-2B5B84?logo=python&logoColor=white)
 ![Rich](https://img.shields.io/badge/Rich-13.7%2B-6B46C1?logo=rich&logoColor=white)
 
 服务端使用独立虚拟环境，所有命令都在 `server/` 目录下执行。
