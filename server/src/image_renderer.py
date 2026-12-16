@@ -68,7 +68,7 @@ def _draw_logo(canvas: Image.Image, params: RenderParams) -> None:
 
 
 def _draw_header(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
-    """📝 绘制标题和双行用户名（左移对齐，上方 @VincentZyu，下方 @青柠）。"""
+    """📝 绘制标题和双行用户名（放在标题下方左对齐，上方 @VincentZyu，下方 @青柠）。"""
     p = params.panel
     title = truncate_text(params.title.text, 10)
     title_x = params.title.x if params.title.x is not None else p.x + 40
@@ -81,15 +81,13 @@ def _draw_header(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
     user_text = "@" + truncate_text(params.user.text, 20) if params.user.text else ""
     user_font = get_font(params.user.font or params.title.font, params.user.size)
     author_font = get_font(params.author.font or params.title.font, params.author.size)
-    name_x = bbox[2] + int(params.user.size * 1.5)
+    name_x = title_x
+    name_y = bbox[3] + 6
 
     line_gap = 8
     if author_text and user_text:
-        total_h = params.author.size + line_gap + params.user.size
-        base_y = title_y + (params.title.size - total_h) // 2
-
         ax = params.author.x if params.author.x is not None else name_x
-        ay = params.author.y if params.author.y is not None else base_y
+        ay = params.author.y if params.author.y is not None else name_y
         draw.text((ax, ay), author_text, font=author_font, fill=parse_color(params.author.color, gray(90)))
 
         ux = params.user.x if params.user.x is not None else name_x
@@ -100,7 +98,7 @@ def _draw_header(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
         single_spec = params.author if author_text else params.user
         single_font = author_font if author_text else user_font
         sx = single_spec.x if single_spec.x is not None else name_x
-        sy = single_spec.y if single_spec.y is not None else title_y + max(0, params.title.size - single_spec.size)
+        sy = single_spec.y if single_spec.y is not None else name_y
         draw.text((sx, sy), single_text, font=single_font, fill=parse_color(single_spec.color, gray(90)))
 
 
@@ -108,7 +106,7 @@ def _draw_metrics(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
     """📏 绘制当前身高（左移）、体型值和身高范围等数值（微微下移）。"""
     p = params.panel
     current_x = params.current_height.x if params.current_height.x is not None else p.x + 40
-    current_y = params.current_height.y if params.current_height.y is not None else p.y + int(p.height * 0.28)
+    current_y = params.current_height.y if params.current_height.y is not None else p.y + int(p.height * 0.31)
     draw_text_pair(
         draw,
         params.current_height_label,

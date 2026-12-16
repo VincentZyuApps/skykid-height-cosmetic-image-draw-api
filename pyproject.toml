@@ -1,6 +1,6 @@
 [project]
 name = "skykid-height-cosmetic-image-draw-api"
-version = "0.2.8-rc.1+20261216"
+version = "0.2.8-rc.2+20261216"
 description = "🎨《光·遇》光崽档案卡全能套件：包含绘图与装扮解析 Server API，以及用于客户端资产解包与整理维护的桌面端 GUI 🖥️ 和 CLI 🚀"
 readme = "README.md"
 requires-python = ">=3.10"
