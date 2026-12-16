@@ -17,7 +17,7 @@
         const next = mode === "font" ? "font" : "system";
         if (next === "font") ensureFontLoaded();
         document.body.dataset.fontMode = next;
-        button.textContent = next === "font" ? "使用系统默认" : "使用字体";
+        button.textContent = next === "font" ? "🖥️ 使用系统默认" : "🖋️ 使用字体";
         button.setAttribute("aria-pressed", String(next === "font"));
         localStorage.setItem(storageKey, next);
     };
