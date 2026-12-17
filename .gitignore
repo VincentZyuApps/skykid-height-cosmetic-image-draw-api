@@ -23,6 +23,7 @@ ui/logs/
 tmp/
 temp/
 ui/cache/
+server/test/output/
 
 # 🗄️ JSON 手工备份和归档目录，不提交到 git。
 assets/**/archive/

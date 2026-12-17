@@ -1029,7 +1029,7 @@ wheels = [
 
 [[package]]
 name = "skykid-height-cosmetic-image-draw-api"
-version = "0.2.8b13+20261216"
+version = "0.2.8rc5+20261217"
 source = { virtual = "." }
 dependencies = [
     { name = "fastapi" },

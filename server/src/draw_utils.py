@@ -88,17 +88,21 @@ def draw_cosmetic(base: Image.Image, spec: CosmeticSpec, auto_x: int, auto_y: in
     outer_color = (165, 165, 165, outer_alpha)
     draw.rounded_rectangle([card_x, card_y, card_x + outer_w, card_y + outer_h], radius=outer_r, fill=outer_color)
 
-    # 2. 顶部【分类】文本（字号进一步增大到 27px，粗全角方括号，高亮醒目）
+    # 2. 顶部【分类】文本（txt_name 开启时分类改到底部前缀里，这里就不再重复绘制）
     raw_label = spec.label or ITEM_LABELS.get(spec.item, spec.item)
-    category_text = f"【{raw_label}】"
-    category_size = 27
-    cat_font = get_font(spec.label_font or title_font, category_size)
-    cat_color = parse_color(spec.label_color, (245, 245, 245))
-    cat_bbox = draw.textbbox((0, 0), category_text, font=cat_font)
-    cat_w = cat_bbox[2] - cat_bbox[0]
-    cat_x = center_x - cat_w // 2
-    cat_y = card_y + 8
-    draw.text((cat_x, cat_y), category_text, font=cat_font, fill=cat_color)
+    if spec.label_full_name:
+        prefix = f"{raw_label}:"
+    else:
+        prefix = ""
+        category_text = f"【{raw_label}】"
+        category_size = 27
+        cat_font = get_font(spec.label_font or title_font, category_size)
+        cat_color = parse_color(spec.label_color, (245, 245, 245))
+        cat_bbox = draw.textbbox((0, 0), category_text, font=cat_font)
+        cat_w = cat_bbox[2] - cat_bbox[0]
+        cat_x = center_x - cat_w // 2
+        cat_y = card_y + 8
+        draw.text((cat_x, cat_y), category_text, font=cat_font, fill=cat_color)
 
     # 3. 内层圆角矩形（里面的颜色变成原来外面的更浅的灰色，柔和衬托图标）+ 图标
     inner_w = 180
@@ -116,51 +120,92 @@ def draw_cosmetic(base: Image.Image, spec: CosmeticSpec, auto_x: int, auto_y: in
     icon_y = inner_y + (inner_h - icon_h) // 2
     paste_rgba(base, image, (icon_x, icon_y), (icon_w, icon_h))
 
-    # 4. 底部装扮名称（8字及以内单行完整显示；超长时第一行最多显示 7 个字，第 8 个字起显示在第二行）
+    # 4. 底部文本：默认只有装扮名，txt_name 开启时为「分类:名称」且名称略大略粗
     name_text = _cosmetic_specific_name(spec.item, spec.name)
-    name_base_size = max(23, spec.label_size or 23) if (spec.label_size and spec.label_size not in (19, 24)) else 23
-    name_font = get_font(spec.label_font or title_font, name_base_size)
+    base_size = max(23, spec.label_size or 23) if (spec.label_size and spec.label_size not in (19, 24)) else 23
     max_name_w = outer_w - 20
     bottom_area_h = outer_h - (inner_y - card_y + inner_h)
-
-    single_bbox = draw.textbbox((0, 0), name_text, font=name_font)
-    single_w = single_bbox[2] - single_bbox[0]
-    single_h = single_bbox[3] - single_bbox[1]
-
-    if len(name_text) <= 8 and single_w <= max_name_w:
-        # 8 个字及以内单行放得下（如“周年庆笔记本电脑”、“连体紧身衣（橘）”）：单行大字居中展示，不拆行
-        name_x = spec.label_x if spec.label_x is not None else (center_x - single_w // 2)
-        name_y = spec.label_y if spec.label_y is not None else (inner_y + inner_h + max(4, (bottom_area_h - single_h) // 2))
-        draw.text((name_x, name_y), name_text, font=name_font, fill=(255, 255, 255))
-    else:
-        # 超过 8 个字或超宽：第一行最多显示 7 个字，第 8 个字起在第二行展示
-        line1 = name_text[:7]
-        line2 = name_text[7:]
-        if len(line2) == 1 and line2 in "）)]}":
-            line1 = name_text[:6]
-            line2 = name_text[6:]
-        line_base_size = 21
-        l_font = get_font(spec.label_font or title_font, line_base_size)
-        f1 = fit_font(draw, line1, l_font, max_name_w)
-        f2 = fit_font(draw, line2, l_font, max_name_w)
-        chosen_size = min(getattr(f1, "size", line_base_size), getattr(f2, "size", line_base_size))
-        line_font = get_font(spec.label_font or title_font, chosen_size)
-        b1 = draw.textbbox((0, 0), line1, font=line_font)
-        b2 = draw.textbbox((0, 0), line2, font=line_font)
-        h1 = b1[3] - b1[1]
-        h2 = b2[3] - b2[1]
-        line_gap = 4
-        total_h = h1 + line_gap + h2
-        start_ly = inner_y + inner_h + max(2, (bottom_area_h - total_h) // 2)
-        w1 = b1[2] - b1[0]
-        w2 = b2[2] - b2[0]
-        draw.text((center_x - w1 // 2, start_ly), line1, font=line_font, fill=(255, 255, 255))
-        draw.text((center_x - w2 // 2, start_ly + h1 + line_gap), line2, font=line_font, fill=(255, 255, 255))
+    _draw_card_name(
+        draw,
+        center_x=center_x,
+        area_top=inner_y + inner_h,
+        area_height=bottom_area_h,
+        max_width=max_name_w,
+        font_name=spec.label_font or title_font,
+        prefix=prefix,
+        name_text=name_text,
+        base_size=base_size,
+        anchor_x=spec.label_x,
+        anchor_y=spec.label_y,
+    )
 
 
-def _full_cosmetic_label(label: str, item: str, name: str | None) -> str:
-    """🏷️ 拼出带分类前缀的完整装扮标签。"""
-    return f"[{label}]:{_cosmetic_specific_name(item, name)}"
+def _draw_card_name(
+    draw: ImageDraw.ImageDraw,
+    center_x: int,
+    area_top: int,
+    area_height: int,
+    max_width: int,
+    font_name: str | None,
+    prefix: str,
+    name_text: str,
+    base_size: int,
+    anchor_x: int | None,
+    anchor_y: int | None,
+) -> None:
+    """🏷️ 绘制卡片底部文本，超宽时整体缩小字号。"""
+    rows = _split_name_rows(prefix, name_text)
+    key_size = base_size
+    value_size = base_size + 2 if prefix else base_size
+    metrics = [_row_metrics(draw, row, font_name, key_size, value_size) for row in rows]
+    while max(width for width, _ in metrics) > max_width and key_size > 15:
+        key_size -= 1
+        value_size = max(key_size + 1, value_size - 1)
+        metrics = [_row_metrics(draw, row, font_name, key_size, value_size) for row in rows]
+
+    total_height = sum(height for _, height in metrics) + 4 * (len(rows) - 1)
+    top = anchor_y if anchor_y is not None else area_top + max(4, (area_height - total_height) // 2)
+    for row, (row_width, row_height) in zip(rows, metrics):
+        left = anchor_x if anchor_x is not None else center_x - row_width // 2
+        for text, is_value in row:
+            size, stroke = _name_run_style(is_value, key_size, value_size, bool(prefix))
+            font = get_font(font_name, size)
+            draw.text((left, top), text, font=font, fill=(255, 255, 255), stroke_width=stroke, stroke_fill=(255, 255, 255))
+            bbox = draw.textbbox((left, top), text, font=font, stroke_width=stroke)
+            left = bbox[2] + 2
+        top += row_height + 4
+
+
+def _name_run_style(is_value: bool, key_size: int, value_size: int, has_prefix: bool) -> tuple[int, int]:
+    """📏 决定底部文本某一段的字号与描边，描边用来让名称略粗。"""
+    if is_value and has_prefix:
+        return value_size, 1
+    return key_size, 0
+
+
+def _split_name_rows(prefix: str, name_text: str) -> list[list[tuple[str, bool]]]:
+    """✂️ 把底部文本拆成一到两行，元素标记是否属于装扮名。"""
+    limit = 7 if prefix else 8
+    if len(name_text) <= limit:
+        return [[(prefix, False), (name_text, True)]] if prefix else [[(name_text, True)]]
+    first, second = name_text[: limit - 1], name_text[limit - 1 :]
+    if len(second) == 1 and second in "）)]}":
+        first, second = name_text[: limit - 2], name_text[limit - 2 :]
+    head = [(prefix, False), (first, True)] if prefix else [(first, True)]
+    return [head, [(second, True)]]
+
+
+def _row_metrics(draw: ImageDraw.ImageDraw, row: list[tuple[str, bool]], font_name: str | None, key_size: int, value_size: int) -> tuple[int, int]:
+    """📐 计算一行底部文本的宽度和高度。"""
+    width = 0
+    height = 0
+    for text, is_value in row:
+        size, stroke = _name_run_style(is_value, key_size, value_size, key_size != value_size)
+        font = get_font(font_name, size)
+        bbox = draw.textbbox((0, 0), text, font=font, stroke_width=stroke)
+        width += (bbox[2] - bbox[0]) + 2
+        height = max(height, bbox[3] - bbox[1])
+    return max(0, width - 2), height
 
 
 def _cosmetic_specific_name(item: str, name: str | None) -> str:
