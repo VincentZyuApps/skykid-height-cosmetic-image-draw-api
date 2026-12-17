@@ -73,7 +73,7 @@ class MetadataResolverTest(unittest.TestCase):
         candidate = strict_candidate(source="direct", conflict=True, reasons=["NpcDefs type+id"])
         self.assertTrue(is_safe_direct_candidate(candidate))
 
-    def test_apply_candidate_generates_default_name_en(self) -> None:
+    def test_apply_candidate_generates_default_name_en_camel(self) -> None:
         resolver = ClientMetadataResolver.__new__(ClientMetadataResolver)
         resolver.used_internal_names = {}
         resolver.used_icons = {}
@@ -82,8 +82,8 @@ class MetadataResolverTest(unittest.TestCase):
 
         changed = resolver.apply_to_row(row, candidate)
 
-        self.assertEqual(changed, ["internal_name", "name_en", "icon", "mesh", "season"])
-        self.assertEqual(row.name_en, "CharSkyKidPropTest")
+        self.assertEqual(changed, ["internal_name", "name_en_camel", "icon", "mesh", "season"])
+        self.assertEqual(row.name_en_camel, "CharSkyKidPropTest")
 
     def test_prop_common_carry_is_replaced_by_representative_mesh(self) -> None:
         row = OutfitRow("prop", "1", "冰桌", "", "", mesh="Prop_Backpack")
@@ -140,7 +140,7 @@ class MetadataResolverTest(unittest.TestCase):
         self.assertEqual(changed, ["icon", "mesh"])
         self.assertEqual(row.icon, "UiOutfitPropDOM22Cat")
         self.assertEqual(row.mesh, "CharSkyKid_Prop_MischiefCat")
-        self.assertEqual((row.name_en, row.internal_name), ("", ""))
+        self.assertEqual((row.name_en_camel, row.internal_name), ("", ""))
 
     def test_consensus_does_not_fill_disputed_icon(self) -> None:
         row = OutfitRow("prop", "1", "测试道具", "", "")

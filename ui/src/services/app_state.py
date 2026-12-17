@@ -7,6 +7,7 @@ from time import perf_counter
 from PyQt6.QtCore import QThread, QTimer
 from PyQt6.QtWidgets import QMessageBox, QPushButton, QAbstractItemView
 
+from cosmetic_core.storage import atomic_write, backup, encode
 from config.app_settings import CACHE_IMAGE_DIR
 from models.cosmetic_model import OutfitRow
 from services.analysis_runner import AnalyzeWorker
@@ -43,6 +44,7 @@ class StateMixin(StateStatusMixin):
         started = perf_counter()
         try:
             json_path = Path(self.json_edit.text().strip())
+            self.loaded_json = json_path.read_bytes()
             self.existing_rows = load_existing_rows(json_path)
             self.client_rows = []
             self.delta_rows = []
@@ -91,6 +93,7 @@ class StateMixin(StateStatusMixin):
             QMessageBox.information(self, "Icon 导出运行中", "当前正在导出 Icon，请任务结束后再开始分析。")
             return
         try:
+            self.analysis_input = Path(self.json_edit.text().strip()).read_bytes()
             self.current_analysis_mode = mode
             self.analysis_started_at = perf_counter()
             self.is_transitioning = True
@@ -145,6 +148,7 @@ class StateMixin(StateStatusMixin):
         self.current_analysis_mode = mode
         self.last_analysis_label = self.analysis_mode_label(mode)
         self.last_analysis_seconds = elapsed_seconds
+        self.loaded_json = self.analysis_input
         self.existing_rows = existing_rows
         self.client_rows = client_rows
         self.delta_rows = delta_rows
@@ -312,12 +316,11 @@ class StateMixin(StateStatusMixin):
             f"{title}：正式名称修正 {report.existing_updates} 条，差量名称修正 {report.delta_updates} 条，"
             f"恢复差量 {report.restored_delta} 条；当前差量已标 {report.marked_delta} 条、待标 {report.pending_delta} 条。"
         )
-        if report.empty_name_en_overwrites:
-            for item in report.empty_name_en_overwrites[:20]:
-                self.warning(f"⚠️ 预览草稿空 name_en 覆盖非空：{item}")
-            remaining = len(report.empty_name_en_overwrites) - 20
-            if remaining > 0:
-                self.warning(f"⚠️ 预览草稿空 name_en 覆盖非空：还有 {remaining} 条未展开。")
+        if report.skipped_legacy:
+            self.warning(f"旧版草稿已隔离，跳过 {report.skipped_legacy} 条，"
+                         f"发现 {len(report.legacy_differences)} 处名称差异或新增，原文件未更改。")
+            for difference in report.legacy_differences[:10]:
+                self.warning(difference)
 
     def collect_delta_rows(self) -> list[OutfitRow]:
         return self.sort_rows(list(self.delta_rows))
@@ -384,6 +387,11 @@ class StateMixin(StateStatusMixin):
             delta = self.collect_delta_rows()
             preview_rows = self.ordered_export_rows(merge_rows(self.existing_rows, delta))
             preview_path = Path(self.preview_edit.text().strip())
+            if preview_path.resolve() == Path(self.json_edit.text().strip()).resolve():
+                raise ValueError("预览路径不能指向正式库")
+            if preview_path.exists():
+                archived = backup_json(preview_path)
+                self.info(f"原草稿已保留在 {archived}")
             write_json(preview_path, rows_to_json(preview_rows, preserve_order=True))
             self.debug_timing("导出预览 JSON", started, show_footer=True, rows=len(preview_rows))
             self.info(f"预览 JSON 已导出：{preview_path} | 排序：{self.export_sort_description()} | 输出 {len(preview_rows)} 条")
@@ -412,10 +420,16 @@ class StateMixin(StateStatusMixin):
         try:
             self.persist_config()
             json_path = Path(self.json_edit.text().strip())
-            backup = backup_json(json_path)
+            if any(row.legacy for row in self.existing_rows):
+                raise ValueError("请先运行 0.3.0 迁移脚本，旧库只能预览")
+            if json_path.read_bytes() != self.loaded_json:
+                raise ValueError("正式库已变更，请重新加载后核对差异")
             delta = self.collect_delta_rows()
-            final_rows = self.ordered_export_rows(merge_rows(self.existing_rows, delta))
-            write_json(json_path, rows_to_json(final_rows, preserve_order=True))
+            final_rows = merge_rows(self.existing_rows, delta)
+            payload = encode(rows_to_json(final_rows, preserve_order=True))
+            archive = backup(json_path, self.loaded_json)
+            atomic_write(json_path, payload, expected=self.loaded_json)
+            self.loaded_json = payload
             self.existing_rows = final_rows
             self.delta_rows = []
             self.draft_existing_update_keys.clear()
@@ -424,7 +438,7 @@ class StateMixin(StateStatusMixin):
             self.debug_timing("写入正式 JSON", started, show_footer=True, delta=len(delta), rows=len(final_rows))
             self.info(
                 f"正式 JSON 写入完成：{json_path} | 正式名称修正 {existing_update_count} 条 | "
-                f"差量写入 {len(delta)} 条 | 排序：{self.export_sort_description()} | 输出 {len(final_rows)} 条 | 备份文件：{backup}"
+                f"差量写入 {len(delta)} 条 | 保留已有条目顺序 | 输出 {len(final_rows)} 条 | 备份文件：{archive}"
             )
         except Exception as exc:
             self.error("写入失败", exc)

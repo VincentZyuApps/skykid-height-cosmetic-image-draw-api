@@ -2,13 +2,13 @@
 from __future__ import annotations
 
 import json
-import shutil
-from datetime import datetime
 from dataclasses import dataclass, field, replace
 from pathlib import Path
 from typing import Any
 
-from models.cosmetic_model import DEFAULT_CN_NAME, OUTFIT_TYPES, OutfitRow, default_english_name
+from cosmetic_core.schema import FIELDS, NEW_KEYS, build_record, check_unique, normalize
+from cosmetic_core.storage import atomic_write, backup, encode
+from models.cosmetic_model import DEFAULT_CN_NAME, OUTFIT_TYPES, OutfitRow
 
 
 @dataclass
@@ -18,43 +18,29 @@ class DraftSyncReport:
     restored_delta: int = 0
     pending_delta: int = 0
     marked_delta: int = 0
-    empty_name_en_overwrites: list[str] = field(default_factory=list)
+    skipped_legacy: int = 0
+    legacy_differences: list[str] = field(default_factory=list)
     existing_update_keys: set[tuple[str, str]] = field(default_factory=set)
 
 
 def load_existing_rows(path: Path) -> list[OutfitRow]:
     data = read_json_object(path)
-    rows: list[OutfitRow] = []
-    for item_type in OUTFIT_TYPES:
-        entries = data.get(item_type, [])
-        if not isinstance(entries, list):
-            continue
+    check_unique(data)
+    rows = []
+    for slot, entries in data.items():
         for entry in entries:
-            if not isinstance(entry, dict) or entry.get("id") is None:
-                continue
-            outfit_id = str(entry.get("id"))
-            internal_name = str(entry.get("internal_name") or "")
-            name_cn = str(entry.get("name_cn") or entry.get("name") or DEFAULT_CN_NAME)
-            if "name_en" in entry:
-                name_en = str(entry.get("name_en") or "")
-                if name_en == f"UnknownOutfit{outfit_id}":
-                    name_en = ""
-            else:
-                name_en = ""
-            name_en = name_en or default_english_name(internal_name, outfit_id)
-            rows.append(
-                OutfitRow(
-                    type=item_type,
-                    id=outfit_id,
-                    name_cn=name_cn,
-                    name_en=name_en,
-                    internal_name=internal_name,
-                    icon=str(entry.get("icon") or ""),
-                    mesh=str(entry.get("mesh") or ""),
-                    season=str(entry.get("season") or ""),
-                )
-            )
+            normalized = normalize(entry)
+            fields = {k: normalized[k] for k in FIELDS if k != "id"}
+            extra = {k: v for k, v in normalized.items() if k not in FIELDS}
+            rows.append(OutfitRow(type=slot, id=str(entry["id"]), **fields, extra=extra,
+                                  legacy=not NEW_KEYS.intersection(entry)))
     return rows
+
+
+def row_record(row: OutfitRow) -> dict[str, Any]:
+    raw = dict(row.extra, id=int(row.id) if row.id.isdigit() else row.id,
+               internal_name=row.internal_name, icon=row.icon, mesh=row.mesh, season=row.season)
+    return build_record(raw, row.source_type, row.name_cn_source, row.name_cn_self)
 
 
 def rows_to_json(rows: list[OutfitRow], preserve_order: bool = False) -> dict[str, list[dict[str, Any]]]:
@@ -62,17 +48,8 @@ def rows_to_json(rows: list[OutfitRow], preserve_order: bool = False) -> dict[st
     for row in rows:
         if row.type not in result:
             result[row.type] = []
-        result[row.type].append(
-            {
-                "id": int(row.id) if row.id.isdigit() else row.id,
-                "name_cn": row.name_cn or DEFAULT_CN_NAME,
-                "name_en": row.name_en or default_english_name(row.internal_name, row.id),
-                "internal_name": row.internal_name,
-                "icon": row.icon,
-                "mesh": row.mesh,
-                "season": row.season,
-            }
-        )
+        result[row.type].append(row_record(row))
+    check_unique(result)
     if not preserve_order:
         for item_type in result:
             result[item_type].sort(key=lambda item: int(item["id"]) if str(item["id"]).isdigit() else 0)
@@ -80,8 +57,7 @@ def rows_to_json(rows: list[OutfitRow], preserve_order: bool = False) -> dict[st
 
 
 def write_json(path: Path, data: dict[str, Any]) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    atomic_write(path, encode(data))
 
 
 def read_json_object(path: Path) -> dict[str, Any]:
@@ -93,12 +69,7 @@ def read_json_object(path: Path) -> dict[str, Any]:
 
 
 def backup_json(path: Path) -> Path:
-    archive_dir = path.parent / "archive"
-    archive_dir.mkdir(parents=True, exist_ok=True)
-    stamp = datetime.now().strftime("%Y%m%d.%H%M%S")
-    target = archive_dir / f"{path.stem}.bak.{stamp}{path.suffix}"
-    shutil.copy2(path, target)
-    return target
+    return backup(path, path.read_bytes())
 
 
 def merge_rows(existing: list[OutfitRow], delta: list[OutfitRow]) -> list[OutfitRow]:
@@ -110,7 +81,6 @@ def merge_rows(existing: list[OutfitRow], delta: list[OutfitRow]) -> list[Outfit
             continue
         result.append(row)
         seen.add(key)
-    result.sort(key=lambda row: (row.type, int(row.id) if row.id.isdigit() else 0))
     return result
 
 
@@ -124,18 +94,29 @@ def apply_preview_draft(
     existing_by_key = {row_key(row): row for row in existing_rows}
     delta_by_key = {row_key(row): row for row in delta_rows}
 
+    # 旧草稿可能包含早期手工名或尚未合并的额外行，禁止自动转换后反向覆盖。
+    if any(draft.legacy for draft in preview_rows):
+        report.skipped_legacy = len(preview_rows)
+        for draft in preview_rows:
+            key = row_key(draft)
+            current = existing_by_key.get(key) or delta_by_key.get(key)
+            if current is None or current.name_cn != draft.name_cn:
+                original = current.name_cn if current else "当前库无此条目"
+                report.legacy_differences.append(f"{draft.type}/{draft.id}：{original} → {draft.name_cn}")
+        preview_rows = []
+
     for draft in preview_rows:
         key = row_key(draft)
         existing = existing_by_key.get(key)
         if existing is not None:
-            if apply_draft_names(existing, draft, report):
+            if apply_draft_names(existing, draft):
                 report.existing_updates += 1
                 report.existing_update_keys.add(key)
             continue
 
         delta = delta_by_key.get(key)
         if delta is not None:
-            if apply_draft_names(delta, draft, report):
+            if apply_draft_names(delta, draft):
                 report.delta_updates += 1
             continue
 
@@ -153,22 +134,12 @@ def apply_preview_draft(
     return report
 
 
-def apply_draft_names(target: OutfitRow, draft: OutfitRow, report: DraftSyncReport) -> bool:
-    changed = False
-    if target.name_cn != draft.name_cn:
-        target.name_cn = draft.name_cn
-        changed = True
-    draft_name_en = draft.name_en
-    if not draft_name_en and target.internal_name:
-        draft_name_en = target.name_en or default_english_name(target.internal_name, target.id)
-    if target.name_en != draft_name_en:
-        if draft_name_en == "" and target.name_en != "":
-            report.empty_name_en_overwrites.append(
-                f"type={target.type} id={target.id} old_name_en={target.name_en}"
-            )
-        target.name_en = draft_name_en
-        changed = True
-    return changed
+def apply_draft_names(target: OutfitRow, draft: OutfitRow) -> bool:
+    parts = draft.source_type, draft.name_cn_source, draft.name_cn_self
+    if parts == (target.source_type, target.name_cn_source, target.name_cn_self):
+        return False
+    target.set_parts(*parts)
+    return True
 
 
 def row_key(row: OutfitRow) -> tuple[str, str]:

@@ -4,8 +4,9 @@ from __future__ import annotations
 from time import perf_counter
 
 from PyQt6.QtCore import QObject, QThread, QTimer, Qt, pyqtSignal
-from PyQt6.QtWidgets import QAbstractItemView, QHeaderView, QTableWidget, QTableWidgetItem
+from PyQt6.QtWidgets import QComboBox, QStyledItemDelegate, QAbstractItemView, QHeaderView, QTableWidget, QTableWidgetItem
 
+from cosmetic_core.schema import SOURCE_TYPES
 from models.table_columns import COLUMNS, COLUMN_LABELS, READONLY_COLUMNS
 from models.cosmetic_model import DEFAULT_CN_NAME, OutfitRow
 from services.table_details import TableDetailsMixin
@@ -20,6 +21,20 @@ from services.table_helpers import (
 )
 from services.table_stats import TableStatsMixin
 from store.json_store import merge_rows
+
+
+class SourceTypeDelegate(QStyledItemDelegate):
+    def createEditor(self, parent, option, index):
+        editor = QComboBox(parent)
+        for kind in SOURCE_TYPES:
+            editor.addItem(kind or "未定", kind)
+        return editor
+
+    def setEditorData(self, editor, index):
+        editor.setCurrentIndex(editor.findData(index.data(Qt.ItemDataRole.EditRole)))
+
+    def setModelData(self, editor, model, index):
+        model.setData(index, editor.currentData(), Qt.ItemDataRole.EditRole)
 
 
 class TableRefreshWorker(QObject):
@@ -74,6 +89,7 @@ class TableMixin(TableStatsMixin, TableDetailsMixin):
     def make_table(self) -> QTableWidget:
         table = QTableWidget(0, ACTION_COLUMN_INDEX + 1)
         table.setHorizontalHeaderLabels([self.header_label(column, 0) for column in COLUMNS] + ["⚙️ 操作\n"])
+        table.setItemDelegateForColumn(COLUMNS.index("source_type"), SourceTypeDelegate(table))
         table.setSelectionBehavior(QTableWidget.SelectionBehavior.SelectRows)
         table.setSelectionMode(QAbstractItemView.SelectionMode.SingleSelection)
         table.setAlternatingRowColors(True)
@@ -304,7 +320,7 @@ class TableMixin(TableStatsMixin, TableDetailsMixin):
                 continue
             if icon_only and row_key(row) not in existing_keys and row_key(row) not in self.icon_available_keys:
                 continue
-            haystack = " ".join([row.type, row.id, row.name_cn, row.name_en, row.internal_name, row.icon, row.mesh, row.season]).lower()
+            haystack = " ".join(getattr(row, key) for key in COLUMNS).lower()
             if keyword and keyword not in haystack:
                 continue
             result.append(row)

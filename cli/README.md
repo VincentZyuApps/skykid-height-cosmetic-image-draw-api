@@ -13,7 +13,7 @@ cd cli
 uv run python . --help
 ```
 
-以下示例均在 `cli/` 目录内执行。在仓库根目录可改用等价写法 `uv run python -m cli <subcommand>`；`--json`、图标目录和 UI 预览文件等默认路径锚定仓库根，不受当前目录影响。
+以下示例均在 `cli/` 目录内执行。在仓库根目录可改用等价写法 `uv run python -m cli <subcommand>`；`--json`、图标目录和独立候选文件等默认路径锚定仓库根，不受当前目录影响。
 
 ### 1. 扫描客户端资产 (`scan`)
 
@@ -29,11 +29,7 @@ uv run python . scan -g "G:\GGames\Steam\steamapps\common\Sky Children of the Li
 
 ### 2. 差量分析与中文名推导 (`diff`)
 
-对比客户端 1592 条装备与生产 `cosmetic_data.json`（1241 条）：
-- 自动运用 32 位 FNV-1a 哈希算法匹配内部名称
-- 查出可 100% 恢复内部名称的旧装扮条目（251 条）
-- 查出全新未收录条目（422 条）并推导关联中文名
-- 可选将结果导出为 JSON 报告
+按部位和 FNV-1a ID 对比客户端与正式库。报告包含 `recovered`、`new_items` 和 `slot_conflicts`。如果已有 ID 仅在其他部位出现，保留原记录，把新候选列入冲突报告，留待人工核对。导出路径必须为新文件。
 
 ```bash
 uv run python . diff -g "G:\GGames\FeverApps\sky" -o diff_report.json
@@ -41,24 +37,21 @@ uv run python . diff -g "G:\GGames\FeverApps\sky" -o diff_report.json
 
 ### 3. 安全同步与合并 (`sync`)
 
-将客户端全新装扮追加收录，并自动补全历史缺失的 `internal_name`。
+0.3.0-beta.1 的 `diff` 和 `sync` 共用候选生成逻辑。补全内部名时保留手工中文名及非空元数据。新增条目保留原始 `season`，生成十字段记录。来源未定时留空。使用旧版正式库时请先阅读[一次性迁移说明](../scripts/20261218/README.md)。
 
-> [!IMPORTANT]
-> **安全保险设计**：
-> 1. 默认情况下，写入生产 `cosmetic_data.json` 会弹出交互式 `y/n` 确认提示；
-> 2. 供脚本/Agent 自动化调用时，需显式携带 `--confirm` 标志方可执行写入；
-> 3. 每次写入前，会自动将当前生产文件备份至 `assets/cosmetic/json/archive/cosmetic_data.bak.<时间戳>.json`；
-> 4. 支持 `--preview-only` 模式，仅更新 `ui/output/cosmetic_data.preview.json`，绝对不触碰生产文件。
+- 默认只打印差异，无交互写入。加 `--preview-only` 会在仓库 `tmp/sync/` 下生成带时间戳的候选，指定 `-o` 时写到指定新文件。不会覆盖 GUI 草稿。
+- `--confirm` 与预览或指定输出互斥。确认时会重新扫描客户端，扫描前后请保持输入不变。Agent 需先展示差异，获得明确许可后方可写入。
+- 写入前按字节备份到 `assets/cosmetic/json/archive/cosmetic_data.bak.<时间戳>.json`，检查文件是否被其他程序改动，再原子替换。
 
 ```bash
-# 预演模式（仅更新 UI 预览 JSON，安全零风险）
-uv run python . sync -g "G:\GGames\FeverApps\sky" --preview-only
+# 只读检查
+uv run python . sync -g "path/to/Sky"
 
-# 生产同步（带安全确认）
-uv run python . sync -g "G:\GGames\FeverApps\sky"
+# 单独导出预览
+uv run python . sync -g "path/to/Sky" --preview-only
 
-# 生产同步（免交互直接确认，适合 Agent / CI）
-uv run python . sync -g "G:\GGames\FeverApps\sky" --confirm
+# 已审核且确认本次差量后执行
+uv run python . sync -g "path/to/Sky" --confirm
 ```
 
 ---

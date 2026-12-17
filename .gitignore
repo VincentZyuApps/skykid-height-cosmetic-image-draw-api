@@ -26,6 +26,7 @@ ui/cache/
 server/test/output/
 
 # 🗄️ JSON 手工备份和归档目录，不提交到 git。
+ui/output/archive/
 assets/**/archive/
 assets/**/Archive/
 assets/**/*.bak.*.json

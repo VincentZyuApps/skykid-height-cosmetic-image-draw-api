@@ -100,7 +100,7 @@ def param_docs() -> dict[str, dict[str, dict[str, str]]]:
     item_docs: dict[str, dict[str, str]] = {}
     for item in ITEM_NAMES:
         label = ITEM_LABELS.get(item, item)
-        item_docs[f"{item}_name"] = {"default": "无", "range": "ID 或文字名", "desc": f"{label}图片名称；可传装扮 ID、中文名、英文名或 internal_name"}
+        item_docs[f"{item}_name"] = {"default": "无", "range": "ID 或文字名", "desc": f"{label}图片名称；可传装扮 ID、中文名、紧凑标识或 internal_name"}
         item_docs[f"{item}_x"] = {"default": "自动", "range": "数字", "desc": f"{label}中心 X 坐标"}
         item_docs[f"{item}_y"] = {"default": "自动", "range": "数字", "desc": f"{label}中心 Y 坐标"}
         item_docs[f"{item}_w"] = {"default": "150", "range": "1-500", "desc": f"{label}图片宽度"}
@@ -113,7 +113,7 @@ def param_docs() -> dict[str, dict[str, dict[str, str]]]:
         item_docs[f"{item}_bg_y"] = {"default": "自动", "range": "数字", "desc": f"{label}背景 Y 坐标"}
         item_docs[f"{item}_bg_w"] = {"default": "160", "range": "1-600", "desc": f"{label}背景宽度"}
         item_docs[f"{item}_bg_h"] = {"default": "160", "range": "1-600", "desc": f"{label}背景高度"}
-        item_docs[f"{item}-txt_name"] = {"default": "false", "range": "true / false", "desc": f"底部文本样式；true 时显示「{label}:名称」且名称略大略粗、不再画顶部【{label}】，false 时顶部【{label}】+底部仅名称；未知装扮 ID 默认显示前三位加 ...，可在配置中开启完整显示"}
+        item_docs[f"{item}-txt_name"] = {"default": "false", "range": "true / false", "desc": f"true 时底部显示「{label}:名称」且名称略大略粗，false 时分类在顶部。来源按季节、活动、常驻或独立联动分色，本体为白色。未知装扮 ID 默认显示前三位加 ...，可在配置中开启完整显示"}
         item_docs[f"{item}-txt_txt"] = {"default": label, "range": "文字", "desc": f"{label}标签文字"}
         item_docs[f"{item}-txt_color"] = {"default": "自动", "range": "RGB / HEX / 颜色名", "desc": f"{label}标签颜色"}
         item_docs[f"{item}-txt_size"] = {"default": "24", "range": "8-200", "desc": f"{label}标签字号"}

@@ -159,7 +159,7 @@ def validate_preview_mode(mode: str) -> None:
 
 
 def stable_mesh_cache_dir(row: OutfitRow, mode: str, mesh_role: str) -> Path:
-    identity = (row.internal_name or row.name_en) if mode == "color" else "geometry"
+    identity = (row.internal_name or row.name_en_camel) if mode == "color" else "geometry"
     return (
         MESH_CACHE_DIR
         / "stable"
@@ -172,7 +172,7 @@ def stable_mesh_cache_dir(row: OutfitRow, mode: str, mesh_role: str) -> Path:
 
 
 def runtime_mesh_dir(row: OutfitRow, mode: str, mesh_role: str) -> Path:
-    identity = (row.internal_name or row.name_en) if mode == "color" else "geometry"
+    identity = (row.internal_name or row.name_en_camel) if mode == "color" else "geometry"
     return (
         MESH_CACHE_DIR
         / "runtime"

@@ -7,12 +7,15 @@ import argparse
 import json
 from pathlib import Path
 from collections import defaultdict
-from typing import Dict, Any
+from typing import Dict
+
+from cosmetic_core.schema import PENDING, SLOTS, build_record, check_unique, normalize, suggest_parts
+from cosmetic_core.storage import encode
 
 from cli.providers import create_asset_provider
 from cli.utils import fnv1a_32, clean_rich_text, repo_path
 
-OUTFIT_TYPES = ["body", "face", "feet", "hair", "hat", "horn", "mask", "neck", "prop", "wing"]
+OUTFIT_TYPES = SLOTS
 
 
 def register_subcommand(subparsers: argparse._SubParsersAction) -> None:
@@ -51,107 +54,100 @@ def handle_diff(args: argparse.Namespace) -> int:
     with json_path.open("r", encoding="utf-8") as f:
         existing_data = json.load(f)
 
+    _, report = scan_changes(args.game_dir, existing_data)
+    print_summary(report)
+    if args.output:
+        save_preview(args.output, report)
+    return 0
+
+
+def save_preview(path: Path, data: dict) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("xb") as out:
+        out.write(encode(data))
+    print(f"已导出 {path}")
+
+
+def scan_changes(game_dir: Path, existing: dict) -> tuple[dict, dict]:
     provider = create_asset_provider(game_dir)
     try:
         outfits = provider.read_json("Data/Resources/OutfitDefs.json") or []
         strings = provider.read_strings("Strings/zh-Hans.lproj/Localizable.strings")
     finally:
         provider.close()
+    return compare(existing, outfits, strings)
 
-    print(f"=== 客户端与生产数据差量分析 ===")
-    print(f"客户端 Outfit 数量: {len(outfits)}")
 
-    # 1. 建立客户端哈希映射
-    client_by_hash = {}
-    client_by_name = {}
-    for o in outfits:
-        name = o.get("name")
-        if not name:
+def compare(existing: dict, outfits: list, strings: dict) -> tuple[dict, dict]:
+    """diff 和 sync 共用同一份候选。相同 ID 可以出现在不同部位。"""
+    check_unique(existing)
+    existing_slots = defaultdict(set)
+    for slot, rows in existing.items():
+        for row in rows:
+            existing_slots[int(row["id"])].add(slot)
+    client = {}
+    for item in outfits:
+        slot, name = item.get("type"), item.get("name")
+        if slot not in SLOTS or not name:
             continue
-        h = fnv1a_32(name)
-        client_by_hash[h] = o
-        client_by_name[name] = o
+        key = (slot, fnv1a_32(name))
+        if key in client and client[key] != item:
+            raise ValueError(f"同部位客户端 ID 冲突：{key}")
+        client[key] = item
 
-    # 2. 统计已有数据
-    existing_all_ids = set()
-    recoverable_items = []
-    special_legacy_items = []
-    has_internal_count = 0
+    updated = {}
+    recovered, special, added = [], [], defaultdict(list)
+    for slot, entries in existing.items():
+        updated[slot] = []
+        for old in entries:
+            row = normalize(old)
+            match = client.pop((slot, int(row["id"])), None)
+            if not row["internal_name"] and match:
+                row["internal_name"] = match["name"]
+                for key in ("icon", "mesh", "season"):
+                    row[key] = row[key] or match.get(key) or ""
+                row = build_record(row, row["source_type"], row["name_cn_source"], row["name_cn_self"])
+                recovered.append({"slot": slot, "row": row})
+            elif not row["internal_name"]:
+                special.append((slot, row["id"]))
+            updated[slot].append(row)
 
-    for slot in OUTFIT_TYPES:
-        items = existing_data.get(slot, [])
-        for it in items:
-            it_id = it.get("id")
-            existing_all_ids.add(it_id)
-            internal = it.get("internal_name")
-            if internal:
-                has_internal_count += 1
-            else:
-                if it_id in client_by_hash:
-                    recoverable_items.append((slot, it, client_by_hash[it_id]))
-                else:
-                    special_legacy_items.append((slot, it))
+    conflicts = []
+    for (slot, item_id), item in client.items():
+        name = item["name"]
+        if item_id in existing_slots and slot not in existing_slots[item_id]:
+            conflicts.append({"slot": slot, "id": item_id, "internal_name": name,
+                              "existing_slots": sorted(existing_slots[item_id])})
+            continue
+        cn = match_chinese_name(name, strings) or PENDING
+        season = item.get("season") or ""
+        raw = dict(id=item_id, internal_name=name, icon=item.get("icon") or "",
+                   mesh=item.get("mesh") or "", season=season)
+        row = build_record(raw, *suggest_parts(cn, season))
+        updated.setdefault(slot, []).append(row)
+        added[slot].append(row)
+    check_unique(updated)
+    summary = dict(total_client=len(outfits), total_existing=sum(map(len, existing.values())),
+                   recoverable=len(recovered), special_legacy=len(special), total_new=len(client) - len(conflicts),
+                   slot_conflicts=len(conflicts))
+    return updated, {"summary": summary, "new_items": dict(added),
+                     "recovered": recovered, "slot_conflicts": conflicts}
 
-    # 3. 寻找全新装扮
-    new_items_by_slot = defaultdict(list)
-    for name, o in client_by_name.items():
-        h = fnv1a_32(name)
-        if h not in existing_all_ids:
-            slot = o.get("type", "unknown")
-            new_items_by_slot[slot].append((h, o))
 
-    total_existing = sum(len(existing_data.get(s, [])) for s in OUTFIT_TYPES)
-    total_new = sum(len(lst) for lst in new_items_by_slot.values())
-
-    print(f"生产环境条目总数: {total_existing}")
-    print(f"  • 已具备 internal_name: {has_internal_count}")
-    print(f"  • 可 100% 自动找回 internal_name: {len(recoverable_items)}")
-    print(f"  • 国服/联动无客户端原生 internal_name 的条目: {len(special_legacy_items)}")
-    print(f"\n未收录的全新装扮总数: {total_new}")
-    for slot, lst in sorted(new_items_by_slot.items(), key=lambda x: len(x[1]), reverse=True):
-        print(f"  • {slot}: {len(lst)} 个")
-
-    # 4. 尝试关联本地化推荐名称
-    print("\n--- 全新装扮推荐中文名抽样展示 ---")
-    shown = 0
-    for slot, lst in new_items_by_slot.items():
-        for h, o in lst:
-            name = o.get("name", "")
-            rec_cn = match_chinese_name(name, strings)
-            if rec_cn and shown < 8:
-                shown += 1
-                print(f"  [{slot}] {name} (ID: {h}) => 推导中文: {rec_cn}")
-
-    if args.output:
-        report = {
-            "summary": {
-                "total_client": len(client_by_name),
-                "total_existing": total_existing,
-                "recoverable": len(recoverable_items),
-                "special_legacy": len(special_legacy_items),
-                "total_new": total_new,
-            },
-            "new_items": {
-                slot: [
-                    {
-                        "id": h,
-                        "name_en": o.get("name", "").replace("_", ""),
-                        "internal_name": o.get("name", ""),
-                        "recommended_cn": match_chinese_name(o.get("name", ""), strings),
-                        "mesh": o.get("mesh", ""),
-                        "icon": o.get("icon", ""),
-                    }
-                    for h, o in lst
-                ]
-                for slot, lst in new_items_by_slot.items()
-            },
-        }
-        args.output.parent.mkdir(parents=True, exist_ok=True)
-        with args.output.open("w", encoding="utf-8") as out_fp:
-            json.dump(report, out_fp, ensure_ascii=False, indent=2)
-        print(f"\n报告已保存至: {args.output}")
-
-    return 0
+def print_summary(report: dict) -> None:
+    summary = report["summary"]
+    print(f"已有 {summary['total_existing']} 条，补内部名 {summary['recoverable']} 条，新增 {summary['total_new']} 条")
+    if report["slot_conflicts"]:
+        print(f"另有 {summary['slot_conflicts']} 条跨部位 ID 仅列入报告，未写入候选")
+        for conflict in report["slot_conflicts"][:5]:
+            print(f"  {conflict['slot']} {conflict['id']} 已在 {conflict['existing_slots']}")
+    for slot, rows in report["new_items"].items():
+        print(f"  {slot} +{len(rows)}")
+        for row in rows[:2]:
+            print(f"    {row['id']} {row['name_cn']} {row['name_en_camel']} {row['season']}")
+    for change in report["recovered"][:5]:
+        row = change["row"]
+        print(f"  {change['slot']} {row['id']} → {row['internal_name']}")
 
 
 def match_chinese_name(internal_name: str, strings_map: Dict[str, str]) -> str:

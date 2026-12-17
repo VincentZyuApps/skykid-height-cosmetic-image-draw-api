@@ -202,7 +202,7 @@ def merge_image_export_stats(*items: dict[str, object]) -> dict[str, object]:
 
 
 def row_desc(row: OutfitRow) -> str:
-    return f"type={row.type} id={row.id} name_cn={row.name_cn} name_en={row.name_en}"
+    return f"type={row.type} id={row.id} name_cn={row.name_cn} name_en_camel={row.name_en_camel}"
 
 
 def same_path(left: Path, right: Path) -> bool:

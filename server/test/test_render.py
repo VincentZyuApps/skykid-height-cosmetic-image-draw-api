@@ -15,8 +15,8 @@ DEFAULT_BASE_URL = "http://127.0.0.1:60704"
 OUTPUT_DIR = Path(__file__).resolve().parent / "output"
 BACKGROUND_DIR = Path(__file__).resolve().parents[2] / "assets" / "background"
 
-# 预设对应 README 的四张效果预览图 docs/images/preview/server/render.*.jpg，装扮名照抄图上的文本。
-# 每个预设都在 query 里钉死 bg，四张分属蓝绿/紫蓝/暗红/暖金四种色调，保证 --test all 可复现。
+# 预设对应 README 的四张效果预览图，保留部分旧中文名作为兼容性用例。
+# 每个预设都在 query 里钉死 bg，四张分属蓝绿/深蓝/暗红/暖金四种色调，保证 --test all 可复现。
 PRESETS: dict[str, dict] = {
     "0": {
         "slug": "测试假数据",
@@ -50,7 +50,7 @@ PRESETS: dict[str, dict] = {
         "query": {
             "bg_x": "1920",
             "bg_y": "1080",
-            "bg": "2e11e117d511dcd4f43ef79673862e34.webp",
+            "bg": "c8aa2a5f44024f8266e355c618dda8fc.webp",
             "author_name_1": "",
             "author_name_2": "青柠",
             "currentHeight_txt": "3.74853",

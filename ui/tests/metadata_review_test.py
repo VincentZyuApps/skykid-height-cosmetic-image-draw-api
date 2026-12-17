@@ -80,8 +80,8 @@ class MetadataReviewTest(unittest.TestCase):
 
         changed = harness.apply_client_metadata_candidate(row, candidate or {}, "测试", overwrite_conflicts=False)
 
-        self.assertEqual(changed, ["name_en", "internal_name", "icon", "mesh", "season"])
-        self.assertEqual(row.name_en, "CharSkyKidWingWinterPuffer")
+        self.assertEqual(changed, ["name_en_camel", "internal_name", "icon", "mesh", "season"])
+        self.assertEqual(row.name_en_camel, "CharSkyKidWingWinterPuffer")
         self.assertEqual(row.internal_name, "CharSkyKid_Wing_WinterPuffer")
         self.assertEqual(row.icon, "UiOutfitCapeWinterPuffer")
         self.assertEqual(row.mesh, "Wing_WinterPuffer")
@@ -91,7 +91,7 @@ class MetadataReviewTest(unittest.TestCase):
 
         harness.undo_metadata_candidate()
 
-        self.assertEqual((row.name_en, row.internal_name, row.icon, row.mesh, row.season), ("", "", "", "", ""))
+        self.assertEqual((row.name_en_camel, row.internal_name, row.icon, row.mesh, row.season), ("", "", "", "", ""))
         self.assertEqual(harness.metadata_recovery_by_key["wing:322850602"]["status"], "needs_review")
         self.assertNotIn(("wing", "322850602"), harness.draft_existing_update_keys)
 

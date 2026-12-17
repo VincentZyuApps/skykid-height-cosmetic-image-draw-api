@@ -65,7 +65,7 @@ def preview_row(internal_name: str) -> OutfitRow:
         type="prop",
         id="15959877",
         name_cn="宴会节小冰桌子",
-        name_en="",
+        name_en_camel="",
         internal_name=internal_name,
         mesh="P_StoneTableSmall",
     )

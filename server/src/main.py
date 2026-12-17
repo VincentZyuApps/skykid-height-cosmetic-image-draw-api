@@ -3,6 +3,8 @@ from __future__ import annotations
 
 from time import perf_counter
 
+from cosmetic_core import __version__
+
 from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, PlainTextResponse, Response
@@ -25,7 +27,7 @@ from .render_params import parse_params
 from .image_renderer import render_data_uri, render_jpeg
 
 configure_logging()
-app = FastAPI(title="Skykid Height Cosmetic Image Draw API")
+app = FastAPI(title="Skykid Height Cosmetic Image Draw API", version=__version__)
 app.add_middleware(
     CORSMiddleware,
     allow_origin_regex=r"^https://([a-z0-9-]+\.)?(github|gitee)\.io$|^https?://(localhost|127\.0\.0\.1)(:\d+)?$",

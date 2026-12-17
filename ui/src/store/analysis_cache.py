@@ -10,7 +10,7 @@ from config.app_settings import ANALYSIS_CACHE_DIR
 from models.cosmetic_model import OutfitRow
 
 
-CLIENT_ROWS_CACHE_VERSION = 3
+CLIENT_ROWS_CACHE_VERSION = 4
 
 
 def load_client_rows_cache(mode: str, sky_dir: Path) -> list[OutfitRow] | None:
@@ -60,7 +60,12 @@ def dict_to_row(data: dict[str, Any]) -> OutfitRow:
         type=str(data.get("type", "")),
         id=str(data.get("id", "")),
         name_cn=str(data.get("name_cn", "")),
-        name_en=str(data.get("name_en", "")),
+        name_en_camel=str(data.get("name_en_camel", "")),
+        name_cn_source=str(data.get("name_cn_source", "")),
+        name_cn_self=str(data.get("name_cn_self", "")),
+        source_type=str(data.get("source_type", "")),
+        extra=dict(data.get("extra", {})),
+        legacy=bool(data.get("legacy", False)),
         internal_name=str(data.get("internal_name", "")),
         icon=str(data.get("icon", "")),
         mesh=str(data.get("mesh", "")),

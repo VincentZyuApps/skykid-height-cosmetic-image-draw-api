@@ -26,7 +26,7 @@ theme_mode = "system"
 # 🧾📥 JSON 输出和草稿配置 👁️✨✅
 # ==============================
 [json]
-# 📥 true 时分析完成后自动套用 preview_json 的 name_cn/name_en，空 name_en 也会覆盖。
+# 📥 true 时仅套用新版草稿的来源、本体和来源类别。旧草稿只报告差异。
 auto_apply_preview = true
 
 # ==============================

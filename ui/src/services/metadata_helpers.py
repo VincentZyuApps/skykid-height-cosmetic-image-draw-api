@@ -171,7 +171,7 @@ def row_search_tokens(row: OutfitRow) -> set[str]:
     for needle, values in KEYWORD_TOKENS.items():
         if needle in row.name_cn:
             tokens.update(values)
-    for value in (row.name_en, row.internal_name, row.icon, row.mesh, row.season):
+    for value in (row.name_en_camel, row.internal_name, row.icon, row.mesh, row.season):
         tokens.update(metadata_search_tokens(value))
     return tokens
 

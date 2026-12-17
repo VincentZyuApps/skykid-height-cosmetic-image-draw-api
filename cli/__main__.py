@@ -12,6 +12,7 @@ _REPO_ROOT = str(Path(__file__).resolve().parents[1])
 if _REPO_ROOT not in sys.path:
     sys.path.insert(0, _REPO_ROOT)
 
+from cli import __version__
 from cli.commands import scan, diff, sync, clean_icons
 
 
@@ -20,6 +21,7 @@ def main() -> int:
         prog="sky-cosmetic-cli",
         description="光遇装扮数据提取、分析、比对与同步 CLI 工具集",
     )
+    parser.add_argument("--version", action="version", version=__version__)
     subparsers = parser.add_subparsers(dest="command", required=True)
 
     scan.register_subcommand(subparsers)
@@ -29,7 +31,10 @@ def main() -> int:
 
     args = parser.parse_args()
     if hasattr(args, "handler"):
-        return args.handler(args)
+        try:
+            return args.handler(args)
+        except (ValueError, OSError) as exc:
+            parser.error(str(exc))
 
     parser.print_help()
     return 0

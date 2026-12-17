@@ -132,7 +132,7 @@ class MeshPreviewDialog(QDialog):
         self._update_help()
 
     def display_name(self) -> str:
-        return self.row.internal_name or self.row.name_en or self.row.name_cn or f"{self.row.type}:{self.row.id}"
+        return self.row.internal_name or self.row.name_en_camel or self.row.name_cn or f"{self.row.type}:{self.row.id}"
 
     def set_busy(self, busy: bool) -> None:
         self.busy = busy

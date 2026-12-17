@@ -16,6 +16,12 @@
 > 💡 图方便可以直接调用作者的公开 API，建议走 CF 线路（有缓存）；有能力的话更建议自行部署 API 自用。
 > 📖 接口参数与调用示例见 [光遇身高与装扮出图 API 文档](https://vincentzyuapps.github.io/skykid-height-cosmetic-image-query-vitepress-doc-page/docs/api)，更多生态项目见 [生态项目介绍](https://vincentzyuapps.github.io/skykid-height-cosmetic-image-query-vitepress-doc-page/docs/ecosystem)。
 
+## 0.3.0-beta.1 装扮命名更新
+
+10 个部位的 1,624 条映射已随仓库迁移，832 条完整中文名有变化。已有部署更新代码并重启服务即可。启动命令和服务端配置保持不变，无须在部署机上重复运行迁移。直接读取 JSON 的程序请把 `name_en` 改为 `name_en_camel`，兼容两版时可用 `row.name_en_camel ?? row.name_en ?? ""`。
+
+[字段对照、完整预览、备份和回滚方法](./scripts/20261218/README.md) · [34 条指定名称](./scripts/20261218/pinned_names.json)
+
 ## 🖼️ 效果预览
 
 ### 🖥️ Server 服务端
@@ -29,7 +35,7 @@
 <p align="center">
   <img src="docs/images/preview/server/render.1.国服白鸟斗.jpg" width="720" alt="render 1 国服白鸟斗">
   <br>
-  <sub>render 1 · 国服白鸟斗 · 1920×1080 · 星光沙漠背景 · 底部「分类:名称」样式</sub>
+  <sub>render 1 · 国服白鸟斗 · 1920×1080 · 深蓝光柱背景 · 底部「分类:名称」样式</sub>
 </p>
 
 <p align="center">
@@ -142,11 +148,17 @@ GET /preview-html
 GET /img/render
 ```
 
-随机返回一张背景原图（仅本机调试访问）：
+批量查名使用 `POST /api/v1/resolve-outfits`，请求和响应沿用原结构。
 
-```bash
-GET /img/background
+```json
+{"items":{"body":3114889986,"mask":2954671753,"wing":null}}
 ```
+
+```json
+{"code":200,"message":"ok","data":{"body":"音韵季紧身棉裤","mask":"常驻矮人面具","wing":null}}
+```
+
+`GET /img/cosmetic/body/3114889986?size=medium` 返回透明 PNG 缩略图。精确区分同名款时请传部位和 ID。出图沿用 `{item}-txt_name` 切换分类位置。季节、活动、常驻、独立联动的前缀分别显示为金、粉、蓝、紫，本体为白色。空槽 ∅ 已缩小并调淡。
 
 获取装扮映射 JSON（公开只读）：
 
@@ -194,11 +206,14 @@ uv run python . scan -g "path/to/Sky Children of the Light"
 # 查看差量并导出报告
 uv run python . diff -g "path/to/Sky Children of the Light" -o diff_report.json
 
-# 仅生成预览 JSON，不触碰生产文件
+# 生成独立候选，默认写入仓库 tmp/sync/，不覆盖 GUI 草稿
 uv run python . sync -g "path/to/Sky Children of the Light" --preview-only
 
-# 写入生产 JSON（交互确认；脚本/Agent 自动化需显式 --confirm）
+# 默认仅在终端显示差异
 uv run python . sync -g "path/to/Sky Children of the Light"
+
+# 核对候选并确认后才备份、写入正式库
+uv run python . sync -g "path/to/Sky Children of the Light" --confirm
 
 # 清理冗余【待标】图标（先演练，确认后再实际删除）
 uv run python . clean-icons --dry-run
@@ -266,14 +281,21 @@ uv run python ./src/main.py
 1. 选择 Steam 版《光·遇》客户端目录，例如 `G:/GGames/Steam/steamapps/common/Sky Children of the Light`。
 2. 点击“部分分析”或“全量分析”。
 3. 使用分页标签查看“全部装扮”“差量待处理”“预览变更”。
-4. 在“差量待处理”表格里编辑 `name_cn` 和 `name_en`。
+4. 在表格中选择 `source_type` 并编辑本体 `name_cn_self` 和来源前缀 `name_cn_source`。清除归属时先清空前缀。整名 `name_cn` 和紧凑标识 `name_en_camel` 自动合成，只读。
 5. 选中任意一行后，左下角会优先按 `assets/cosmetic/image/{type}/{id}_*.png` 显示图片预览，找不到时再查 `ui/output/images/{type}/{id}_*.png`。
-6. 点击“导出预览 JSON”，写出 `ui/output/cosmetic_data.preview.json`。
-7. 点击“写入差量到正式 JSON”，程序会先备份当前 JSON，再追加写入差量。
+6. 点击“导出预览 JSON”，默认写出 `ui/output/cosmetic_data.preview.json`。已有草稿先备份到同级 `archive/`。旧结构草稿只报告差异，不会自动套用。
+7. 点击“写入差量到正式 JSON”并确认。程序检查正式文件是否被改动，备份后保存已有条目的修正并在原顺序后追加差量。
 
 图形工具只会自动追加来自 `NpcDefs.json` 的明确数字 ID 数据。`Localizable.strings` 中提取到的名称候选只作为参考显示，不会自动写入。
 
 ## ✅ 开发验证
+
+在仓库根目录完成服务端配置和 UI 依赖安装后，可以运行迁移、接口、文字排版和 GUI 测试。
+
+```bash
+uv run --group ui python -m unittest discover -s server/test -p "test_*.py" -v
+uv run --group ui python -c "import sys,unittest; sys.path.insert(0,'ui/src'); unittest.main(module=None,argv=['unittest','discover','-s','ui/tests','-p','*_test.py'])"
+```
 
 检查 Python 文件是否存在语法错误：
 
@@ -320,6 +342,7 @@ uv run python -c "import sys; sys.path.insert(0, 'src'); import main; print('ui 
 │   │   └── LXGWWenKaiMono-Regular.ttf
 │   └── logo/
 │       └── selected/        # 原 lastimage，现在叫 selected
+├── cosmetic_core/           # 共享字段规则、检索和安全写入
 ├── cli/
 │   ├── commands/            # scan / diff / sync / clean-icons 子命令
 │   ├── providers/           # Steam 国际服与网易国服客户端读取器

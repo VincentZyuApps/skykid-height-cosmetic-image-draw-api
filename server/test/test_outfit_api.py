@@ -1,0 +1,137 @@
+"""本机 ASGI 契约和卡片回归。按正常启动步骤提前准备 server/config/config.yaml。"""
+from __future__ import annotations
+
+import io
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+import httpx
+from PIL import Image
+
+from cosmetic_core import __version__
+from cosmetic_core.schema import FIELDS
+
+ROOT = Path(__file__).resolve().parents[2]
+PUBLIC_JSON = "/assets/cosmetic/json/cosmetic_data.json"
+
+
+@unittest.skipUnless((ROOT / "server/config/config.yaml").is_file(), "需要本地服务端配置")
+class ApiTests(unittest.IsolatedAsyncioTestCase):
+    @classmethod
+    def setUpClass(cls):
+        from server.src.app_config import CONFIG, DEFAULT_CONFIG
+        with patch("server.src.app_logging.configure_logging"):
+            from server.src.main import app
+        cls.app = app
+        settings = patch.dict(CONFIG, DEFAULT_CONFIG, clear=True)
+        settings.start()
+        cls.addClassCleanup(settings.stop)
+
+    def client(self, host="127.0.0.1", remote="127.0.0.1"):
+        transport = httpx.ASGITransport(app=self.app, client=(remote, 12345))
+        return httpx.AsyncClient(transport=transport, base_url=f"http://{host}")
+
+    async def test_public_routes(self):
+        async with self.client() as client:
+            data = await client.get(PUBLIC_JSON)
+            self.assertEqual(data.status_code, 200)
+            self.assertIn("max-age=300", data.headers["cache-control"])
+            self.assertEqual(tuple(data.json()["body"][0])[:10], FIELDS)
+            spec = (await client.get("/openapi.json")).json()
+            self.assertEqual(spec["info"]["version"], __version__)
+            self.assertIn(PUBLIC_JSON, spec["paths"])
+            self.assertNotIn("/img/background", spec["paths"])
+            self.assertEqual((await client.get("/static/js/font-toggle.js")).status_code, 200)
+            self.assertEqual((await client.get("/img/background")).status_code, 200)
+            for folder in ("fonts", "background", "logo", "cosmetic/image"):
+                sample = next(p for p in (ROOT / "assets" / folder).rglob("*") if p.is_file())
+                self.assertEqual((await client.get("/" + sample.relative_to(ROOT).as_posix())).status_code, 404)
+            for resource in ("/assets/cosmetic/json/", "/assets/cosmetic/json/archive/", "/templates/preview.html"):
+                self.assertEqual((await client.get(resource)).status_code, 404)
+        for host, remote in [("example.org", "127.0.0.1"), ("localhost", "192.0.2.1")]:
+            async with self.client(host, remote) as client:
+                self.assertEqual((await client.get("/img/background")).status_code, 404)
+
+    async def test_resolver_and_thumbnails(self):
+        async with self.client() as client:
+            items = {"body": 3114889986 - 2**32, "mask": 2954671753, "wing": None, "hat": "不存在"}
+            result = await client.post("/api/v1/resolve-outfits", json={"items": items})
+            expected = {"body": "音韵季紧身棉裤", "mask": "常驻矮人面具", "wing": None, "hat": None}
+            self.assertEqual(result.json(), {"code": 200, "message": "ok", "data": expected})
+            self.assertEqual((await client.post("/api/v1/resolve-outfits", json={})).status_code, 400)
+            images = []
+            for value in ("3114889986", "紧身棉裤", "音韵季紧身棉裤", "未穿戴", "不存在"):
+                response = await client.get(f"/img/cosmetic/body/{value}?size=medium")
+                self.assertEqual(response.headers["content-type"], "image/png")
+                image = Image.open(io.BytesIO(response.content))
+                self.assertEqual((image.size, image.mode), ((48, 48), "RGBA"))
+                images.append(image.tobytes())
+            self.assertEqual(images[0], images[1])
+            self.assertEqual(images[0], images[2])
+            self.assertEqual(len(set(images)), 3)
+
+    def test_empty_marker_is_centered_small_and_muted(self):
+        from server.src.asset_store import get_cosmetic_image, load_no_image
+        empty = load_no_image()
+        alpha = empty.getchannel("A")
+        left, top, right, bottom = alpha.getbbox()
+        self.assertLessEqual(right - left, empty.width * 0.6)
+        self.assertLessEqual(bottom - top, empty.height * 0.6)
+        self.assertAlmostEqual(left + right, empty.width, delta=empty.width * 0.04)
+        self.assertAlmostEqual(top + bottom, empty.height, delta=empty.height * 0.04)
+        self.assertTrue(105 <= alpha.getextrema()[1] <= 130)
+        for value in (None, "0", "-1", "未穿戴", "未佩戴"):
+            self.assertIs(get_cosmetic_image("body", value), empty)
+        self.assertGreater(get_cosmetic_image("body", "3114889986").getchannel("A").getextrema()[1], 200)
+
+    def test_duplicate_titles_can_share_a_render_without_guessing_an_id(self):
+        from server.src.asset_store import render_cosmetic_thumbnail_bytes, render_label, resolve_outfit_entry
+        title = "光遇周年庆星光奖得主博主奖杯·01"
+        self.assertIsNone(resolve_outfit_entry("prop", title))
+        label = render_label("prop", title)
+        self.assertNotIn("id", label)
+        self.assertEqual(label["name_cn_source"], "光遇周年庆")
+        thumb = render_cosmetic_thumbnail_bytes("prop", title, "large")
+        for key in ("2227003420", "3286360752"):
+            self.assertEqual(render_cosmetic_thumbnail_bytes("prop", key, "large"), thumb)
+        self.assertNotEqual(thumb, render_cosmetic_thumbnail_bytes("prop", "不存在", "large"))
+
+    async def test_render_both_layouts(self):
+        async with self.client() as client:
+            for enabled in ("true", "false"):
+                params = {"body_name": "3114889986", "mask_name": "2954671753", "prop_name": "2227003420",
+                          "prop-txt_name": enabled, "body-txt_name": enabled, "bg_x": 960, "bg_y": 540}
+                response = await client.get("/img/render", params=params)
+                self.assertEqual(response.headers["content-type"], "image/jpeg")
+                with Image.open(io.BytesIO(response.content)) as image:
+                    self.assertEqual(image.size, (960, 540))
+                    image.verify()
+
+    def test_all_names_fit(self):
+        from server.src.app_config import ITEM_LABELS
+        from server.src.asset_store import outfit_data
+        from server.src.name_layout import COLORS, WHITE, layout
+        for scale in (1, 0.5, 2 / 3, 0.75, 1.2):
+            def px(n):
+                return max(1, round(n * scale))
+
+            width, height = px(208) - px(20), px(286) - px(44) - px(172)
+            for slot, rows in outfit_data().items():
+                for row in rows:
+                    for prefix in ("", ITEM_LABELS[slot] + ":"):
+                        source, kind = row["name_cn_source"], row["source_type"]
+                        lines = layout(prefix, source, row["name_cn_self"], kind, None, px(23), px(15),
+                                       width, height, px(4), px(2), px(2))
+                        runs = [run for line in lines for run in line.runs]
+                        self.assertEqual("".join(run.text for run in runs), prefix + row["name_cn"])
+                        self.assertEqual("".join(run.text for run in runs if run.color != WHITE), source)
+                        if source:
+                            self.assertIn(COLORS[kind], {run.color for run in runs})
+                        self.assertLessEqual(max(line.width for line in lines), width, row["name_cn"])
+                        self.assertLessEqual(sum(line.height for line in lines) + (len(lines) - 1) * px(4),
+                                             height, row["name_cn"])
+
+
+if __name__ == "__main__":
+    unittest.main()

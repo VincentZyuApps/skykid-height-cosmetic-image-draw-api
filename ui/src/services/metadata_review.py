@@ -24,7 +24,7 @@ from services.table_helpers import row_key
 from store.json_store import merge_rows
 
 
-METADATA_CANDIDATE_FIELDS = ("name_en", "internal_name", "icon", "mesh", "season")
+METADATA_CANDIDATE_FIELDS = ("name_en_camel", "internal_name", "icon", "mesh", "season")
 APPLIED_RECOVERY_STATUSES = {
     "applied_direct",
     "applied_strict",
@@ -54,7 +54,7 @@ def recovery_status_text(status: str) -> str:
 def candidate_field_values(candidate: dict) -> dict[str, str]:
     internal_name = str(candidate.get("internal_name") or "")
     return {
-        "name_en": str(candidate.get("name_en") or internal_name.replace("_", "")),
+        "name_en_camel": internal_name.replace("_", ""),
         "internal_name": internal_name,
         "icon": str(candidate.get("icon") or ""),
         "mesh": str(candidate.get("mesh") or ""),
@@ -304,6 +304,8 @@ class MetadataReviewMixin:
         }
         changed: list[str] = []
         for field_name, value in values.items():
+            if field_name == "name_en_camel" and not overwrite and row.internal_name:
+                value = row.internal_name.replace("_", "")
             current = str(getattr(row, field_name))
             if not value or current == value or (current and not overwrite):
                 continue
@@ -322,7 +324,7 @@ class MetadataReviewMixin:
             recovery["manual_candidate"] = dict(candidate)
         self.sync_open_mesh_review_status(row, candidate, manual_status)
 
-        if "name_en" in changed and any(row_key(existing) == key for existing in self.existing_rows):
+        if changed and any(row_key(existing) == key for existing in self.existing_rows):
             self.draft_existing_update_keys.add((row.type, row.id))
         self.finish_metadata_candidate_change(row, f"应用 {origin}", changed)
         fields_text = ",".join(changed) if changed else "无字段变化，仅确认候选"

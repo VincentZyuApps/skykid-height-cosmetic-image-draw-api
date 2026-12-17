@@ -42,7 +42,7 @@ def filtered_rows_snapshot(
         if icon_only and row_key(row) not in existing_keys and row_key(row) not in icon_available_keys:
             continue
         haystack = " ".join(
-            [row.type, row.id, row.name_cn, row.name_en, row.internal_name, row.icon, row.mesh, row.season]
+            getattr(row, key) for key in COLUMNS
         ).casefold()
         if keyword and keyword not in haystack:
             continue

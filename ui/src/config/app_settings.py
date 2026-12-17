@@ -5,6 +5,8 @@ from dataclasses import dataclass
 from pathlib import Path
 import tomllib
 
+from cosmetic_core import __version__
+
 
 UI_DIR = Path(__file__).resolve().parents[2]
 REPO_ROOT = UI_DIR.parent
@@ -17,7 +19,7 @@ CLIENT_ASSET_INDEX_CACHE = ANALYSIS_CACHE_DIR / "client_asset_index.v1.json"
 MISSING_MESH_JSON = UI_DIR / "cache" / "missing_mesh" / "missing_mesh.latest.json"
 METADATA_RECOVERY_JSON = UI_DIR / "cache" / "metadata_recovery" / "metadata_recovery.latest.json"
 LOG_DIR = UI_DIR / "logs"
-APP_VERSION = "0.1.15-beta.14+20260712"
+APP_VERSION = __version__
 
 
 @dataclass
@@ -121,7 +123,7 @@ def save_config(config: AppConfig, path: Path = CONFIG_FILE) -> None:
                 "# 🧾📥 JSON 输出和草稿配置 👁️✨✅",
                 "# ==============================",
                 "[json]",
-                "# 📥 true 时分析完成后自动套用 preview_json 的 name_cn/name_en；有 internal_name 时空 name_en 会保留或生成默认值。",
+                "# 📥 true 时仅套用新版草稿的来源、本体和来源类别。旧草稿只报告差异。",
                 f"auto_apply_preview = {toml_bool(config.auto_apply_preview_draft)}",
                 "",
                 "# ==============================",

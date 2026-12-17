@@ -140,7 +140,10 @@ def recovery_item(
             "type": row.type,
             "id": row.id,
             "name_cn": row.name_cn,
-            "name_en": row.name_en,
+            "name_cn_source": row.name_cn_source,
+            "name_cn_self": row.name_cn_self,
+            "source_type": row.source_type,
+            "name_en_camel": row.name_en_camel,
             "internal_name": row.internal_name,
             "icon": row.icon,
             "mesh": row.mesh,
@@ -156,9 +159,9 @@ def recovery_item(
 
 def candidate_fields(candidate: MetadataCandidate | None) -> dict[str, str]:
     if candidate is None:
-        return {"name_en": "", "internal_name": "", "icon": "", "mesh": "", "season": ""}
+        return {"name_en_camel": "", "internal_name": "", "icon": "", "mesh": "", "season": ""}
     return {
-        "name_en": candidate.internal_name.replace("_", ""),
+        "name_en_camel": candidate.internal_name.replace("_", ""),
         "internal_name": candidate.internal_name,
         "icon": candidate.icon,
         "mesh": candidate.mesh,

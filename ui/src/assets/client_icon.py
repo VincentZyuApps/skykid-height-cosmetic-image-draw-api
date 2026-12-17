@@ -69,8 +69,8 @@ class ClientIconExtractor:
 
 def image_file_name(row: OutfitRow) -> str:
     parts = [safe_name(row.id), safe_name(row.name_cn)]
-    if row.name_en.strip():
-        parts.append(safe_name(row.name_en))
+    if row.name_en_camel.strip():
+        parts.append(safe_name(row.name_en_camel))
     return "_".join(parts) + ".png"
 
 

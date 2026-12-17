@@ -58,19 +58,28 @@ class TableDetailsMixin(MetadataReviewMixin):
         )
 
     def on_table_item_changed(self, item: QTableWidgetItem) -> None:
-        if COLUMNS[item.column()] not in {"name_cn", "name_en"}:
+        if not 0 <= item.column() < len(COLUMNS):
+            return
+        column = COLUMNS[item.column()]
+        if column not in {"source_type", "name_cn_source", "name_cn_self"}:
             return
         row = item.data(Qt.ItemDataRole.UserRole)
         if not isinstance(row, OutfitRow):
             return
-        if COLUMNS[item.column()] == "name_cn":
-            row.name_cn = item.text()
-        else:
-            row.name_en = item.text()
-            undo = getattr(self, "metadata_review_undo", None)
-            if isinstance(undo, dict) and undo.get("key") == row_key(row):
-                self.metadata_review_undo = None
-                self.update_metadata_review_candidate_display()
+        parts = {key: getattr(row, key) for key in ("source_type", "name_cn_source", "name_cn_self")}
+        parts[column] = item.text().strip()
+        try:
+            row.set_parts(parts["source_type"], parts["name_cn_source"], parts["name_cn_self"])
+        except ValueError as error:
+            table = item.tableWidget()
+            table.blockSignals(True)
+            item.setText(getattr(row, column))
+            table.blockSignals(False)
+            self.warning(str(error))
+            return
+        if getattr(self, "metadata_review_undo", None) and self.metadata_review_undo.get("key") == row_key(row):
+            self.metadata_review_undo = None
+            self.update_metadata_review_candidate_display()
         if row_key(row) in {row_key(existing) for existing in self.existing_rows}:
             self.draft_existing_update_keys.add((row.type, row.id))
         self.preview_rows = merge_rows(self.existing_rows, self.delta_rows)
@@ -108,7 +117,10 @@ class TableDetailsMixin(MetadataReviewMixin):
             "type": row.type,
             "id": row.id,
             "name_cn": row.name_cn,
-            "name_en": row.name_en,
+            "name_cn_source": row.name_cn_source,
+            "name_cn_self": row.name_cn_self,
+            "source_type": row.source_type,
+            "name_en_camel": row.name_en_camel,
             "internal_name": row.internal_name,
             "icon": row.icon,
             "mesh": row.mesh,

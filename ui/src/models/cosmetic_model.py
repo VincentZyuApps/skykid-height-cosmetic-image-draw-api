@@ -4,13 +4,14 @@ from __future__ import annotations
 import json
 import re
 from collections import defaultdict
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
+from cosmetic_core.schema import PENDING, SLOTS, compact_name, suggest_parts, validate_parts
 
-OUTFIT_TYPES = ["body", "face", "feet", "hair", "hat", "horn", "mask", "neck", "prop", "wing"]
-DEFAULT_CN_NAME = "【待标】"
+OUTFIT_TYPES = list(SLOTS)
+DEFAULT_CN_NAME = PENDING
 PLACEHOLDER_ID = "2166136261"
 
 
@@ -19,13 +20,29 @@ class OutfitRow:
     type: str
     id: str
     name_cn: str
-    name_en: str
+    name_en_camel: str
     internal_name: str
     icon: str = ""
     mesh: str = ""
     season: str = ""
     localized_candidates: str = ""
     npc_names: str = ""
+    name_cn_source: str = ""
+    name_cn_self: str = ""
+    source_type: str = ""
+    legacy: bool = False
+    extra: dict[str, Any] = field(default_factory=dict)
+
+    def __post_init__(self):
+        self.name_en_camel = compact_name(self.internal_name)
+        self.set_parts(self.source_type, self.name_cn_source, self.name_cn_self or self.name_cn or PENDING)
+
+    def set_parts(self, kind: str, source: str, body: str) -> None:
+        validate_parts(kind, source, body)
+        self.source_type = kind
+        self.name_cn_source = source
+        self.name_cn_self = body
+        self.name_cn = source + body
 
 
 def extract_client_rows(sky_dir: Path) -> list[OutfitRow]:
@@ -86,7 +103,8 @@ def extract_client_rows(sky_dir: Path) -> list[OutfitRow]:
                 type=row["type"],
                 id=row["id"],
                 name_cn=DEFAULT_CN_NAME,
-                name_en=default_english_name(internal_name, row["id"]),
+                name_en_camel=compact_name(internal_name),
+                source_type=suggest_parts(PENDING, first_value(row["seasons"]))[0],
                 internal_name=internal_name,
                 icon=first_value(row["icons"]),
                 mesh=first_value(row["meshes"]),
@@ -157,10 +175,6 @@ def candidate_tokens(*values: str) -> set[str]:
             if len(token) >= 5:
                 tokens.add(token)
     return tokens
-
-
-def default_english_name(internal_name: str, outfit_id: str) -> str:
-    return internal_name.replace("_", "") if internal_name else ""
 
 
 def first_value(values: set[str]) -> str:

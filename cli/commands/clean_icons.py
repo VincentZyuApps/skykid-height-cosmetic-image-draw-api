@@ -76,7 +76,7 @@ def handle_clean_icons(args: argparse.Namespace) -> int:
         json_entry = id_map.get((slot, item_id))
         if json_entry:
             name_cn = json_entry.get("name_cn", "").strip()
-            internal_name = json_entry.get("internal_name") or json_entry.get("name_en") or ""
+            internal_name = json_entry.get("name_en_camel") or json_entry.get("name_en") or json_entry.get("internal_name", "").replace("_", "") or ""
             if name_cn and name_cn != "【待标】":
                 new_filename = f"{item_id}_{name_cn}_{internal_name}.png"
                 if not args.dry_run:

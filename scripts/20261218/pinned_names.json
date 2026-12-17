@@ -1,0 +1,243 @@
+{
+  "table_sha256": "bf1041716e202ff29c5a64cbed285837b297249d9666c1aa1673dddc3420dbb2",
+  "entries": [
+    {
+      "slot": "hair",
+      "id": 667804750,
+      "internal_name": "CharSkyKid_Hair_AP14TuftedDirector_01",
+      "old": "帝企鹅发",
+      "name_cn": "帝企鹅发型-白枭"
+    },
+    {
+      "slot": "hair",
+      "id": 3509269224,
+      "internal_name": "CharSkyKid_Hair_AP14ShadowHood_01",
+      "old": "猫耳头套",
+      "name_cn": "猫耳头套-猫猫头"
+    },
+    {
+      "slot": "hat",
+      "id": 42895742,
+      "internal_name": "CharSkyKid_Hat_AP27Constellation",
+      "old": "双星季禁阁星环",
+      "name_cn": "双星季禁阁暮星星环头饰"
+    },
+    {
+      "slot": "hat",
+      "id": 3289428108,
+      "internal_name": "CharSkyKid_Horn_MusicNote_01",
+      "old": "金色音符发饰",
+      "name_cn": "音乐会金色音符发饰"
+    },
+    {
+      "slot": "wing",
+      "id": 992040684,
+      "internal_name": "CharSkyKid_Wing_AP31AlmondBlossom",
+      "old": "梵高季落瓣杏花斗篷",
+      "name_cn": "梵高季落瓣杏花流苏斗篷"
+    },
+    {
+      "slot": "wing",
+      "id": 803430286,
+      "internal_name": "CharSkyKid_Wing_APDirector_01",
+      "old": "羽翼斗篷",
+      "name_cn": "白鸟羽翼斗篷"
+    },
+    {
+      "slot": "body",
+      "id": 1609195382,
+      "internal_name": "CharSkyKid_Body_AP24Bell",
+      "old": "姆明红色童裙",
+      "name_cn": "妮妮半透明红色长裙"
+    },
+    {
+      "slot": "prop",
+      "id": 2243781039,
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyG_00",
+      "old": "周年庆奖杯",
+      "name_cn": "光遇周年庆星光奖得主博主奖杯·00"
+    },
+    {
+      "slot": "prop",
+      "id": 2227003420,
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyG_01",
+      "old": "周年庆奖杯",
+      "name_cn": "光遇周年庆星光奖得主博主奖杯·01"
+    },
+    {
+      "slot": "prop",
+      "id": 2277336277,
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyG_02",
+      "old": "周年庆奖杯",
+      "name_cn": "光遇周年庆星光奖得主博主奖杯·02"
+    },
+    {
+      "slot": "prop",
+      "id": 2260558658,
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyG_03",
+      "old": "周年庆奖杯",
+      "name_cn": "光遇周年庆星光奖得主博主奖杯·03"
+    },
+    {
+      "slot": "prop",
+      "id": 2176670563,
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyG_04",
+      "old": "周年庆奖杯",
+      "name_cn": "光遇周年庆星光奖得主博主奖杯·04"
+    },
+    {
+      "slot": "prop",
+      "id": 2159892944,
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyG_05",
+      "old": "周年庆奖杯",
+      "name_cn": "光遇周年庆星光奖得主博主奖杯·05"
+    },
+    {
+      "slot": "prop",
+      "id": 2210225801,
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyG_06",
+      "old": "周年庆奖杯",
+      "name_cn": "光遇周年庆星光奖得主博主奖杯·06"
+    },
+    {
+      "slot": "prop",
+      "id": 2193448182,
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyG_07",
+      "old": "周年庆奖杯",
+      "name_cn": "光遇周年庆星光奖得主博主奖杯·07"
+    },
+    {
+      "slot": "prop",
+      "id": 2378001991,
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyG_08",
+      "old": "周年庆奖杯",
+      "name_cn": "光遇周年庆星光奖得主博主奖杯·08"
+    },
+    {
+      "slot": "prop",
+      "id": 2361224372,
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyG_09",
+      "old": "周年庆奖杯",
+      "name_cn": "光遇周年庆星光奖得主博主奖杯·09"
+    },
+    {
+      "slot": "prop",
+      "id": 3303138371,
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyS_00",
+      "old": "周年庆奖杯",
+      "name_cn": "光遇周年庆星光奖得主博主奖杯·00"
+    },
+    {
+      "slot": "prop",
+      "id": 3286360752,
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyS_01",
+      "old": "周年庆奖杯",
+      "name_cn": "光遇周年庆星光奖得主博主奖杯·01"
+    },
+    {
+      "slot": "prop",
+      "id": 3336693609,
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyS_02",
+      "old": "周年庆奖杯",
+      "name_cn": "光遇周年庆星光奖得主博主奖杯·02"
+    },
+    {
+      "slot": "prop",
+      "id": 3319915990,
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyS_03",
+      "old": "周年庆奖杯",
+      "name_cn": "光遇周年庆星光奖得主博主奖杯·03"
+    },
+    {
+      "slot": "prop",
+      "id": 3370248847,
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyS_04",
+      "old": "周年庆奖杯",
+      "name_cn": "光遇周年庆星光奖得主博主奖杯·04"
+    },
+    {
+      "slot": "prop",
+      "id": 3353471228,
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyS_05",
+      "old": "周年庆奖杯",
+      "name_cn": "光遇周年庆星光奖得主博主奖杯·05"
+    },
+    {
+      "slot": "prop",
+      "id": 3403804085,
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyS_06",
+      "old": "周年庆奖杯",
+      "name_cn": "光遇周年庆星光奖得主博主奖杯·06"
+    },
+    {
+      "slot": "prop",
+      "id": 3387026466,
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyS_07",
+      "old": "周年庆奖杯",
+      "name_cn": "光遇周年庆星光奖得主博主奖杯·07"
+    },
+    {
+      "slot": "prop",
+      "id": 3437359323,
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyS_08",
+      "old": "周年庆奖杯",
+      "name_cn": "光遇周年庆星光奖得主博主奖杯·08"
+    },
+    {
+      "slot": "prop",
+      "id": 3420581704,
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyS_09",
+      "old": "周年庆奖杯",
+      "name_cn": "光遇周年庆星光奖得主博主奖杯·09"
+    },
+    {
+      "slot": "prop",
+      "id": 3739209370,
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyS_10",
+      "old": "周年庆奖杯",
+      "name_cn": "光遇周年庆星光奖得主博主奖杯·10"
+    },
+    {
+      "slot": "prop",
+      "id": 525012104,
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyG_Generic",
+      "old": "周年庆奖杯",
+      "name_cn": "光遇周年庆星光奖得主博主奖杯"
+    },
+    {
+      "slot": "prop",
+      "id": 1561206052,
+      "internal_name": "CharSkyKid_Prop_AnniversaryTrophyS_Generic",
+      "old": "周年庆奖杯",
+      "name_cn": "光遇周年庆星光奖得主博主奖杯"
+    },
+    {
+      "slot": "prop",
+      "id": 772545524,
+      "internal_name": "CharSkyKid_Prop_AP19UltimateCamera",
+      "old": "季卡相机",
+      "name_cn": "毕业礼相机"
+    },
+    {
+      "slot": "prop",
+      "id": 364559279,
+      "internal_name": "CharSkyKid_Prop_AP31BlossomTea",
+      "old": "梵高季茶具",
+      "name_cn": "梵高季繁花茶桌"
+    },
+    {
+      "slot": "prop",
+      "id": 3127747591,
+      "internal_name": "CharSkyKid_Prop_HeartPlush",
+      "old": "毛绒玩偶",
+      "name_cn": "柔软爱心抱枕"
+    },
+    {
+      "slot": "mask",
+      "id": 1934512129,
+      "internal_name": "CharSkyKid_Mask_AP03G",
+      "old": "毕业礼面具",
+      "name_cn": "追光季毕业礼面具"
+    }
+  ]
+}

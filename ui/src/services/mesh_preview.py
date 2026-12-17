@@ -207,7 +207,7 @@ class PreviewMixin:
                         isinstance(target, OutfitRow) and target.type == row.type and target.id == row.id
                     ):
                         continue
-                    for name in ("name_en", "internal_name", "icon", "mesh", "season"):
+                    for name in ("name_en_camel", "internal_name", "icon", "mesh", "season"):
                         cell = table.item(index, COLUMNS.index(name))
                         if cell is not None:
                             cell.setText(str(getattr(row, name)))

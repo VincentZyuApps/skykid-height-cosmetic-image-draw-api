@@ -7,6 +7,9 @@ import signal
 from pathlib import Path
 from time import perf_counter
 
+# 允许在 ui/src、ui 或仓库根目录启动。
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+
 from PyQt6.QtCore import QThread, QTimer, Qt
 from PyQt6.QtWidgets import (
     QApplication,
@@ -159,7 +162,7 @@ class MainWindow(
         self.icon_only.setChecked(True)
         self.auto_apply_preview_draft = QCheckBox("📥 分析后自动套用预览草稿")
         self.auto_apply_preview_draft.setToolTip(
-            "分析完成后同步 preview JSON 的 name_cn/name_en；internal_name 非空时，空 name_en 会保留或生成默认值。"
+            "仅同步新版草稿的来源、本体和来源类别。旧草稿只报告差异。"
         )
         self.auto_apply_preview_draft.setChecked(self.config.auto_apply_preview_draft)
         self.auto_export_missing_mesh_json = QCheckBox("🧊 分析后导出缺失 mesh JSON")

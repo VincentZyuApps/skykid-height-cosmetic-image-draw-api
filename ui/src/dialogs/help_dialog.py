@@ -116,8 +116,8 @@ def workflow_sections() -> list[tuple[str, list[str]]]:
             "📥 预览草稿",
             [
                 "🧾 勾选“分析后自动套用预览草稿”后，分析完成会读取 preview JSON。",
-                "✍️ 只同步 name_cn 和 name_en，不覆盖 internal_name、icon、mesh、season。",
-                "🧩 internal_name 非空时，空 name_en 会自动使用去掉下划线的默认值，不会覆盖已有人工英文名。",
+                "✍️ 只同步新版草稿的来源、本体和来源类别，旧草稿只报告差异。",
+                "🧩 完整名和 name_en_camel 只读。先设置来源类别，再填写来源文字。待标时先填本体。",
             ],
         ),
     ]
@@ -266,7 +266,7 @@ def cache_sections() -> list[tuple[str, list[str]]]:
                 "🟡 needs_review 保存前五名候选、误差、carry mesh 和 placeable mesh，不会自动应用。",
                 "🟠 needs_review_consensus 表示前两名仍打平，但会安全恢复双方完全一致的 icon、mesh 和非空 season。",
                 "🧩 底部“客户端候选”区域可以切换前五名、查看字段与置信指标，并把当前候选送入 3D 子窗口预览。",
-                "✅ 点击“应用”会人工确认并填充 name_en、internal_name、icon、mesh、season；非空字段不一致时会先询问是否覆盖。",
+                "✅ 点击“应用”会人工确认并填充 name_en_camel、internal_name、icon、mesh、season；非空字段不一致时会先询问是否覆盖。",
                 "↩️ “撤销”只恢复当前条目最近一次候选应用；applied_manual / applied_manual_partial 用于区分完整应用和保留冲突字段。",
                 "🧾 人工结果先进入 GUI 内存和预览数据，不会绕过现有预览 JSON 与正式 JSON 写入流程。",
                 "🔤 英文关键词按 CamelCase 和下划线拆词后精确匹配，例如 cap 不会再误命中 Cape。",

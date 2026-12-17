@@ -3,7 +3,8 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from models.cosmetic_model import OutfitRow, default_english_name
+from cosmetic_core.schema import compact_name
+from models.cosmetic_model import OutfitRow
 from services.asset_signatures import IconSignature, binary_mask_error, grayscale_mask_error
 from services.client_asset_index import (
     RELATED_OUTFIT_TYPES,
@@ -188,7 +189,7 @@ class ClientMetadataResolver:
         changed: list[str] = []
         for field_name, value in (
             ("internal_name", candidate.internal_name),
-            ("name_en", default_english_name(candidate.internal_name, row.id)),
+            ("name_en_camel", compact_name(row.internal_name or candidate.internal_name)),
             ("icon", candidate.icon),
             ("mesh", candidate.mesh),
             ("season", candidate.season),

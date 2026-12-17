@@ -1,2 +1,2 @@
 # CLI 核心入口模块
-__version__ = "0.1.0"
+from cosmetic_core import __version__ as __version__
