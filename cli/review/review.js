@@ -37,6 +37,26 @@ function message(title, detail) {
 }
 $("#message button").onclick = () => $("#message").close();
 
+async function showFontStatus() {
+  const button = $("#fontStatus");
+  let loaded = false;
+  try {
+    const faces = await document.fonts.load('15px "LXGW WenKai Mono"', "装扮校对台");
+    loaded = faces.some(face => face.status === "loaded");
+  } catch {
+    // 字体缺失或浏览器阻止网页字体时，仍允许正常校对。
+  }
+  button.textContent = loaded ? "霞鹜文楷已加载" : "系统字体 · 查看原因";
+  button.classList.toggle("warning", !loaded);
+  button.title = "查看字体加载情况";
+  button.onclick = () => message(button.textContent, (loaded
+    ? "已从本机加载 LXGW WenKai Mono。浏览器的字体偏好或扩展仍可能替换网页字体。"
+    : "未能加载本机字体。请确认运行的是新版校对台，仓库内的字体文件存在，并检查扩展是否阻止了网页字体。") +
+    "\n\n在 Firefox 的「设置 → 常规 → 字体 → 高级」中，可以查看是否允许网页选择自己的字体。");
+  button.disabled = false;
+}
+showFontStatus();
+
 function toast(text) {
   clearTimeout(toastTimer);
   $("#toast").textContent = text;

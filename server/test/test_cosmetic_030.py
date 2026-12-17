@@ -15,7 +15,7 @@ from cli.commands import diff, sync
 from cli.utils import fnv1a_32
 from cosmetic_core import __version__
 from cosmetic_core.lookup import build_index
-from cosmetic_core.schema import FIELDS, PENDING, build_record, check_unique, normalize
+from cosmetic_core.schema import FIELDS, PENDING, SOURCES, build_record, check_unique, normalize
 from cosmetic_core.storage import atomic_write, digest, encode
 
 migration = import_module("scripts.20261218.migrate_cosmetic_030")
@@ -27,6 +27,22 @@ def outfit(item_id=1, source="追光季", body="雨伞"):
 
 
 class RecordTests(unittest.TestCase):
+    def test_reviewed_event_prefixes_keep_previous_names(self):
+        data = migration.read(migration.TARGET)
+        legacy = migration.read(migration.CORE / "legacy_lookup.json")
+        self.assertEqual(SOURCES["sanrio_24"][:2], ["event", "三丽鸥大耳狗"])
+        for slot, names in {"hair": ["发型"], "hat": ["头饰", "耳饰", "茶杯"], "neck": ["领结"],
+                            "prop": ["抱枕"], "wing": ["斗篷"]}.items():
+            index = build_index(data[slot], legacy[slot])
+            for name in names:
+                row = index["大耳狗" + name]
+                self.assertIs(row, index["三丽鸥大耳狗" + name])
+                self.assertEqual((row["source_type"], row["name_cn_source"]), ("event", "三丽鸥大耳狗"))
+        props = build_index(data["prop"], legacy["prop"])
+        for name in ("毛绒玩偶", "柔软爱心抱枕", "爱之日柔软爱心抱枕"):
+            self.assertIs(props[name], props["3127747591"])
+        self.assertEqual(props["3127747591"]["name_cn_source"], "爱之日")
+
     def test_versions_agree(self):
         project = (ROOT / "pyproject.toml").read_text("utf-8").splitlines()
         self.assertIn(f'version = "{__version__}"', project)
