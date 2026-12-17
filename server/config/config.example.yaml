@@ -49,6 +49,7 @@ brand:
   logo_offset: 50
   # 📝 标题和默认用户名
   title: "光崽档案"
+  author_name: "VincentZyu"
   user_name: "青柠"
 
 # 🌟 selected 展示图：原 lastimage 资源，现在放在 assets/logo/selected
@@ -69,7 +70,7 @@ style:
   user_size: 24
   # 📊 身高、s值、h值等数值和标签
   metric_value_size: 50
-  current_height_size: 120
+  current_height_size: 115
   label_size: 30
   # 🧢 装扮图标和装扮文字标签
   item_size: 150

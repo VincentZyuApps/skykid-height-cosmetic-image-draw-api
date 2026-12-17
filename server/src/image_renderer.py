@@ -82,7 +82,7 @@ def _draw_header(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
     user_font = get_font(params.user.font or params.title.font, params.user.size)
     author_font = get_font(params.author.font or params.title.font, params.author.size)
     name_x = title_x
-    name_y = bbox[3] + 6
+    name_y = bbox[3] + 20
 
     line_gap = 8
     if author_text and user_text:
@@ -187,11 +187,11 @@ def _draw_cosmetics(canvas: Image.Image, params: RenderParams) -> None:
     p = params.panel
     ordered = sorted(params.cosmetics.values(), key=lambda item: item.order if item.order is not None else 999)
     cols = 5
-    spacing_x = 230
+    spacing_x = 220
     spacing_y = 304
-    card_half_w = 106
+    card_half_w = 104
     card_half_h = 143
-    margin_right = 35
+    margin_right = 26
     start_x = p.x + p.width - margin_right - card_half_w - (cols - 1) * spacing_x
     start_y = p.y + 30 + card_half_h
     for index, spec in enumerate(ordered):

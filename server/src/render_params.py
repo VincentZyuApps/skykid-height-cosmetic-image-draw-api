@@ -122,7 +122,7 @@ def parse_params(query: QueryParams) -> RenderParams:
     current_size = cfg("style", "current_height_size", 120)
 
     current_height, current_label = _metric(
-        query, "currentHeight", "7.00000", "current-txt", "当前身高", current_size, label_size, "(254,216,76)", 1000
+        query, "currentHeight", "7.00000", "current-txt", "当前身高", current_size, label_size, "(254,216,76)", 460
     )
     if current_height.decimals is None:
         current_height.decimals = 5

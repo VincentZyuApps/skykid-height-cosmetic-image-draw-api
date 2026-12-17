@@ -79,7 +79,7 @@ def draw_cosmetic(base: Image.Image, spec: CosmeticSpec, auto_x: int, auto_y: in
     draw = ImageDraw.Draw(base)
 
     # 1. 后面一个更大的圆角矩形（外面的灰色变得比现在更浅，透亮通透）
-    outer_w = 212
+    outer_w = 208
     outer_h = 286
     outer_r = 18
     card_x = center_x - outer_w // 2
