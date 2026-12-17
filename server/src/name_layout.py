@@ -40,29 +40,29 @@ def _bounds(text, name, size, stroke):
     return _font(name, size).getbbox(text, anchor="ls", stroke_width=stroke)
 
 
-def _line(label, source, body, color, font_name, size, bold, gap, value_delta):
+def _line(source, body, color, font_name, size, emphasize, value_delta):
     runs = []
     x = 0
     top = bottom = 0
-    for text, fill, is_name in ((label, WHITE, False), (source, color, True), (body, WHITE, True)):
+    px = size + value_delta if emphasize else size
+    stroke = int(emphasize and px >= 20)
+    for text, fill in ((source, color), (body, WHITE)):
         if not text:
             continue
-        stroke = int(is_name and bold)
-        px = size + value_delta * stroke
         left, y1, right, y2 = _bounds(text, font_name, px, stroke)
         runs.append(Run(text, fill, px, stroke, x - left))
-        x += right - left + (0 if is_name else gap)
+        x += right - left
         top, bottom = min(top, y1), max(bottom, y2)
     return Line(tuple(runs), x, bottom - top, -top)
 
 
-def _breaks(label, name, boundary):
+def _breaks(name, boundary):
     """先在来源边界断行，然后从视觉中点向两侧尝试，避开奖杯后缀。"""
     def width(text):
         return sum(2 if east_asian_width(c) in "WFA" else 1 for c in text)
 
-    total = width(label + name)
-    prefix = width(label)
+    total = width(name)
+    prefix = 0
     positions = []
     for i, c in enumerate(name[:-1], 1):
         prefix += width(c)
@@ -73,14 +73,14 @@ def _breaks(label, name, boundary):
 
 
 @lru_cache(maxsize=4096)
-def layout(label, source, body, kind, font_name, base, minimum, width, height, row_gap, gap, value_delta):
+def layout(emphasize, source, body, kind, font_name, base, minimum, width, height, row_gap, value_delta):
     color = COLORS.get(kind, WHITE)
     name = source + body
     cuts = None
     for size in range(max(minimum, min(base, height)), minimum - 1, -1):
         def make_line(start, end):
-            return _line(label if start == 0 else "", source[start:end], name[max(start, len(source)):end],
-                         color, font_name, size, bool(label), gap, value_delta)
+            return _line(source[start:end], name[max(start, len(source)):end],
+                         color, font_name, size, emphasize, value_delta)
 
         single = make_line(0, len(name))
         if single.width <= width and single.height <= height:
@@ -89,7 +89,7 @@ def layout(label, source, body, kind, font_name, base, minimum, width, height, r
         if single.width > 2 * width + 4 or size * 1.5 > height:
             continue
         if cuts is None:
-            cuts = _breaks(label, name, len(source))
+            cuts = _breaks(name, len(source))
         for cut in cuts:
             first = make_line(0, cut)
             if first.width > width:
@@ -97,15 +97,15 @@ def layout(label, source, body, kind, font_name, base, minimum, width, height, r
             second = make_line(cut, len(name))
             if second.width <= width and first.height + row_gap + second.height <= height:
                 return first, second
-    # 自定义分类或未知长编号极端超宽时，完整保留文字，绘制时按比例缩放。
+    # 未知长编号极端超宽时，绘制时按比例缩放。
     return (single,)
 
 
-def draw_name(canvas, *, center_x, area_top, area_height, max_width, font_name, prefix,
-              source, body, kind, base_size, anchor_x, anchor_y, min_size, row_gap, run_gap, value_delta):
+def draw_name(canvas, *, center_x, area_top, area_height, max_width, font_name, emphasize,
+              source, body, kind, base_size, anchor_x, anchor_y, min_size, row_gap, value_delta):
     draw = ImageDraw.Draw(canvas)
-    lines = layout(prefix, source, body, kind, font_name, base_size, min_size,
-                   max_width, area_height, row_gap, run_gap, value_delta)
+    lines = layout(emphasize, source, body, kind, font_name, base_size, min_size,
+                   max_width, area_height, row_gap, value_delta)
     height = sum(line.height for line in lines) + row_gap * (len(lines) - 1)
     top = anchor_y if anchor_y is not None else area_top + (area_height - height) // 2
     for line in lines:

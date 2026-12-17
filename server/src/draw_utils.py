@@ -92,22 +92,14 @@ def draw_cosmetic(base: Image.Image, spec: CosmeticSpec, auto_x: int, auto_y: in
     outer_color = (165, 165, 165, outer_alpha)
     draw.rounded_rectangle([card_x, card_y, card_x + outer_w, card_y + outer_h], radius=outer_r, fill=outer_color)
 
-    # 2. 顶部【分类】文本（txt_name 开启时分类改到底部前缀里，这里就不再重复绘制）
-    raw_label = spec.label or ITEM_LABELS.get(spec.item, spec.item)
-    raw_label = _limit_custom_text(raw_label)
-    if spec.label_full_name:
-        prefix = f"{raw_label}:"
-    else:
-        prefix = ""
-        category_text = f"【{raw_label}】"
-        category_size = px(27)
-        cat_font = get_font(spec.label_font or title_font, category_size)
-        cat_color = parse_color(spec.label_color, (245, 245, 245))
-        cat_bbox = draw.textbbox((0, 0), category_text, font=cat_font)
-        cat_w = cat_bbox[2] - cat_bbox[0]
-        cat_x = center_x - cat_w // 2
-        cat_y = card_y + px(8)
-        draw.text((cat_x, cat_y), category_text, font=cat_font, fill=cat_color)
+    # 2. 分类固定在图标上方。Koishi 的 txt_name 只控制底部名称的强调样式。
+    raw_label = _limit_custom_text(spec.label or ITEM_LABELS.get(spec.item, spec.item))
+    category_text = f"【{raw_label}】"
+    cat_font = get_font(spec.label_font or title_font, px(27))
+    cat_color = parse_color(spec.label_color, (245, 245, 245))
+    cat_bbox = draw.textbbox((0, 0), category_text, font=cat_font)
+    cat_x = center_x - (cat_bbox[2] - cat_bbox[0]) // 2
+    draw.text((cat_x, card_y + px(8)), category_text, font=cat_font, fill=cat_color)
 
     # 3. 内层圆角矩形（里面的颜色变成原来外面的更浅的灰色，柔和衬托图标）+ 图标
     inner_w = px(180)
@@ -125,7 +117,7 @@ def draw_cosmetic(base: Image.Image, spec: CosmeticSpec, auto_x: int, auto_y: in
     icon_y = inner_y + (inner_h - icon_h) // 2
     paste_rgba(base, image, (icon_x, icon_y), (icon_w, icon_h))
 
-    # 4. 底部文本：默认只有装扮名，txt_name 开启时为「分类:名称」且名称略大略粗
+    # 4. 底部只绘制来源和本体。
     name_text = _cosmetic_specific_name(spec.item, spec.name)
     base_size = px(max(23, spec.label_size or 23) if (spec.label_size and spec.label_size not in (19, 24)) else 23)
     max_name_w = outer_w - px(20)
@@ -141,7 +133,7 @@ def draw_cosmetic(base: Image.Image, spec: CosmeticSpec, auto_x: int, auto_y: in
         area_height=bottom_area_h,
         max_width=max_name_w,
         font_name=spec.label_font or title_font,
-        prefix=prefix,
+        emphasize=spec.emphasize_name,
         source=source,
         body=name_text[len(source):],
         kind=entry.get("source_type", ""),
@@ -150,7 +142,6 @@ def draw_cosmetic(base: Image.Image, spec: CosmeticSpec, auto_x: int, auto_y: in
         anchor_y=spec.label_y,
         min_size=px(15),
         row_gap=px(4),
-        run_gap=px(2),
         value_delta=px(2),
     )
 

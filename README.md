@@ -16,9 +16,11 @@
 > 💡 图方便可以直接调用作者的公开 API，建议走 CF 线路（有缓存）；有能力的话更建议自行部署 API 自用。
 > 📖 接口参数与调用示例见 [光遇身高与装扮出图 API 文档](https://vincentzyuapps.github.io/skykid-height-cosmetic-image-query-vitepress-doc-page/docs/api)，更多生态项目见 [生态项目介绍](https://vincentzyuapps.github.io/skykid-height-cosmetic-image-query-vitepress-doc-page/docs/ecosystem)。
 
-## 0.3.0-beta.1 装扮命名更新
+## 0.3.0-beta.2 装扮命名与校对
 
 10 个部位的 1,624 条映射已随仓库迁移，832 条完整中文名有变化。已有部署更新代码并重启服务即可。启动命令和服务端配置保持不变，无须在部署机上重复运行迁移。直接读取 JSON 的程序请把 `name_en` 改为 `name_en_camel`，兼容两版时可用 `row.name_en_camel ?? row.name_en ?? ""`。
+
+用 `uv run python -m cli webui --open` 启动[本机装扮校对台](./cli/README.md#webui)。可以按部位、归属类型、具体季节或活动、原始 `season` 组合筛选，查看图标和字段。改名建议保存在已忽略的 `tmp/cosmetic-review/suggestions.json`，供人工或 Agent 后续核对。
 
 [字段对照、完整预览、备份和回滚方法](./scripts/20261218/README.md) · [34 条指定名称](./scripts/20261218/pinned_names.json)
 
@@ -35,7 +37,7 @@
 <p align="center">
   <img src="docs/images/preview/server/render.1.国服白鸟斗.jpg" width="720" alt="render 1 国服白鸟斗">
   <br>
-  <sub>render 1 · 国服白鸟斗 · 1920×1080 · 深蓝光柱背景 · 底部「分类:名称」样式</sub>
+  <sub>render 1 · 国服白鸟斗 · 1920×1080 · 深蓝光柱背景 · 顶部【分类】、底部强调名称</sub>
 </p>
 
 <p align="center">
@@ -158,7 +160,7 @@ GET /img/render
 {"code":200,"message":"ok","data":{"body":"音韵季紧身棉裤","mask":"常驻矮人面具","wing":null}}
 ```
 
-`GET /img/cosmetic/body/3114889986?size=medium` 返回透明 PNG 缩略图。精确区分同名款时请传部位和 ID。出图沿用 `{item}-txt_name` 切换分类位置。季节、活动、常驻、独立联动的前缀分别显示为金、粉、蓝、紫，本体为白色。空槽 ∅ 已缩小并调淡。
+`GET /img/cosmetic/body/3114889986?size=medium` 返回透明 PNG 缩略图。精确区分同名款时请传部位和 ID。分类固定在图标上方，例如【身体】。`{item}-txt_name=true` 只强调底部名称。季节、活动、常驻、独立联动的前缀分别显示为金、粉、蓝、紫，本体为白色。空槽 ∅ 已缩小并调淡。
 
 获取装扮映射 JSON（公开只读）：
 
@@ -192,6 +194,7 @@ uv run python . --help
 
 | 命令 | 用途 |
 | --- | --- |
+| `webui` | 仅在本机启动装扮校对台，`--open` 打开默认浏览器 |
 | `scan` | 扫描客户端资产，统计 `OutfitDefs`、`PlaceableDefs`、`NpcDefs`、`Localizable.strings` 等数量 |
 | `diff` | 对比客户端定义与生产 `cosmetic_data.json` 差量，辅助推导中文名，可导出 JSON 报告 |
 | `sync` | 将客户端新装扮安全合并到生产 `cosmetic_data.json`，并补全历史 `internal_name` |
@@ -294,6 +297,7 @@ uv run python ./src/main.py
 
 ```bash
 uv run --group ui python -m unittest discover -s server/test -p "test_*.py" -v
+uv run --group ui python -m unittest discover -s cli/tests -v
 uv run --group ui python -c "import sys,unittest; sys.path.insert(0,'ui/src'); unittest.main(module=None,argv=['unittest','discover','-s','ui/tests','-p','*_test.py'])"
 ```
 

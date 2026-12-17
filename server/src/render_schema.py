@@ -76,7 +76,7 @@ class CosmeticSpec:
     label_color: str | None = None
     label_size: int = 19
     label_font: str | None = None
-    label_full_name: bool = False
+    emphasize_name: bool = False
     label_x: int | None = None
     label_y: int | None = None
 

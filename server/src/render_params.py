@@ -109,7 +109,7 @@ def _cosmetics(query: QueryParams, ratio: float = 1.0) -> dict[str, CosmeticSpec
             label_color=_raw(query, f"{item}-txt_color", None),
             label_size=_int(query, f"{item}-txt_size", label_size, 8, 200) or label_size,
             label_font=_raw(query, f"{item}-txt_font", None),
-            label_full_name=_bool(query, f"{item}-txt_name", False),
+            emphasize_name=_bool(query, f"{item}-txt_name", False),
         )
     return result
 

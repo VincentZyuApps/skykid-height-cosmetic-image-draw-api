@@ -13,7 +13,7 @@ if _REPO_ROOT not in sys.path:
     sys.path.insert(0, _REPO_ROOT)
 
 from cli import __version__
-from cli.commands import scan, diff, sync, clean_icons
+from cli.commands import scan, diff, sync, clean_icons, webui
 
 
 def main() -> int:
@@ -28,6 +28,7 @@ def main() -> int:
     diff.register_subcommand(subparsers)
     sync.register_subcommand(subparsers)
     clean_icons.register_subcommand(subparsers)
+    webui.register_subcommand(subparsers)
 
     args = parser.parse_args()
     if hasattr(args, "handler"):

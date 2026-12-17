@@ -97,7 +97,7 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
             self.assertEqual(render_cosmetic_thumbnail_bytes("prop", key, "large"), thumb)
         self.assertNotEqual(thumb, render_cosmetic_thumbnail_bytes("prop", "不存在", "large"))
 
-    async def test_render_both_layouts(self):
+    async def test_render_both_name_styles(self):
         async with self.client() as client:
             for enabled in ("true", "false"):
                 params = {"body_name": "3114889986", "mask_name": "2954671753", "prop_name": "2227003420",
@@ -108,8 +108,22 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
                     self.assertEqual(image.size, (960, 540))
                     image.verify()
 
-    def test_all_names_fit(self):
+    def test_category_is_always_above_the_icon(self):
+        from PIL import ImageDraw
         from server.src.app_config import ITEM_LABELS
+        from server.src.draw_utils import draw_cosmetic
+        from server.src.render_schema import CosmeticSpec
+        for enabled in (True, False):
+            for slot, label in ITEM_LABELS.items():
+                canvas = Image.new("RGBA", (208, 286))
+                spec = CosmeticSpec(item=slot, name="未穿戴", emphasize_name=enabled)
+                with patch.object(ImageDraw.ImageDraw, "text", autospec=True) as draw:
+                    draw_cosmetic(canvas, spec, 104, 143, 90, None)
+                calls = [(c.args[1][1], c.args[2]) for c in draw.call_args_list]
+                self.assertEqual([value for y, value in calls if y < 44], [f"【{label}】"])
+                self.assertEqual([value for y, value in calls if y >= 216], ["未穿戴"])
+
+    def test_all_names_fit(self):
         from server.src.asset_store import outfit_data
         from server.src.name_layout import COLORS, WHITE, layout
         for scale in (1, 0.5, 2 / 3, 0.75, 1.2):
@@ -117,14 +131,14 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
                 return max(1, round(n * scale))
 
             width, height = px(208) - px(20), px(286) - px(44) - px(172)
-            for slot, rows in outfit_data().items():
+            for rows in outfit_data().values():
                 for row in rows:
-                    for prefix in ("", ITEM_LABELS[slot] + ":"):
+                    for emphasize in (True, False):
                         source, kind = row["name_cn_source"], row["source_type"]
-                        lines = layout(prefix, source, row["name_cn_self"], kind, None, px(23), px(15),
-                                       width, height, px(4), px(2), px(2))
+                        lines = layout(emphasize, source, row["name_cn_self"], kind, None, px(23), px(15),
+                                       width, height, px(4), px(2))
                         runs = [run for line in lines for run in line.runs]
-                        self.assertEqual("".join(run.text for run in runs), prefix + row["name_cn"])
+                        self.assertEqual("".join(run.text for run in runs), row["name_cn"])
                         self.assertEqual("".join(run.text for run in runs if run.color != WHITE), source)
                         if source:
                             self.assertIn(COLORS[kind], {run.color for run in runs})
