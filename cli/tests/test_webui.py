@@ -22,6 +22,7 @@ class ReviewTests(unittest.IsolatedAsyncioTestCase):
         self.addCleanup(directory.cleanup)
         root = Path(directory.name)
         assets = root / "cosmetic"
+        self.fonts = root / "fonts"
         self.catalog = assets / "json" / "cosmetic_data.json"
         self.catalog.parent.mkdir(parents=True)
         self.draft = root / "tmp" / "suggestions.json"
@@ -56,6 +57,25 @@ class ReviewTests(unittest.IsolatedAsyncioTestCase):
         for path in ("/api/icon/neck/1", "/openapi.json", "/docs", "/assets/cosmetic/json/cosmetic_data.json"):
             self.assertEqual((await self.client.get(path)).status_code, 404)
         self.assertFalse(self.draft.exists())
+
+    async def test_review_font_is_one_local_file(self):
+        url = "/review-font.ttf"
+        self.assertIn(url, (await self.client.get("/review.css")).text)
+        self.assertEqual((await self.client.get(url)).status_code, 404)
+        self.fonts.mkdir()
+        font = self.fonts / "LXGWWenKaiMono-Regular.ttf"
+        font.write_bytes(b"local test font")
+        response = await self.client.get(url)
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.content, font.read_bytes())
+        self.assertEqual(response.headers["content-type"], "font/ttf")
+        self.assertIn("private", response.headers["cache-control"])
+        self.assertEqual(response.headers["cross-origin-resource-policy"], "same-origin")
+        for path in ("/assets/fonts/", "/assets/fonts/" + font.name, "/review-font.ttf/other.ttf"):
+            self.assertEqual((await self.client.get(path)).status_code, 404)
+        remote = httpx.ASGITransport(app=self.app, client=("192.0.2.1", 12345))
+        async with httpx.AsyncClient(transport=remote, base_url=self.origin) as client:
+            self.assertEqual((await client.get(url)).status_code, 404)
 
     async def test_save_update_reload_and_remove(self):
         first = await self.post()

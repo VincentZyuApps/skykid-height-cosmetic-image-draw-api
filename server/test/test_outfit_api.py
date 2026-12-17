@@ -47,7 +47,8 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
             for folder in ("fonts", "background", "logo", "cosmetic/image"):
                 sample = next(p for p in (ROOT / "assets" / folder).rglob("*") if p.is_file())
                 self.assertEqual((await client.get("/" + sample.relative_to(ROOT).as_posix())).status_code, 404)
-            for resource in ("/assets/cosmetic/json/", "/assets/cosmetic/json/archive/", "/templates/preview.html"):
+            for resource in ("/assets/cosmetic/json/", "/assets/cosmetic/json/archive/", "/templates/preview.html",
+                             "/review-font.ttf"):
                 self.assertEqual((await client.get(resource)).status_code, 404)
         for host, remote in [("example.org", "127.0.0.1"), ("localhost", "192.0.2.1")]:
             async with self.client(host, remote) as client:
