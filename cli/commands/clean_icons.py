@@ -8,6 +8,7 @@ import json
 from pathlib import Path
 
 from cli.commands.diff import OUTFIT_TYPES
+from cli.utils import repo_path
 
 
 def register_subcommand(subparsers: argparse._SubParsersAction) -> None:
@@ -15,14 +16,14 @@ def register_subcommand(subparsers: argparse._SubParsersAction) -> None:
     parser.add_argument(
         "--image-dir",
         type=Path,
-        default=Path("assets/cosmetic/image"),
-        help="图标目录路径（默认为 assets/cosmetic/image）",
+        default=repo_path("assets", "cosmetic", "image"),
+        help="图标目录路径（默认为仓库根的 assets/cosmetic/image）",
     )
     parser.add_argument(
         "--json",
         type=Path,
-        default=Path("assets/cosmetic/json/cosmetic_data.json"),
-        help="生产 JSON 路径（默认为 assets/cosmetic/json/cosmetic_data.json）",
+        default=repo_path("assets", "cosmetic", "json", "cosmetic_data.json"),
+        help="生产 JSON 路径（默认为仓库根的 assets/cosmetic/json/cosmetic_data.json）",
     )
     parser.add_argument(
         "--dry-run",

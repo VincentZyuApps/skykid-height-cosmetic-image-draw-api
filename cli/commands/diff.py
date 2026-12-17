@@ -10,7 +10,7 @@ from collections import defaultdict
 from typing import Dict, Any
 
 from cli.providers import create_asset_provider
-from cli.utils import fnv1a_32, clean_rich_text
+from cli.utils import fnv1a_32, clean_rich_text, repo_path
 
 OUTFIT_TYPES = ["body", "face", "feet", "hair", "hat", "horn", "mask", "neck", "prop", "wing"]
 
@@ -28,8 +28,8 @@ def register_subcommand(subparsers: argparse._SubParsersAction) -> None:
         "--json",
         "-j",
         type=Path,
-        default=Path("assets/cosmetic/json/cosmetic_data.json"),
-        help="生产 cosmetic_data.json 路径（默认为 assets/cosmetic/json/cosmetic_data.json）",
+        default=repo_path("assets", "cosmetic", "json", "cosmetic_data.json"),
+        help="生产 cosmetic_data.json 路径（默认为仓库根的 assets/cosmetic/json/cosmetic_data.json）",
     )
     parser.add_argument(
         "--output",

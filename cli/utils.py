@@ -8,6 +8,14 @@ from pathlib import Path
 from typing import Dict
 
 
+REPO_ROOT = Path(__file__).resolve().parents[1]
+
+
+def repo_path(*parts: str) -> Path:
+    """解析仓库根目录下的路径，避免默认值随当前工作目录漂移。"""
+    return REPO_ROOT.joinpath(*parts)
+
+
 def fnv1a_32(text: str) -> int:
     """计算字符串的标准 32 位 FNV-1a 哈希值（与光遇客户端装扮 ID 算法一致）"""
     h = 2166136261

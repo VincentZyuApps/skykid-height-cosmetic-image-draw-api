@@ -15,7 +15,7 @@ from collections import defaultdict
 from typing import Dict, Any, List
 
 from cli.providers import create_asset_provider
-from cli.utils import fnv1a_32, clean_rich_text
+from cli.utils import fnv1a_32, clean_rich_text, repo_path
 from cli.commands.diff import match_chinese_name, OUTFIT_TYPES
 
 
@@ -32,8 +32,8 @@ def register_subcommand(subparsers: argparse._SubParsersAction) -> None:
         "--json",
         "-j",
         type=Path,
-        default=Path("assets/cosmetic/json/cosmetic_data.json"),
-        help="生产 cosmetic_data.json 路径",
+        default=repo_path("assets", "cosmetic", "json", "cosmetic_data.json"),
+        help="生产 cosmetic_data.json 路径（默认为仓库根的 assets/cosmetic/json/cosmetic_data.json）",
     )
     parser.add_argument(
         "--confirm",
@@ -151,7 +151,7 @@ def handle_sync(args: argparse.Namespace) -> int:
             print(f"  ... 以及其他 {total_added - 6} 个新增条目")
 
     if args.preview_only:
-        preview_path = Path("ui/output/cosmetic_data.preview.json").resolve()
+        preview_path = repo_path("ui", "output", "cosmetic_data.preview.json")
         preview_path.parent.mkdir(parents=True, exist_ok=True)
         with preview_path.open("w", encoding="utf-8") as pf:
             json.dump(updated_data, pf, ensure_ascii=False, indent=2)
@@ -187,7 +187,7 @@ def handle_sync(args: argparse.Namespace) -> int:
     print(f"[写入完成] 成功更新生产装扮映射: {json_path}")
 
     # 同时同步更新 ui/output/cosmetic_data.preview.json
-    preview_file = Path("ui/output/cosmetic_data.preview.json").resolve()
+    preview_file = repo_path("ui", "output", "cosmetic_data.preview.json")
     if preview_file.parent.is_dir():
         preview_file.write_text(json_path.read_text(encoding="utf-8"), encoding="utf-8")
         print(f"[同步] 已同步刷新 UI 预览映射: {preview_file}")

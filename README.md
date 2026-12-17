@@ -48,6 +48,11 @@
 
 `Python >= 3.10`，推荐 `3.13.x`。
 
+```bash
+git clone https://github.com/VincentZyuApps/skykid-height-cosmetic-image-draw-api.git
+# Gitee 镜像：git clone https://gitee.com/vincent-zyu/skykid-height-cosmetic-image-draw-api.git
+```
+
 ## 🚀 Server 服务端使用步骤
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
@@ -63,36 +68,25 @@
 
 > 📡 公网部署与反代配置（FRP + Nginx + Cloudflare）见 [FRP / Nginx / Cloudflare 配置文档](./docs/prod/20261216.配置frp公网转发和nginx还有cf反代/README.md)。
 
-服务端使用独立虚拟环境，所有命令都在 `server/` 目录下执行。
+依赖由仓库根的 `pyproject.toml` 与 `uv.lock` 统一管理，服务端、GUI 和 CLI 共用根目录的 `.venv`；渲染相关命令仍在 `server/` 目录下执行。
 
-步骤一：进入服务端目录并创建虚拟环境
+步骤一：安装依赖
 
-推荐使用 `uv` 和 Python 3.13：
+推荐使用 `uv`，在仓库根目录按锁文件安装，`uv` 会自动创建 `.venv`：
+
+```bash
+uv sync
+# 需要固定 Python 版本时：uv venv --python 3.13 && uv sync
+```
+
+主依赖为 `fastapi`、`uvicorn[standard]`、`jinja2`、`pillow`、`requests`、`PyYAML`、`httpx`、`rich`；仓库已不再使用 `requirements.txt`。
+
+步骤二：复制配置文件
+
+默认不提交本地运行配置。服务端启动时会强制检查 `server/config/config.yaml`，文件名必须完全匹配；缺少这个文件会直接拒绝启动。先在 `server/` 目录下复制示例配置：
 
 ```bash
 cd server
-uv venv --python 3.13
-```
-
-步骤二：安装依赖
-
-方式一，按 `requirements.txt` 安装：
-
-```bash
-uv pip install -r ./requirements.txt
-```
-
-方式二，手动安装核心依赖：
-
-```bash
-uv pip install fastapi "uvicorn[standard]" jinja2 pillow requests PyYAML
-```
-
-步骤三：复制配置文件
-
-默认不提交本地运行配置。服务端启动时会强制检查 `server/config/config.yaml`，文件名必须完全匹配；缺少这个文件会直接拒绝启动。首次使用时复制示例配置：
-
-```bash
 cp ./config/config.example.yaml ./config/config.yaml
 ```
 
@@ -100,9 +94,9 @@ cp ./config/config.example.yaml ./config/config.yaml
 
 配置项和资源相对路径说明见 [server/config/config.example.yaml](./server/config/config.example.yaml) 内注释。
 
-步骤四：启动服务
+步骤三：启动服务
 
-默认端口是 `60704`：
+仍在 `server/` 目录下启动，默认端口是 `60704`：
 
 ```bash
 uv run python -m uvicorn src.main:app --host 0.0.0.0 --port 60704
@@ -173,11 +167,14 @@ http://127.0.0.1:60704/img/render?bg_x=640&bg_y=360&body_name=9501707&body-txt_n
 ![Standard Library](https://img.shields.io/badge/Dependencies-stdlib-3776AB?logo=python&logoColor=white)
 ![CLI](https://img.shields.io/badge/CLI-sky--cli-4B5563?logo=gnubash&logoColor=white)
 
-仓库还提供了一套用于客户端更新后维护装扮映射的命令行工具，支持 Steam 国际服与网易国服客户端。在仓库根目录执行：
+仓库还提供了一套用于客户端更新后维护装扮映射的命令行工具，支持 Steam 国际服与网易国服客户端。进入 `cli/` 目录执行：
 
 ```bash
-uv run python -m cli --help
+cd cli
+uv run python . --help
 ```
+
+在仓库根目录可改用等价写法 `uv run python -m cli --help`。
 
 主要子命令：
 
@@ -188,23 +185,23 @@ uv run python -m cli --help
 | `sync` | 将客户端新装扮安全合并到生产 `cosmetic_data.json`，并补全历史 `internal_name` |
 | `clean-icons` | 清理图标库中同 ID 的冗余【待标】图片，并与生产 JSON 对齐 |
 
-常用示例：
+常用示例（在 `cli/` 目录内执行）：
 
 ```bash
 # 扫描客户端
-uv run python -m cli scan -g "path/to/Sky Children of the Light"
+uv run python . scan -g "path/to/Sky Children of the Light"
 
 # 查看差量并导出报告
-uv run python -m cli diff -g "path/to/Sky Children of the Light" -o diff_report.json
+uv run python . diff -g "path/to/Sky Children of the Light" -o diff_report.json
 
 # 仅生成预览 JSON，不触碰生产文件
-uv run python -m cli sync -g "path/to/Sky Children of the Light" --preview-only
+uv run python . sync -g "path/to/Sky Children of the Light" --preview-only
 
 # 写入生产 JSON（交互确认；脚本/Agent 自动化需显式 --confirm）
-uv run python -m cli sync -g "path/to/Sky Children of the Light"
+uv run python . sync -g "path/to/Sky Children of the Light"
 
 # 清理冗余【待标】图标（先演练，确认后再实际删除）
-uv run python -m cli clean-icons --dry-run
+uv run python . clean-icons --dry-run
 ```
 
 > [!IMPORTANT]
@@ -222,34 +219,32 @@ uv run python -m cli clean-icons --dry-run
 
 `ui/` 里是一个 PyQt 图形工具，用来扫描 Steam 版《光·遇》国际服客户端资源，对比本项目的 `assets/cosmetic/json/cosmetic_data.json`，编辑缺失装扮名称，预览 `assets/cosmetic/image` 中的装扮图片，导出预览 JSON，并把确认后的差量追加写入正式 JSON。
 
-UI 使用独立虚拟环境，所有命令都在 `ui/` 目录下执行。
+GUI 与服务端共用根目录的 `.venv`，运行命令在 `ui/` 目录下执行。
 
-步骤一：进入 UI 目录并创建虚拟环境
+步骤一：安装依赖
 
-```bash
-cd ui
-uv venv --python 3.13
-```
-
-步骤二：安装依赖
+在仓库根目录连同 `ui` 分组一起安装：
 
 ```bash
-uv pip install -r ./requirements.txt
+uv sync --group ui
 ```
 
-UI 依赖主要包括 `PyQt6` 和用于 console 彩色日志的 `rich`。
+`ui` 分组只额外引入 `PyQt6`，`rich`、`pillow` 等仍来自主依赖；仓库已不再使用 `requirements.txt`。
 
 UI 日志配置在 `ui/config/gui.config.toml` 的 `[log]` 块里，只通过配置文件修改，不在界面中提供控件。`level` 可选项为 `silent`、`error`、`warn`、`info`、`debug`；默认 `info`。`realtime_dump = false` 时不会创建磁盘日志文件。
 
-步骤三：复制配置文件
+步骤二：复制配置文件
 
-默认不提交本地运行配置。UI 启动时会强制检查 `ui/config/gui.config.toml`，文件名必须完全匹配；缺少这个文件会直接拒绝启动。首次使用时复制示例配置：
+默认不提交本地运行配置。UI 启动时会强制检查 `ui/config/gui.config.toml`，文件名必须完全匹配；缺少这个文件会直接拒绝启动。先在 `ui/` 目录下复制示例配置：
 
 ```bash
+cd ui
 cp ./config/gui.example.config.toml ./config/gui.config.toml
 ```
 
-步骤四：启动 UI
+步骤三：启动 UI
+
+仍在 `ui/` 目录下执行：
 
 ```bash
 uv run python ./src/main.py
@@ -288,9 +283,19 @@ uv run python -m compileall ./src
 
 cd ../ui
 uv run python -m compileall ./src
+
+cd ../cli
+uv run python -m compileall .
 ```
 
 `compileall` 是 Python 标准库命令，只做编译检查，不等同于接口测试。
+
+出图回归可用 `server/test/test_render.py` 复现四个预设：
+
+```bash
+cd server
+uv run python ./test/test_render.py --test all
+```
 
 检查 UI 入口模块是否可以正常导入：
 
@@ -303,6 +308,8 @@ uv run python -c "import sys; sys.path.insert(0, 'src'); import main; print('ui 
 
 ```bash
 .
+├── pyproject.toml           # 根 uv 项目：统一依赖、版本源与 ui 分组
+├── uv.lock                  # 依赖锁文件
 ├── assets/
 │   ├── background/          # 背景图，原 bg
 │   ├── cosmetic/            # 装扮资源，原 image
@@ -324,7 +331,6 @@ uv run python -c "import sys; sys.path.insert(0, 'src'); import main; print('ui 
 │   │   ├── config.example.yaml  # 示例配置，提交到 git
 │   │   └── config.yaml          # 本地配置，不提交
 │   ├── logs/                    # 服务端运行日志，不提交
-│   ├── requirements.txt
 │   ├── static/                  # FastAPI 公开 JS/CSS 静态文件
 │   ├── templates/               # FastAPI HTML 模板
 │   │   ├── index.html
@@ -343,6 +349,9 @@ uv run python -c "import sys; sys.path.insert(0, 'src'); import main; print('ui 
 │       ├── image_renderer.py
 │       ├── render_schema.py
 │       └── text_utils.py
+│   └── test/
+│       ├── test_render.py         # 四个预设的出图复现脚本
+│       └── output/                # 出图验证结果，不提交
 └── ui/
     ├── config/
     ├── output/

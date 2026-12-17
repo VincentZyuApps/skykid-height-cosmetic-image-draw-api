@@ -5,6 +5,13 @@ CLI 工具主入口
 from __future__ import annotations
 import argparse
 import sys
+from pathlib import Path
+
+# 支持在 cli/ 目录内用 `python .` 或 `python __main__.py` 启动，需要仓库根在 sys.path 上
+_REPO_ROOT = str(Path(__file__).resolve().parents[1])
+if _REPO_ROOT not in sys.path:
+    sys.path.insert(0, _REPO_ROOT)
+
 from cli.commands import scan, diff, sync, clean_icons
 
 
