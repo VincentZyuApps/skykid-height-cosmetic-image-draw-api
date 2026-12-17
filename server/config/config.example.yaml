@@ -38,7 +38,7 @@ render:
   # 🏷️ 未知装扮是否显示完整 ID；false 时 未知装扮(123456) 显示为 未知装扮(123...)
   show_full_unknown_outfit_id: false
 
-# 🏷️ 品牌信息：顶部 logo、标题和用户名
+# 🏷️ 品牌信息：顶部 logo、标题和双作者署名
 # 📁 logo 路径相对 assets/logo
 #    例：selected/LOGO.光遇.png => assets/logo/selected/LOGO.光遇.png
 brand:
@@ -47,10 +47,10 @@ brand:
   logo_width: 120
   logo_height: 120
   logo_offset: 50
-  # 📝 标题和默认用户名
+  # 📝 标题和双作者署名
   title: "光崽档案"
-  author_name: "VincentZyu"
-  user_name: "青柠"
+  author_name_1: "VincentZyu"
+  author_name_2: "青柠"
 
 # 🌟 selected 展示图：原 lastimage 资源，现在放在 assets/logo/selected
 # 📁 image1/image2 路径相对 assets/logo/selected
@@ -65,7 +65,7 @@ selected:
 style:
   # 🔤 默认字体，用来替代上游 sg-img/ttf 里的字体
   font: "LXGWWenKaiMono-Regular.ttf"
-  # 🔤 顶部标题和用户名
+  # 🔤 顶部标题和双作者署名
   title_size: 80
   user_size: 24
   # 📊 身高、s值、h值等数值和标签

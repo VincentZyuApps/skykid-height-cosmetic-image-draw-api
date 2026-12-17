@@ -68,8 +68,8 @@ DEFAULT_CONFIG: dict[str, Any] = {
         "logo_height": 120,
         "logo_offset": 50,
         "title": "光崽档案",
-        "author_name": "VincentZyu",
-        "user_name": "青柠",
+        "author_name_1": "VincentZyu",
+        "author_name_2": "青柠",
     },
     "selected": {
         "image1": "LOGO.光遇.png",

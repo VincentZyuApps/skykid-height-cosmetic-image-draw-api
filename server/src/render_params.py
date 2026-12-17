@@ -163,7 +163,7 @@ def parse_params(query: QueryParams) -> RenderParams:
             y=_int(query, "title_y", None),
         ),
         author=TextSpec(
-            text=_raw(query, "author_name", cfg("brand", "author_name", "VincentZyu")),
+            text=_raw(query, "author_name_1", _raw(query, "author_name", cfg("brand", "author_name_1", cfg("brand", "author_name", "VincentZyu")))),
             font=_raw(query, "author_font", None),
             size=_int(query, "author_size", cfg("style", "user_size", 24), 8, 200) or 24,
             color=_raw(query, "author_color", None),
@@ -171,7 +171,7 @@ def parse_params(query: QueryParams) -> RenderParams:
             y=_int(query, "author_y", None),
         ),
         user=TextSpec(
-            text=_raw(query, "user_name", cfg("brand", "user_name", "青柠")),
+            text=_raw(query, "author_name_2", _raw(query, "user_name", cfg("brand", "author_name_2", cfg("brand", "user_name", "青柠")))),
             font=_raw(query, "user_font", None),
             size=_int(query, "user_size", cfg("style", "user_size", 24), 8, 200) or 24,
             color=_raw(query, "user_color", None),

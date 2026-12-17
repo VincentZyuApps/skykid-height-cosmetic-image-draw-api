@@ -26,19 +26,20 @@ def param_docs() -> dict[str, dict[str, dict[str, str]]]:
             "logo_w": {"default": "120", "range": "1-500", "desc": "Logo 最大宽度，实际等比缩放"},
             "logo_h": {"default": "120", "range": "1-500", "desc": "Logo 最大高度，实际等比缩放"},
         },
-        "标题和用户名参数": {
+        "标题和作者参数": {
             "title_txt": {"default": "光崽档案", "range": "文字", "desc": "标题文字，最多显示 10 个字符"},
             "title_font": {"default": "默认字体", "range": "字体文件名", "desc": "标题字体，来自 assets/fonts"},
             "title_size": {"default": "80", "range": "8-200", "desc": "标题字号"},
             "title_color": {"default": "(255,255,255)", "range": "RGB / HEX / 颜色名", "desc": "标题颜色"},
             "title_x": {"default": "自动", "range": "数字", "desc": "标题 X 坐标"},
             "title_y": {"default": "自动", "range": "数字", "desc": "标题 Y 坐标"},
-            "user_name": {"default": "青柠", "range": "文字", "desc": "用户名，最多显示 10 个字符，渲染时会自动加 @ 前缀"},
-            "user_font": {"default": "标题字体", "range": "字体文件名", "desc": "用户名字体，来自 assets/fonts"},
-            "user_size": {"default": "24", "range": "8-200", "desc": "用户名字号"},
-            "user_color": {"default": "灰色", "range": "RGB / HEX / 颜色名", "desc": "用户名颜色"},
-            "user_x": {"default": "自动", "range": "数字", "desc": "用户名 X 坐标"},
-            "user_y": {"default": "自动", "range": "数字", "desc": "用户名 Y 坐标"},
+            "author_name_1": {"default": "VincentZyu", "range": "文字", "desc": "作者 1，最多显示 20 个字符，渲染时会自动加 @ 前缀"},
+            "author_name_2": {"default": "青柠", "range": "文字", "desc": "作者 2，最多显示 20 个字符，渲染时会自动加 @ 前缀"},
+            "user_font": {"default": "标题字体", "range": "字体文件名", "desc": "作者 2 字体，来自 assets/fonts"},
+            "user_size": {"default": "24", "range": "8-200", "desc": "作者署名 2 字号"},
+            "user_color": {"default": "灰色", "range": "RGB / HEX / 颜色名", "desc": "作者 2 颜色"},
+            "user_x": {"default": "自动", "range": "数字", "desc": "作者 2 X 坐标"},
+            "user_y": {"default": "自动", "range": "数字", "desc": "作者 2 Y 坐标"},
         },
         "时间戳参数": {
             "ts_format": {"default": "2026/07/01 00:00:00", "range": "日期格式模板", "desc": "底部时间戳格式；支持 2026/2000、07、01、00:00:00 等占位写法"},
@@ -70,7 +71,7 @@ def param_docs() -> dict[str, dict[str, dict[str, str]]]:
     }
 
     metric_defaults = [
-        ("currentHeight", "current-txt", "当前身高", "7.00000", "120", "1000", "5"),
+        ("currentHeight", "current-txt", "当前身高", "7.00000", "115", "460", "5"),
         ("scale", "scale-txt", "s值", "0.00000", "50", "150", "10"),
         ("height", "height-txt", "当前h值", "0.00000", "50", "150", "10"),
         ("minHeight", "minHeight-txt", "最低身高", "0.00000", "50", "150", "10"),

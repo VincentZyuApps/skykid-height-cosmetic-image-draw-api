@@ -291,10 +291,10 @@ http://127.0.0.1:60704/img/render?body_name=9501707&hair_name=%E5%87%8C%E4%B9%B1
 http://127.0.0.1:60704/img/render?bg_x=640&bg_y=360&title_txt=%E5%85%89%E5%B4%BD%E6%A1%A3%E6%A1%88&body_name=9501707&hair_name=%E5%87%8C%E4%B9%B1%E5%8D%B7%E5%8F%91&mask_name=CharSkyKid_Mask_AP09Pigeon_01&body-txt_name=true&hair-txt_name=true&mask-txt_name=true
 ```
 
-## 47. 自定义标题和用户名：使用 name_en
+## 47. 自定义标题和作者署名：使用 name_en
 
 ```text
-http://127.0.0.1:60704/img/render?title_txt=%E9%9D%92%E6%9F%A0%E5%85%89%E5%B4%BD%E6%A1%A3%E6%A1%88&user_name=Vincent&body_name=CharSkyKidBodyClassicDress&wing_name=CharSkyKidWingAP13Shoulder01&user-txt_name=true&body-txt_name=true&wing-txt_name=true
+http://127.0.0.1:60704/img/render?title_txt=%E9%9D%92%E6%9F%A0%E5%85%89%E5%B4%BD%E6%A1%A3%E6%A1%88&author_name_2=Vincent&body_name=CharSkyKidBodyClassicDress&wing_name=CharSkyKidWingAP13Shoulder01&user-txt_name=true&body-txt_name=true&wing-txt_name=true
 ```
 
 ## 48. 自定义身高数值：使用 internal_name

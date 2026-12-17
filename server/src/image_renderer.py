@@ -68,7 +68,7 @@ def _draw_logo(canvas: Image.Image, params: RenderParams) -> None:
 
 
 def _draw_header(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
-    """📝 绘制标题和双行用户名（放在标题下方左对齐，上方 @VincentZyu，下方 @青柠）。"""
+    """📝 绘制标题和双作者署名（放在标题下方左对齐，上方 @VincentZyu，下方 @青柠）。"""
     p = params.panel
     title = truncate_text(params.title.text, 10)
     title_x = params.title.x if params.title.x is not None else p.x + 40
