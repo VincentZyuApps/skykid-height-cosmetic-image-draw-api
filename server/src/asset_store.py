@@ -100,6 +100,15 @@ def load_selected(name_or_url: str | None) -> Image.Image | None:
     return ensure_rgba(image) if image else None
 
 
+NO_VALUE_ALIASES = {"none", "null", "0", "-1", "empty", "未穿戴", "未佩戴"}
+
+
+def is_no_value(name: str | None) -> bool:
+    """🈳 判断装扮取值是否代表「未穿戴」，这类值统一用 no.png 的 ∅ 占位。"""
+    value = unquote(name or "").strip().lower()
+    return not value or value in NO_VALUE_ALIASES
+
+
 def load_no_image() -> Image.Image | None:
     """❔ 加载装扮缺图时的占位图。"""
     image = load_local_image(NO_IMAGE_FILE)
@@ -294,7 +303,7 @@ def load_unknown_image() -> Image.Image:
 def get_cosmetic_image(item: str, outfit_id: str | None) -> Image.Image:
     """🔎 获取装扮图像，严格区分：正常装扮 / 未佩戴 (∅) / 未知装扮 (?)。"""
     raw_val = (outfit_id or "").strip()
-    if not raw_val or raw_val.lower() in {"none", "null", "0", "-1", "empty", "未穿戴", "未佩戴"}:
+    if is_no_value(raw_val):
         return load_no_image() or load_unknown_image()
 
     matched = load_cosmetic(item, raw_val)

@@ -13,6 +13,11 @@ from .render_schema import RenderParams, TextSpec
 from .text_utils import current_timestamp, get_font, gray, parse_color, truncate_text
 
 
+def _ratio(params: RenderParams) -> float:
+    """📏 与 render_params 一致的画布缩放系数，用于硬编码间距。"""
+    return max(0.5, min(1.2, min(params.width / 1920, params.height / 1080)))
+
+
 def render_image(params: RenderParams) -> Image.Image | None:
     """🎨 根据完整参数渲染最终图片对象。"""
     background = load_background(params.background, params.width, params.height)
@@ -61,7 +66,7 @@ def _draw_logo(canvas: Image.Image, params: RenderParams) -> None:
     logo = load_logo(params.logo.name)
     if logo is None:
         return
-    offset = cfg("brand", "logo_offset", 50)
+    offset = round(cfg("brand", "logo_offset", 50) * _ratio(params))
     x = params.logo.x if params.logo.x is not None else params.panel.x - offset
     y = params.logo.y if params.logo.y is not None else params.panel.y - offset
     paste_rgba_contain(canvas, logo, (x, y, params.logo.width, params.logo.height))
@@ -70,8 +75,9 @@ def _draw_logo(canvas: Image.Image, params: RenderParams) -> None:
 def _draw_header(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
     """📝 绘制标题和双作者署名（放在标题下方左对齐，上方 @VincentZyu，下方 @青柠）。"""
     p = params.panel
+    ratio = _ratio(params)
     title = truncate_text(params.title.text, 10)
-    title_x = params.title.x if params.title.x is not None else p.x + 40
+    title_x = params.title.x if params.title.x is not None else p.x + round(40 * ratio)
     title_y = params.title.y if params.title.y is not None else p.y + int(p.height * 0.05)
     title_font = get_font(params.title.font, params.title.size)
     draw.text((title_x, title_y), title, font=title_font, fill=parse_color(params.title.color))
@@ -82,9 +88,9 @@ def _draw_header(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
     user_font = get_font(params.user.font or params.title.font, params.user.size)
     author_font = get_font(params.author.font or params.title.font, params.author.size)
     name_x = title_x
-    name_y = bbox[3] + 20
+    name_y = bbox[3] + round(20 * ratio)
 
-    line_gap = 8
+    line_gap = round(8 * ratio)
     if author_text and user_text:
         ax = params.author.x if params.author.x is not None else name_x
         ay = params.author.y if params.author.y is not None else name_y
@@ -105,7 +111,9 @@ def _draw_header(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
 def _draw_metrics(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
     """📏 绘制当前身高（左移）、体型值和身高范围等数值（微微下移）。"""
     p = params.panel
-    current_x = params.current_height.x if params.current_height.x is not None else p.x + 40
+    ratio = _ratio(params)
+    left_pad = round(40 * ratio)
+    current_x = params.current_height.x if params.current_height.x is not None else p.x + left_pad
     current_y = params.current_height.y if params.current_height.y is not None else p.y + int(p.height * 0.31)
     draw_text_pair(
         draw,
@@ -119,7 +127,7 @@ def _draw_metrics(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
             max_width=params.current_height.max_width,
         ),
         current_x,
-        current_y - params.current_height_label.size - 4,
+        current_y - params.current_height_label.size - round(4 * ratio),
     )
 
     metrics = [
@@ -128,9 +136,9 @@ def _draw_metrics(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
         (params.min_height_label, params.min_height),
         (params.max_height_label, params.max_height),
     ]
-    start_x = p.x + 40
+    start_x = p.x + left_pad
     start_y = p.y + int(p.height * 0.70)
-    gap = max(190, int(p.width * 0.14))
+    gap = max(round(190 * ratio), int(p.width * 0.14))
     for index, (label, value) in enumerate(metrics):
         x = value.x if value.x is not None else start_x + index * gap
         y = value.y if value.y is not None else start_y
@@ -144,21 +152,24 @@ def _draw_metrics(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
 def _draw_selected(canvas: Image.Image, draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
     """🌟 绘制底部 selected 展示图和分割线（左移且微微下移）。"""
     p = params.panel
+    ratio = _ratio(params)
+    left_pad = round(40 * ratio)
+    bottom_pad = round(45 * ratio)
     image1 = load_selected(params.selected.image1)
     image2 = load_selected(params.selected.image2)
     image1_box = None
     if image1 is not None:
         max_w = int(p.width * 0.16)
         max_h = int(p.height * 0.22)
-        ratio = min(max_w / image1.width, max_h / image1.height, 1.0)
-        size = (max(1, int(image1.width * ratio)), max(1, int(image1.height * ratio)))
-        x = params.selected.image1_x if params.selected.image1_x is not None else p.x + 40
-        y = params.selected.image1_y if params.selected.image1_y is not None else p.y + p.height - size[1] - 45
+        ratio_fit = min(max_w / image1.width, max_h / image1.height, 1.0)
+        size = (max(1, int(image1.width * ratio_fit)), max(1, int(image1.height * ratio_fit)))
+        x = params.selected.image1_x if params.selected.image1_x is not None else p.x + left_pad
+        y = params.selected.image1_y if params.selected.image1_y is not None else p.y + p.height - size[1] - bottom_pad
         paste_rgba(canvas, image1, (x, y), size)
         image1_box = (x, y, x + size[0], y + size[1])
 
     if image1_box:
-        line_x = params.line.x if params.line.x is not None else image1_box[2] + 45
+        line_x = params.line.x if params.line.x is not None else image1_box[2] + round(45 * ratio)
         line_y = params.line.y if params.line.y is not None else image1_box[1]
         line_h = params.line.height if params.line.height is not None else image1_box[3] - image1_box[1]
         draw_gradient_line(draw, line_x, line_y, line_y + line_h, params.line.min_width, params.line.max_width, gray(85))
@@ -169,14 +180,14 @@ def _draw_selected(canvas: Image.Image, draw: ImageDraw.ImageDraw, params: Rende
         else:
             max_w = int(p.width * 0.36)
             max_h = int(p.height * 0.18)
-            ratio = min(max_w / image2.width, max_h / image2.height, 1.0)
-            size = (max(1, int(image2.width * ratio)), max(1, int(image2.height * ratio)))
+            ratio_fit = min(max_w / image2.width, max_h / image2.height, 1.0)
+            size = (max(1, int(image2.width * ratio_fit)), max(1, int(image2.height * ratio_fit)))
         x = params.selected.image2_x
         y = params.selected.image2_y
         if x is None:
-            x = (image1_box[2] + 85) if image1_box else p.x + 260
+            x = (image1_box[2] + round(85 * ratio)) if image1_box else p.x + round(260 * ratio)
         if y is None:
-            y = image1_box[1] + (image1_box[3] - image1_box[1] - size[1]) // 2 if image1_box else p.y + p.height - size[1] - 45
+            y = image1_box[1] + (image1_box[3] - image1_box[1] - size[1]) // 2 if image1_box else p.y + p.height - size[1] - bottom_pad
         paste_rgba(canvas, image2, (x, y), size)
 
 
@@ -186,31 +197,33 @@ def _draw_cosmetics(canvas: Image.Image, params: RenderParams) -> None:
         return
     p = params.panel
     ordered = sorted(params.cosmetics.values(), key=lambda item: item.order if item.order is not None else 999)
+    scale = _ratio(params)
     cols = 5
-    spacing_x = 220
-    spacing_y = 304
-    card_half_w = 104
-    card_half_h = 143
-    margin_right = 26
+    spacing_x = round(220 * scale)
+    spacing_y = round(304 * scale)
+    card_half_w = round(104 * scale)
+    card_half_h = round(143 * scale)
+    margin_right = round(26 * scale)
     start_x = p.x + p.width - margin_right - card_half_w - (cols - 1) * spacing_x
-    start_y = p.y + 30 + card_half_h
+    start_y = p.y + round(30 * scale) + card_half_h
     for index, spec in enumerate(ordered):
         row = index // cols
         col = index % cols
         auto_x = start_x + col * spacing_x
         auto_y = start_y + row * spacing_y
-        draw_cosmetic(canvas, spec, auto_x, auto_y, 90, params.title.font)
+        draw_cosmetic(canvas, spec, auto_x, auto_y, 90, params.title.font, scale)
 
 
 def _draw_timestamp(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
     """🕒 绘制右下角时间戳。"""
     p = params.panel
+    ratio = _ratio(params)
     text = current_timestamp(params.timestamp_format)
     font = get_font(params.timestamp.font, params.timestamp.size)
     x = params.timestamp.x
     y = params.timestamp.y
     if x is None or y is None:
         bbox = draw.textbbox((0, 0), text, font=font)
-        x = p.x + p.width - (bbox[2] - bbox[0]) - 45
-        y = p.y + p.height - (bbox[3] - bbox[1]) - 35
+        x = p.x + p.width - (bbox[2] - bbox[0]) - round(45 * ratio)
+        y = p.y + p.height - (bbox[3] - bbox[1]) - round(35 * ratio)
     draw.text((x, y), text, font=font, fill=parse_color(params.timestamp.color, gray(90)))

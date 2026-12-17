@@ -13,14 +13,17 @@ from urllib.parse import urlencode, urlparse, urlunparse
 ITEM_NAMES = ["body", "face", "feet", "hair", "hat", "horn", "mask", "neck", "prop", "wing"]
 DEFAULT_BASE_URL = "http://127.0.0.1:60704"
 OUTPUT_DIR = Path(__file__).resolve().parent / "output"
+BACKGROUND_DIR = Path(__file__).resolve().parents[2] / "assets" / "background"
 
-# 预设来自 docs/images/preview/server 的四张预览图，装扮名照抄图上的文本。
+# 预设对应 README 的四张效果预览图 docs/images/preview/server/render.*.jpg，装扮名照抄图上的文本。
+# 每个预设都在 query 里钉死 bg，四张分属蓝绿/紫蓝/暗红/暖金四种色调，保证 --test all 可复现。
 PRESETS: dict[str, dict] = {
     "0": {
-        "slug": "测试数据",
+        "slug": "测试假数据",
         "query": {
             "bg_x": "1280",
             "bg_y": "720",
+            "bg": "1b0366ef9fa3dacf2b633811a7df2f98.webp",
             "author_name_1": "",
             "author_name_2": "青柠",
             "currentHeight_txt": "1.23457",
@@ -43,10 +46,11 @@ PRESETS: dict[str, dict] = {
         },
     },
     "1": {
-        "slug": "樱花白鸟斗音韵季紧身裤",
+        "slug": "国服白鸟斗",
         "query": {
             "bg_x": "1920",
             "bg_y": "1080",
+            "bg": "2e11e117d511dcd4f43ef79673862e34.webp",
             "author_name_1": "",
             "author_name_2": "青柠",
             "currentHeight_txt": "3.74853",
@@ -69,29 +73,31 @@ PRESETS: dict[str, dict] = {
         },
     },
     "2": {
-        "slug": "平菇白斗篷圣岛季白丝",
+        "slug": "国服猫猫头",
+        "txt_name": False,
         "query": {
             "bg_x": "1920",
             "bg_y": "1080",
+            "bg": "f5b457a78791f26f54c6881a39a3c87f.webp",
             "author_name_1": "",
             "author_name_2": "青柠",
-            "currentHeight_txt": "6.58637",
-            "scale_txt": "0.0439472977",
-            "height_txt": "0.2162878583",
-            "minHeight_txt": "13.2352374290",
-            "maxHeight_txt": "1.2352374290",
+            "currentHeight_txt": "7.68970",
+            "scale_txt": "0.0000000000",
+            "height_txt": "-0.0299000000",
+            "minHeight_txt": "13.6000200000",
+            "maxHeight_txt": "1.6000200000",
         },
         "cosmetics": {
-            "body": "连体紧身衣",
+            "body": "过膝长袍",
             "face": "未穿戴",
             "feet": "未穿戴",
-            "hair": "平菇发型",
-            "hat": "太阳帽",
-            "horn": "彩虹耳坠",
+            "hair": "猫耳头套",
+            "hat": "周年庆黑帽子",
+            "horn": "月光中秋节玉兔绒毛耳坠",
             "mask": "矮人面具",
-            "neck": "圣岛季项链",
-            "prop": "普通相机",
-            "wing": "白色斗篷",
+            "neck": "彩染季项链",
+            "prop": "毛绒玩偶",
+            "wing": "彩虹斗篷",
         },
     },
     "3": {
@@ -100,6 +106,7 @@ PRESETS: dict[str, dict] = {
         "query": {
             "bg_x": "1920",
             "bg_y": "1080",
+            "bg": "12c79628f509ab35af747a0e2f19f45e.webp",
             "currentHeight_txt": "12.67141",
             "scale_txt": "0.0439500000",
             "height_txt": "-1.8120600000",
@@ -146,6 +153,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--width", type=int, help="画布宽度 bg_x")
     parser.add_argument("--height", type=int, help="画布高度 bg_y")
     parser.add_argument("--bg", help="背景图片文件名或 URL")
+    parser.add_argument("--bg-index", type=int, metavar="N", help="从本机 assets/background 排序后取第 N 张（负数从末尾数），避免随机背景")
     parser.add_argument("--gm", type=int, help="背景模糊半径")
     parser.add_argument("--panel", metavar="X,Y,W,H", help="面板位置与尺寸，如 125,85,1670,900")
     parser.add_argument("--cr", type=int, help="面板圆角")
@@ -220,6 +228,8 @@ def build_query(args: argparse.Namespace, preset: dict | None) -> tuple[dict[str
         value = getattr(args, arg_name)
         if value is not None:
             query[key] = str(value)
+    if args.bg_index is not None and "bg" not in query:
+        query["bg"] = pick_local_background(args.bg_index)
     if args.panel:
         parts = [part.strip() for part in args.panel.split(",")]
         if len(parts) != 4:
@@ -250,6 +260,23 @@ def build_query(args: argparse.Namespace, preset: dict | None) -> tuple[dict[str
 
     slug = preset["slug"] if preset else "custom"
     return query, slug
+
+
+def pick_local_background(index: int) -> str:
+    """🖼️ 从本机素材目录按序号挑一张背景，只把文件名发给服务端。"""
+    if not BACKGROUND_DIR.is_dir():
+        fail(f"本机没有背景目录：{BACKGROUND_DIR}，请改用 --bg")
+    files = sorted(
+        path.name
+        for path in BACKGROUND_DIR.iterdir()
+        if path.suffix.lower() in {".jpg", ".jpeg", ".png", ".webp", ".bmp", ".gif"}
+    )
+    if not files:
+        fail(f"{BACKGROUND_DIR} 下没有可用背景")
+    try:
+        return files[index]
+    except IndexError:
+        fail(f"--bg-index {index} 超出范围，本机共 {len(files)} 张背景")
 
 
 def real_cosmetics(base_url: str, slots: list[str], timeout: float, proxy: str | None) -> dict[str, str]:
@@ -298,7 +325,7 @@ def fetch_bytes(url: str, timeout: float, proxy: str | None) -> tuple[str, bytes
 
 def output_path(args: argparse.Namespace, preset_key: str | None, slug: str) -> Path:
     if preset_key:
-        name = f"preview.render.{preset_key}.{slug}.jpg"
+        name = f"render.{preset_key}.{slug}.jpg"
     else:
         name = f"render.custom.{datetime.now().strftime('%Y%m%d_%H%M%S')}.jpg"
     if not args.out:

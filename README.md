@@ -21,15 +21,27 @@
 ### 🖥️ Server 服务端
 
 <p align="center">
-  <img src="docs/images/preview/server/preview.render.0.测试数据.png" width="280" alt="render 0 测试数据">
+  <img src="docs/images/preview/server/render.0.测试假数据.jpg" width="720" alt="render 0 测试假数据">
+  <br>
+  <sub>render 0 · 测试假数据 · 1280×720 · 云野花海背景 · 十个部位均为未知装扮（∅ 占位）</sub>
 </p>
 
 <p align="center">
-  <img src="docs/images/preview/server/preview.render.1.樱花白鸟斗音韵季紧身裤.png" width="280" alt="render 1 樱花白鸟斗音韵季紧身裤">
+  <img src="docs/images/preview/server/render.1.国服白鸟斗.jpg" width="720" alt="render 1 国服白鸟斗">
+  <br>
+  <sub>render 1 · 国服白鸟斗 · 1920×1080 · 星光沙漠背景 · 底部「分类:名称」样式</sub>
 </p>
 
 <p align="center">
-  <img src="docs/images/preview/server/preview.render.2.平菇白斗篷圣岛季白丝.png" width="280" alt="render 2 平菇白斗篷圣岛季白丝">
+  <img src="docs/images/preview/server/render.2.国服猫猫头.jpg" width="720" alt="render 2 国服猫猫头">
+  <br>
+  <sub>render 2 · 国服猫猫头 · 1920×1080 · 红色暴风眼背景 · 顶部【分类】样式</sub>
+</p>
+
+<p align="center">
+  <img src="docs/images/preview/server/render.3.国服美西螈.jpg" width="720" alt="render 3 国服美西螈">
+  <br>
+  <sub>render 3 · 国服美西螈 · 1920×1080 · 金色圣光背景 · 顶部【分类】样式</sub>
 </p>
 
 ## 🐍 Python 版本
