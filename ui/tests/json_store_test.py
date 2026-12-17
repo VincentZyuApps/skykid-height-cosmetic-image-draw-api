@@ -29,6 +29,7 @@ class JsonStoreTest(unittest.TestCase):
             row = load_existing_rows(path)[0]
 
         self.assertTrue(row.legacy)
+        self.assertEqual(row.source_type, "other")
         self.assertEqual(row.name_en_camel, "CharSkyKidPropMischiefCat")
         self.assertEqual(row.name_cn_self, "猫咪背饰")
 
@@ -38,6 +39,7 @@ class JsonStoreTest(unittest.TestCase):
         rows[0].set_parts("season", "追光季", "垂饰雨伞")
         data = rows_to_json(rows, preserve_order=True)
         record = data["prop"][0]
+        self.assertEqual(data["prop"][1]["source_type"], "other")
         self.assertEqual(record["name_cn"], "追光季垂饰雨伞")
         self.assertEqual(record["name_en_camel"], "UmbrellaA")
         self.assertNotIn("name_en", record)

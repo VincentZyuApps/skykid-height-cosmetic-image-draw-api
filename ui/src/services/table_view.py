@@ -27,7 +27,7 @@ class SourceTypeDelegate(QStyledItemDelegate):
     def createEditor(self, parent, option, index):
         editor = QComboBox(parent)
         for kind in SOURCE_TYPES:
-            editor.addItem(kind or "未定", kind)
+            editor.addItem("other · 其他（归属未定）" if kind == "other" else kind, kind)
         return editor
 
     def setEditorData(self, editor, index):

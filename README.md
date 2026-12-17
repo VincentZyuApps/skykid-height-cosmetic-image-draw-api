@@ -168,6 +168,8 @@ GET /img/render
 GET /assets/cosmetic/json/cosmetic_data.json
 ```
 
+`source_type` 固定为 `season`（季节）、`event`（活动）、`permanent`（常驻）、`collab`（独立联动）或 `other`（其他，归属未定）。原来用空串判断未定来源的消费端请改为判断 `other`。客户端原始字段 `season` 仍可为空，和来源类别分开使用。
+
 示例：
 
 ```bash
@@ -284,7 +286,7 @@ uv run python ./src/main.py
 1. 选择 Steam 版《光·遇》客户端目录，例如 `G:/GGames/Steam/steamapps/common/Sky Children of the Light`。
 2. 点击“部分分析”或“全量分析”。
 3. 使用分页标签查看“全部装扮”“差量待处理”“预览变更”。
-4. 在表格中选择 `source_type` 并编辑本体 `name_cn_self` 和来源前缀 `name_cn_source`。清除归属时先清空前缀。整名 `name_cn` 和紧凑标识 `name_en_camel` 自动合成，只读。
+4. 在表格中选择 `source_type` 并编辑本体 `name_cn_self` 和来源前缀 `name_cn_source`。归属未定时先清空前缀，再选 `other`。整名 `name_cn` 和紧凑标识 `name_en_camel` 自动合成，只读。
 5. 选中任意一行后，左下角会优先按 `assets/cosmetic/image/{type}/{id}_*.png` 显示图片预览，找不到时再查 `ui/output/images/{type}/{id}_*.png`。
 6. 点击“导出预览 JSON”，默认写出 `ui/output/cosmetic_data.preview.json`。已有草稿先备份到同级 `archive/`。旧结构草稿只报告差异，不会自动套用。
 7. 点击“写入差量到正式 JSON”并确认。程序检查正式文件是否被改动，备份后保存已有条目的修正并在原顺序后追加差量。

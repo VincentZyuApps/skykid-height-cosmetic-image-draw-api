@@ -16,7 +16,7 @@
 | `name_cn_self` | 可编辑的本体。无可靠名称时填 `【待标】` 并清空前缀。 |
 | `name_en_camel` | 取代 `name_en`。从 `internal_name` 删除所有下划线，保留大小写和数字。无内部名时留空。 |
 | `internal_name`、`icon`、`mesh`、`season` | 保留客户端原值，包括空串和 `test`。 |
-| `source_type` | `season` 季节、`event` 活动、`permanent` 常驻、`collab` 独立联动。未确定用空串。归属已知时也可以隐藏前缀。 |
+| `source_type` | `season` 季节、`event` 活动、`permanent` 常驻、`collab` 独立联动、`other` 其他（归属未定）。未定时前缀为空，归属已知时也可以隐藏前缀。 |
 
 例如 `body/3114889986` 的原名为「紧身棉裤」，本批前缀为「音韵季」，本体为「紧身棉裤」，整名为「音韵季紧身棉裤」。旧库的 1,325 个非空英文标识全部可重建，另补全 46 个，剩余 253 个为空。新库不写 `name_en`。兼容旧数据的 Python 读取方式为 `row.get("name_en_camel", row.get("name_en", ""))`。
 
@@ -27,9 +27,9 @@
 
 ## 在独立副本上重放
 
-这里重放的是 beta.1 的历史快照。后续校对给「柔软爱心抱枕」加了「爱之日」前缀，并把 7 件「大耳狗」装扮的前缀改为「三丽鸥大耳狗」。这些修改保存在正式映射中。对新版映射重跑校验会保留这些修改，从旧基线重放则会得到当时的名称。
+七字段基线重放保留 beta.1 当时的名称，使用当前的五种来源类别。后续校对给「柔软爱心抱枕」加了「爱之日」前缀，并把 7 件「大耳狗」装扮的前缀改为「三丽鸥大耳狗」。这些修改保存在正式映射中。
 
-脚本只处理 `8e19d92` 的指定基线。已迁移的数据仅校验，重新预览应为零改名。其他旧库、混用新旧字段、重复 ID、自定义英文值或偏离基线的数据需要先核对。扩展字段会保留并列入报告。不要用日常 `cli sync` 代替这次迁移。
+七字段旧库只接受 `8e19d92` 的指定基线。对十字段库重跑时只将空串 `source_type` 转为 `other`，保留名称、原始季节、其他手工校对和扩展字段。正式库已有 414 条这样更新过的记录，无需重复执行。混用新旧字段、重复 ID、自定义英文值或偏离基线的七字段数据需要先核对。不要用日常 `cli sync` 代替这次迁移。
 
 在仓库根目录用下列命令准备一个新的副本。需要本地已有旧提交。若要改用指定文件，各步骤须传入同一个 `--json`。省略该参数会指向正式库。
 
@@ -47,7 +47,7 @@ uv run python scripts/20261218/migrate_cosmetic_030.py verify --json tmp/replay-
 uv run python scripts/20261218/migrate_cosmetic_030.py apply --json tmp/replay-030/map.json --manifest tmp/replay-030/check/manifest.json --confirm
 ```
 
-脚本先在目标同级 `archive/` 写入字节备份并校验，再写入回滚清单，最后回读临时文件并原子替换目标。正式库的备份名为 `assets/cosmetic/json/archive/cosmetic_data.bak.<时间戳>.json`。新库规范化十字段 SHA-256 为 `f5ccf76a68dd88353f9df220fb715d72a9c0769a5ce59625c86fba77dfebe18c`。
+脚本先在目标同级 `archive/` 写入字节备份并校验，再写入回滚清单，最后回读临时文件并原子替换目标。正式库的备份名为 `assets/cosmetic/json/archive/cosmetic_data.bak.<时间戳>.json`。从七字段基线重放得到的规范化十字段 SHA-256 为 `8ad44d577175abed8eaec8691e4f13b8f33bc359d6fdb9505a0733baf26ec2a7`，后续校对会改变正式库的指纹。
 
 ## 回滚
 

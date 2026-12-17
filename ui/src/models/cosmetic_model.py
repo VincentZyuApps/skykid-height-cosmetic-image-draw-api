@@ -29,7 +29,7 @@ class OutfitRow:
     npc_names: str = ""
     name_cn_source: str = ""
     name_cn_self: str = ""
-    source_type: str = ""
+    source_type: str = "other"
     legacy: bool = False
     extra: dict[str, Any] = field(default_factory=dict)
 

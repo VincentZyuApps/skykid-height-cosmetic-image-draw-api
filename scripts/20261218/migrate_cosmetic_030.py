@@ -23,7 +23,7 @@ from cosmetic_core.storage import atomic_write, backup, digest, encode
 CORE = ROOT / "cosmetic_core"
 TARGET = ROOT / "assets/cosmetic/json/cosmetic_data.json"
 INPUT_HASH = "9bf7de717884926a1d97d31fc77437bd727d3ad8df1afcf6393fa95881337720"
-OUTPUT_HASH = "f5ccf76a68dd88353f9df220fb715d72a9c0769a5ce59625c86fba77dfebe18c"
+OUTPUT_HASH = "8ad44d577175abed8eaec8691e4f13b8f33bc359d6fdb9505a0733baf26ec2a7"
 # 按键排序后计算旧服务真实查询与图片内容的快照，避免依赖字典插入顺序。
 QUERY_HASH = "a3c250b6614212378f8e7683ecc56b1ae6fdb2be9b20695d507b8f0abadf8995"
 IMAGE_HASH = "b1987b0373cc2f6e83113c78606974ca6c0a4813c5c244c9ea1f9d391efa071d"
@@ -41,6 +41,13 @@ def require(ok, reason):
 
 def projection(data, fields):
     return {s: [{k: r[k] for k in fields} for r in rows] for s, rows in data.items()}
+
+
+def only_source_upgrade(before, after):
+    """十字段库保留所有人工校对，只允许将空归属改为 other。"""
+    expected = {s: [dict(r, source_type="other") if r.get("source_type") == "" else r
+                    for r in rows] for s, rows in before.items()}
+    return before != after and expected == after
 
 
 def migrate(data: dict) -> dict:
@@ -116,15 +123,17 @@ def audit(before, after):
             require(choose_image(paths, prev) == selected, f"图标选择变化 {key}")
             pictures[key] = digest(selected.read_bytes()) if selected else ""
             diff.append({"key": key, "old": old["name_cn"], "new": row["name_cn"],
-                         "type": row["source_type"], "missing_image": selected is None,
+                         "old_type": old.get("source_type"), "type": row["source_type"],
+                         "missing_image": selected is None,
                          "review": notes.get(key, ""),
                          "name_resolves_to": final.get(row["name_cn"].lower(), {}).get("id"),
                          "extra_keys": sorted(old.keys() - LEGACY_FIELDS - set(FIELDS))})
-    if before != after:
+    if before != after and not only_source_upgrade(before, after):
         require(snapshot_hash(lookups) == QUERY_HASH, "旧服务查询基线不一致")
         require(snapshot_hash(pictures) == IMAGE_HASH, "与旧服务选图基线不一致，请核对图片内容或缺图")
     return {
         "rows": len(diff), "renamed": sum(d["old"] != d["new"] for d in diff),
+        "normalized_sources": sum(d["old_type"] == "" and d["type"] == "other" for d in diff),
         "pending": sum(d["new"] == PENDING for d in diff),
         "missing_images": sum(d["missing_image"] for d in diff),
         "legacy_queries": sum(map(len, lookups.values())),
@@ -161,7 +170,10 @@ def execute(mode: str, target: Path, manifest_path: Path | None, confirm: bool =
         src = target.parent / "archive" / Path(saved["backup"]).name
         original = src.read_bytes()
         require(digest(original) == saved["before"], "备份校验失败")
-        require(encode(migrate(json.loads(original))) == current, "备份与本批迁移不匹配")
+        # 早期清单的迁移结果使用空类别，两份原始字节仍须通过上方的指纹检查。
+        expected = migrate(json.loads(original))
+        require(encode(expected) == current or only_source_upgrade(json.loads(current), expected),
+                "备份与本批迁移不匹配")
         print("回滚前备份", backup(target, current))
         atomic_write(target, original, expected=current)
         return
@@ -184,8 +196,10 @@ def execute(mode: str, target: Path, manifest_path: Path | None, confirm: bool =
     if mode == "verify" or original == payload:
         print("校验通过，未写入")
         return
-    require(mode == "apply" and digest(encode(projection(json.loads(payload), FIELDS))) == OUTPUT_HASH,
-            "只能应用本批已审核结果")
+    candidate = json.loads(payload)
+    require(mode == "apply" and (digest(encode(projection(candidate, FIELDS))) == OUTPUT_HASH
+                                 or only_source_upgrade(json.loads(original), candidate)),
+            "只能应用本批已审核结果或单独更新空来源类别")
     archived = backup(target, original)
     receipt = archived.with_suffix(".manifest.json")
     atomic_write(receipt, encode({**manifest, "backup": archived.name}))

@@ -7,7 +7,7 @@ from typing import Any
 
 SLOTS = ("body", "face", "feet", "hair", "hat", "horn", "mask", "neck", "prop", "wing")
 PENDING = "【待标】"
-SOURCE_TYPES = ("", "season", "event", "permanent", "collab")
+SOURCE_TYPES = ("season", "event", "permanent", "collab", "other")
 FIELDS = ("id", "name_cn", "name_cn_source", "name_cn_self", "name_en_camel",
           "internal_name", "icon", "mesh", "season", "source_type")
 NEW_KEYS = {"name_cn_source", "name_cn_self", "name_en_camel", "source_type"}
@@ -25,7 +25,7 @@ def suggest_parts(name: str, season: str) -> tuple[str, str, str]:
     """只对精确命中的客户端键提议来源，既有前缀优先，待标只记归属。"""
     rule = SOURCES.get(season)
     if not rule:
-        return "", "", name
+        return "other", "", name
     kind, prefix, *aliases = rule
     if name == PENDING:
         return kind, "", name
@@ -40,12 +40,14 @@ def suggest_parts(name: str, season: str) -> tuple[str, str, str]:
 def validate_parts(kind: str, source: str, body: str) -> None:
     if kind not in SOURCE_TYPES or not isinstance(source, str) or not isinstance(body, str) or not body.strip():
         raise ValueError(f"无效的来源类别或本体名：{kind!r} / {source!r} / {body!r}")
-    if source and (not kind or body == PENDING or body.startswith(source)):
+    if source and (kind == "other" or body == PENDING or body.startswith(source)):
         raise ValueError("有显示前缀时须指定来源类别，且本体不能待标或重复前缀")
 
 
 def build_record(raw: dict[str, Any], kind: str, source: str, body: str) -> dict[str, Any]:
     """合成两个只读字段。保留原始元数据与未识别的扩展字段。"""
+    if kind == "":  # 兼容早期草稿及历史迁移规则，写出时统一用 other。
+        kind = "other"
     validate_parts(kind, source, body)
     internal = raw.get("internal_name", "")
     camel = compact_name(internal)
@@ -70,9 +72,11 @@ def build_record(raw: dict[str, Any], kind: str, source: str, body: str) -> dict
 def normalize(row: dict[str, Any]) -> dict[str, Any]:
     """旧记录无损升级，新记录完整校验。拒绝混写和不完整的派生字段。"""
     if not NEW_KEYS.intersection(row):
-        return build_record(row, "", "", row.get("name_cn") or row.get("name") or PENDING)
+        return build_record(row, "other", "", row.get("name_cn") or row.get("name") or PENDING)
     if "name_en" in row or not set(FIELDS).issubset(row):
         raise ValueError(f"{row.get('id')} 混用新旧结构或缺少必要字段")
+    if row["source_type"] == "":
+        row = {**row, "source_type": "other"}
     rebuilt = build_record(row, row["source_type"], row["name_cn_source"], row["name_cn_self"])
     if rebuilt != row:
         raise ValueError(f"{row['id']} 的整名或紧凑标识与原字段不一致")

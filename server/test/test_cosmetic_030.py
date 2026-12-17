@@ -15,7 +15,7 @@ from cli.commands import diff, sync
 from cli.utils import fnv1a_32
 from cosmetic_core import __version__
 from cosmetic_core.lookup import build_index
-from cosmetic_core.schema import FIELDS, PENDING, SOURCES, build_record, check_unique, normalize
+from cosmetic_core.schema import FIELDS, PENDING, SOURCES, SOURCE_TYPES, build_record, check_unique, normalize
 from cosmetic_core.storage import atomic_write, digest, encode
 
 migration = import_module("scripts.20261218.migrate_cosmetic_030")
@@ -53,7 +53,7 @@ class RecordTests(unittest.TestCase):
         row = normalize(old)
         self.assertEqual(row["note"], old["note"])
         self.assertEqual(row["name_cn_self"], old["name_cn"])
-        self.assertEqual(row["source_type"], "")
+        self.assertEqual(row["source_type"], "other")
         self.assertNotIn("name_en", row)
         self.assertEqual(normalize(row), row)
         self.assertIs(build_index([old])["umbrellaa"], old)
@@ -64,6 +64,22 @@ class RecordTests(unittest.TestCase):
         for body in (PENDING, "", "追光季雨伞"):
             with self.assertRaises(ValueError):
                 outfit(body=body)
+
+    def test_other_replaces_only_empty_source_types(self):
+        self.assertEqual(SOURCE_TYPES, ("season", "event", "permanent", "collab", "other"))
+        current = build_record({"id": 1, "season": "custom", "note": "keep"}, "other", "", "手写名")
+        old = dict(current, source_type="")
+        self.assertEqual(normalize(old), current)
+        self.assertEqual(old["source_type"], "")
+        with self.assertRaises(ValueError):
+            normalize(dict(old, name_cn="不匹配"))
+        with self.assertRaises(ValueError):
+            build_record({"id": 2}, "other", "活动", "背饰")
+        data, report = diff.compare({"neck": [old]}, [{"name": "New_Item", "type": "neck"}], {})
+        self.assertEqual(report["normalized_sources"], [{"slot": "neck", "id": 1}])
+        self.assertEqual(data["neck"][0], current)
+        self.assertEqual(data["neck"][1]["source_type"], "other")
+        self.assertEqual(diff.compare(data, [], {})[1]["summary"]["normalized_sources"], 0)
 
     def test_slot_scoped_aliases(self):
         a, b = outfit(), outfit(2, "音韵季")
@@ -125,6 +141,30 @@ class RecordTests(unittest.TestCase):
 
 
 class MigrationTests(unittest.TestCase):
+    def test_empty_source_upgrade_preserves_manual_edits_and_rolls_back(self):
+        current = migration.read(migration.TARGET)
+        self.assertEqual({r["source_type"] for rows in current.values() for r in rows}, set(SOURCE_TYPES))
+        old = {s: [dict(r, source_type="") if r["source_type"] == "other" else r
+                   for r in rows] for s, rows in current.items()}
+        self.assertTrue(migration.only_source_upgrade(old, current))
+        self.assertFalse(migration.only_source_upgrade(old, dict(current, neck=[])))
+        with tempfile.TemporaryDirectory() as folder, redirect_stdout(io.StringIO()):
+            path = Path(folder) / "map.json"
+            manifest = path.parent / "check" / "manifest.json"
+            path.write_bytes(encode(old))
+            migration.execute("preview", path, manifest)
+            report = migration.read(manifest.with_name("audit.json"))
+            self.assertEqual(report["normalized_sources"], sum(
+                r["source_type"] == "other" for rows in current.values() for r in rows))
+            self.assertEqual(report["renamed"], 0)
+            migration.execute("verify", path, manifest)
+            self.assertEqual(path.read_bytes(), encode(old))
+            migration.execute("apply", path, manifest, True)
+            self.assertEqual(path.read_bytes(), encode(current))
+            receipt = next(path.parent.glob("archive/*.manifest.json"))
+            migration.execute("rollback", path, receipt, True)
+            self.assertEqual(path.read_bytes(), encode(old))
+
     def test_frozen_batch(self):
         # 浅克隆也能运行其余测试。完整历史用于还原真实旧字节，不维护两份全库。
         result = subprocess.run(
@@ -158,6 +198,7 @@ class MigrationTests(unittest.TestCase):
             self.assertEqual(path.read_bytes(), payload)
             data = migration.read(path)
             self.assertEqual(encode(migration.migrate(data)), payload)
+            self.assertEqual(sum(r["source_type"] == "other" for rows in data.values() for r in rows), 414)
             pins = migration.read(migration.HERE / "pinned_names.json")["entries"]
             self.assertEqual(len(pins), 34)
             for pin in pins:

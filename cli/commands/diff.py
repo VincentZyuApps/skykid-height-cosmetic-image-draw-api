@@ -97,10 +97,13 @@ def compare(existing: dict, outfits: list, strings: dict) -> tuple[dict, dict]:
 
     updated = {}
     recovered, special, added = [], [], defaultdict(list)
+    normalized_sources = []
     for slot, entries in existing.items():
         updated[slot] = []
         for old in entries:
             row = normalize(old)
+            if old.get("source_type") == "":
+                normalized_sources.append({"slot": slot, "id": row["id"]})
             match = client.pop((slot, int(row["id"])), None)
             if not row["internal_name"] and match:
                 row["internal_name"] = match["name"]
@@ -129,14 +132,16 @@ def compare(existing: dict, outfits: list, strings: dict) -> tuple[dict, dict]:
     check_unique(updated)
     summary = dict(total_client=len(outfits), total_existing=sum(map(len, existing.values())),
                    recoverable=len(recovered), special_legacy=len(special), total_new=len(client) - len(conflicts),
-                   slot_conflicts=len(conflicts))
+                   slot_conflicts=len(conflicts), normalized_sources=len(normalized_sources))
     return updated, {"summary": summary, "new_items": dict(added),
-                     "recovered": recovered, "slot_conflicts": conflicts}
+                     "recovered": recovered, "slot_conflicts": conflicts, "normalized_sources": normalized_sources}
 
 
 def print_summary(report: dict) -> None:
     summary = report["summary"]
     print(f"已有 {summary['total_existing']} 条，补内部名 {summary['recoverable']} 条，新增 {summary['total_new']} 条")
+    if summary["normalized_sources"]:
+        print(f"另有 {summary['normalized_sources']} 条 source_type 将从空串改为 other")
     if report["slot_conflicts"]:
         print(f"另有 {summary['slot_conflicts']} 条跨部位 ID 仅列入报告，未写入候选")
         for conflict in report["slot_conflicts"][:5]:

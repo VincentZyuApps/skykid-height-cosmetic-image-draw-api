@@ -63,7 +63,7 @@ def dict_to_row(data: dict[str, Any]) -> OutfitRow:
         name_en_camel=str(data.get("name_en_camel", "")),
         name_cn_source=str(data.get("name_cn_source", "")),
         name_cn_self=str(data.get("name_cn_self", "")),
-        source_type=str(data.get("source_type", "")),
+        source_type=str(data.get("source_type", "other")) or "other",
         extra=dict(data.get("extra", {})),
         legacy=bool(data.get("legacy", False)),
         internal_name=str(data.get("internal_name", "")),

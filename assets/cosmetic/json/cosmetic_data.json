@@ -10,7 +10,7 @@
       "icon": "",
       "mesh": "Outfit_None",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1991853726,
@@ -22,7 +22,7 @@
       "icon": "",
       "mesh": "NPC_SkinnyIntellectualShawlDn",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 4214095179,
@@ -34,7 +34,7 @@
       "icon": "",
       "mesh": "NPC_SkinnyIntellectualBody",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1323093800,
@@ -46,7 +46,7 @@
       "icon": "",
       "mesh": "NPC_MusicianBody",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3883172759,
@@ -58,7 +58,7 @@
       "icon": "",
       "mesh": "NPC_LaborerMaleBody",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1794721661,
@@ -70,7 +70,7 @@
       "icon": "",
       "mesh": "NPC_KidLongPantsBody",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2839299672,
@@ -82,7 +82,7 @@
       "icon": "",
       "mesh": "NPC_CivilianMaleBody",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 16155741,
@@ -94,7 +94,7 @@
       "icon": "",
       "mesh": "NPC_CivilianMaleBody",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 4162320124,
@@ -106,7 +106,7 @@
       "icon": "",
       "mesh": "NPC_CivilianFemaleBody",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 4136670535,
@@ -658,7 +658,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_YoungFemaleRig",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 764327266,
@@ -670,7 +670,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_YoungChubbyRig",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 206123876,
@@ -682,7 +682,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_StrongLaborHammer",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 561104938,
@@ -694,7 +694,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_StrongLabor",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1154523481,
@@ -706,7 +706,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_StrongKnight",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1315608939,
@@ -718,7 +718,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_RobedLadyRig",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 4106521599,
@@ -730,7 +730,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_MusicianRig",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3691947440,
@@ -742,7 +742,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_MusicianRig",
       "season": "old",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1325554033,
@@ -754,7 +754,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_Moonlight",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3454227119,
@@ -766,7 +766,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_MerchantRig",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 28439235,
@@ -778,7 +778,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_JugglerRig",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 801819898,
@@ -790,7 +790,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_FemaleCivilian",
       "season": "old",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1837221355,
@@ -802,7 +802,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_FatLaborDress",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3398439446,
@@ -814,7 +814,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_FatLaborChild",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1008750552,
@@ -826,7 +826,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_FatLabor",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 38798400,
@@ -838,7 +838,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_FatLabor",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3988556959,
@@ -850,7 +850,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_DirectorRig",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3777675530,
@@ -862,7 +862,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_DancerRig",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 153742709,
@@ -874,7 +874,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_AP19MonkRobe",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 250725075,
@@ -886,7 +886,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_AP18LightRobe",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2908158247,
@@ -898,7 +898,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_AP17Injured",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 544677782,
@@ -910,7 +910,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_AP17Apron",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 46311347,
@@ -922,7 +922,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_AP16WhiteCropTop",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3503598217,
@@ -934,7 +934,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_AP16SlateRunaway",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3862190679,
@@ -946,7 +946,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_AP16OrangeLove",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1624438401,
@@ -958,7 +958,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_AP16GreenCure",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2429994788,
@@ -970,7 +970,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_AP16BlueSeed",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2864351859,
@@ -982,7 +982,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_AP14ShadowPants_01",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 976560518,
@@ -994,7 +994,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_AP14JesterPants_01",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3837654839,
@@ -1006,7 +1006,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_AP14DancerSkirt_01",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2423233585,
@@ -1018,7 +1018,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_AP13Tunic_01",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 680578814,
@@ -1030,7 +1030,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_AP12YellowTunic_01",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2653344890,
@@ -1042,7 +1042,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_AP12GradientTunic_01",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2859828506,
@@ -1054,7 +1054,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_AP12DarkTunic_01",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 959234770,
@@ -1066,7 +1066,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_AP12BlueTunic_01",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 259920137,
@@ -1078,7 +1078,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_AP11Narcissist",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1796917420,
@@ -1090,7 +1090,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_AP11KidSpirit_01",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 182380113,
@@ -1102,7 +1102,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_AP11Kid_01",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1151349110,
@@ -1114,7 +1114,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_AP09Yeti_01",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 599960964,
@@ -1126,7 +1126,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_AP08BaggyPants_01",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2069718115,
@@ -1138,7 +1138,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_AP07Jumpsuits_01",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 4078911489,
@@ -1150,7 +1150,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_AP07CargoPants_01",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1021189534,
@@ -1162,7 +1162,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Body_ActorRig",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2757660764,
@@ -1402,7 +1402,7 @@
       "icon": "UiOutfitBodyClassicDress",
       "mesh": "Body_Ghost",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 36993010,
@@ -1546,7 +1546,7 @@
       "icon": "UiOutfitBodyClassicPants",
       "mesh": "Body_ClassicPants",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 9501707,
@@ -2158,7 +2158,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 4167389358,
@@ -2182,7 +2182,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 4100650486,
@@ -2194,7 +2194,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3907395193,
@@ -2230,7 +2230,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3684928532,
@@ -2266,7 +2266,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3094687844,
@@ -2290,7 +2290,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2853496425,
@@ -2314,7 +2314,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2471203139,
@@ -2362,7 +2362,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2121941988,
@@ -2386,7 +2386,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1840544846,
@@ -2398,7 +2398,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1689650369,
@@ -2410,7 +2410,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1599550012,
@@ -2422,7 +2422,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1556320811,
@@ -2434,7 +2434,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1506189699,
@@ -2458,7 +2458,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1283702485,
@@ -2482,7 +2482,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 971855908,
@@ -2494,7 +2494,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 687599756,
@@ -2506,7 +2506,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 570621080,
@@ -2518,7 +2518,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 565657098,
@@ -2530,7 +2530,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 354061063,
@@ -2554,7 +2554,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 204906579,
@@ -2566,7 +2566,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 197626319,
@@ -2602,7 +2602,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 4178856893,
@@ -2614,7 +2614,7 @@
       "icon": "UiWip",
       "mesh": "Body_ClassicCivilian",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1502671700,
@@ -2626,7 +2626,7 @@
       "icon": "UiMenuSpellVoid",
       "mesh": "Outfit_None",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3547429853,
@@ -2638,7 +2638,7 @@
       "icon": "UiOutfitBodyEvergreenRobe",
       "mesh": "Body_EvergreenRobe",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3198588208,
@@ -2808,7 +2808,7 @@
       "icon": "UiOutfitMaskElderSunsetB2",
       "mesh": "Face_ElderSunsetB_02",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3066704308,
@@ -2832,7 +2832,7 @@
       "icon": "UiOutfitMaskElderSunsetA2",
       "mesh": "Face_ElderSunsetA_02",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3117037165,
@@ -2940,7 +2940,7 @@
       "icon": "UiOutfitMaskBlueSunglasses",
       "mesh": "Face_BlueSunglasses",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 895433144,
@@ -3096,7 +3096,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3406101908,
@@ -3120,7 +3120,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2359499304,
@@ -3132,7 +3132,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1769778398,
@@ -3156,7 +3156,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1623260199,
@@ -3168,7 +3168,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 870333428,
@@ -3204,7 +3204,7 @@
       "icon": "UiOutfitFaceAviatorMoth",
       "mesh": "Face_AviatorMoth",
       "season": "test",
-      "source_type": ""
+      "source_type": "other"
     }
   ],
   "feet": [
@@ -3218,7 +3218,7 @@
       "icon": "",
       "mesh": "NPC_LaborerShoes",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3303306080,
@@ -3230,7 +3230,7 @@
       "icon": "",
       "mesh": "NPC_CivilianShoes",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3665959930,
@@ -3350,7 +3350,7 @@
       "icon": "UiOutfitFeetFluffyMoth",
       "mesh": "Feet_FluffyMoth",
       "season": "test",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2157116232,
@@ -3374,7 +3374,7 @@
       "icon": "UiOutfitFeetSocks",
       "mesh": "Feet_ClassicSocks",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3249713966,
@@ -3590,7 +3590,7 @@
       "icon": "UiOutfitBodyWitch",
       "mesh": "Body_Witch",
       "season": "mischief_21",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3751864662,
@@ -3602,7 +3602,7 @@
       "icon": "UiOutfitBodyAP17RaggedTunic",
       "mesh": "Body_AP17RaggedTunic",
       "season": "season_17",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 4235697122,
@@ -3626,7 +3626,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1532093990,
@@ -3638,7 +3638,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 630821616,
@@ -3650,7 +3650,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 537125579,
@@ -3988,7 +3988,7 @@
       "icon": "UiOutfitHairPonytailShort",
       "mesh": "Hair_PonytailShort",
       "season": "unused",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1572568701,
@@ -4000,7 +4000,7 @@
       "icon": "UiWip",
       "mesh": "Hair_PonytailShaggy",
       "season": "unused",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2784461785,
@@ -4288,7 +4288,7 @@
       "icon": "UiOutfitHairElf",
       "mesh": "Hair_Elf",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3381405437,
@@ -5704,7 +5704,7 @@
       "icon": "UiOutfitMaskElderDusk",
       "mesh": "Face_ElderDusk",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2942907137,
@@ -5716,7 +5716,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Hair_FatLaborBun",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3855001923,
@@ -5728,7 +5728,7 @@
       "icon": "UiOutfitBodyWitch",
       "mesh": "Body_Witch",
       "season": "mischief_21",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 251066039,
@@ -5740,7 +5740,7 @@
       "icon": "UiOutfitBodyAP28MantaWhisperer",
       "mesh": "Body_AP28MantaWhisperer",
       "season": "season_28",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 4275257661,
@@ -5752,7 +5752,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 4157562857,
@@ -5776,7 +5776,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3721236258,
@@ -5788,7 +5788,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3623892047,
@@ -5800,7 +5800,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3462129665,
@@ -5824,7 +5824,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3297002457,
@@ -5848,7 +5848,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2681369749,
@@ -5872,7 +5872,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2573732532,
@@ -5884,7 +5884,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2565555477,
@@ -5908,7 +5908,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2025123542,
@@ -5920,7 +5920,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1884335548,
@@ -5932,7 +5932,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1644550510,
@@ -5944,7 +5944,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1547187937,
@@ -5980,7 +5980,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1078517906,
@@ -6004,7 +6004,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 772774119,
@@ -6016,7 +6016,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 752338700,
@@ -6028,7 +6028,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 581019533,
@@ -6040,7 +6040,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 12035514,
@@ -6052,7 +6052,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2471339479,
@@ -6064,7 +6064,7 @@
       "icon": "UiWip",
       "mesh": "Hair_ShaggyShort",
       "season": "unused",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3116507635,
@@ -6150,7 +6150,7 @@
       "icon": "UiOutfitHornElk",
       "mesh": "Horn_Elk",
       "season": "feast_20",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1098827945,
@@ -6246,7 +6246,7 @@
       "icon": "UiOutfitHornFlowerPoppy",
       "mesh": "Hat_PoppyRed",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 4036560425,
@@ -6330,7 +6330,7 @@
       "icon": "UiOutfitHornMothAntenna",
       "mesh": "Hat_MothAntenna",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2353681667,
@@ -6414,7 +6414,7 @@
       "icon": "UiOutfitHornFlowerPS",
       "mesh": "Hat_FlowerPS",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 423685869,
@@ -6930,7 +6930,7 @@
       "icon": "UiOutfitHairWitchHat",
       "mesh": "Hair_WitchHat",
       "season": "mischief_20",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 4176666281,
@@ -6954,7 +6954,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3296834872,
@@ -7002,7 +7002,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3144882392,
@@ -7026,7 +7026,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3096008923,
@@ -7038,7 +7038,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2851189953,
@@ -7062,7 +7062,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2710957657,
@@ -7074,7 +7074,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2584959970,
@@ -7086,7 +7086,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2458747781,
@@ -7110,7 +7110,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2206693873,
@@ -7122,7 +7122,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2103066149,
@@ -7134,7 +7134,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2057376239,
@@ -7146,7 +7146,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1828965424,
@@ -7182,7 +7182,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1462865130,
@@ -7218,7 +7218,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1249084204,
@@ -7230,7 +7230,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1106159439,
@@ -7266,7 +7266,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 490921073,
@@ -7290,7 +7290,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1162605695,
@@ -7326,7 +7326,7 @@
       "icon": "UiOutfitHairAP07StrawHat",
       "mesh": "Hat_AP07StrawHatNoCrab",
       "season": "season_31",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1744347437,
@@ -7458,7 +7458,7 @@
       "icon": "UiOutfitHornFlowerPoppy",
       "mesh": "Hat_PoppyWhite",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3289428108,
@@ -7482,7 +7482,7 @@
       "icon": "UiOutfitHatSunflowerHat",
       "mesh": "Hat_SunflowerHat",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 4171595851,
@@ -7494,7 +7494,7 @@
       "icon": "UiOutfitHatSunflowerHeadband",
       "mesh": "Hat_SunflowerHeadband",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 865503898,
@@ -7532,7 +7532,7 @@
       "icon": "UiOutfitNone",
       "mesh": "Outfit_None",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2974245021,
@@ -7556,7 +7556,7 @@
       "icon": "UiOutfitNone",
       "mesh": "Horn_TuneBand",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1724896208,
@@ -7856,7 +7856,7 @@
       "icon": "UiOutfitHornLaurel",
       "mesh": "Hat_Laurel",
       "season": "tot_24",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 807441841,
@@ -7868,7 +7868,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Horn_StrongLaborChains",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 295437965,
@@ -7880,7 +7880,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Horn_SkinnyIntellectualCrown",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 480878076,
@@ -7892,7 +7892,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Horn_SkinnyIntellectualChains",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3577824232,
@@ -7904,7 +7904,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Horn_MCivilianChains",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 856905140,
@@ -7916,7 +7916,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Horn_FatLaborChains_02",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 819999441,
@@ -7928,7 +7928,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Horn_FatLaborChains",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3622638528,
@@ -8086,7 +8086,7 @@
       "icon": "UiOutfitMaskPSTravelerWhite",
       "mesh": "Mask_TravelerWhite",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3332990455,
@@ -8098,7 +8098,7 @@
       "icon": "UiOutfitMaskSparrowCheeks",
       "mesh": "Mask_SparrowCheeks",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 685288461,
@@ -8278,7 +8278,7 @@
       "icon": "UiWip",
       "mesh": "Mask_BasicSleepy",
       "season": "test",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2954671753,
@@ -9286,7 +9286,7 @@
       "icon": "UiOutfitHairPSTravelerRed",
       "mesh": "Hair_TravelerRed",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2494409544,
@@ -9298,7 +9298,7 @@
       "icon": "UiOutfitHairDOM22Cat",
       "mesh": "Hair_MischiefCat",
       "season": "mischief_21",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1137446101,
@@ -9310,7 +9310,7 @@
       "icon": "UiOutfitHairAP16Water",
       "mesh": "Hair_AP16Water",
       "season": "season_16",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 280230718,
@@ -9322,7 +9322,7 @@
       "icon": "UiOutfitHairAP16Fire",
       "mesh": "Hair_AP16Fire",
       "season": "season_16",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1092928798,
@@ -9334,7 +9334,7 @@
       "icon": "UiOutfitHairAP16Earth",
       "mesh": "Hair_AP16Earth",
       "season": "season_16",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3117037165,
@@ -9346,7 +9346,7 @@
       "icon": "UiOutfitMaskElderSunsetA",
       "mesh": "Face_ElderSunsetA",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 163040607,
@@ -9358,7 +9358,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Mask_KnightHelmet",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2297892564,
@@ -9370,7 +9370,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Mask_FatLaborMask",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 4264449179,
@@ -9382,7 +9382,7 @@
       "icon": "",
       "mesh": "CharSkyKid_Mask_NPC",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1943608572,
@@ -9394,7 +9394,7 @@
       "icon": "UiOutfitBodyOceanWaves",
       "mesh": "Body_OceanWaves",
       "season": "nature_25",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3044674135,
@@ -9406,7 +9406,7 @@
       "icon": "UiOutfitBodyFortuneSnake",
       "mesh": "Body_FortuneSnake",
       "season": "fortune_25",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3965413610,
@@ -9418,7 +9418,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1157549055,
@@ -9430,7 +9430,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 829098419,
@@ -9442,7 +9442,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3995763436,
@@ -9514,7 +9514,7 @@
       "icon": "UiOutfitMaskAP27Ruler",
       "mesh": "Mask_AP27RulerMask",
       "season": "season_27",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2473432644,
@@ -9732,7 +9732,7 @@
       "icon": "UiOutfitNone",
       "mesh": "Outfit_None",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1274410097,
@@ -9816,7 +9816,7 @@
       "icon": "UiOutfitNeckCrabBow",
       "mesh": "Neck_CrabBow",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 735408670,
@@ -9840,7 +9840,7 @@
       "icon": "UiOutfitNeckCrab",
       "mesh": "Neck_Crab",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2018127955,
@@ -10368,7 +10368,7 @@
       "icon": "UiOutfitHairDOM22Cat",
       "mesh": "Hair_MischiefCat",
       "season": "mischief_21",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1067168961,
@@ -10380,7 +10380,7 @@
       "icon": "UiOutfitBodyAP24Classic",
       "mesh": "Body_AP24Classic",
       "season": "season_24",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1609195382,
@@ -10392,7 +10392,7 @@
       "icon": "UiOutfitBodyAP24Bell",
       "mesh": "Body_AP24Bell",
       "season": "season_24",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3838528540,
@@ -10404,7 +10404,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3759684304,
@@ -10694,7 +10694,7 @@
       "icon": "UiWip",
       "mesh": "Prop_Wrench",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2574095143,
@@ -10706,7 +10706,7 @@
       "icon": "UiOutfitPropUmbrella",
       "mesh": "Prop_Umbrella",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2863573149,
@@ -10766,7 +10766,7 @@
       "icon": "UiOutfitPropSkyStoryBook",
       "mesh": "Prop_SkyArtBook02_Closed",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2643573525,
@@ -10778,7 +10778,7 @@
       "icon": "UiOutfitPropScepterWand",
       "mesh": "Prop_ScepterWand",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 710288298,
@@ -10970,7 +10970,7 @@
       "icon": "UiOutfitPropCompanionCube",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3254046376,
@@ -11078,7 +11078,7 @@
       "icon": "UiOutfitPropAP17Manta",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1196366474,
@@ -11090,7 +11090,7 @@
       "icon": "UiOutfitPropOreoPlush",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1088632540,
@@ -11114,7 +11114,7 @@
       "icon": "UiOutfitPropAP07BeachUmbrella",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 880849997,
@@ -11126,7 +11126,7 @@
       "icon": "UiOutfitPropSurfboard",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 714872201,
@@ -11198,7 +11198,7 @@
       "icon": "UiOutfitPropPinwheel",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 334772634,
@@ -11474,7 +11474,7 @@
       "icon": "UiOutfitNone",
       "mesh": "Outfit_None",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2494409544,
@@ -11486,7 +11486,7 @@
       "icon": "UiOutfitHairDOM22Cat",
       "mesh": "Hair_MischiefCat",
       "season": "mischief_21",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2114336091,
@@ -11498,7 +11498,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Prop_PickAxe",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2186944737,
@@ -11510,7 +11510,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Prop_Jar",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1893595978,
@@ -11522,7 +11522,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Prop_Clipboard",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2041015009,
@@ -11534,7 +11534,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Prop_Booze",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2152276643,
@@ -11546,7 +11546,7 @@
       "icon": "UiOutfitPropWisteriaTea",
       "mesh": "CharSkyKid_Prop_WisteriaTea_01",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3314486409,
@@ -11558,7 +11558,7 @@
       "icon": "UiOutfitPropTeaTable",
       "mesh": "CharSkyKid_Prop_TeaTable_01",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2236626508,
@@ -11606,7 +11606,7 @@
       "icon": "UiOutfitPropPicnicBlanket",
       "mesh": "CharSkyKid_Prop_PicnicBlanket",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1889256860,
@@ -11630,7 +11630,7 @@
       "icon": "UiOutfitPropOcarina",
       "mesh": "CharSkyKid_Prop_Ocarina_01",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1279207725,
@@ -11666,7 +11666,7 @@
       "icon": "UiOutfitPropReskinHarp",
       "mesh": "CharSkyKid_Prop_Harp_02",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2671000446,
@@ -11738,7 +11738,7 @@
       "icon": "UiOutfitPropReskinPiano",
       "mesh": "CharSkyKid_Prop_APPiano_02",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3275797515,
@@ -11810,7 +11810,7 @@
       "icon": "UiOutfitPropReskinAP14Guitar",
       "mesh": "CharSkyKid_Prop_AP14Guitar_02",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3517576809,
@@ -11966,7 +11966,7 @@
       "icon": "UiOutfitPropReskinGuitar",
       "mesh": "CharSkyKid_Prop_AP04Guitar_02",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3269660804,
@@ -12038,7 +12038,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 4248068234,
@@ -12098,7 +12098,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 4130525092,
@@ -12110,7 +12110,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 4038870504,
@@ -12122,7 +12122,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 4031431925,
@@ -12134,7 +12134,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 4008449178,
@@ -12146,7 +12146,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3911262457,
@@ -12158,7 +12158,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3879569417,
@@ -12194,7 +12194,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3732558756,
@@ -12206,7 +12206,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3640483204,
@@ -12218,7 +12218,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3580839943,
@@ -12242,7 +12242,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3454884039,
@@ -12254,7 +12254,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3419274280,
@@ -12266,7 +12266,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3276984188,
@@ -12278,7 +12278,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3254169352,
@@ -12290,7 +12290,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3252215039,
@@ -12302,7 +12302,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3186253067,
@@ -12314,7 +12314,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3166902855,
@@ -12326,7 +12326,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3102291624,
@@ -12338,7 +12338,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3082302140,
@@ -12350,7 +12350,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3050534175,
@@ -12362,7 +12362,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3049207033,
@@ -12374,7 +12374,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2968439094,
@@ -12386,7 +12386,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2942701550,
@@ -12422,7 +12422,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2798263765,
@@ -12446,7 +12446,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2710392028,
@@ -12458,7 +12458,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2580215163,
@@ -12470,7 +12470,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2569292673,
@@ -12482,7 +12482,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2555203639,
@@ -12494,7 +12494,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2549161743,
@@ -12518,7 +12518,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2483986553,
@@ -12542,7 +12542,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2475350032,
@@ -12566,7 +12566,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2391813810,
@@ -12578,7 +12578,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2383799717,
@@ -12590,7 +12590,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2363400055,
@@ -12602,7 +12602,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2336185410,
@@ -12614,7 +12614,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2299496947,
@@ -12626,7 +12626,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2262109314,
@@ -12638,7 +12638,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2194864345,
@@ -12650,7 +12650,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2180164522,
@@ -12662,7 +12662,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2166729056,
@@ -12674,7 +12674,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2164056940,
@@ -12698,7 +12698,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2100673915,
@@ -12710,7 +12710,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2078878708,
@@ -12722,7 +12722,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1976308516,
@@ -12734,7 +12734,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1963462002,
@@ -12746,7 +12746,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1909194311,
@@ -12782,7 +12782,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1866875264,
@@ -12794,7 +12794,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1859482246,
@@ -12830,7 +12830,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1793801900,
@@ -12842,7 +12842,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1792913618,
@@ -12854,7 +12854,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1790995566,
@@ -12878,7 +12878,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1480625729,
@@ -12914,7 +12914,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1330072768,
@@ -12926,7 +12926,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1318519644,
@@ -12950,7 +12950,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1222254814,
@@ -12962,7 +12962,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1192794220,
@@ -12974,7 +12974,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1128529984,
@@ -12986,7 +12986,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1105476656,
@@ -13022,7 +13022,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1066276511,
@@ -13034,7 +13034,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1049677321,
@@ -13046,7 +13046,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 940241865,
@@ -13070,7 +13070,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 838310270,
@@ -13094,7 +13094,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 825787368,
@@ -13130,7 +13130,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 664718346,
@@ -13154,7 +13154,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 638878223,
@@ -13166,7 +13166,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 617515221,
@@ -13178,7 +13178,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 520635031,
@@ -13202,7 +13202,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 492045003,
@@ -13238,7 +13238,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 448440286,
@@ -13250,7 +13250,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 400728495,
@@ -13262,7 +13262,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 322796797,
@@ -13286,7 +13286,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 250062849,
@@ -13310,7 +13310,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 174990797,
@@ -13322,7 +13322,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 135173365,
@@ -13334,7 +13334,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 134220884,
@@ -13358,7 +13358,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 119790202,
@@ -13370,7 +13370,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 94900427,
@@ -13382,7 +13382,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 90660037,
@@ -13394,7 +13394,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 15959877,
@@ -13442,7 +13442,7 @@
       "icon": "UiOutfitPropAP16Microphone",
       "mesh": "CharSkyKid_Prop_Microphone",
       "season": "TwinRibbon",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2937613724,
@@ -13514,7 +13514,7 @@
       "icon": "UiOutfitPropScepterWand",
       "mesh": "Prop_ScepterWand",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 131890888,
@@ -13550,7 +13550,7 @@
       "icon": "UiOutfitPropTableBronze",
       "mesh": "Prop_TableBronzeBackpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3458219220,
@@ -13562,7 +13562,7 @@
       "icon": "UiOutfitPropTableSilver",
       "mesh": "Prop_TableSilverBackpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1874807599,
@@ -13574,7 +13574,7 @@
       "icon": "UiOutfitPropTableGold",
       "mesh": "Prop_TableGoldBackpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2403746432,
@@ -13586,7 +13586,7 @@
       "icon": "UiOutfitPropRoundJar",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2564803619,
@@ -13598,7 +13598,7 @@
       "icon": "UiOutfitPropLanternStand",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1210172296,
@@ -13610,7 +13610,7 @@
       "icon": "UiOutfitPropBrick",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3166511624,
@@ -13622,7 +13622,7 @@
       "icon": "UiOutfitPropBrick",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 400649815,
@@ -13634,7 +13634,7 @@
       "icon": "UiOutfitPropPipeBroken",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 85297904,
@@ -13646,7 +13646,7 @@
       "icon": "UiOutfitPropAP18Ball",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 230517294,
@@ -13658,7 +13658,7 @@
       "icon": "UiOutfitPropStool",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1241127007,
@@ -13670,7 +13670,7 @@
       "icon": "UiOutfitPropTallJar",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3772092866,
@@ -13682,7 +13682,7 @@
       "icon": "UiOutfitPropNightBook",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3791491815,
@@ -13694,7 +13694,7 @@
       "icon": "UiOutfitPropSparkler",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3813675315,
@@ -13706,7 +13706,7 @@
       "icon": "UiMenuSpellWater",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1713655968,
@@ -13718,7 +13718,7 @@
       "icon": "UiMenuSpellEarth",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 4011187760,
@@ -13730,7 +13730,7 @@
       "icon": "UiMenuSpellWind",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2026179880,
@@ -13742,7 +13742,7 @@
       "icon": "UiMenuSpellFire",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1209963222,
@@ -13754,7 +13754,7 @@
       "icon": "UiMenuSpellVoid",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3863666964,
@@ -13766,7 +13766,7 @@
       "icon": "UiMenuSpellMind",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3871711624,
@@ -13778,7 +13778,7 @@
       "icon": "UiMenuCurrencyColorBlackSymbol",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 983280232,
@@ -13790,7 +13790,7 @@
       "icon": "UiMenuCurrencyColorWhiteSymbol",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 858492530,
@@ -14642,7 +14642,7 @@
       "icon": "UiOutfitPropSkyArtBook",
       "mesh": "Prop_SkyArtBook01_Closed",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1621771123,
@@ -14654,7 +14654,7 @@
       "icon": "UiOutfitPropSkyArtBook",
       "mesh": "Prop_SkyArtBook03_Closed",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3860809539,
@@ -14666,7 +14666,7 @@
       "icon": "UiOutfitPropSwing",
       "mesh": "Prop_BlueSwingSeat",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3300553109,
@@ -14690,7 +14690,7 @@
       "icon": "UiOutfitPropBalloon",
       "mesh": "Prop_BackpackDefault",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3118441214,
@@ -14702,7 +14702,7 @@
       "icon": "UiOutfitPropCannon",
       "mesh": "CharSkyKid_Prop_Cannon_01",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2555302612,
@@ -14726,7 +14726,7 @@
       "icon": "UiOutfitPropJarBubbleMachine",
       "mesh": "CharSkyKid_Prop_JarBubbleMachine",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 9427151,
@@ -14774,7 +14774,7 @@
       "icon": "UiOutfitPropSequencerAnni",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1931354705,
@@ -14786,7 +14786,7 @@
       "icon": "UiOutfitPropSnowGlobe",
       "mesh": "CharSkyKid_Prop_VelvetBag_01",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3861349446,
@@ -14822,7 +14822,7 @@
       "icon": "UiWip",
       "mesh": "Prop_StupaBell",
       "season": "test",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 888954010,
@@ -14834,7 +14834,7 @@
       "icon": "UiOutfitPropButterflyFountain",
       "mesh": "CharSkyKid_Prop_ButterflyFountain",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1026150557,
@@ -14846,7 +14846,7 @@
       "icon": "UiOutfitPropBucket",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1566446132,
@@ -14858,7 +14858,7 @@
       "icon": "UiWip",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3872219060,
@@ -14870,7 +14870,7 @@
       "icon": "UiOutfitPropMusicShellOffice",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1216836155,
@@ -14882,7 +14882,7 @@
       "icon": "UiOutfitPropShellMusicBox",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3127747591,
@@ -14906,7 +14906,7 @@
       "icon": "UiOutfitPropTea",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3194797259,
@@ -14918,7 +14918,7 @@
       "icon": "UiOutfitPropAP10Pillow",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1009654894,
@@ -14966,7 +14966,7 @@
       "icon": "UiOutfitPropPlaceableRace",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1877873726,
@@ -15026,7 +15026,7 @@
       "icon": "UiOutfitPropTea",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3221410629,
@@ -15038,7 +15038,7 @@
       "icon": "UiOutfitPropLargeBonfire",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3885697879,
@@ -15050,7 +15050,7 @@
       "icon": "UiOutfitPropScreenBlue",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3048255671,
@@ -15062,7 +15062,7 @@
       "icon": "UiOutfitPropScreenYellow",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2748979522,
@@ -15074,7 +15074,7 @@
       "icon": "UiOutfitPropScreenGreen",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 637470210,
@@ -15086,7 +15086,7 @@
       "icon": "UiOutfitPropScreenRed",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1455986951,
@@ -15098,7 +15098,7 @@
       "icon": "UiOutfitPropCurtainDoorYellow",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2252136235,
@@ -15110,7 +15110,7 @@
       "icon": "UiOutfitPropWindowYellow",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1314404890,
@@ -15122,7 +15122,7 @@
       "icon": "UiOutfitPropCeilingYellow",
       "mesh": "Prop_Backpack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 354637946,
@@ -15134,7 +15134,7 @@
       "icon": "UiOutfitPropStoneDresserLong",
       "mesh": "Prop_Backpack",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 4009626867,
@@ -15146,7 +15146,7 @@
       "icon": "UiOutfitPropStoneWallMirror",
       "mesh": "Prop_Backpack",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3222813724,
@@ -15158,7 +15158,7 @@
       "icon": "UiOutfitPropStoneWallTowelRack",
       "mesh": "Prop_Backpack",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1281080148,
@@ -15170,7 +15170,7 @@
       "icon": "UiOutfitPropStoneWallPotRack",
       "mesh": "Prop_Backpack",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2945636444,
@@ -15182,7 +15182,7 @@
       "icon": "UiOutfitPropStoneWallMugRack",
       "mesh": "Prop_Backpack",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3563533798,
@@ -15194,7 +15194,7 @@
       "icon": "UiOutfitPropStoneBoxEmpty",
       "mesh": "Prop_Backpack",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2099106125,
@@ -15206,7 +15206,7 @@
       "icon": "UiOutfitPropStoneBoxClosed",
       "mesh": "Prop_Backpack",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 953697696,
@@ -15218,7 +15218,7 @@
       "icon": "UiOutfitPropStoneCubeSmall",
       "mesh": "Prop_Backpack",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2915092340,
@@ -15230,7 +15230,7 @@
       "icon": "UiOutfitPropStoneWallShelf",
       "mesh": "Prop_Backpack",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 4200042372,
@@ -15242,7 +15242,7 @@
       "icon": "UiOutfitPropDecorPillowA",
       "mesh": "Prop_Backpack",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 4250375229,
@@ -15254,7 +15254,7 @@
       "icon": "UiOutfitPropDecorPillowB",
       "mesh": "Prop_Backpack",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1184087298,
@@ -15266,7 +15266,7 @@
       "icon": "UiOutfitPropDecorFoldedCloth",
       "mesh": "Prop_Backpack",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2082042811,
@@ -15278,7 +15278,7 @@
       "icon": "UiOutfitPropStoneCandleHolder",
       "mesh": "Prop_Backpack",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1469117611,
@@ -15290,7 +15290,7 @@
       "icon": "UiOutfitPropStoneWallSconce",
       "mesh": "Prop_Backpack",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3751258725,
@@ -15302,7 +15302,7 @@
       "icon": "UiOutfitPropRugSmallSolid",
       "mesh": "Prop_BackpackFabric",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1125519288,
@@ -15314,7 +15314,7 @@
       "icon": "UiOutfitPropRugSmallStripes",
       "mesh": "Prop_BackpackFabric",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1228281990,
@@ -15326,7 +15326,7 @@
       "icon": "UiOutfitPropRugSmallClassic",
       "mesh": "Prop_BackpackFabric",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1511211735,
@@ -15338,7 +15338,7 @@
       "icon": "UiOutfitPropRugSmallHalfCircle",
       "mesh": "Prop_BackpackFabric",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 123883635,
@@ -15350,7 +15350,7 @@
       "icon": "UiOutfitPropRugMediumSolid",
       "mesh": "Prop_BackpackFabric",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3344563218,
@@ -15362,7 +15362,7 @@
       "icon": "UiOutfitPropRugMediumStripes",
       "mesh": "Prop_BackpackFabric",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1557278257,
@@ -15374,7 +15374,7 @@
       "icon": "UiOutfitPropRugMediumDiamonds",
       "mesh": "Prop_BackpackFabric",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1105326296,
@@ -15386,7 +15386,7 @@
       "icon": "UiOutfitPropRugMediumArgyle",
       "mesh": "Prop_BackpackFabric",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1527229968,
@@ -15398,7 +15398,7 @@
       "icon": "UiOutfitPropRugMediumCircle",
       "mesh": "Prop_BackpackFabric",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3914935526,
@@ -15410,7 +15410,7 @@
       "icon": "UiOutfitPropRugLargeCircle",
       "mesh": "Prop_BackpackFabric",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3687773613,
@@ -15422,7 +15422,7 @@
       "icon": "UiOutfitPropStoneBathtubLarge",
       "mesh": "Prop_Backpack",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1057545173,
@@ -15434,7 +15434,7 @@
       "icon": "UiOutfitPropStoneBedSingle",
       "mesh": "Prop_Backpack",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 4246706221,
@@ -15446,7 +15446,7 @@
       "icon": "UiOutfitPropConsoleTable",
       "mesh": "Prop_Backpack",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 970968741,
@@ -15458,7 +15458,7 @@
       "icon": "UiOutfitPropStoneDresserTall",
       "mesh": "Prop_Backpack",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3844212672,
@@ -15470,7 +15470,7 @@
       "icon": "UiOutfitPropStoneKitchenDrawers",
       "mesh": "Prop_Backpack",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2684484732,
@@ -15482,7 +15482,7 @@
       "icon": "UiOutfitPropStoneKitchenOven",
       "mesh": "Prop_Backpack",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3266082415,
@@ -15494,7 +15494,7 @@
       "icon": "UiOutfitPropStoneKitchenStove",
       "mesh": "Prop_Backpack",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 190240622,
@@ -15506,7 +15506,7 @@
       "icon": "UiOutfitPropStoneSofaSide",
       "mesh": "Prop_Backpack",
       "season": "furniture",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3126396576,
@@ -15770,7 +15770,7 @@
       "icon": "UiOutfitPropInstrumentRack",
       "mesh": "Prop_InstrumentRackBack",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3484125105,
@@ -16154,7 +16154,7 @@
       "icon": "",
       "mesh": "CharSkyKid_Prop_Shield_01",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1667533187,
@@ -16960,7 +16960,7 @@
       "icon": "UiOutfitCapeSparrow",
       "mesh": "Wing_Sparrow",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2351116071,
@@ -17068,7 +17068,7 @@
       "icon": "UiOutfitCapeMoth",
       "mesh": "Wing_Moth",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3006682068,
@@ -17200,7 +17200,7 @@
       "icon": "UiOutfitCapeClassicRey",
       "mesh": "Wing_ClassicRey",
       "season": "test",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 4290017146,
@@ -17236,7 +17236,7 @@
       "icon": "UiOutfitCapeTGC",
       "mesh": "Wing_Classic",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 4009091214,
@@ -17296,7 +17296,7 @@
       "icon": "UiOutfitCapeTGC",
       "mesh": "Wing_Classic",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2731242012,
@@ -17332,7 +17332,7 @@
       "icon": "UiOutfitCapeTGC",
       "mesh": "Wing_Classic",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2038455273,
@@ -18436,7 +18436,7 @@
       "icon": "UiOutfitCapeNone",
       "mesh": "Outfit_None",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2816518651,
@@ -18448,7 +18448,7 @@
       "icon": "",
       "mesh": "NPC_LaborerMaleShoulder",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 466270181,
@@ -18460,7 +18460,7 @@
       "icon": "",
       "mesh": "NPC_LaborerMaleHeadwrap",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3824207637,
@@ -18472,7 +18472,7 @@
       "icon": "",
       "mesh": "NPC_CivilianMaleShoulder",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1860979128,
@@ -18484,7 +18484,7 @@
       "icon": "",
       "mesh": "NPC_CivilianFemaleShoulder",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2902904579,
@@ -18532,7 +18532,7 @@
       "icon": "",
       "mesh": "CharSkyNPC_Wing_AP28CharmerCape",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 4267976544,
@@ -18568,7 +18568,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 4001331221,
@@ -18628,7 +18628,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3506098500,
@@ -18640,7 +18640,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3362032500,
@@ -18652,7 +18652,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3208071230,
@@ -18664,7 +18664,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3074682686,
@@ -18676,7 +18676,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2973627634,
@@ -18688,7 +18688,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2955255563,
@@ -18712,7 +18712,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2698858064,
@@ -18772,7 +18772,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2515602673,
@@ -18784,7 +18784,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2457259628,
@@ -18808,7 +18808,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2245279351,
@@ -18832,7 +18832,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 2008076802,
@@ -18856,7 +18856,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1970317754,
@@ -18868,7 +18868,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1928253710,
@@ -18880,7 +18880,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1867773122,
@@ -18892,7 +18892,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1691107894,
@@ -18916,7 +18916,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1619908199,
@@ -18928,7 +18928,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1607574529,
@@ -18964,7 +18964,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1528576593,
@@ -18976,7 +18976,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1462163205,
@@ -19024,7 +19024,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1245852319,
@@ -19048,7 +19048,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1164341765,
@@ -19120,7 +19120,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 928886892,
@@ -19156,7 +19156,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 704153146,
@@ -19168,7 +19168,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 654884315,
@@ -19192,7 +19192,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 549718023,
@@ -19204,7 +19204,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 393014201,
@@ -19228,7 +19228,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 338030121,
@@ -19252,7 +19252,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 92214283,
@@ -19264,7 +19264,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 69520136,
@@ -19276,7 +19276,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 68102609,
@@ -19288,7 +19288,7 @@
       "icon": "",
       "mesh": "",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 1572254977,
@@ -19324,7 +19324,7 @@
       "icon": "UiOutfitCapeClassicDiamonds",
       "mesh": "Wing_ClassicDiamonds",
       "season": "test",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 3507079841,
@@ -19480,7 +19480,7 @@
       "icon": "UiOutfitCapeFlow",
       "mesh": "Wing_Flow",
       "season": "",
-      "source_type": ""
+      "source_type": "other"
     },
     {
       "id": 143015909,

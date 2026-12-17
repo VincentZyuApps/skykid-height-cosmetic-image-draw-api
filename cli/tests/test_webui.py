@@ -27,7 +27,7 @@ class ReviewTests(unittest.IsolatedAsyncioTestCase):
         self.catalog.parent.mkdir(parents=True)
         self.draft = root / "tmp" / "suggestions.json"
         self.rows = {"body": [build_record({"id": 1}, "season", "音韵季", "棉裤")],
-                     "neck": [build_record({"id": 1}, "", "", "项链")]}
+                     "neck": [dict(build_record({"id": 1}, "other", "", "项链"), source_type="")]}
         self.original = encode(self.rows)
         self.catalog.write_bytes(self.original)
         icon_dir = assets / "image" / "body"
@@ -50,6 +50,8 @@ class ReviewTests(unittest.IsolatedAsyncioTestCase):
         snapshot = (await self.client.get("/api/catalog")).json()
         self.assertEqual(snapshot["icons"], ["body:1"])
         self.assertEqual(snapshot["rows"]["neck:1"]["name_cn"], "项链")
+        self.assertEqual(snapshot["rows"]["neck:1"]["source_type"], "other")
+        self.assertEqual(self.catalog.read_bytes(), self.original)
         icon = await self.client.get("/api/icon/body/1")
         self.assertEqual(Image.open(io.BytesIO(icon.content)).size, (192, 96))
         for path in ("/", "/review.js", "/review.css"):

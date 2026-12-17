@@ -2,7 +2,7 @@
 
 const $ = (s) => document.querySelector(s);
 const slots = {body:"身体",face:"面部",feet:"脚部",hair:"头发",hat:"帽子",horn:"角饰",mask:"面具",neck:"颈部",prop:"道具",wing:"翅膀"};
-const kinds = {season:"季节",event:"活动",permanent:"常驻",collab:"独立联动","":"归属未定"};
+const kinds = {season:"季节",event:"活动",permanent:"常驻",collab:"独立联动",other:"其他"};
 const pageSize = 50;
 const tabs = [...document.querySelectorAll("nav button")];
 const filters = ["slot", "kind", "source", "season"];
@@ -97,21 +97,39 @@ function icon(item, big = false) {
   return image;
 }
 
-function setOptions(id, values) {
+function replaceOptions(id, options) {
   const select = $("#" + id);
   const current = select.value;
-  select.options.length = 1;
-  for (const [value, label] of values) select.add(new Option(label, value || "-"));
-  if ([...select.options].some(o => o.value === current)) select.value = current;
+  select.replaceChildren(select.options[0], ...options);
+  select.value = [...select.options].some(o => o.value === current) ? current : "";
 }
 
+function setOptions(id, values) {
+  replaceOptions(id, values.map(([value, label]) => new Option(label, value || "-")));
+}
+
+const sortNames = new Intl.Collator("zh-CN", {numeric:true}).compare;
+
 function updateSources() {
-  const kind = $("#kind").value;
-  const pool = records.filter(item => !kind || (item.kind || "-") === kind);
-  for (const key of ["source", "season"]) {
-    const values = [...new Set(pool.map(item => item[key]))].sort((a,b) => a.localeCompare(b, "zh-CN", {numeric:true}));
-    setOptions(key, values.map(v => [v, v || (key === "source" ? "未标明来源" : "空 season")]));
+  const selectedKind = $("#kind").value;
+  const pool = records.filter(item => !selectedKind || item.kind === selectedKind);
+  const groups = [];
+  for (const [kind, label] of Object.entries(kinds)) {
+    const items = pool.filter(item => item.kind === kind);
+    if (!items.length) continue;
+    const group = node("optgroup");
+    group.label = label + " · " + kind + "（" + items.length + "）";
+    const names = [...new Set(items.map(item => item.source))].sort(sortNames);
+    for (const name of names) {
+      const title = name || (kind === "other" ? "归属未定" : "未标明来源");
+      // 同名或空白来源也只匹配本组，空字符串专用于“全部”。
+      group.append(new Option(title, kind + ":" + name));
+    }
+    groups.push(group);
   }
+  replaceOptions("source", groups);
+  const seasons = [...new Set(pool.map(item => item.season))].sort(sortNames);
+  setOptions("season", seasons.map(v => [v, v || "空 season"]));
 }
 
 function fits(item, mode) {
@@ -125,7 +143,7 @@ function fits(item, mode) {
 function updateResults(reset = true) {
   if (!state) return;
   const words = $("#q").value.trim().toLowerCase().split(/\s+/);
-  const values = filters.map(key => [key, $("#" + key).value]);
+  const values = filters.map(key => [key === "source" ? "sourceKey" : key, $("#" + key).value]);
   const pool = records.filter(item => {
     if (values.some(([key,v]) => v && (item[key] || "-") !== v)) return false;
     const saved = state.suggestions[item.key];
@@ -355,15 +373,17 @@ async function start() {
   records = Object.entries(state.rows).map(([key,row]) => {
     const slot = key.split(":")[0];
     const source = classify(row);
-    const text = [key, slots[slot], source, kinds[row.source_type], ...Object.values(row)].join(" ").toLowerCase();
-    return {key,row,slot,kind:row.source_type,season:row.season,source,text,icon:icons.has(key)};
+    const kind = row.source_type;
+    const text = [key, slots[slot], source, kinds[kind], kind === "other" ? "归属未定" : "",
+      ...Object.values(row)].join(" ").toLowerCase();
+    return {key,row,slot,kind,season:row.season,source,sourceKey:kind + ":" + source,text,icon:icons.has(key)};
   });
   // 先展示有图且已命名的装扮，同组沿用正式库顺序。
   records.sort((a,b) => Number(b.icon) - Number(a.icon) ||
     Number(fits(a, "pending")) - Number(fits(b, "pending")));
   for (const item of records) byId.set(item.key, item);
   setOptions("slot", Object.entries(slots));
-  setOptions("kind", Object.entries(kinds).map(([v,t]) => [v, v ? t + " · " + v : t]));
+  setOptions("kind", Object.entries(kinds).map(([v,t]) => [v, t + " · " + v]));
   updateSources();
   updateResults();
   const missing = Object.keys(state.suggestions).filter(key => !byId.has(key));

@@ -136,7 +136,7 @@ def draw_cosmetic(base: Image.Image, spec: CosmeticSpec, auto_x: int, auto_y: in
         emphasize=spec.emphasize_name,
         source=source,
         body=name_text[len(source):],
-        kind=entry.get("source_type", ""),
+        kind=entry.get("source_type") or "other",
         base_size=base_size,
         anchor_x=spec.label_x,
         anchor_y=spec.label_y,
