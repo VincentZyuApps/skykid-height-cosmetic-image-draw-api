@@ -1,4 +1,7 @@
-﻿# 🌌 skykid-height-cosmetic-image-draw-api
+<p align="center">
+  <img src="./cli/review/logo.png" width="112" height="112" alt="光遇身高与装扮">
+</p>
+<h1 align="center">skykid-height-cosmetic-image-draw-api</h1>
 
 [![GitHub - FastAPI项目](https://img.shields.io/badge/GitHub-FastAPI%E9%A1%B9%E7%9B%AE-3776AB?logo=github&style=for-the-badge&labelColor=181717)](https://github.com/VincentZyuApps/skykid-height-cosmetic-image-draw-api) [![Gitee - FastAPI项目](https://img.shields.io/badge/Gitee-FastAPI%E9%A1%B9%E7%9B%AE-3776AB?logo=gitee&style=for-the-badge&labelColor=C71D23)](https://gitee.com/vincent-zyu/skykid-height-cosmetic-image-draw-api)<br>
 [![GitHub - WinUI & WebUI项目](https://img.shields.io/badge/GitHub-WinUI%20%26%20WebUI%E9%A1%B9%E7%9B%AE-F7DF1E?logo=github&style=for-the-badge&labelColor=181717)](https://github.com/VincentZyuApps/SkyModelViewerWinuiAndWebui) [![Gitee - WinUI & WebUI项目](https://img.shields.io/badge/Gitee-WinUI%20%26%20WebUI%E9%A1%B9%E7%9B%AE-F7DF1E?logo=gitee&style=for-the-badge&labelColor=C71D23)](https://gitee.com/vincent-zyu/SkyModelViewerWinuiAndWebui)<br>
@@ -16,11 +19,11 @@
 > 💡 图方便可以直接调用作者的公开 API，建议走 CF 线路（有缓存）；有能力的话更建议自行部署 API 自用。
 > 📖 接口参数与调用示例见 [光遇身高与装扮出图 API 文档](https://vincentzyuapps.github.io/skykid-height-cosmetic-image-query-vitepress-doc-page/docs/api)，更多生态项目见 [生态项目介绍](https://vincentzyuapps.github.io/skykid-height-cosmetic-image-query-vitepress-doc-page/docs/ecosystem)。
 
-## 0.3.0-beta.2 装扮命名与校对
+## 0.3.0-beta.3 装扮命名与校对
 
-10 个部位的 1,624 条映射已随仓库迁移，832 条完整中文名有变化。已有部署更新代码并重启服务即可。启动命令和服务端配置保持不变，无须在部署机上重复运行迁移。直接读取 JSON 的程序请把 `name_en` 改为 `name_en_camel`，兼容两版时可用 `row.name_en_camel ?? row.name_en ?? ""`。
+本版按部位和客户端 ID 核对了 10 个部位的 1,624 条映射。补全 251 条内部名、图标和模型标识，更新 137 条显示前缀，保留中文本体和历史查询。已有部署更新代码并重启服务即可。启动命令和服务端配置保持不变，无须在部署机上重复运行迁移。直接读取 JSON 的程序请把 `name_en` 改为 `name_en_camel`，兼容两版时可用 `row.name_en_camel ?? row.name_en ?? ""`。
 
-用 `uv run python -m cli webui --open` 启动[本机装扮校对台](./cli/README.md#webui)。可以按部位、归属类型、具体季节或活动、原始 `season` 组合筛选，查看图标和字段。改名建议保存在已忽略的 `tmp/cosmetic-review/suggestions.json`，供人工或 Agent 后续核对。
+用 `uv run python -m cli start-webui --open` 启动[本机装扮校对台](./cli/README.md#webui)。加上 `-g "游戏目录"` 可以逐项对照客户端，筛选缺失字段、部位冲突及来源差异。可以按部位、归属类型、具体季节或活动、原始 `season` 组合筛选，查看图标和字段。改名建议保存在已忽略的 `tmp/cosmetic-review/suggestions.json`，供人工或 Agent 后续核对。
 
 [字段对照、完整预览、备份和回滚方法](./scripts/20261218/README.md) · [34 条指定名称](./scripts/20261218/pinned_names.json)
 
@@ -180,7 +183,6 @@ http://127.0.0.1:60704/img/render?bg_x=640&bg_y=360&body_name=9501707&body-txt_n
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![uv](https://img.shields.io/badge/uv-managed-DE5FE9?logo=uv&logoColor=white)
-![Standard Library](https://img.shields.io/badge/Dependencies-stdlib-3776AB?logo=python&logoColor=white)
 ![CLI](https://img.shields.io/badge/CLI-sky--cli-4B5563?logo=gnubash&logoColor=white)
 
 仓库还提供了一套用于客户端更新后维护装扮映射的命令行工具，支持 Steam 国际服与网易国服客户端。进入 `cli/` 目录执行：
@@ -192,40 +194,43 @@ uv run python . --help
 
 在仓库根目录可改用等价写法 `uv run python -m cli --help`。
 
-主要子命令：
+子命令统一采用 `动词-名词` 格式，旧命令仍可作为别名使用。
 
 | 命令 | 用途 |
 | --- | --- |
-| `webui` | 仅在本机启动装扮校对台，`--open` 打开默认浏览器 |
-| `scan` | 扫描客户端资产，统计 `OutfitDefs`、`PlaceableDefs`、`NpcDefs`、`Localizable.strings` 等数量 |
-| `diff` | 对比客户端定义与生产 `cosmetic_data.json` 差量，辅助推导中文名，可导出 JSON 报告 |
-| `sync` | 将客户端新装扮安全合并到生产 `cosmetic_data.json`，并补全历史 `internal_name` |
+| `start-webui` | 仅在本机启动装扮校对台，`--open` 打开默认浏览器 |
+| `scan-assets` | 扫描客户端资产，统计 `OutfitDefs`、`PlaceableDefs`、`NpcDefs`、`Localizable.strings` 等数量 |
+| `diff-outfits` | 对比客户端定义与生产 `cosmetic_data.json` 差量，辅助推导中文名，可导出 JSON 报告 |
+| `sync-outfits` | 将客户端新装扮安全合并到生产 `cosmetic_data.json`，并补全历史 `internal_name` |
 | `clean-icons` | 清理图标库中同 ID 的冗余【待标】图片，并与生产 JSON 对齐 |
 
-常用示例（在 `cli/` 目录内执行）：
+下面的示例在 `cli/` 目录内执行。
 
 ```bash
+# 打开校对台并对照本机客户端
+uv run python . start-webui -g "path/to/Sky Children of the Light" --open
+
 # 扫描客户端
-uv run python . scan -g "path/to/Sky Children of the Light"
+uv run python . scan-assets -g "path/to/Sky Children of the Light"
 
 # 查看差量并导出报告
-uv run python . diff -g "path/to/Sky Children of the Light" -o diff_report.json
+uv run python . diff-outfits -g "path/to/Sky Children of the Light" -o diff_report.json
 
 # 生成独立候选，默认写入仓库 tmp/sync/，不覆盖 GUI 草稿
-uv run python . sync -g "path/to/Sky Children of the Light" --preview-only
+uv run python . sync-outfits -g "path/to/Sky Children of the Light" --preview-only
 
 # 默认仅在终端显示差异
-uv run python . sync -g "path/to/Sky Children of the Light"
+uv run python . sync-outfits -g "path/to/Sky Children of the Light"
 
 # 核对候选并确认后才备份、写入正式库
-uv run python . sync -g "path/to/Sky Children of the Light" --confirm
+uv run python . sync-outfits -g "path/to/Sky Children of the Light" --confirm
 
 # 清理冗余【待标】图标（先演练，确认后再实际删除）
 uv run python . clean-icons --dry-run
 ```
 
 > [!IMPORTANT]
-> 写入生产 `assets/cosmetic/json/cosmetic_data.json` 前会自动备份到 `assets/cosmetic/json/archive/cosmetic_data.bak.<时间戳>.json`。Agent 或自动化脚本使用 `--confirm` 前必须展示 diff 并等待用户明确同意；日常检查优先使用 `diff` 或 `sync --preview-only`。
+> 写入生产 `assets/cosmetic/json/cosmetic_data.json` 前会自动备份到 `assets/cosmetic/json/archive/cosmetic_data.bak.<时间戳>.json`。Agent 或自动化脚本使用 `--confirm` 前必须展示差异并等待用户明确同意。日常检查优先使用 `diff-outfits` 或 `sync-outfits --preview-only`。
 
 更详细的 CLI 说明见 [cli/README.md](./cli/README.md)。
 
@@ -291,7 +296,7 @@ uv run python ./src/main.py
 6. 点击“导出预览 JSON”，默认写出 `ui/output/cosmetic_data.preview.json`。已有草稿先备份到同级 `archive/`。旧结构草稿只报告差异，不会自动套用。
 7. 点击“写入差量到正式 JSON”并确认。程序检查正式文件是否被改动，备份后保存已有条目的修正并在原顺序后追加差量。
 
-图形工具只会自动追加来自 `NpcDefs.json` 的明确数字 ID 数据。`Localizable.strings` 中提取到的名称候选只作为参考显示，不会自动写入。
+桌面端与 CLI 共用 `OutfitDefs.json` 索引，用内部名计算 FNV-1a 数字 ID，再与部位一起核对。`NpcDefs.json` 补充 NPC 穿戴线索。`Localizable.strings` 中提取到的名称候选只作为参考显示，不会自动写入。
 
 ## ✅ 开发验证
 
@@ -350,7 +355,7 @@ uv run python -c "import sys; sys.path.insert(0, 'src'); import main; print('ui 
 │       └── selected/        # 原 lastimage，现在叫 selected
 ├── cosmetic_core/           # 共享字段规则、检索和安全写入
 ├── cli/
-│   ├── commands/            # scan / diff / sync / clean-icons 子命令
+│   ├── commands/            # start-webui / scan-assets / diff-outfits / sync-outfits / clean-icons
 │   ├── providers/           # Steam 国际服与网易国服客户端读取器
 │   ├── README.md
 │   ├── __main__.py

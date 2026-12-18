@@ -10,7 +10,7 @@ from config.app_settings import ANALYSIS_CACHE_DIR
 from models.cosmetic_model import OutfitRow
 
 
-CLIENT_ROWS_CACHE_VERSION = 4
+CLIENT_ROWS_CACHE_VERSION = 5
 
 
 def load_client_rows_cache(mode: str, sky_dir: Path) -> list[OutfitRow] | None:

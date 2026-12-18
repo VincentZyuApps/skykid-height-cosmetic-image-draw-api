@@ -2,15 +2,20 @@
 from __future__ import annotations
 
 import argparse
+import os
 import socket
 import threading
 import webbrowser
+from pathlib import Path
 
+from cli.providers import create_asset_provider
 from cli.utils import repo_path
 
 
 def register_subcommand(subparsers: argparse._SubParsersAction) -> None:
-    parser = subparsers.add_parser("webui", help="在本机查看装扮、图标并向 Agent 留下改名建议")
+    parser = subparsers.add_parser("start-webui", aliases=["webui"], help="启动本机装扮校对台")
+    parser.add_argument("--game-dir", "-g", type=Path, default=os.getenv("SKY_GAME_DIR"),
+                        help="可选，读取客户端定义用于对照，默认使用 SKY_GAME_DIR")
     parser.add_argument("--port", type=int, default=60705, help="本机端口，0 表示自动分配，默认 60705")
     parser.add_argument("--open", action="store_true", help="启动后打开默认浏览器")
     parser.set_defaults(handler=handle_webui)
@@ -29,7 +34,16 @@ def handle_webui(args: argparse.Namespace) -> int:
     def stop() -> None:
         server.should_exit = True
 
-    app = create_app(repo_path("assets", "cosmetic"), draft, stop)
+    outfits = None
+    if args.game_dir:
+        provider = create_asset_provider(args.game_dir)
+        try:
+            outfits = provider.read_json("Data/Resources/OutfitDefs.json")
+            if not outfits:
+                raise ValueError("找不到装扮定义，请检查 --game-dir 指定的客户端根目录")
+        finally:
+            provider.close()
+    app = create_app(repo_path("assets", "cosmetic"), draft, stop, outfits=outfits)
     with socket.socket() as sock:
         sock.bind((host, args.port))
         sock.listen(128)

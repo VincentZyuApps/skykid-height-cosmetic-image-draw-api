@@ -1,8 +1,10 @@
 from __future__ import annotations
 
 import unittest
+import tempfile
+from pathlib import Path
 
-from models.cosmetic_model import OutfitRow
+from models.cosmetic_model import OutfitRow, extract_client_rows
 from services.metadata_enrichment import apply_consensus_fields
 from services.metadata_resolver import (
     ClientMetadataResolver,
@@ -34,6 +36,27 @@ def strict_candidate(**overrides: object) -> MetadataCandidate:
 
 
 class MetadataResolverTest(unittest.TestCase):
+    def test_client_definition_without_npc_is_recoverable(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            resources = root / "data/assets/initial/Data/Resources"
+            resources.mkdir(parents=True)
+            (resources / "NpcDefs.json").write_text("[]", encoding="utf-8")
+            (resources / "OutfitDefs.json").write_text(
+                '[{"type":"hair","name":"CharSkyKid_Hair_ElderNight","season":"","mesh":"veil"}]',
+                encoding="utf-8",
+            )
+            rows = extract_client_rows(root)
+            self.assertEqual([(r.id, r.source_type) for r in rows], [("3721236258", "permanent")])
+            row = OutfitRow("hair", "3721236258", "指甲盖发型", "", "")
+            resolver = ClientMetadataResolver.__new__(ClientMetadataResolver)
+            resolver.used_internal_names, resolver.used_icons = {}, {}
+            candidate = strict_candidate(source="direct", internal_name=rows[0].internal_name, season="",
+                                         carry_mesh="veil", reasons=["OutfitDefs type+id"])
+            resolver.apply_to_row(row, candidate)
+            self.assertEqual((row.name_cn, row.source_type, row.season, row.mesh),
+                             ("指甲盖发型", "permanent", "", "veil"))
+
     def test_strict_candidate_accepts_clear_shape_match(self) -> None:
         self.assertTrue(is_strict_candidate(strict_candidate()))
 

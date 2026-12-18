@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>装扮校对台 · 光崽档案</title>
+  <link rel="icon" type="image/png" href="/favicon.png?v=3">
   <link rel="preload" href="/review-font.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="/review.css">
   <script defer src="/review.js"></script>
@@ -19,11 +20,7 @@
 </svg>
 <header>
   <div class="brand">
-    <svg class="logo" viewBox="0 0 40 40" aria-hidden="true">
-      <rect width="40" height="40" rx="13" fill="#244b66"/>
-      <path d="M5 18Q14 19 20 27Q26 19 35 18L28 29Q20 29 20 34Q20 29 12 29Z" fill="#adf0d8"/>
-      <path d="M20 4Q21 14 28 14Q21 15 20 23Q19 15 12 14Q19 14 20 4Z" fill="#fff1b9"/>
-    </svg>
+    <img class="logo" src="/logo.png" width="48" height="48" alt="">
     <div><h1>装扮校对台</h1><span class="sub">光崽档案 <span id="version"></span></span></div>
   </div>
   <div class="actions">
@@ -48,6 +45,7 @@
       <label class="query"><svg><use href="#search"/></svg>
         <input id="q" type="search" aria-label="搜索装扮" placeholder="搜索名称、ID、内部名或任意字段" autocomplete="off"><kbd>/</kbd>
       </label>
+      <select id="audit" aria-label="数据检查"><option value="">全部检查项</option></select>
       <button id="clear">重置筛选</button>
     </div>
     <div class="toolbar">
@@ -82,6 +80,11 @@
         <div class="caption"><small id="tags"></small><h2 id="title"></h2><code id="identity"></code></div>
       </div>
       <div class="content">
+        <details id="comparison">
+          <summary><span id="matchStatus"></span></summary>
+          <p id="matchHint"></p>
+          <div id="compareTable"></div>
+        </details>
         <div id="conflict" hidden></div>
         <form>
           <div class="pair"><label for="name">建议新名</label><button type="button" id="fill" class="link">填入现名</button></div>
@@ -94,7 +97,7 @@
           </div>
           <div class="hint" id="status" role="status"></div>
         </form>
-        <div class="pair fields"><h3>原始字段</h3><button class="link" id="copyJson"><svg><use href="#copy"/></svg>复制 JSON</button></div>
+        <div class="pair fields"><h3>正式库字段</h3><button class="link" id="copyJson"><svg><use href="#copy"/></svg>复制 JSON</button></div>
         <dl id="fields"></dl>
       </div>
     </article>

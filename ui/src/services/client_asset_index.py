@@ -10,6 +10,7 @@ from pathlib import Path
 from typing import Any, Callable, Iterable
 
 from assets.client_icon import parse_regions
+from cosmetic_core.client import index_outfits
 from models.cosmetic_model import OUTFIT_TYPES
 from services.asset_signatures import (
     MASK_SIZE,
@@ -111,6 +112,7 @@ class ClientAssetIndex:
         self.image_bc_dir = self.assets_root / "initial" / "Data" / "Images" / "Bin" / "BC"
 
         self.outfits = read_json_list(self.resources_dir / "OutfitDefs.json")
+        self.outfits_by_id = index_outfits(self.outfits)
         self.placeables = read_json_list(self.resources_dir / "PlaceableDefs.json")
         self.npcs = read_json_list(self.resources_dir / "NpcDefs.json")
         self.regions = parse_regions(self.resources_dir / "UIPackedAtlas.lua")

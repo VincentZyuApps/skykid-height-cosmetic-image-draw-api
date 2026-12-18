@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from cosmetic_core.schema import compact_name
+from cosmetic_core.schema import compact_name, source_rule
 from models.cosmetic_model import OutfitRow
 from services.asset_signatures import IconSignature, binary_mask_error, grayscale_mask_error
 from services.client_asset_index import (
@@ -55,6 +55,14 @@ class ClientMetadataResolver:
                 return
             weighted[candidate.internal_name] = (candidate, current[1] + weight, current[2] + [reason])
 
+        exact = self.index.outfits_by_id.get((row.type, int(row.id))) if row.id.isdigit() else None
+        if exact and not row.internal_name:
+            asset = self.index.candidate_from_outfit(exact)
+            if asset:
+                return metadata_candidate_from_asset(
+                    asset, source="direct", error=0.0, binary_error=0.0,
+                    score=1000.0, reasons=["OutfitDefs type+id"],
+                )
         if row.internal_name:
             candidate = self.index.candidate_by_name(row.internal_name)
             if candidate is not None:
@@ -187,16 +195,17 @@ class ClientMetadataResolver:
 
     def apply_to_row(self, row: OutfitRow, candidate: MetadataCandidate) -> list[str]:
         changed: list[str] = []
+        recovered = "OutfitDefs type+id" in candidate.reasons and not row.internal_name
         for field_name, value in (
             ("internal_name", candidate.internal_name),
             ("name_en_camel", compact_name(row.internal_name or candidate.internal_name)),
             ("icon", candidate.icon),
-            ("mesh", candidate.mesh),
+            ("mesh", candidate.carry_mesh if recovered else candidate.mesh),
             ("season", candidate.season),
         ):
             current = str(getattr(row, field_name))
             if current:
-                if field_name != "mesh" or not should_replace_prop_mesh(
+                if recovered or field_name != "mesh" or not should_replace_prop_mesh(
                     row,
                     candidate.mesh,
                     candidate.carry_mesh,
@@ -207,6 +216,11 @@ class ClientMetadataResolver:
                 continue
             setattr(row, field_name, value)
             changed.append(field_name)
+        if recovered and row.source_type == "other" and row.season == candidate.season:
+            rule = source_rule(row.season, row.internal_name)
+            if rule:
+                row.set_parts(rule[0], "", row.name_cn_self)
+                changed.append("source_type")
         if changed:
             self.register_row(row)
         return changed

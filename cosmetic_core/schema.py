@@ -21,9 +21,19 @@ def compact_name(internal: str) -> str:
     return internal.replace("_", "")
 
 
-def suggest_parts(name: str, season: str) -> tuple[str, str, str]:
+ELDER_HAIR = {f"CharSkyKid_Hair_Elder{region}" for region in
+              ("Dawn", "Day", "Rain", "Bro", "Sis", "Dusk", "Night")}
+
+
+def source_rule(season: str, internal_name: str = "") -> list[str] | None:
+    if not season and internal_name in ELDER_HAIR:
+        return ["permanent", "常驻"]
+    return SOURCES.get(season)
+
+
+def suggest_parts(name: str, season: str, internal_name: str = "") -> tuple[str, str, str]:
     """只对精确命中的客户端键提议来源，既有前缀优先，待标只记归属。"""
-    rule = SOURCES.get(season)
+    rule = source_rule(season, internal_name)
     if not rule:
         return "other", "", name
     kind, prefix, *aliases = rule

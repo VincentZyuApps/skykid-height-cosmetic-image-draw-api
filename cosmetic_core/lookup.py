@@ -4,7 +4,7 @@ from __future__ import annotations
 from collections import defaultdict
 from urllib.parse import unquote
 
-from .schema import PENDING
+from .schema import PENDING, SOURCES
 
 
 def lookup_key(value: object) -> str:
@@ -16,6 +16,7 @@ def build_index(rows: list[dict], legacy: dict[str, int] | None = None) -> dict[
     index = dict(by_id)
     names = defaultdict(list)
     bodies = defaultdict(list)
+    aliases = defaultdict(list)
     for row in rows:
         for field in ("internal_name", "name_en_camel", "name_en"):
             key = lookup_key(row.get(field) or "")
@@ -29,11 +30,22 @@ def build_index(rows: list[dict], legacy: dict[str, int] | None = None) -> dict[
         body = lookup_key(row.get("name_cn_self") or "")
         if body and body != PENDING:
             bodies[body].append(row)
+            prefix = row.get("name_cn_source")
+            rule = SOURCES.get(row.get("season"))
+            if prefix == "万圣节" and row.get("source_type") == "event":
+                rule = SOURCES["mischief_"]
+            if rule and rule[0] == row.get("source_type") and prefix in rule[1:]:
+                for alias in rule[1:]:
+                    if alias != prefix:
+                        aliases[lookup_key(alias) + body].append(row)
     for key, matches in names.items():
         if len(matches) == 1:
             index.setdefault(key, matches[0])
     for key, matches in bodies.items():
         if len(matches) == 1 and key not in names:
+            index.setdefault(key, matches[0])
+    for key, matches in aliases.items():
+        if len(matches) == 1 and key not in names and key not in bodies:
             index.setdefault(key, matches[0])
     for key, item_id in (legacy or {}).items():
         target = by_id.get(str(item_id))

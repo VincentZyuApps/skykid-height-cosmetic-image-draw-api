@@ -17,8 +17,9 @@ from pydantic import BaseModel, Field
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 
 from cosmetic_core import __version__, lookup
+from cosmetic_core.client import cross_slot_matches, index_outfits
 from cosmetic_core.lookup import choose_image
-from cosmetic_core.schema import SLOTS, SOURCES, check_unique, normalize
+from cosmetic_core.schema import SLOTS, SOURCES, check_unique, normalize, source_rule
 from cosmetic_core.storage import atomic_write, digest, encode
 
 HERE = Path(__file__).parent
@@ -83,7 +84,24 @@ def read_draft(path: Path) -> tuple[bytes | None, dict]:
         raise HTTPException(409, "建议文件无法识别，已停止写入。请检查原文件。") from exc
 
 
-def create_app(assets: Path, draft: Path, stop: Callable[[], None]) -> FastAPI:
+def compare_catalog(data: dict, client: dict) -> dict:
+    """客户端只提供核对依据。仅返回正式库已有记录对应的字段。"""
+    result = {}
+    duplicates = cross_slot_matches(client, data)
+    for slot, rows in data.items():
+        for row in rows:
+            key = slot, int(row["id"])
+            match = client.get(key) or duplicates.get(key)
+            if not match:
+                continue
+            fields = {k: match.get(k) or "" for k in ("type", "icon", "mesh", "season")}
+            fields["internal_name"] = match["name"]
+            rule = source_rule(fields["season"], fields["internal_name"])
+            result[f"{slot}:{key[1]}"] = {"fields": fields, "rule": rule}
+    return result
+
+
+def create_app(assets: Path, draft: Path, stop: Callable[[], None], *, outfits: list | None = None) -> FastAPI:
     catalog = assets / "json" / "cosmetic_data.json"
     if draft.resolve().is_relative_to(assets.resolve()):
         raise ValueError("建议文件不能写入正式资源目录")
@@ -93,9 +111,11 @@ def create_app(assets: Path, draft: Path, stop: Callable[[], None]) -> FastAPI:
     catalog_hash = ""
     rows = {}
     icons = {}
+    client = index_outfits(outfits) if outfits is not None else None
+    comparisons = {}
 
     def refresh():
-        nonlocal catalog_hash, rows, icons
+        nonlocal catalog_hash, rows, icons, comparisons
         raw = catalog.read_bytes()
         current = digest(raw)
         if current != catalog_hash:
@@ -103,6 +123,7 @@ def create_app(assets: Path, draft: Path, stop: Callable[[], None]) -> FastAPI:
             check_unique(data)
             records = {f"{slot}:{row['id']}": normalize(row) for slot, items in data.items() for row in items}
             paths = icon_index(assets / "image", records)
+            comparisons = compare_catalog(data, client) if client is not None else {}
             catalog_hash, rows, icons = current, records, paths
 
     refresh()
@@ -129,8 +150,13 @@ def create_app(assets: Path, draft: Path, stop: Callable[[], None]) -> FastAPI:
         return FileResponse(HERE / "index.html", media_type="text/html")
 
     @app.get("/favicon.ico")
+    @app.get("/favicon.png")
     def favicon():
-        return Response(status_code=204)
+        return FileResponse(HERE / "favicon.png", media_type="image/png")
+
+    @app.get("/logo.png")
+    def logo():
+        return FileResponse(HERE / "logo.png", media_type="image/png")
 
     @app.get("/review.css")
     def stylesheet():
@@ -155,6 +181,7 @@ def create_app(assets: Path, draft: Path, stop: Callable[[], None]) -> FastAPI:
             raw, entries = read_draft(draft)
             return {"version": __version__, "revision": catalog_hash + ":" + digest(raw or b""),
                     "rows": rows, "icons": list(icons), "sources": SOURCES, "suggestions": entries,
+                    "client_count": len(client) if client is not None else None, "comparisons": comparisons,
                     "draft_path": str(draft)}
 
     @app.get("/api/icon/{slot}/{item_id}")

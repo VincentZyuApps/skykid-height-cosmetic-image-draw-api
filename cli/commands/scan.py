@@ -9,7 +9,7 @@ from cli.providers import create_asset_provider
 
 
 def register_subcommand(subparsers: argparse._SubParsersAction) -> None:
-    parser = subparsers.add_parser("scan", help="扫描游戏客户端资源，统计 Outfit、Placeable 和 Strings 数量")
+    parser = subparsers.add_parser("scan-assets", aliases=["scan"], help="统计游戏客户端资源")
     parser.add_argument(
         "--game-dir",
         "-g",

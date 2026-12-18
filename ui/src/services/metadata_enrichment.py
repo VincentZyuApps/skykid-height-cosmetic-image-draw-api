@@ -33,7 +33,7 @@ def enrich_missing_metadata(
     progress: ProgressCallback | None = None,
 ) -> MetadataResolutionReport:
     report = MetadataResolutionReport()
-    if not sky_dir.exists() or not image_dir.exists():
+    if not sky_dir.exists():
         return report
     resolver = ClientMetadataResolver(sky_dir, image_dir, rows)
     if full_scan:
@@ -58,7 +58,7 @@ def enrich_missing_metadata(
                         recovery_item(row, "applied_direct", None, direct, [direct], applied_fields=changed)
                     )
                     continue
-            if not full_scan or not row_missing_critical_metadata(row):
+            if not full_scan or not image_dir.exists() or not row_missing_critical_metadata(row):
                 report.skipped_no_candidate += 1
                 continue
 

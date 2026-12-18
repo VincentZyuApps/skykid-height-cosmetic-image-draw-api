@@ -69,6 +69,9 @@ def migrate(data: dict) -> dict:
             key = f"{slot}:{row['id']}"
             old = row["name_cn"]
             parts = suggest_parts(old, row["season"])
+            # 保留 beta.1 的历史快照。新版的万圣节前缀仅用于此后的同步。
+            if row["season"].startswith("mischief_") and parts[1] == "万圣节恶作剧日":
+                parts = ("event", "万圣节", parts[2])
             if key in changes:
                 expected, *parts = changes.pop(key)
                 require(expected == old, f"原名变化 {key}")

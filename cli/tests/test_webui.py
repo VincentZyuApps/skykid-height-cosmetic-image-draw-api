@@ -12,6 +12,7 @@ import httpx
 from PIL import Image
 
 from cli.review.app import create_app
+from cosmetic_core.client import fnv1a_32
 from cosmetic_core.schema import build_record
 from cosmetic_core.storage import encode
 
@@ -59,6 +60,31 @@ class ReviewTests(unittest.IsolatedAsyncioTestCase):
         for path in ("/api/icon/neck/1", "/openapi.json", "/docs", "/assets/cosmetic/json/cosmetic_data.json"):
             self.assertEqual((await self.client.get(path)).status_code, 404)
         self.assertFalse(self.draft.exists())
+
+    async def test_brand_images_and_client_comparison(self):
+        for path, size in (("/favicon.ico", 128), ("/favicon.png", 128), ("/logo.png", 512)):
+            result = await self.client.get(path)
+            self.assertEqual(result.headers["content-type"], "image/png")
+            self.assertEqual(Image.open(io.BytesIO(result.content)).size, (size, size))
+        self.assertIsNone((await self.client.get("/api/catalog")).json()["client_count"])
+        name = "CharSkyKid_Hair_ElderNight"
+        item_id = fnv1a_32(name)
+        row = build_record({"id": item_id}, "other", "", "指甲盖发型")
+        self.catalog.write_bytes(encode({"hair": [row]}))
+        items = [dict(type="hair", name=name, mesh="Hair_ElderNight", private="ignored"),
+                 dict(type="body", name="NotInCatalog")]
+        app = create_app(self.catalog.parents[1], self.draft, self.stop, outfits=items)
+        async with httpx.AsyncClient(transport=httpx.ASGITransport(app=app), base_url=self.origin) as client:
+            snapshot = (await client.get("/api/catalog")).json()
+            key = f"hair:{item_id}"
+            self.assertEqual(snapshot["client_count"], 2)
+            self.assertEqual(list(snapshot["comparisons"]), [key])
+            self.assertEqual(snapshot["comparisons"][key]["rule"], ["permanent", "常驻"])
+            fields = snapshot["comparisons"][key]["fields"]
+            self.assertNotIn("private", fields)
+            self.assertEqual(fields["internal_name"], name)
+            self.assertEqual(snapshot["rows"][key], row)
+            self.assertEqual(self.catalog.read_bytes(), encode({"hair": [row]}))
 
     async def test_review_font_is_one_local_file(self):
         url = "/review-font.ttf"

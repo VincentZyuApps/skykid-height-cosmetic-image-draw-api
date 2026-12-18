@@ -8,11 +8,11 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
+from cosmetic_core.client import index_outfits
 from cosmetic_core.schema import PENDING, SLOTS, compact_name, suggest_parts, validate_parts
 
 OUTFIT_TYPES = list(SLOTS)
 DEFAULT_CN_NAME = PENDING
-PLACEHOLDER_ID = "2166136261"
 
 
 @dataclass
@@ -50,69 +50,28 @@ def extract_client_rows(sky_dir: Path) -> list[OutfitRow]:
     npc_defs = read_json_list(resources_dir / "NpcDefs.json")
     outfit_defs = read_json_list(resources_dir / "OutfitDefs.json")
     localized = parse_strings(sky_dir / "data" / "Strings" / "zh-Hans.lproj" / "Localizable.strings")
-    outfit_by_name = {str(item.get("name", "")): item for item in outfit_defs}
-
-    collected: dict[tuple[str, str], dict[str, Any]] = {}
+    # 装扮不一定由 NPC 穿戴。NPC 只补充显示线索，不能决定装扮 ID 和部位。
+    npc_names = defaultdict(set)
     for npc in npc_defs:
-        outfit = npc.get("outfit")
-        outfit_list = npc.get("outfitList")
-        if not isinstance(outfit, dict) or not isinstance(outfit_list, dict):
-            continue
-        npc_name = str(npc.get("name", ""))
-        for item_type in OUTFIT_TYPES:
-            value = outfit.get(item_type)
-            if not isinstance(value, dict) or value.get("id") is None:
-                continue
-            outfit_id = str(value.get("id"))
-            if outfit_id == PLACEHOLDER_ID:
-                continue
-            key = (item_type, outfit_id)
-            row = collected.setdefault(
-                key,
-                {
-                    "type": item_type,
-                    "id": outfit_id,
-                    "internal_names": set(),
-                    "icons": set(),
-                    "meshes": set(),
-                    "seasons": set(),
-                    "localized_candidates": set(),
-                    "npc_names": set(),
-                },
-            )
-            row["npc_names"].add(npc_name)
-            for internal_name in [str(item) for item in outfit_list.get(item_type, []) if item]:
-                row["internal_names"].add(internal_name)
-                outfit_def = outfit_by_name.get(internal_name, {})
-                icon = str(outfit_def.get("icon", ""))
-                mesh = str(outfit_def.get("mesh", ""))
-                season = str(outfit_def.get("season", ""))
-                if icon:
-                    row["icons"].add(icon)
-                if mesh:
-                    row["meshes"].add(mesh)
-                if season:
-                    row["seasons"].add(season)
-                row["localized_candidates"].update(find_localized_candidates(internal_name, icon, mesh, localized))
-
+        for names in (npc.get("outfitList") or {}).values():
+            for name in names or []:
+                if isinstance(name, str) and npc.get("name"):
+                    npc_names[name].add(npc["name"])
+    localized = {k: v for k, v in localized.items()
+                 if k.startswith(("commerce_item_name_", "outfit_name_", "star_pin_", "consumable_name_"))}
     result = []
-    for row in collected.values():
-        internal_name = first_value(row["internal_names"])
-        result.append(
-            OutfitRow(
-                type=row["type"],
-                id=row["id"],
-                name_cn=DEFAULT_CN_NAME,
-                name_en_camel=compact_name(internal_name),
-                source_type=suggest_parts(PENDING, first_value(row["seasons"]))[0],
-                internal_name=internal_name,
-                icon=first_value(row["icons"]),
-                mesh=first_value(row["meshes"]),
-                season=first_value(row["seasons"]),
-                localized_candidates=join_values(row["localized_candidates"]),
-                npc_names=join_values(row["npc_names"]),
-            )
-        )
+    for (slot, item_id), item in index_outfits(outfit_defs).items():
+        name = item["name"]
+        icon = item.get("icon") or ""
+        mesh = item.get("mesh") or ""
+        season = item.get("season") or ""
+        result.append(OutfitRow(
+            type=slot, id=str(item_id), name_cn=PENDING, name_en_camel=compact_name(name),
+            source_type=suggest_parts(PENDING, season, name)[0],
+            internal_name=name, icon=icon, mesh=mesh, season=season,
+            localized_candidates=join_values(find_localized_candidates(name, icon, mesh, localized)),
+            npc_names=join_values(npc_names[name]),
+        ))
     result.sort(key=lambda item: (item.type, int(item.id) if item.id.isdigit() else 0))
     return result
 
@@ -158,8 +117,6 @@ def find_localized_candidates(internal_name: str, icon: str, mesh: str, localize
     result = set()
     for key, value in localized.items():
         lower_key = key.lower()
-        if not key.startswith(("commerce_item_name_", "outfit_name_", "star_pin_", "consumable_name_")):
-            continue
         if any(token in lower_key for token in tokens) and 1 <= len(value) <= 40:
             result.add(value)
     return result
@@ -177,17 +134,14 @@ def candidate_tokens(*values: str) -> set[str]:
     return tokens
 
 
-def first_value(values: set[str]) -> str:
-    return sorted(value for value in values if value)[0] if values else ""
-
-
 def join_values(values: set[str]) -> str:
     return " | ".join(sorted(value for value in values if value))
 
 
 def rows_missing_from_existing(client_rows: list[OutfitRow], existing_rows: list[OutfitRow]) -> list[OutfitRow]:
-    existing_keys = {(row.type, row.id) for row in existing_rows}
-    return [row for row in client_rows if (row.type, row.id) not in existing_keys]
+    # 与 CLI 一致，已有其他部位使用同一数字 ID 时不自动新增。
+    existing_ids = {row.id for row in existing_rows}
+    return [row for row in client_rows if row.id not in existing_ids]
 
 
 def count_by_type(rows: list[OutfitRow]) -> dict[str, int]:

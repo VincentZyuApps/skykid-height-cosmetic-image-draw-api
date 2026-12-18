@@ -6,6 +6,11 @@ const kinds = {season:"季节",event:"活动",permanent:"常驻",collab:"独立�
 const pageSize = 50;
 const tabs = [...document.querySelectorAll("nav button")];
 const filters = ["slot", "kind", "source", "season"];
+const checks = {
+  unnamed:"缺失内部名", recoverable:"可从客户端恢复", unresolved:"来源待确认",
+  slot:"部位冲突", source:"季节与归属不一致", unmatched:"客户端未匹配"
+};
+const clientFields = ["type", "internal_name", "icon", "mesh", "season"];
 const systemDark = matchMedia("(prefers-color-scheme: dark)");
 const byId = new Map();
 let state, records = [], results = [], page = 0, filter = "all", selected;
@@ -79,7 +84,60 @@ function classify(row) {
   if (rule && rule[0] === row.source_type && (!row.name_cn_source || rule.slice(1).includes(row.name_cn_source))) {
     return rule[1];
   }
+  if (row.source_type === "event" && row.name_cn_source === "万圣节") return state.sources.mischief_[1];
+  if (row.source_type === "permanent") return "常驻";
   return row.name_cn_source;
+}
+
+function inspect(slot, row, match) {
+  const flags = [];
+  const fields = match?.fields;
+  if (!row.internal_name) flags.push("unnamed");
+  if (row.source_type === "other") flags.push("unresolved");
+  if (fields && fields.type !== slot) flags.push("slot");
+  if (fields?.type === slot && (!row.internal_name || row.internal_name === fields.internal_name) &&
+      clientFields.some(k => k !== "type" && !row[k] && fields[k])) flags.push("recoverable");
+  if (!match && state.client_count !== null) flags.push("unmatched");
+  const rule = match ? match.rule : state.sources[row.season];
+  if ((fields && row.season !== fields.season) || (rule && (row.source_type !== rule[0] ||
+      (row.name_cn_source && !rule.slice(1).includes(row.name_cn_source))))) flags.push("source");
+  return flags;
+}
+
+function showComparison({row, slot, flags, match}) {
+  const panel = $("#comparison"), table = $("#compareTable");
+  table.replaceChildren();
+  const problems = flags.filter(k => k !== "unresolved");
+  const loaded = state.client_count !== null;
+  const current = {...row, type:slot};
+  const fields = match?.fields;
+  const different = fields && clientFields.some(k => current[k] !== fields[k]);
+  const warning = problems.length > 0 || different;
+  panel.classList.toggle("warning", warning);
+  $("#matchStatus").textContent = !loaded ? "客户端未连接 · 查看用法" :
+    problems.length ? problems.map(k => checks[k]).join(" · ") :
+    different ? "客户端字段有差异" : "客户端字段一致 · 查看对照";
+  const hint = $("#matchHint");
+  if (!loaded) {
+    hint.textContent = "启动 start-webui 时加上 -g 指定游戏目录，即可对比客户端定义。";
+    return;
+  }
+  if (!match) {
+    hint.textContent = "本次读取的客户端中没有匹配定义，保留正式库记录。";
+    return;
+  }
+  hint.textContent = flags.includes("slot") ? "该 ID 在客户端属于「" + slots[fields.type] + "」，保留当前部位的历史记录。" :
+    match.rule ? "来源建议为「" + match.rule[1] + "」，类别为 " + match.rule[0] + "。" :
+    "客户端未提供可直接归类的来源键。";
+  table.append(node("b", "正式库"), node("b", "客户端"));
+  for (const key of clientFields) {
+    table.append(node("strong", key), node("span", current[key] || '""'),
+      node("span", fields[key] || '""', current[key] !== fields[key] ? "different" : ""));
+  }
+  if (match.rule) {
+    table.append(node("strong", "source_type · 规则推导"), node("span", row.source_type),
+      node("span", match.rule[0], row.source_type !== match.rule[0] ? "different" : ""));
+  }
 }
 
 function changed(item) {
@@ -144,7 +202,10 @@ function updateResults(reset = true) {
   if (!state) return;
   const words = $("#q").value.trim().toLowerCase().split(/\s+/);
   const values = filters.map(key => [key === "source" ? "sourceKey" : key, $("#" + key).value]);
+  const audit = $("#audit").value;
+  $("#audit").classList.toggle("filtered", !!audit);
   const pool = records.filter(item => {
+    if (audit && !item.flags.includes(audit)) return false;
     if (values.some(([key,v]) => v && (item[key] || "-") !== v)) return false;
     const saved = state.suggestions[item.key];
     const text = saved ? item.text + " " + (saved.new_name_cn + " " + saved.note).toLowerCase() : item.text;
@@ -182,6 +243,7 @@ function drawList(reset) {
     thumbnail.append(icon(item));
     const name = node("span", row.name_cn, "name");
     name.append(node("small", row.id, "id"));
+    if (item.flags.includes("slot")) name.append(node("small", "部位冲突", "warning"));
     identity.append(thumbnail, name);
     const suggestion = state.suggestions[key];
     const edit = node("span", suggestion?.new_name_cn || "—", suggestion ? "edited" : "muted");
@@ -208,9 +270,10 @@ function showDetails(item) {
     return;
   }
   const {key, row, slot, kind} = item;
+  showComparison(item);
   const saved = state.suggestions[key];
   $("#title").textContent = row.name_cn;
-  $("#tags").textContent = [slots[slot], kinds[kind], item.source].filter(Boolean).join("  /  ");
+  $("#tags").textContent = [...new Set([slots[slot], kinds[kind], item.source].filter(Boolean))].join("  /  ");
   $("#identity").textContent = slot + " · " + row.id;
   $("#preview").replaceChildren(icon(item, true));
   $("#name").value = saved?.new_name_cn || "";
@@ -318,6 +381,7 @@ $("#stop").onclick = async () => {
   }
 };
 
+$("#audit").onchange = () => updateResults();
 for (const tab of tabs) tab.onclick = () => {
   filter = tab.dataset.filter;
   updateResults();
@@ -329,6 +393,7 @@ for (const field of filters) $("#" + field).onchange = () => {
 $("#clear").onclick = () => {
   filter = "all";
   $("#q").value = "";
+  $("#audit").value = "";
   for (const field of filters) $("#" + field).value = "";
   updateSources();
   updateResults();
@@ -372,17 +437,31 @@ async function start() {
   const icons = new Set(state.icons);
   records = Object.entries(state.rows).map(([key,row]) => {
     const slot = key.split(":")[0];
-    const source = classify(row);
+    const match = state.comparisons[key];
+    const flags = inspect(slot, row, match);
+    const canonical = match && state.rows[match.fields.type + ":" + row.id];
+    const source = classify(row) || (canonical && canonical.source_type === row.source_type &&
+      canonical.internal_name === row.internal_name ? classify(canonical) : "");
     const kind = row.source_type;
+    const rule = source === state.sources.mischief_[1] ? state.sources.mischief_ : state.sources[row.season];
+    const aliases = rule && rule[0] === kind && rule.slice(1).includes(row.name_cn_source) ?
+      rule.slice(1).map(prefix => prefix + row.name_cn_self) : [];
     const text = [key, slots[slot], source, kinds[kind], kind === "other" ? "归属未定" : "",
-      ...Object.values(row)].join(" ").toLowerCase();
-    return {key,row,slot,kind,season:row.season,source,sourceKey:kind + ":" + source,text,icon:icons.has(key)};
+      ...aliases, ...Object.values(row)].join(" ").toLowerCase();
+    return {key,row,slot,kind,match,flags,season:row.season,source,sourceKey:kind + ":" + source,text,icon:icons.has(key)};
   });
   // 先展示有图且已命名的装扮，同组沿用正式库顺序。
   records.sort((a,b) => Number(b.icon) - Number(a.icon) ||
     Number(fits(a, "pending")) - Number(fits(b, "pending")));
   for (const item of records) byId.set(item.key, item);
   setOptions("slot", Object.entries(slots));
+  for (const [value, label] of Object.entries(checks)) {
+    const count = records.filter(item => item.flags.includes(value)).length;
+    const unavailable = state.client_count === null && ["slot","recoverable","unmatched"].includes(value);
+    const option = new Option(label + (unavailable ? " · 未连接" : "（" + count + "）"), value);
+    option.disabled = unavailable;
+    $("#audit").add(option);
+  }
   setOptions("kind", Object.entries(kinds).map(([v,t]) => [v, t + " · " + v]));
   updateSources();
   updateResults();
