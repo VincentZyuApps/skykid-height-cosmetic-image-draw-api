@@ -137,12 +137,64 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
         for enabled in (True, False):
             for slot, label in ITEM_LABELS.items():
                 canvas = Image.new("RGBA", (208, 286))
-                spec = CosmeticSpec(item=slot, name="未穿戴", emphasize_name=enabled)
-                with patch.object(ImageDraw.ImageDraw, "text", autospec=True) as draw:
+                spec = CosmeticSpec(item=slot, name="未穿戴", emphasize_name=enabled, bg_opacity=0)
+                with patch.object(ImageDraw.ImageDraw, "text", autospec=True,
+                                  side_effect=ImageDraw.ImageDraw.text) as draw:
                     draw_cosmetic(canvas, spec, 104, 143, 90, None)
-                calls = [(c.args[1][1], c.args[2]) for c in draw.call_args_list]
-                self.assertEqual([value for y, value in calls if y < 44], [f"【{label}】"])
-                self.assertEqual([value for y, value in calls if y >= 216], ["未穿戴"])
+                self.assertEqual([c.args[2] for c in draw.call_args_list], [f"【{label}】", "未穿戴"])
+                self.assertIsNotNone(canvas.crop((0, 0, 208, 44)).getbbox())
+                self.assertIsNotNone(canvas.crop((0, 216, 208, 286)).getbbox())
+
+    def test_card_backgrounds_blend_and_allow_zero_opacity(self):
+        from starlette.datastructures import QueryParams
+        from server.src.draw_utils import draw_cosmetic
+        from server.src.render_params import parse_params
+
+        for opacity in (0, 20, 100):
+            spec = parse_params(QueryParams(f"wing_id=803430286&wing_bg_op={opacity}")).cosmetics["wing"]
+            self.assertEqual(spec.bg_opacity, opacity)
+            for value in (20, 220):
+                canvas = Image.new("RGBA", (208, 286), (value, value, value, 255))
+                draw_cosmetic(canvas, spec, 104, 143, 90, None)
+                for point, fill, amount in [((7, 130), 218, opacity), ((20, 130), 12, min(100, 2 * opacity))]:
+                    red, _, _, alpha = canvas.getpixel(point)
+                    self.assertAlmostEqual(red, value + (fill - value) * amount / 100, delta=1)
+                    self.assertEqual(alpha, 255)
+
+    def test_source_legend_shares_palette_and_stays_above_timestamp(self):
+        from starlette.datastructures import QueryParams
+        from server.src.image_renderer import _draw_source_legend, _source_legend
+        from server.src.name_layout import COLORS, SOURCE_LABELS
+        from server.src.render_params import parse_params
+        from server.src.text_utils import parse_color
+        from core.sources import SOURCE_TYPES
+
+        self.assertEqual(tuple(SOURCE_LABELS), SOURCE_TYPES)
+        self.assertEqual(COLORS["season"], "#A9D7FF")
+        self.assertEqual(COLORS["event"], "#FFABCA")
+        legend = _source_legend()
+        colors = {color for _, color in legend.getcolors(maxcolors=legend.width * legend.height)}
+        for color in COLORS.values():
+            self.assertIn((*parse_color(color), 255), colors)
+        for size in (1920, 1280, 960):
+            height = size * 9 // 16
+            canvas = Image.new("RGBA", (size, height))
+            query = f"bg_x={size}&bg_y={height}"
+            _draw_source_legend(canvas, parse_params(QueryParams(query)))
+            self.assertIsNone(canvas.getbbox())
+            params = parse_params(QueryParams(query + "&body_id=3114889986"))
+            _draw_source_legend(canvas, params)
+            left, top, right, bottom = canvas.getbbox()
+            self.assertGreater(left, size * 0.6)
+            self.assertGreater(top, height * 0.75)
+            self.assertLess(bottom, height * 0.86)
+            self.assertLess(right, size)
+
+    def test_name_emphasis_uses_subpixel_strokes(self):
+        from server.src.name_layout import SAMPLE, layout
+        for enabled, weight in [(False, 0.25), (True, 0.5)]:
+            lines = layout(enabled, "音韵季", "白鸟羽翼斗篷", "season", None, 23, 15, 188, 70, 4, 2)
+            self.assertEqual({run.stroke / SAMPLE for line in lines for run in line.runs}, {weight})
 
     def test_all_names_fit(self):
         from server.src.asset_store import outfit_data

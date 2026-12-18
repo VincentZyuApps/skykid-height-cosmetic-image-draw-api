@@ -75,9 +75,9 @@ select {padding:0 7px; height:40px; max-width:135px}
 .id {color:var(--muted); font-size:13px; font-weight:400; display:block; margin-top:2px}
 .badge {display:inline-flex; align-items:center; gap:7px; font-size:13px}
 .badge::before {content:""; width:8px; height:8px; border-radius:50%; background:var(--control)}
-.season::before {background:#dfa033}
+.season::before {background:#569fdd}
 .event::before {background:#e27ea2}
-.permanent::before {background:#569fdd}
+.permanent::before {background:#dfa033}
 .collab::before {background:#ac8ce1}
 .other::before {background:var(--muted)}
 .edited {color:var(--accent); font-weight:600; overflow-wrap:anywhere}

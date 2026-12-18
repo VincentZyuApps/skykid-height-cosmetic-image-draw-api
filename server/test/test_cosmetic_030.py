@@ -28,6 +28,41 @@ def outfit(item_id=1, source="追光季", body="雨伞"):
 
 
 class RecordTests(unittest.TestCase):
+    def test_reviewed_names_resolve_by_slot_and_keep_ambiguous_short_names_out(self):
+        data = json.loads(CATALOG.read_bytes())
+        bodies = build_index(data["body"])
+        self.assertNotIn("背带裤", bodies)
+        self.assertIs(bodies["集结季背带裤"], bodies["4235588648"])
+        self.assertIs(bodies["三丽鸥大耳狗背带裤"], bodies["4101175531"])
+        for slot, number, kind, prefix, body in [
+            ("hat", "968708107", "season", "珍珠季", "流辉珍珠头饰"),
+            ("body", "2225980364", "event", "寻宝节", "冒险家裙装"),
+            ("prop", "3467243952", "event", "周年庆", "电吉他"),
+            ("mask", "330667910", "collab", "风之旅人", "超凡面具"),
+            ("prop", "3467430754", "collab", "传送门", "同伴方块"),
+        ]:
+            with self.subTest(slot=slot, number=number):
+                index = build_index(data[slot])
+                row = index[number]
+                self.assertIs(index[prefix + body], row)
+                self.assertEqual((row["source_type"], row["name_cn_source"], row["name_cn_self"]),
+                                 (kind, prefix, body))
+
+    def test_season_prefixes_keep_handwritten_names_queryable(self):
+        data = json.loads(CATALOG.read_bytes())
+        for slot, number, prefix, name in [
+            ("wing", "803430286", "音韵季", "白鸟羽翼斗篷"),
+            ("hair", "667804750", "表演季", "帝企鹅发型-白枭"),
+            ("hair", "3509269224", "表演季", "猫耳头套-猫猫头"),
+            ("body", "1609195382", "姆明季", "妮妮半透明红色长裙"),
+            ("prop", "772545524", "拾光季", "毕业礼相机"),
+        ]:
+            index = build_index(data[slot])
+            row = index[number]
+            self.assertEqual((row["name_cn_source"], row["name_cn_self"]), (prefix, name))
+            self.assertIs(index[name], row)
+            self.assertIs(index[prefix + name], row)
+
     def test_reviewed_event_prefixes_keep_previous_names(self):
         data = json.loads(CATALOG.read_bytes())
         self.assertEqual(SOURCES["sanrio_24"][:2], ["event", "三丽鸥大耳狗"])

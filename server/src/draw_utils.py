@@ -7,7 +7,7 @@ import re
 from PIL import Image, ImageDraw
 
 from .asset_store import get_cosmetic_image, outfit_name, render_label
-from .name_layout import draw_name
+from .name_layout import draw_name, paste_card_text
 from .app_config import ITEM_LABELS, cfg
 from .render_schema import CosmeticSpec, TextSpec
 from .text_utils import fit_font, format_number, get_font, gray, parse_color, truncate_text
@@ -77,40 +77,37 @@ def draw_cosmetic(base: Image.Image, spec: CosmeticSpec, auto_x: int, auto_y: in
     if image is None:
         return
 
-    draw = ImageDraw.Draw(base)
-
     def px(value: int) -> int:
         return max(1, round(value * scale))
 
-    # 1. 后面一个更大的圆角矩形（外面的灰色变得比现在更浅，透亮通透）
+    # 先在局部透明层画两块底色，再与背景合成。直接写 RGBA 会在转 JPEG 时丢掉透明度。
     outer_w = px(208)
     outer_h = px(286)
     outer_r = px(18)
     card_x = center_x - outer_w // 2
     card_y = center_y - outer_h // 2
-    outer_alpha = max(15, min(120, int(spec.bg_opacity * 255 / 100 * 0.9)))
-    outer_color = (165, 165, 165, outer_alpha)
-    draw.rounded_rectangle([card_x, card_y, card_x + outer_w, card_y + outer_h], radius=outer_r, fill=outer_color)
+    inner_w, inner_h = px(180), px(172)
+    inner_x = (outer_w - inner_w) // 2
+    inner_y = card_y + px(44)
+    card = Image.new("RGBA", (outer_w, outer_h))
+    panel = ImageDraw.Draw(card)
+    alpha = round(255 * spec.bg_opacity / 100)
+    panel.rounded_rectangle((0, 0, outer_w - 1, outer_h - 1), radius=outer_r, fill=(218, 230, 244, alpha))
+    panel.rounded_rectangle((inner_x, px(44), inner_x + inner_w - 1, px(44) + inner_h - 1),
+                            radius=px(16), fill=(12, 20, 34, min(255, alpha * 2)))
+    base.alpha_composite(card, (card_x, card_y))
 
     # 2. 分类固定在图标上方。Koishi 的 txt_name 只控制底部名称的强调样式。
     raw_label = _limit_custom_text(spec.label or ITEM_LABELS.get(spec.item, spec.item))
     category_text = f"【{raw_label}】"
     cat_font = get_font(spec.label_font or title_font, px(27))
     cat_color = parse_color(spec.label_color, (245, 245, 245))
-    cat_bbox = draw.textbbox((0, 0), category_text, font=cat_font)
-    cat_x = center_x - (cat_bbox[2] - cat_bbox[0]) // 2
-    draw.text((cat_x, card_y + px(8)), category_text, font=cat_font, fill=cat_color)
+    left, top, right, bottom = cat_font.getbbox(category_text)
+    title = Image.new("RGBA", (right - left, bottom - top))
+    ImageDraw.Draw(title).text((-left, -top), category_text, font=cat_font, fill=cat_color)
+    paste_card_text(base, title, center_x - title.width // 2, card_y + px(8) + top)
 
-    # 3. 内层圆角矩形（里面的颜色变成原来外面的更浅的灰色，柔和衬托图标）+ 图标
-    inner_w = px(180)
-    inner_h = px(172)
-    inner_r = px(16)
-    inner_x = center_x - inner_w // 2
-    inner_y = card_y + px(44)
-    inner_alpha = max(20, min(160, int(spec.bg_opacity * 255 / 100 * 1.2)))
-    inner_color = (70, 70, 70, inner_alpha)
-    draw.rounded_rectangle([inner_x, inner_y, inner_x + inner_w, inner_y + inner_h], radius=inner_r, fill=inner_color)
-
+    # 3. 图标单独叠加，卡片不透明度不影响图标和文字。
     icon_w = min(spec.width, px(160))
     icon_h = min(spec.height, px(160))
     icon_x = center_x - icon_w // 2

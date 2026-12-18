@@ -107,14 +107,14 @@ def param_docs() -> dict[str, dict[str, dict[str, str]]]:
         item_docs[f"{item}_w"] = {"default": "150", "range": "1-500", "desc": f"{label}图片宽度"}
         item_docs[f"{item}_h"] = {"default": "150", "range": "1-500", "desc": f"{label}图片高度"}
         item_docs[f"{item}_mumber"] = {"default": "自动", "range": "1-99", "desc": f"{label}自动布局顺序；源码字段名为 mumber"}
-        item_docs[f"{item}_bg_op"] = {"default": "20", "range": "0-100", "desc": f"{label}背景透明度"}
+        item_docs[f"{item}_bg_op"] = {"default": "20", "range": "0-100", "desc": f"{label}外框不透明度（%），内框为其两倍，上限 100%。0 只隐藏两层底色，保留文字和图标"}
         item_docs[f"{item}_bg_cr"] = {"default": "20", "range": "0-100", "desc": f"{label}背景圆角"}
         item_docs[f"{item}_bg_square"] = {"default": "false", "range": "true / false", "desc": f"{label}背景是否方形"}
         item_docs[f"{item}_bg_x"] = {"default": "自动", "range": "数字", "desc": f"{label}背景 X 坐标"}
         item_docs[f"{item}_bg_y"] = {"default": "自动", "range": "数字", "desc": f"{label}背景 Y 坐标"}
         item_docs[f"{item}_bg_w"] = {"default": "160", "range": "1-600", "desc": f"{label}背景宽度"}
         item_docs[f"{item}_bg_h"] = {"default": "160", "range": "1-600", "desc": f"{label}背景高度"}
-        item_docs[f"{item}-txt_name"] = {"default": "false", "range": "true / false", "desc": f"分类【{label}】固定在图标上方。true 时强调底部装扮名，false 时使用常规字号。来源按季节、活动、常驻或独立联动分色，本体为白色。未知装扮 ID 默认显示前三位加 ...，可在配置中开启完整显示"}
+        item_docs[f"{item}-txt_name"] = {"default": "false", "range": "true / false", "desc": f"分类【{label}】固定在图标上方。true 时强调底部装扮名，false 时使用常规字号。来源前缀按季节蓝、活动粉、常驻金、联动紫分色，其他和本体为白色。未知装扮 ID 默认显示前三位加 ...，可在配置中开启完整显示"}
         item_docs[f"{item}-txt_txt"] = {"default": label, "range": "文字", "desc": f"{label}标签文字"}
         item_docs[f"{item}-txt_color"] = {"default": "自动", "range": "RGB / HEX / 颜色名", "desc": f"{label}标签颜色"}
         item_docs[f"{item}-txt_size"] = {"default": "24", "range": "8-200", "desc": f"{label}标签字号"}

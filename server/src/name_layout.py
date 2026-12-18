@@ -3,14 +3,18 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from functools import lru_cache
+from math import ceil
 from unicodedata import east_asian_width
 
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFilter
 
 from .text_utils import get_font
 
 WHITE = "#FFFFFF"
-COLORS = {"season": "#FFD687", "event": "#FFABCA", "permanent": "#A9D7FF", "collab": "#D6B5FF"}
+COLORS = {"season": "#A9D7FF", "event": "#FFABCA", "permanent": "#FFD687", "collab": "#D6B5FF", "other": WHITE}
+SOURCE_LABELS = {"season": "季节", "event": "活动", "permanent": "常驻", "collab": "联动", "other": "其他"}
+# 在高分辨率下测量和绘制文字，以兼容只接受整数描边宽度的 Pillow。
+SAMPLE = 4
 
 
 @dataclass(frozen=True)
@@ -37,7 +41,8 @@ def _font(name, size):
 
 @lru_cache(maxsize=8192)
 def _bounds(text, name, size, stroke):
-    return _font(name, size).getbbox(text, anchor="ls", stroke_width=stroke)
+    left, top, right, bottom = _font(name, size * SAMPLE).getbbox(text, anchor="ls", stroke_width=stroke)
+    return left // SAMPLE, top // SAMPLE, ceil(right / SAMPLE), ceil(bottom / SAMPLE)
 
 
 def _line(source, body, color, font_name, size, emphasize, value_delta):
@@ -45,7 +50,8 @@ def _line(source, body, color, font_name, size, emphasize, value_delta):
     x = 0
     top = bottom = 0
     px = size + value_delta if emphasize else size
-    stroke = int(emphasize and px >= 20)
+    # 标准卡片的名称描边为 0.5 px 或 0.25 px，分类标题不描边。
+    stroke = 2 if emphasize and px >= 20 else 1
     for text, fill in ((source, color), (body, WHITE)):
         if not text:
             continue
@@ -101,26 +107,32 @@ def layout(emphasize, source, body, kind, font_name, base, minimum, width, heigh
     return (single,)
 
 
+def paste_card_text(canvas, layer, left, top):
+    """给卡片上的字加一层柔和阴影，浅色背景下也能读清，不加粗字形。"""
+    shadow = Image.new("L", (layer.width + 8, layer.height + 8))
+    shadow.paste(layer.getchannel("A"), (4, 4))
+    box = (left - 4, top - 3, left + layer.width + 4, top + layer.height + 5)
+    canvas.paste((9, 20, 38, 255), box, shadow.filter(ImageFilter.GaussianBlur(1.5)))
+    canvas.alpha_composite(layer, (left, top))
+
+
 def draw_name(canvas, *, center_x, area_top, area_height, max_width, font_name, emphasize,
               source, body, kind, base_size, anchor_x, anchor_y, min_size, row_gap, value_delta):
-    draw = ImageDraw.Draw(canvas)
     lines = layout(emphasize, source, body, kind, font_name, base_size, min_size,
                    max_width, area_height, row_gap, value_delta)
     height = sum(line.height for line in lines) + row_gap * (len(lines) - 1)
     top = anchor_y if anchor_y is not None else area_top + (area_height - height) // 2
     for line in lines:
-        left = anchor_x if anchor_x is not None else center_x - line.width // 2
-        oversized = line.width > max_width or line.height > area_height
-        if oversized:
-            layer = Image.new("RGBA", (line.width, line.height))
-            draw = ImageDraw.Draw(layer)
-        x, y = (0, 0) if oversized else (left, top)
+        if not line.width or not line.height:
+            continue
+        layer = Image.new("RGBA", (line.width * SAMPLE, line.height * SAMPLE))
+        draw = ImageDraw.Draw(layer)
         for run in line.runs:
-            draw.text((x + run.x, y + line.baseline), run.text, font=_font(font_name, run.size),
+            draw.text((run.x * SAMPLE, line.baseline * SAMPLE), run.text, font=_font(font_name, run.size * SAMPLE),
                       anchor="ls", fill=run.color, stroke_width=run.stroke, stroke_fill=run.color)
-        if oversized:
-            layer.thumbnail((max_width, area_height), Image.Resampling.LANCZOS)
-            x = anchor_x if anchor_x is not None else center_x - layer.width // 2
-            y = anchor_y if anchor_y is not None else area_top + (area_height - layer.height) // 2
-            canvas.paste(layer, (x, y), layer)
+        layer.thumbnail((min(line.width, max_width), min(line.height, area_height)), Image.Resampling.LANCZOS)
+        left = anchor_x if anchor_x is not None else center_x - layer.width // 2
+        if height > area_height and anchor_y is None:
+            top = area_top + (area_height - layer.height) // 2
+        paste_card_text(canvas, layer, left, top)
         top += line.height + row_gap

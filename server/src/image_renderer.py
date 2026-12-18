@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import base64
+from functools import lru_cache
 
 from PIL import Image, ImageDraw, ImageFilter
 
@@ -9,6 +10,7 @@ from .asset_store import load_background, load_logo, load_selected
 from .app_config import cfg
 from .draw_utils import draw_cosmetic, draw_gradient_line, draw_text_pair, paste_rgba, paste_rgba_contain
 from .image_utils import image_to_jpeg_bytes
+from .name_layout import COLORS, SOURCE_LABELS
 from .render_schema import RenderParams, TextSpec
 from .text_utils import current_timestamp, get_font, gray, parse_color, truncate_text
 
@@ -38,6 +40,7 @@ def render_image(params: RenderParams) -> Image.Image | None:
     _draw_metrics(draw, params)
     _draw_selected(canvas, draw, params)
     _draw_cosmetics(canvas, params)
+    _draw_source_legend(canvas, params)
     _draw_timestamp(draw, params)
     return canvas.convert("RGB")
 
@@ -212,6 +215,43 @@ def _draw_cosmetics(canvas: Image.Image, params: RenderParams) -> None:
         auto_x = start_x + col * spacing_x
         auto_y = start_y + row * spacing_y
         draw_cosmetic(canvas, spec, auto_x, auto_y, 90, params.title.font, scale)
+
+
+@lru_cache(maxsize=1)
+def _source_legend() -> Image.Image:
+    """复用名称的色表。空心圆代表没有彩色前缀的其他来源。"""
+    scale = 3
+    width, height = 612 * scale, 62 * scale
+    layer = Image.new("RGBA", (width, height))
+    draw = ImageDraw.Draw(layer)
+    draw.rounded_rectangle((0, 0, width - 1, height - 1), radius=18 * scale,
+                           fill=(20, 32, 53, 150), outline=(255, 255, 255, 75), width=scale)
+    mid = height // 2
+    draw.text((68 * scale, mid), "装扮来源", anchor="mm", font=get_font(None, 22 * scale), fill="#F2F4FA")
+    draw.line((135 * scale, 17 * scale, 135 * scale, height - 17 * scale),
+              fill=(235, 245, 255, 100), width=scale)
+    font = get_font(None, 23 * scale)
+    for i, (kind, title) in enumerate(SOURCE_LABELS.items()):
+        x = (163 + 91 * i) * scale
+        color = COLORS[kind]
+        r = 5 * scale
+        draw.ellipse((x - r, mid - r, x + r, mid + r), outline=color, width=5,
+                     fill=None if kind == "other" else color)
+        draw.text((x + 38 * scale, mid), title, anchor="mm", font=font, fill=color, stroke_width=1)
+    return layer
+
+
+def _draw_source_legend(canvas: Image.Image, params: RenderParams) -> None:
+    p = params.panel
+    ratio = _ratio(params)
+    # 给左下角题字、第二排卡片和时间戳留白。自定义小面板放不下时不遮挡内容。
+    if not params.cosmetics or p.width < round(1640 * ratio) or p.height < round(790 * ratio):
+        return
+    w, h = round(612 * ratio), round(62 * ratio)
+    x = p.x + p.width - round(45 * ratio) - w
+    y = p.y + p.height - round(147 * ratio)
+    legend = _source_legend().resize((w, h), Image.Resampling.LANCZOS)
+    canvas.alpha_composite(legend, (x, y))
 
 
 def _draw_timestamp(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
