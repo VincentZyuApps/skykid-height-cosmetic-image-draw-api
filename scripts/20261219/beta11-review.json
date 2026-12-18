@@ -1,0 +1,552 @@
+{
+  "title": "光遇装扮中文名校对",
+  "summary": "本次补全 23 个显示名，同步更新 23 个图标文件名，图片内容与 ID 不变。1,674 条映射中还剩 151 条待标，19 条有图。下方另列 20 条跨部位引用和 3 条特殊记录，跳过 6 条 WIP。",
+  "base": "8ce2e6dc4b7f5a17cb3956e516eedc8a2178d7e2",
+  "groups": [
+    {
+      "name": "资料核对",
+      "note": "前 3 件采用网易公告中的物品名并整理前缀。其余 5 件依据客户端、图鉴或礼包内容命名。",
+      "items": [
+        {
+          "key": "body:1532736237",
+          "name": "宴会节盛装长裤",
+          "reason": "网易公告直接写出「宴会盛装长裤」。两端冬日邮差的身体槽位均匹配该 ID，图鉴兑换树列出 27 枚雪花代币。显示名采用「宴会节」前缀，省去重复的「宴会」。",
+          "links": [
+            [
+              "网易 · 宴会节公告",
+              "https://sky.163.com/news/update/20261218/26690_1323321.html"
+            ],
+            [
+              "B站 · 2026年宴会节",
+              "https://wiki.biligame.com/sky/2026%E5%B9%B4%E5%AE%B4%E4%BC%9A%E8%8A%82?oldid=29356"
+            ],
+            [
+              "Fandom · 节日物品",
+              "https://sky-children-of-the-light.fandom.com/wiki/Days_of_Feast/2026"
+            ]
+          ],
+          "hint": "宴会盛装长裤"
+        },
+        {
+          "key": "wing:339451492",
+          "name": "宴会节盛装斗篷",
+          "reason": "网易公告直接写出「宴会盛装斗篷」。两端冬日邮差的斗篷槽位均匹配该 ID，图鉴兑换树列出 39 枚雪花代币。显示名采用「宴会节」前缀，省去重复的「宴会」。",
+          "links": [
+            [
+              "网易 · 宴会节公告",
+              "https://sky.163.com/news/update/20261218/26690_1323321.html"
+            ],
+            [
+              "B站 · 2026年宴会节",
+              "https://wiki.biligame.com/sky/2026%E5%B9%B4%E5%AE%B4%E4%BC%9A%E8%8A%82?oldid=29356"
+            ],
+            [
+              "Fandom · 节日物品",
+              "https://sky-children-of-the-light.fandom.com/wiki/Days_of_Feast/2026"
+            ]
+          ],
+          "hint": "宴会盛装斗篷"
+        },
+        {
+          "key": "neck:2274659967",
+          "name": "宴会节花环颈饰",
+          "reason": "网易公告直接写出「花环颈饰」。两端冬日邮差的颈部槽位均匹配该 ID，图鉴兑换树列出 12 枚雪花代币。显示名加上「宴会节」前缀。",
+          "links": [
+            [
+              "网易 · 宴会节公告",
+              "https://sky.163.com/news/update/20261218/26690_1323321.html"
+            ],
+            [
+              "B站 · 2026年宴会节",
+              "https://wiki.biligame.com/sky/2026%E5%B9%B4%E5%AE%B4%E4%BC%9A%E8%8A%82?oldid=29356"
+            ],
+            [
+              "Fandom · 节日物品",
+              "https://sky-children-of-the-light.fandom.com/wiki/Days_of_Feast/2026"
+            ]
+          ],
+          "hint": "花环颈饰"
+        },
+        {
+          "key": "mask:3332990455",
+          "name": "文雀面具",
+          "reason": "国服礼包含面具和斗篷。商店 NPC shopsparrow 的 mask 是本条，wing 为已命名的文雀斗篷 3789929787。英文 Wiki 也把它们列在同一礼包。保留与斗篷相同的命名风格。",
+          "links": [
+            [
+              "B站 · 文雀装扮礼包",
+              "https://wiki.biligame.com/sky/%E6%96%87%E9%9B%80%E8%A3%85%E6%89%AE%E7%A4%BC%E5%8C%85?oldid=26436"
+            ],
+            [
+              "Fandom · 文雀礼包",
+              "https://sky-children-of-the-light.fandom.com/wiki/Aviary%E2%80%99s_Firework_Festival"
+            ],
+            [
+              "B站 · 图鉴 / 面具",
+              "https://wiki.biligame.com/sky/%E6%A8%A1%E6%9D%BF:%E9%9D%A2%E5%85%B7?oldid=27407"
+            ]
+          ],
+          "hint": "Sparrow Mask"
+        },
+        {
+          "key": "hair:1794435961",
+          "name": "任天堂NS精灵发型",
+          "reason": "客户端 nintendo_pack 明写 Elf Hair。图鉴国际服栏俗称「林克发型」，Fandom 列为 Nintendo Elf Hair。主名沿用库内红蓝斗篷前缀，俗称作为检索线索。",
+          "links": [
+            [
+              "B站 · 图鉴 / 发型",
+              "https://wiki.biligame.com/sky/%E6%A8%A1%E6%9D%BF:%E5%8F%91%E5%9E%8B?oldid=27675"
+            ],
+            [
+              "Fandom · 任天堂礼包",
+              "https://sky-children-of-the-light.fandom.com/wiki/Sky_for_Nintendo_Switch"
+            ]
+          ],
+          "hint": "林克发型、Nintendo Elf Hair"
+        },
+        {
+          "key": "hat:2392703269",
+          "name": "《花》主题发饰",
+          "reason": "国服中文资源 sony_flowerflow_pack 区分了《花》的发饰和《浮游世界》的斗篷，Fandom 也有同组图鉴。区别于虞美人小白花。BWIKI 仅有隐藏占位，未用作定名依据。",
+          "links": [
+            [
+              "Fandom · 联动礼包",
+              "https://sky-children-of-the-light.fandom.com/wiki/Secret_Area"
+            ],
+            [
+              "B站 · 图鉴 / 发型",
+              "https://wiki.biligame.com/sky/%E6%A8%A1%E6%9D%BF:%E5%8F%91%E5%9E%8B?oldid=27675"
+            ]
+          ],
+          "hint": "Flower Hair Accessory"
+        },
+        {
+          "key": "face:1285002304",
+          "name": "常驻霞谷毕业面具A",
+          "reason": "两端 _02 款都带 sunset、hp=4 和 1.75 秒保护属性，旧款没有。BWIKI 列出两款面饰，Fandom 确认双子长老护盾。按晨岛等既有命名，后缀取自内部编号，未猜左右或性别。",
+          "links": [
+            [
+              "Fandom · 双子长老",
+              "https://sky-children-of-the-light.fandom.com/wiki/Valley_Elder"
+            ],
+            [
+              "B站 · 图鉴 / 面具",
+              "https://wiki.biligame.com/sky/%E6%A8%A1%E6%9D%BF:%E9%9D%A2%E5%85%B7?oldid=27407"
+            ]
+          ],
+          "hint": "霞谷长老护盾面饰 A"
+        },
+        {
+          "key": "face:2664370995",
+          "name": "常驻霞谷毕业面具B",
+          "reason": "两端 _02 款都带 sunset、hp=4 和 1.75 秒保护属性，旧款没有。BWIKI 列出两款面饰，Fandom 确认双子长老护盾。按晨岛等既有命名，后缀取自内部编号，未猜左右或性别。",
+          "links": [
+            [
+              "Fandom · 双子长老",
+              "https://sky-children-of-the-light.fandom.com/wiki/Valley_Elder"
+            ],
+            [
+              "B站 · 图鉴 / 面具",
+              "https://wiki.biligame.com/sky/%E6%A8%A1%E6%9D%BF:%E9%9D%A2%E5%85%B7?oldid=27407"
+            ]
+          ],
+          "hint": "霞谷长老护盾面饰 B"
+        }
+      ]
+    },
+    {
+      "name": "部件与效果",
+      "note": "按用途或外观描述。部分鞋子属于套装，变身装属于效果，单独列出不代表能独立兑换。",
+      "items": [
+        {
+          "key": "prop:418311439",
+          "name": "二重奏季小杯摆件",
+          "reason": "PlaceableDefs 将本条列为 SmallDecorations，规格为 XS(Cup)。它和已命名的「茶杯饰品」AP23DecorCup 是两个 ID。能确认用途，尚未绑定到独立兑换节点。",
+          "links": [
+            [
+              "B站 · 二重奏季",
+              "https://wiki.biligame.com/sky/%E4%BA%8C%E9%87%8D%E5%A5%8F%E5%AD%A3?oldid=28676"
+            ],
+            [
+              "Fandom · 季节清单",
+              "https://sky-children-of-the-light.fandom.com/wiki/Season_of_Duets"
+            ]
+          ]
+        },
+        {
+          "key": "feet:2721278910",
+          "name": "珍珠季水手皮鞋",
+          "reason": "角力水手的 feet 槽位在双端都指向本条，Derby 和图标支持皮鞋。先祖清单列出裤子，未单列鞋子。建议按套装部件展示。",
+          "links": [
+            [
+              "B站 · 角力水手",
+              "https://wiki.biligame.com/sky/%E8%A7%92%E5%8A%9B%E6%B0%B4%E6%89%8B?oldid=29071"
+            ],
+            [
+              "Fandom · 先祖装束",
+              "https://sky-children-of-the-light.fandom.com/wiki/Wrestling_Sailor"
+            ]
+          ]
+        },
+        {
+          "key": "feet:2898638012",
+          "name": "珍珠季珍珠扣鞋",
+          "reason": "商人的脚部 ID 一致，图标有圆形鞋扣。Fandom 将鞋写在鱼尾裙套装内，BWIKI 也未单列鞋。可作套装部件名。",
+          "links": [
+            [
+              "B站 · 炫耀商人",
+              "https://wiki.biligame.com/sky/%E7%82%AB%E8%80%80%E5%95%86%E4%BA%BA?oldid=29073"
+            ],
+            [
+              "Fandom · 商人套装",
+              "https://sky-children-of-the-light.fandom.com/wiki/Showy_Merchant"
+            ]
+          ]
+        },
+        {
+          "key": "body:2113669861",
+          "name": "宴会节雪人变身装",
+          "reason": "Body_Snowman 对应雪人身体模型，图标与旧衣服共用。Fandom 记载当年的雪人身体限时变身，图鉴注释也提到雪人魔法。尚缺魔法与该 ID 的直接映射。",
+          "links": [
+            [
+              "B站 · 2022年宴会节",
+              "https://wiki.biligame.com/sky/2022%E5%B9%B4%E5%AE%B4%E4%BC%9A%E8%8A%82?oldid=17919"
+            ],
+            [
+              "Fandom · 雪人魔法",
+              "https://sky-children-of-the-light.fandom.com/wiki/Days_of_Feast/2022"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "暂定描述名",
+      "note": "这 11 个显示名已用于查询。图标和客户端只能支持款式描述，仍需核对正式名和获取方式。",
+      "items": [
+        {
+          "key": "hair:1664942802",
+          "name": "三丽鸥大耳狗垂耳帽发型",
+          "reason": "咖啡店 NPC 的发型与本条相符，能描述外观。旧联动礼包没有这款，Fandom 提到国际服 2026 回归计划有变，不能据此判断国服上架。",
+          "links": [
+            [
+              "B站 · 2024年大耳狗联动",
+              "https://wiki.biligame.com/sky/2024%E5%B9%B4%E5%A4%A7%E8%80%B3%E7%8B%97%E8%81%94%E5%8A%A8?oldid=26855"
+            ],
+            [
+              "Fandom · 联动记录",
+              "https://sky-children-of-the-light.fandom.com/wiki/Sky_%C3%97_Cinnamoroll_Pop-Up_Cafe"
+            ]
+          ]
+        },
+        {
+          "key": "wing:1183190426",
+          "name": "三丽鸥大耳狗蝴蝶结斗篷",
+          "reason": "咖啡店 NPC 的斗篷与本条相符，能描述外观。旧联动礼包没有这款，Fandom 提到国际服 2026 回归计划有变，不能据此判断国服上架。",
+          "links": [
+            [
+              "B站 · 2024年大耳狗联动",
+              "https://wiki.biligame.com/sky/2024%E5%B9%B4%E5%A4%A7%E8%80%B3%E7%8B%97%E8%81%94%E5%8A%A8?oldid=26855"
+            ],
+            [
+              "Fandom · 联动记录",
+              "https://sky-children-of-the-light.fandom.com/wiki/Sky_%C3%97_Cinnamoroll_Pop-Up_Cafe"
+            ]
+          ]
+        },
+        {
+          "key": "horn:3562728186",
+          "name": "珍珠季海星头饰",
+          "reason": "内部名、季节和图标支持这个外观名。没有同部位 NPC 引用，先祖兑换树与两期公告未能把这条 ID 绑定到具体物品。",
+          "links": [
+            [
+              "B站 · 珍珠季",
+              "https://wiki.biligame.com/sky/%E7%8F%8D%E7%8F%A0%E5%AD%A3?oldid=29262"
+            ],
+            [
+              "网易 · 珍珠季 二阶段公告",
+              "https://sky.163.com/news/update/20261201/26690_1321731.html"
+            ],
+            [
+              "Fandom · 季节物品",
+              "https://sky-children-of-the-light.fandom.com/wiki/Season_of_Pearl"
+            ]
+          ]
+        },
+        {
+          "key": "mask:1179760802",
+          "name": "珍珠季珊瑚睫毛面具",
+          "reason": "内部名、季节和图标支持这个外观名。没有同部位 NPC 引用，先祖兑换树与两期公告未能把这条 ID 绑定到具体物品。",
+          "links": [
+            [
+              "B站 · 珍珠季",
+              "https://wiki.biligame.com/sky/%E7%8F%8D%E7%8F%A0%E5%AD%A3?oldid=29262"
+            ],
+            [
+              "网易 · 珍珠季 二阶段公告",
+              "https://sky.163.com/news/update/20261201/26690_1321731.html"
+            ],
+            [
+              "Fandom · 季节物品",
+              "https://sky-children-of-the-light.fandom.com/wiki/Season_of_Pearl"
+            ]
+          ]
+        },
+        {
+          "key": "mask:3974153152",
+          "name": "珍珠季浪痕面具",
+          "reason": "内部名、季节和图标支持这个外观名。没有同部位 NPC 引用，先祖兑换树与两期公告未能把这条 ID 绑定到具体物品。",
+          "links": [
+            [
+              "B站 · 珍珠季",
+              "https://wiki.biligame.com/sky/%E7%8F%8D%E7%8F%A0%E5%AD%A3?oldid=29262"
+            ],
+            [
+              "网易 · 珍珠季 二阶段公告",
+              "https://sky.163.com/news/update/20261201/26690_1321731.html"
+            ],
+            [
+              "Fandom · 季节物品",
+              "https://sky-children-of-the-light.fandom.com/wiki/Season_of_Pearl"
+            ]
+          ]
+        },
+        {
+          "key": "wing:560539817",
+          "name": "周年庆TGC连帽斗篷",
+          "reason": "两端各有 40 个 NPC 引用该 ID。BWIKI 隐藏注释对周年兜帽有疑问，不能据此定性为废案。2026 年「潮流连帽斗篷」是另一个 ID 672426028。",
+          "links": [
+            [
+              "B站 · 图鉴 / 斗篷",
+              "https://wiki.biligame.com/sky/%E6%A8%A1%E6%9D%BF:%E6%96%97%E7%AF%B7?oldid=28424"
+            ],
+            [
+              "B站 · 潮流连帽斗篷礼包",
+              "https://wiki.biligame.com/sky/%E6%BD%AE%E6%B5%81%E8%BF%9E%E5%B8%BD%E6%96%97%E7%AF%B7%E7%A4%BC%E5%8C%85?oldid=23451"
+            ],
+            [
+              "Fandom · 黑蓝款",
+              "https://sky-children-of-the-light.fandom.com/wiki/Sky_Anniversary/2026"
+            ]
+          ]
+        },
+        {
+          "key": "neck:4011103041",
+          "name": "蝴蝶结螃蟹肩饰",
+          "reason": "图标的螃蟹在肩侧，CrabBow 与图鉴隐藏注释相符。旧猜测「螃蟹领结」可能把螃蟹的蝴蝶结误当作佩戴方式。未能对应到具体徽章版本。",
+          "links": [
+            [
+              "B站 · 图鉴 / 面具",
+              "https://wiki.biligame.com/sky/%E6%A8%A1%E6%9D%BF:%E9%9D%A2%E5%85%B7?oldid=27407"
+            ],
+            [
+              "Fandom · 螃蟹挂件",
+              "https://sky-children-of-the-light.fandom.com/wiki/That_Sky_Shop/Wave_8"
+            ]
+          ]
+        },
+        {
+          "key": "prop:3292575134",
+          "name": "换色钢琴",
+          "reason": "APPiano_02 与图标字段表明这是换色款。图鉴「凯旋钢琴」带问号且在注释里。客户端另有音韵季高音钢琴和立式钢琴，不能沿用这两件的名称。",
+          "links": [
+            [
+              "B站 · 图鉴 / 背饰",
+              "https://wiki.biligame.com/sky/%E6%A8%A1%E6%9D%BF:%E8%83%8C%E9%A5%B0?oldid=27406"
+            ],
+            [
+              "Fandom · 乐器",
+              "https://sky-children-of-the-light.fandom.com/wiki/Instruments"
+            ]
+          ]
+        },
+        {
+          "key": "feet:3569403301",
+          "name": "经典长袜",
+          "reason": "图标和 ClassicSocks 可说明款式，目前只找到员工 NPC 的引用，未定位玩家衣柜中的独立名称。",
+          "links": [
+            [
+              "B站 · 图鉴 / 服装",
+              "https://wiki.biligame.com/sky/%E6%A8%A1%E6%9D%BF:%E6%9C%8D%E8%A3%85?oldid=27223"
+            ],
+            [
+              "Fandom · 鞋类",
+              "https://sky-children-of-the-light.fandom.com/wiki/Shoes"
+            ]
+          ]
+        },
+        {
+          "key": "body:1212774255",
+          "name": "幽灵长裙",
+          "reason": "模型名是 Ghost，图标借用经典裙。两端都没有 isSkyKid 标记，尚不能把它当作玩家经典裙的别名。",
+          "links": [
+            [
+              "B站 · 图鉴 / 服装",
+              "https://wiki.biligame.com/sky/%E6%A8%A1%E6%9D%BF:%E6%9C%8D%E8%A3%85?oldid=27223"
+            ]
+          ]
+        },
+        {
+          "key": "body:1887022437",
+          "name": "基础长裤",
+          "reason": "Perfect 和经典裤子共用模型与图标，多个 NPC 引用，缺少独立款式依据。经典裤子并非已核定的本条名称。",
+          "links": [
+            [
+              "B站 · 图鉴 / 服装",
+              "https://wiki.biligame.com/sky/%E6%A8%A1%E6%9D%BF:%E6%9C%8D%E8%A3%85?oldid=27223"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "跨部位引用",
+      "note": "17 个 ID 在主部位之外另有 20 条映射，其中 10 条已有名称、10 条仍待标。两端 NPC 都引用过这些槽位，玩家二维码是否也会这样编码仍需验证。全部保留。",
+      "items": [
+        {
+          "key": "hair:251066039",
+          "name": "【待标】",
+          "primary": "body",
+          "reason": "网易和 Steam 客户端各有 2 个 NPC 在此部位使用该 ID。"
+        },
+        {
+          "key": "neck:1067168961",
+          "name": "【待标】",
+          "primary": "body",
+          "reason": "网易和 Steam 客户端各有 4 个 NPC 在此部位使用该 ID。"
+        },
+        {
+          "key": "neck:1609195382",
+          "name": "【待标】",
+          "primary": "body",
+          "reason": "网易和 Steam 客户端各有 6 个 NPC 在此部位使用该 ID。"
+        },
+        {
+          "key": "feet:3751864662",
+          "name": "【待标】",
+          "primary": "body",
+          "reason": "网易和 Steam 客户端各有 1 个 NPC 在此部位使用该 ID。"
+        },
+        {
+          "key": "mask:3117037165",
+          "name": "【待标】",
+          "primary": "face",
+          "reason": "网易和 Steam 客户端各有 1 个 NPC 在此部位使用该 ID。"
+        },
+        {
+          "key": "hair:3659135953",
+          "name": "【待标】",
+          "primary": "face",
+          "reason": "网易和 Steam 客户端各有 2 个 NPC 在此部位使用该 ID。"
+        },
+        {
+          "key": "mask:280230718",
+          "name": "【待标】",
+          "primary": "hair",
+          "reason": "网易和 Steam 客户端各有 1 个 NPC 在此部位使用该 ID。"
+        },
+        {
+          "key": "mask:1092928798",
+          "name": "【待标】",
+          "primary": "hair",
+          "reason": "网易和 Steam 客户端各有 1 个 NPC 在此部位使用该 ID。"
+        },
+        {
+          "key": "mask:1137446101",
+          "name": "【待标】",
+          "primary": "hair",
+          "reason": "网易和 Steam 客户端各有 2 个 NPC 在此部位使用该 ID。"
+        },
+        {
+          "key": "horn:1986529378",
+          "name": "【待标】",
+          "primary": "hat",
+          "reason": "网易和 Steam 客户端各有 1 个 NPC 在此部位使用该 ID。"
+        },
+        {
+          "key": "mask:1943608572",
+          "name": "海洋节衣服",
+          "primary": "body",
+          "reason": "网易和 Steam 客户端各有 1 个 NPC 在此部位使用该 ID。"
+        },
+        {
+          "key": "mask:3044674135",
+          "name": "蛇年裤子",
+          "primary": "body",
+          "reason": "网易和 Steam 客户端各有 1 个 NPC 在此部位使用该 ID。"
+        },
+        {
+          "key": "feet:3855001923",
+          "name": "巫师衣服",
+          "primary": "body",
+          "reason": "网易和 Steam 客户端各有 2 个 NPC 在此部位使用该 ID。"
+        },
+        {
+          "key": "hair:3855001923",
+          "name": "巫师衣服",
+          "primary": "body",
+          "reason": "网易和 Steam 客户端各有 1 个 NPC 在此部位使用该 ID。"
+        },
+        {
+          "key": "mask:998517415",
+          "name": "风旅头",
+          "primary": "hair",
+          "reason": "网易和 Steam 客户端各有 1 个 NPC 在此部位使用该 ID。"
+        },
+        {
+          "key": "mask:2494409544",
+          "name": "猫猫头",
+          "primary": "hair",
+          "reason": "网易和 Steam 客户端各有 1 个 NPC 在此部位使用该 ID。"
+        },
+        {
+          "key": "neck:2494409544",
+          "name": "猫猫头",
+          "primary": "hair",
+          "reason": "网易和 Steam 客户端各有 1 个 NPC 在此部位使用该 ID。"
+        },
+        {
+          "key": "prop:2494409544",
+          "name": "猫猫头",
+          "primary": "hair",
+          "reason": "网易和 Steam 客户端各有 1 个 NPC 在此部位使用该 ID。"
+        },
+        {
+          "key": "hat:2809306606",
+          "name": "巫师帽",
+          "primary": "hair",
+          "reason": "网易和 Steam 客户端各有 1 个 NPC 在此部位使用该 ID。"
+        },
+        {
+          "key": "hat:465529931",
+          "name": "鹿角",
+          "primary": "horn",
+          "reason": "网易和 Steam 客户端各有 1 个 NPC 在此部位使用该 ID。"
+        }
+      ]
+    },
+    {
+      "name": "特殊记录",
+      "note": "空集图标、测试装扮和停用记录保留原值。",
+      "items": [
+        {
+          "key": "horn:1139229702",
+          "name": "【待标】",
+          "hint": "空集占位图",
+          "reason": "客户端图标是 UiOutfitNone，数字 ID 仍是实际记录。不要改成未穿戴。"
+        },
+        {
+          "key": "feet:3551453652",
+          "name": "【待标】",
+          "hint": "测试用脚部装扮",
+          "reason": "客户端标记为 test，FluffyMoth 在员工 NPC 上出现。先保留待标。"
+        },
+        {
+          "key": "hair:1957362244",
+          "name": "【待标】",
+          "hint": "停用短马尾",
+          "reason": "客户端标记为 unused。NPC 穿戴记录未能证明玩家可独立获取。"
+        }
+      ]
+    }
+  ]
+}

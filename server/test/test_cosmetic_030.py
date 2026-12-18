@@ -15,7 +15,7 @@ from core import diff
 from core.paths import CATALOG
 from core.client import fnv1a_32
 from core import __version__
-from core.lookup import build_index
+from core.lookup import build_index, lookup_key
 from core.schema import FIELDS, PENDING, build_record, check_unique, normalize
 from core.sources import SOURCES, SOURCE_TYPES
 from core.storage import atomic_write, digest, encode
@@ -28,6 +28,28 @@ def outfit(item_id=1, source="追光季", body="雨伞"):
 
 
 class RecordTests(unittest.TestCase):
+    def test_reviewed_names_include_provisional_labels_and_keep_slot_boundaries(self):
+        data = json.loads(CATALOG.read_bytes())
+        for slot, number, kind, prefix, body in [
+            ("face", "1285002304", "permanent", "常驻", "霞谷毕业面具A"),
+            ("face", "2664370995", "permanent", "常驻", "霞谷毕业面具B"),
+            ("hair", "1794435961", "collab", "任天堂NS", "精灵发型"),
+            ("hat", "2392703269", "collab", "《花》", "主题发饰"),
+            ("neck", "2274659967", "event", "宴会节", "花环颈饰"),
+            ("feet", "2898638012", "season", "珍珠季", "珍珠扣鞋"),
+            ("wing", "560539817", "event", "周年庆", "TGC连帽斗篷"),
+            ("prop", "3292575134", "other", "", "换色钢琴"),
+        ]:
+            with self.subTest(slot=slot, number=number):
+                index = build_index(data[slot])
+                row = index[number]
+                self.assertIs(index[lookup_key(prefix + body)], row)
+                self.assertEqual(row["name_cn"], prefix + body)
+                self.assertEqual((row["source_type"], row["name_cn_source"], row["name_cn_self"]),
+                                 (kind, prefix, body))
+        self.assertEqual(build_index(data["neck"])["1609195382"]["name_cn"], PENDING)
+        self.assertEqual(build_index(data["body"])["1609195382"]["name_cn"], "姆明季妮妮半透明红色长裙")
+
     def test_reviewed_names_resolve_by_slot_and_keep_ambiguous_short_names_out(self):
         data = json.loads(CATALOG.read_bytes())
         bodies = build_index(data["body"])

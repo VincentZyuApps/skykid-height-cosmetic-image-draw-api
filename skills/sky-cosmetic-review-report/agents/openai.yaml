@@ -1,0 +1,4 @@
+interface:
+  display_name: "光遇装扮校对报告"
+  short_description: "生成带图的离线校对页和适合 GitHub Release 的中文装扮报告"
+  default_prompt: "请用 $sky-cosmetic-review-report 把这批装扮校对结果整理成离线 HTML 和 GitHub Release Markdown。"
