@@ -62,7 +62,7 @@ uv run python skills/sky-netease-cbg-cosmetic-enricher/scripts/cbg_crawler.py --
 当遇到以下场景时，主动唤醒并运用此 Skill：
 
 1. 客户端更新后，在 `OutfitDefs.json` 发现全新的装扮条目，但 `Localizable.strings` 中未找到直接对应；
-2. 用户或开发流程需要完善 `assets/cosmetic/json/cosmetic_data.json` 中标记为 `【待标】` 的装扮名称；
+2. 用户或开发流程需要完善 `assets/cosmetic/json/cosmetic.json` 中标记为 `【待标】` 的装扮名称；
 3. 需要核对某件装扮在国服交易站中的中文名、别名、所属季节、部位分类或图标文件名；
 4. 需要批量检查缺失装扮名清单（如 `docs/dev/20261127.藏宝阁缺失装扮名清单/`）中哪些条目已被藏宝阁配置补充。
 
@@ -101,4 +101,4 @@ uv run python skills/sky-netease-cbg-cosmetic-enricher/scripts/cbg_crawler.py --
 
 - 每次推荐名称必须附带：推荐中文名、全部候选别名、置信度（如 95%）、来源字段（如 `outfit_from_cbg.names`）、所属季节、`tag` / `sub_tag` 以及图标文件名。
 - 无法匹配或藏宝阁无中文名时，明确输出“未找到”或“无名称来源”，并说明还可以继续用 Fandom Wiki 数据推导。
-- **不得自动写入生产映射**：本 Skill 只负责查询与生成建议。修改 `assets/cosmetic/json/cosmetic_data.json` 前必须遵守仓库 `AGENTS.md`，先展示 diff 并等待用户明确同意，且通过带自动备份的 `cli sync --confirm` 流程写入。
+- **不得自动写入生产映射**：本 Skill 只负责查询与生成建议。修改 `assets/cosmetic/json/cosmetic.json` 前必须遵守仓库 `AGENTS.md`，先展示 diff 并等待用户明确同意，且通过带自动备份的 `cli sync --confirm` 流程写入。

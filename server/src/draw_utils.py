@@ -6,7 +6,7 @@ import re
 
 from PIL import Image, ImageDraw
 
-from .asset_store import is_no_value, load_cosmetic, load_no_image, outfit_name, render_label
+from .asset_store import get_cosmetic_image, outfit_name, render_label
 from .name_layout import draw_name
 from .app_config import ITEM_LABELS, cfg
 from .render_schema import CosmeticSpec, TextSpec
@@ -73,7 +73,7 @@ def draw_cosmetic(base: Image.Image, spec: CosmeticSpec, auto_x: int, auto_y: in
     """🧢 绘制单个装扮卡片（双层圆角矩形：外层卡片、顶部【分类】、内层深色框+图标、底部装扮名）。"""
     center_x = spec.x if spec.x is not None else auto_x
     center_y = spec.y if spec.y is not None else auto_y
-    image = load_no_image() if is_no_value(spec.name) else (load_cosmetic(spec.item, spec.name) or load_no_image())
+    image = get_cosmetic_image(spec.item, spec.name)
     if image is None:
         return
 

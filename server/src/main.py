@@ -3,15 +3,16 @@ from __future__ import annotations
 
 from time import perf_counter
 
-from cosmetic_core import __version__
+from core import __version__
+from core.lookup import normalize_id, is_empty
 
-from fastapi import FastAPI, Request
+from fastapi import FastAPI, Request, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, PlainTextResponse, Response
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from .asset_store import list_fonts, outfit_name, random_background, render_cosmetic_thumbnail_bytes
+from .asset_store import COSMETIC_THUMBNAIL_SIZES, image_index, list_fonts, outfit_name, random_background, render_cosmetic_thumbnail_bytes
 from .app_logging import configure_logging, logger, serialize_for_log
 from .app_config import (
     BACKGROUND_DIR,
@@ -30,6 +31,7 @@ configure_logging()
 app = FastAPI(title="Skykid Height Cosmetic Image Draw API", version=__version__)
 app.add_middleware(
     CORSMiddleware,
+    allow_origins=(CONFIG.get("cors") or {}).get("extra_origins", []),
     allow_origin_regex=r"^https://([a-z0-9-]+\.)?(github|gitee)\.io$|^https?://(localhost|127\.0\.0\.1)(:\d+)?$",
     allow_methods=["GET", "POST", "OPTIONS"],
     allow_headers=["*"],
@@ -148,7 +150,7 @@ def image_background(request: Request):
 def cosmetic_data_json():
     """📦 公开返回装扮映射 JSON 数据文件。"""
     if not COSMETIC_DATA_FILE.exists():
-        return PlainTextResponse("没有找到装扮映射文件 cosmetic_data.json", status_code=404)
+        return PlainTextResponse("没有找到装扮映射文件 cosmetic.json", status_code=404)
     return FileResponse(
         str(COSMETIC_DATA_FILE),
         media_type="application/json",
@@ -173,7 +175,8 @@ async def resolve_outfits_endpoint(request: Request):
         if raw_val is None or str(raw_val).strip() == "":
             resolved[str(item_key)] = None
             continue
-        cn_name = outfit_name(str(item_key), str(raw_val))
+        item_id = normalize_id(raw_val)
+        cn_name = outfit_name(str(item_key), item_id) if item_id and item_key in ITEM_NAMES else None
         resolved[str(item_key)] = cn_name
 
     return JSONResponse({"code": 200, "message": "ok", "data": resolved})
@@ -182,16 +185,23 @@ async def resolve_outfits_endpoint(request: Request):
 @app.get(
     "/img/cosmetic/{item}/{outfit_id}",
     summary="获取装扮部件缩略图",
-    description="根据装扮类型（如 body/hair/mask）和装扮 ID/名称获取指定尺寸的透明底 PNG 小图标。",
+    description="根据装扮类型（如 body/hair/mask）和完整数字 ID获取指定尺寸的透明底 PNG 小图标。",
     response_description="透明底 PNG 小图标",
 )
 def image_cosmetic(item: str, outfit_id: str, size: str = "minimal"):
     """🧢 渲染并返回装扮单品缩略图。"""
-    data = render_cosmetic_thumbnail_bytes(item, outfit_id, size)
+    key = normalize_id(outfit_id)
+    if item not in ITEM_NAMES or size not in COSMETIC_THUMBNAIL_SIZES or key is None:
+        raise HTTPException(422, "请提供有效部位、完整的 32 位数字 ID 和受支持的尺寸")
+    empty = is_empty(item, key)
+    missing = not empty and (item, int(key)) not in image_index()
+    # 未知 ID 统一复用占位图，避免冲掉有效图标的内存缓存。
+    data = render_cosmetic_thumbnail_bytes(item, "?" if missing else key, size)
     return Response(
         content=data,
         media_type="image/png",
-        headers={"Cache-Control": "public, max-age=604800, immutable"},
+        headers={"Cache-Control": "no-store" if missing else "public, max-age=3600",
+                 "X-Outfit-Status": "missing" if missing else "empty" if empty else "ok"},
     )
 
 

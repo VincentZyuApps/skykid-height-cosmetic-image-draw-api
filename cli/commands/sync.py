@@ -6,17 +6,18 @@ import json
 from datetime import datetime
 from pathlib import Path
 
-from cli.commands.diff import add_sync_options, print_summary, save_preview, scan_changes
-from cli.utils import repo_path
-from cosmetic_core.schema import NEW_KEYS
-from cosmetic_core.storage import atomic_write, backup, encode
+from cli.commands.diff import add_sync_options, print_summary, save_preview
+from core.diff import scan_changes
+from core.paths import CATALOG, repo_path
+from core.schema import NEW_KEYS
+from core.storage import atomic_write, backup, encode
 
 
 def register_subcommand(subparsers: argparse._SubParsersAction) -> None:
     parser = subparsers.add_parser("sync-outfits", aliases=["sync"], help="预览装扮差异，确认后备份并写入")
     parser.add_argument("--game-dir", "-g", type=Path, required=True, help="游戏目录")
     parser.add_argument("--json", "-j", type=Path,
-                        default=repo_path("assets", "cosmetic", "json", "cosmetic_data.json"))
+                        default=CATALOG)
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--confirm", action="store_true", help="确认备份并写入正式库")
     mode.add_argument("--preview-only", action="store_true", help="导出独立候选 JSON")

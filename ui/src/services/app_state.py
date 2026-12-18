@@ -7,7 +7,7 @@ from time import perf_counter
 from PyQt6.QtCore import QThread, QTimer
 from PyQt6.QtWidgets import QMessageBox, QPushButton, QAbstractItemView
 
-from cosmetic_core.storage import atomic_write, backup, encode
+from core.storage import atomic_write, backup, encode
 from config.app_settings import CACHE_IMAGE_DIR
 from models.cosmetic_model import OutfitRow
 from services.analysis_runner import AnalyzeWorker

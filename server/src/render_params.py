@@ -2,6 +2,9 @@
 from __future__ import annotations
 
 from starlette.datastructures import QueryParams
+from fastapi import HTTPException
+
+from core.lookup import normalize_id
 
 from .app_config import ITEM_LABELS, ITEM_NAMES, cfg
 from .render_schema import CosmeticSpec, LineSpec, LogoSpec, Rect, RenderParams, SelectedSpec, TextSpec
@@ -84,7 +87,13 @@ def _cosmetics(query: QueryParams, ratio: float = 1.0) -> dict[str, CosmeticSpec
     """🧢 解析所有装扮图片和装扮文字参数。"""
     result: dict[str, CosmeticSpec] = {}
     for item in ITEM_NAMES:
-        name = _raw(query, f"{item}_name", None)
+        # 旧客户端仍可传 *_name，新客户端只传完整 ID，二者同时出现时 ID 优先。
+        if f"{item}_id" in query:
+            name = normalize_id(query[f"{item}_id"])
+            if name is None:
+                raise HTTPException(422, f"{item}_id 必须为完整的 32 位数字 ID")
+        else:
+            name = _raw(query, f"{item}_name", None)
         has_any = name is not None or any(key.startswith(f"{item}_") or key.startswith(f"{item}-txt_") for key in query.keys())
         if not has_any:
             continue

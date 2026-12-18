@@ -3,7 +3,8 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from cosmetic_core.schema import compact_name, source_rule
+from core.schema import compact_name
+from core.sources import source_rule
 from models.cosmetic_model import OutfitRow
 from services.asset_signatures import IconSignature, binary_mask_error, grayscale_mask_error
 from services.client_asset_index import (

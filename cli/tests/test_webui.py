@@ -12,9 +12,9 @@ import httpx
 from PIL import Image
 
 from cli.review.app import create_app
-from cosmetic_core.client import fnv1a_32
-from cosmetic_core.schema import build_record
-from cosmetic_core.storage import encode
+from core.client import fnv1a_32
+from core.schema import build_record
+from core.storage import encode
 
 
 class ReviewTests(unittest.IsolatedAsyncioTestCase):
@@ -24,7 +24,7 @@ class ReviewTests(unittest.IsolatedAsyncioTestCase):
         root = Path(directory.name)
         assets = root / "cosmetic"
         self.fonts = root / "fonts"
-        self.catalog = assets / "json" / "cosmetic_data.json"
+        self.catalog = assets / "json" / "cosmetic.json"
         self.catalog.parent.mkdir(parents=True)
         self.draft = root / "tmp" / "suggestions.json"
         self.rows = {"body": [build_record({"id": 1}, "season", "音韵季", "棉裤")],
@@ -57,7 +57,7 @@ class ReviewTests(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(Image.open(io.BytesIO(icon.content)).size, (192, 96))
         for path in ("/", "/review.js", "/review.css"):
             self.assertEqual((await self.client.get(path)).status_code, 200)
-        for path in ("/api/icon/neck/1", "/openapi.json", "/docs", "/assets/cosmetic/json/cosmetic_data.json"):
+        for path in ("/api/icon/neck/1", "/openapi.json", "/docs", "/assets/cosmetic/json/cosmetic.json"):
             self.assertEqual((await self.client.get(path)).status_code, 404)
         self.assertFalse(self.draft.exists())
 

@@ -6,7 +6,7 @@ from time import perf_counter
 from PyQt6.QtCore import QObject, QThread, QTimer, Qt, pyqtSignal
 from PyQt6.QtWidgets import QComboBox, QStyledItemDelegate, QAbstractItemView, QHeaderView, QTableWidget, QTableWidgetItem
 
-from cosmetic_core.schema import SOURCE_TYPES
+from core.sources import SOURCE_TYPES
 from models.table_columns import COLUMNS, COLUMN_LABELS, READONLY_COLUMNS
 from models.cosmetic_model import DEFAULT_CN_NAME, OutfitRow
 from services.table_details import TableDetailsMixin

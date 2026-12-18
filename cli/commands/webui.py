@@ -8,8 +8,8 @@ import threading
 import webbrowser
 from pathlib import Path
 
-from cli.providers import create_asset_provider
-from cli.utils import repo_path
+from core.providers import create_asset_provider
+from core.paths import repo_path
 
 
 def register_subcommand(subparsers: argparse._SubParsersAction) -> None:

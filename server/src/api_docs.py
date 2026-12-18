@@ -100,7 +100,8 @@ def param_docs() -> dict[str, dict[str, dict[str, str]]]:
     item_docs: dict[str, dict[str, str]] = {}
     for item in ITEM_NAMES:
         label = ITEM_LABELS.get(item, item)
-        item_docs[f"{item}_name"] = {"default": "无", "range": "ID 或文字名", "desc": f"{label}图片名称；可传装扮 ID、中文名、紧凑标识或 internal_name"}
+        item_docs[f"{item}_id"] = {"default": "无", "range": "32 位整数", "desc": f"{label}完整装扮 ID，精确匹配，优先于旧版 _name"}
+        item_docs[f"{item}_name"] = {"default": "无", "range": "ID 或文字名", "desc": f"{label}旧版兼容参数，建议改传完整数字 ID"}
         item_docs[f"{item}_x"] = {"default": "自动", "range": "数字", "desc": f"{label}中心 X 坐标"}
         item_docs[f"{item}_y"] = {"default": "自动", "range": "数字", "desc": f"{label}中心 Y 坐标"}
         item_docs[f"{item}_w"] = {"default": "150", "range": "1-500", "desc": f"{label}图片宽度"}

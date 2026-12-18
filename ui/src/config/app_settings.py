@@ -5,7 +5,8 @@ from dataclasses import dataclass
 from pathlib import Path
 import tomllib
 
-from cosmetic_core import __version__
+from core import __version__
+from core.paths import CATALOG
 
 
 UI_DIR = Path(__file__).resolve().parents[2]
@@ -26,7 +27,7 @@ APP_VERSION = __version__
 class AppConfig:
     sky_dir: str = ""
     blender_path: str = ""
-    cosmetic_json: str = str(REPO_ROOT / "assets" / "cosmetic" / "json" / "cosmetic_data.json")
+    cosmetic_json: str = str(CATALOG)
     preview_json: str = str(UI_DIR / "output" / "cosmetic_data.preview.json")
     cosmetic_image_dir: str = str(REPO_ROOT / "assets" / "cosmetic" / "image")
     preview_image_dir: str = str(UI_DIR / "output" / "images")
@@ -60,10 +61,13 @@ def load_config() -> AppConfig:
     cache = raw.get("cache", {}) if isinstance(raw, dict) else {}
     mesh_preview = raw.get("3d_mesh_preview", {}) if isinstance(raw, dict) else {}
     log = raw.get("log", {}) if isinstance(raw, dict) else {}
+    catalog = Path(paths.get("cosmetic_json") or CATALOG)
+    if catalog.resolve() == CATALOG.with_name("cosmetic_data.json").resolve():
+        catalog = CATALOG
     return AppConfig(
         sky_dir=str(paths.get("sky_dir", "")),
         blender_path=str(paths.get("blender_path", "")),
-        cosmetic_json=str(paths.get("cosmetic_json", AppConfig().cosmetic_json)),
+        cosmetic_json=str(catalog),
         preview_json=str(paths.get("preview_json", AppConfig().preview_json)),
         cosmetic_image_dir=str(paths.get("cosmetic_image_dir", AppConfig().cosmetic_image_dir)),
         preview_image_dir=str(paths.get("preview_image_dir", AppConfig().preview_image_dir)),

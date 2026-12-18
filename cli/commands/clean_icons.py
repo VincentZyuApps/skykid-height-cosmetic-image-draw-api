@@ -7,8 +7,9 @@ import argparse
 import json
 from pathlib import Path
 
-from cli.commands.diff import OUTFIT_TYPES
-from cli.utils import repo_path
+from core.schema import SLOTS as OUTFIT_TYPES
+from core.icons import group_images
+from core.paths import CATALOG, COSMETIC_DIR
 
 
 def register_subcommand(subparsers: argparse._SubParsersAction) -> None:
@@ -16,14 +17,14 @@ def register_subcommand(subparsers: argparse._SubParsersAction) -> None:
     parser.add_argument(
         "--image-dir",
         type=Path,
-        default=repo_path("assets", "cosmetic", "image"),
+        default=COSMETIC_DIR / "image",
         help="图标目录路径（默认为仓库根的 assets/cosmetic/image）",
     )
     parser.add_argument(
         "--json",
         type=Path,
-        default=repo_path("assets", "cosmetic", "json", "cosmetic_data.json"),
-        help="生产 JSON 路径（默认为仓库根的 assets/cosmetic/json/cosmetic_data.json）",
+        default=CATALOG,
+        help="生产 JSON 路径（默认为仓库根的 assets/cosmetic/json/cosmetic.json）",
     )
     parser.add_argument(
         "--dry-run",
@@ -50,7 +51,10 @@ def handle_clean_icons(args: argparse.Namespace) -> int:
                 if item.get("id") is not None:
                     id_map[(slot, str(item["id"]))] = item
 
-    all_daibiao = list(image_dir.rglob("*【待标】*"))
+    groups = group_images(image_dir)
+    all_daibiao = [p for paths in groups.values() for p in paths if "【待标】" in p.name]
+    variants = {key for key, paths in groups.items()
+                if len(paths) > 1 and len({file.read_bytes() for file in paths}) > 1}
     print(f"=== 图标库健康检查与清理 ===")
     print(f"扫描到带【待标】标记的图片文件数: {len(all_daibiao)}")
 
@@ -65,12 +69,18 @@ def handle_clean_icons(args: argparse.Namespace) -> int:
         item_id = parts[0]
         folder = path.parent
 
-        siblings = [s for s in folder.glob(f"{item_id}_*") if "【待标】" not in s.name and s.is_file()]
-        if siblings:
+        siblings = groups[slot, int(item_id)]
+        formal = [other for other in siblings if "【待标】" not in other.name]
+        if len(siblings) > 1:
+            # 多图不能仅凭名字或 ID 去重，保留内容不同的候选。
+            if not formal or (slot, int(item_id)) in variants:
+                print(f"  [保留多图] {slot}/{filename}")
+                kept += 1
+                continue
             if not args.dry_run:
                 path.unlink()
             deleted += 1
-            print(f"  [删除冗余副本] {slot}/{filename} (已有正式文件: {siblings[0].name})")
+            print(f"  [删除冗余副本] {slot}/{filename} (已有正式文件: {formal[0].name})")
             continue
 
         json_entry = id_map.get((slot, item_id))
@@ -78,7 +88,10 @@ def handle_clean_icons(args: argparse.Namespace) -> int:
             name_cn = json_entry.get("name_cn", "").strip()
             internal_name = json_entry.get("name_en_camel") or json_entry.get("name_en") or json_entry.get("internal_name", "").replace("_", "") or ""
             if name_cn and name_cn != "【待标】":
-                new_filename = f"{item_id}_{name_cn}_{internal_name}.png"
+                new_filename = f"{item_id}_{name_cn}_{internal_name}{path.suffix}"
+                if any(c in new_filename for c in '/\\:*?"<>|') or (folder / new_filename).exists():
+                    kept += 1
+                    continue
                 if not args.dry_run:
                     path.rename(folder / new_filename)
                 renamed += 1
@@ -90,5 +103,5 @@ def handle_clean_icons(args: argparse.Namespace) -> int:
     print("\n=== 执行完毕 ===")
     print(f"  • 删除冗余【待标】副本: {deleted}")
     print(f"  • 对齐重命名为正名: {renamed}")
-    print(f"  • 真正尚未定名保留数: {kept}")
+    print(f"  • 保留数: {kept}")
     return 0

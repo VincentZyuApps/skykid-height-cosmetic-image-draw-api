@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import shutil
 from pathlib import Path
+from core.icons import choose_image
 from time import perf_counter
 from typing import Callable
 
@@ -109,7 +110,7 @@ def find_existing_destination_image(destination_base: Path, row: OutfitRow) -> P
     if not folder.exists():
         return None
     matches = sorted(folder.glob(f"{row.id}_*.png"), key=lambda item: item.name.lower())
-    return matches[0] if matches else None
+    return choose_image(matches, row.name_cn)
 
 
 def remove_stale_preview_images(destination_base: Path, row: OutfitRow, target: Path) -> int:
@@ -132,7 +133,7 @@ def find_row_image_in_bases(row: OutfitRow, base_paths: list[Path]) -> Path | No
             continue
         matches = sorted(folder.glob(f"{row.id}_*.png"), key=lambda item: item.name.lower())
         if matches:
-            return matches[0]
+            return choose_image(matches, row.name_cn)
     return None
 
 

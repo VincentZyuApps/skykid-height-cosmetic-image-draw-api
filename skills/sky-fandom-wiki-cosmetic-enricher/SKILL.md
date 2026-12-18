@@ -22,7 +22,7 @@ description: 爬取光遇 Fandom Wiki 资讯与攻略，提取先祖背景、物
 
 当遇到以下场景时，主动唤醒并运用此 Skill：
 1. 客户端更新后，在 `OutfitDefs.json` 发现全新的装扮条目，但 `Localizable.strings` 本地化文件中未找到直接对应；
-2. 用户或开发流程需要完善 `assets/cosmetic/json/cosmetic_data.json` 中标记为 `【待标】` 的装扮名称；
+2. 用户或开发流程需要完善 `assets/cosmetic/json/cosmetic.json` 中标记为 `【待标】` 的装扮名称；
 3. 需要查证某件装扮的英文原名、所属先祖兑换树节点或国际服礼包定价。
 
 ---

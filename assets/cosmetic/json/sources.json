@@ -1,0 +1,599 @@
+{
+  "camping": {
+    "type": "event",
+    "display_cn": "露营日",
+    "keywords_cn": [
+      "露营日"
+    ],
+    "keys": [
+      "_camping_26",
+      "camping_26"
+    ]
+  },
+  "moonlight": {
+    "type": "event",
+    "display_cn": "月光中秋节",
+    "keywords_cn": [
+      "月光中秋节",
+      "月光节",
+      "月光"
+    ],
+    "keys": [
+      "_moonlight_26",
+      "moonlight_24",
+      "moonlight_25",
+      "moonlight_26"
+    ]
+  },
+  "style": {
+    "type": "event",
+    "display_cn": "时尚节",
+    "keywords_cn": [
+      "时尚节"
+    ],
+    "keys": [
+      "_style_26",
+      "style_23",
+      "style_24"
+    ]
+  },
+  "anniv": {
+    "type": "event",
+    "display_cn": "周年庆",
+    "keywords_cn": [
+      "周年庆",
+      "一周年",
+      "二周年",
+      "周年庆典",
+      "周年",
+      "周年纪念",
+      "光遇周年庆",
+      "六周年"
+    ],
+    "keys": [
+      "anniv_20",
+      "anniv_21",
+      "anniv_22",
+      "anniv_23",
+      "anniv_24",
+      "anniv_25",
+      "anniv_26"
+    ]
+  },
+  "bloom": {
+    "type": "event",
+    "display_cn": "花憩节",
+    "keywords_cn": [
+      "花憩节"
+    ],
+    "keys": [
+      "bloom_21",
+      "bloom_22",
+      "bloom_23",
+      "bloom_24",
+      "bloom_25",
+      "bloom_26"
+    ]
+  },
+  "color": {
+    "type": "event",
+    "display_cn": "彩虹日",
+    "keywords_cn": [
+      "彩虹日",
+      "彩虹"
+    ],
+    "keys": [
+      "color_21",
+      "color_22",
+      "color_23",
+      "color_24",
+      "color_25",
+      "color_26",
+      "rainbow_23"
+    ]
+  },
+  "feast": {
+    "type": "event",
+    "display_cn": "宴会节",
+    "keywords_cn": [
+      "宴会节",
+      "圣诞",
+      "宴会",
+      "盛宴节"
+    ],
+    "keys": [
+      "feast_19",
+      "feast_20",
+      "feast_21",
+      "feast_22",
+      "feast_23",
+      "feast_24",
+      "feast_25",
+      "feast_26"
+    ]
+  },
+  "fortune": {
+    "type": "event",
+    "display_cn": "春节",
+    "keywords_cn": [
+      "春节",
+      "新春",
+      "春之日",
+      "财富日"
+    ],
+    "keys": [
+      "fortune_21",
+      "fortune_22",
+      "fortune_23",
+      "fortune_24",
+      "fortune_25",
+      "fortune_26"
+    ]
+  },
+  "gamescom": {
+    "type": "event",
+    "display_cn": "Gamescom",
+    "keywords_cn": [
+      "Gamescom"
+    ],
+    "keys": [
+      "gamescom_23"
+    ]
+  },
+  "sanrio": {
+    "type": "event",
+    "display_cn": "三丽鸥大耳狗",
+    "keywords_cn": [
+      "三丽鸥大耳狗",
+      "大耳狗"
+    ],
+    "keys": [
+      "ivory_26",
+      "sanrio_24"
+    ]
+  },
+  "love": {
+    "type": "event",
+    "display_cn": "爱之日",
+    "keywords_cn": [
+      "爱之日"
+    ],
+    "keys": [
+      "love_21",
+      "love_22",
+      "love_23",
+      "love_24",
+      "love_25"
+    ]
+  },
+  "minecraft": {
+    "type": "event",
+    "display_cn": "我的世界",
+    "keywords_cn": [
+      "我的世界"
+    ],
+    "keys": [
+      "minecraft"
+    ]
+  },
+  "mischief": {
+    "type": "event",
+    "display_cn": "万圣节恶作剧日",
+    "keywords_cn": [
+      "万圣节恶作剧日",
+      "万圣节",
+      "恶作剧日"
+    ],
+    "keys": [
+      "mischief_",
+      "mischief_19",
+      "mischief_20",
+      "mischief_21",
+      "mischief_22",
+      "mischief_23",
+      "mischief_24",
+      "mischief_25",
+      "mischief_26"
+    ]
+  },
+  "music": {
+    "type": "event",
+    "display_cn": "音乐会",
+    "keywords_cn": [
+      "音乐会"
+    ],
+    "keys": [
+      "music_23",
+      "music_24"
+    ]
+  },
+  "nature": {
+    "type": "event",
+    "display_cn": "自然日",
+    "keywords_cn": [
+      "自然日"
+    ],
+    "keys": [
+      "nature_20",
+      "nature_21",
+      "nature_22",
+      "nature_23",
+      "nature_24",
+      "nature_25",
+      "nature_26"
+    ]
+  },
+  "personality": {
+    "type": "event",
+    "display_cn": "MBTI",
+    "keywords_cn": [
+      "MBTI"
+    ],
+    "keys": [
+      "personality_26"
+    ]
+  },
+  "ribbon": {
+    "type": "event",
+    "display_cn": "绊爱",
+    "keywords_cn": [
+      "绊爱",
+      "中国绊爱"
+    ],
+    "keys": [
+      "ribbon_25"
+    ]
+  },
+  "season_02": {
+    "type": "season",
+    "display_cn": "感谢季",
+    "keywords_cn": [
+      "感谢季"
+    ],
+    "keys": [
+      "season_02"
+    ]
+  },
+  "season_03": {
+    "type": "season",
+    "display_cn": "追光季",
+    "keywords_cn": [
+      "追光季"
+    ],
+    "keys": [
+      "season_03"
+    ]
+  },
+  "season_04": {
+    "type": "season",
+    "display_cn": "归属季",
+    "keywords_cn": [
+      "归属季"
+    ],
+    "keys": [
+      "season_04"
+    ]
+  },
+  "season_05": {
+    "type": "season",
+    "display_cn": "音韵季",
+    "keywords_cn": [
+      "音韵季"
+    ],
+    "keys": [
+      "season_05"
+    ]
+  },
+  "season_06": {
+    "type": "season",
+    "display_cn": "魔法季",
+    "keywords_cn": [
+      "魔法季"
+    ],
+    "keys": [
+      "season_06"
+    ]
+  },
+  "season_07": {
+    "type": "season",
+    "display_cn": "圣岛季",
+    "keywords_cn": [
+      "圣岛季"
+    ],
+    "keys": [
+      "season_07"
+    ]
+  },
+  "season_08": {
+    "type": "season",
+    "display_cn": "预言季",
+    "keywords_cn": [
+      "预言季"
+    ],
+    "keys": [
+      "season_08"
+    ]
+  },
+  "season_09": {
+    "type": "season",
+    "display_cn": "梦想季",
+    "keywords_cn": [
+      "梦想季"
+    ],
+    "keys": [
+      "season_09"
+    ]
+  },
+  "season_10": {
+    "type": "season",
+    "display_cn": "集结季",
+    "keywords_cn": [
+      "集结季"
+    ],
+    "keys": [
+      "season_10"
+    ]
+  },
+  "season_11": {
+    "type": "season",
+    "display_cn": "小王子季",
+    "keywords_cn": [
+      "小王子季"
+    ],
+    "keys": [
+      "season_11"
+    ]
+  },
+  "season_12": {
+    "type": "season",
+    "display_cn": "风行季",
+    "keywords_cn": [
+      "风行季"
+    ],
+    "keys": [
+      "season_12"
+    ]
+  },
+  "season_13": {
+    "type": "season",
+    "display_cn": "潜海季",
+    "keywords_cn": [
+      "潜海季"
+    ],
+    "keys": [
+      "season_13"
+    ]
+  },
+  "season_14": {
+    "type": "season",
+    "display_cn": "表演季",
+    "keywords_cn": [
+      "表演季"
+    ],
+    "keys": [
+      "season_14"
+    ]
+  },
+  "season_15": {
+    "type": "season",
+    "display_cn": "破晓季",
+    "keywords_cn": [
+      "破晓季"
+    ],
+    "keys": [
+      "season_15"
+    ]
+  },
+  "season_16": {
+    "type": "season",
+    "display_cn": "欧若拉季",
+    "keywords_cn": [
+      "欧若拉季",
+      "欧若拉"
+    ],
+    "keys": [
+      "season_16"
+    ]
+  },
+  "season_17": {
+    "type": "season",
+    "display_cn": "追忆季",
+    "keywords_cn": [
+      "追忆季"
+    ],
+    "keys": [
+      "season_17"
+    ]
+  },
+  "season_18": {
+    "type": "season",
+    "display_cn": "夜行季",
+    "keywords_cn": [
+      "夜行季"
+    ],
+    "keys": [
+      "season_18"
+    ]
+  },
+  "season_19": {
+    "type": "season",
+    "display_cn": "拾光季",
+    "keywords_cn": [
+      "拾光季"
+    ],
+    "keys": [
+      "season_19"
+    ]
+  },
+  "season_20": {
+    "type": "season",
+    "display_cn": "归巢季",
+    "keywords_cn": [
+      "归巢季"
+    ],
+    "keys": [
+      "season_20"
+    ]
+  },
+  "season_21": {
+    "type": "season",
+    "display_cn": "九色鹿季",
+    "keywords_cn": [
+      "九色鹿季"
+    ],
+    "keys": [
+      "season_21"
+    ]
+  },
+  "season_22": {
+    "type": "season",
+    "display_cn": "筑巢季",
+    "keywords_cn": [
+      "筑巢季"
+    ],
+    "keys": [
+      "season_22"
+    ]
+  },
+  "season_23": {
+    "type": "season",
+    "display_cn": "二重奏季",
+    "keywords_cn": [
+      "二重奏季"
+    ],
+    "keys": [
+      "season_23"
+    ]
+  },
+  "season_24": {
+    "type": "season",
+    "display_cn": "姆明季",
+    "keywords_cn": [
+      "姆明季",
+      "姆明"
+    ],
+    "keys": [
+      "season_24"
+    ]
+  },
+  "season_25": {
+    "type": "season",
+    "display_cn": "彩染季",
+    "keywords_cn": [
+      "彩染季"
+    ],
+    "keys": [
+      "season_25"
+    ]
+  },
+  "season_26": {
+    "type": "season",
+    "display_cn": "青鸟季",
+    "keywords_cn": [
+      "青鸟季"
+    ],
+    "keys": [
+      "season_26"
+    ]
+  },
+  "season_27": {
+    "type": "season",
+    "display_cn": "双星季",
+    "keywords_cn": [
+      "双星季"
+    ],
+    "keys": [
+      "season_27"
+    ]
+  },
+  "season_28": {
+    "type": "season",
+    "display_cn": "迁徙季",
+    "keywords_cn": [
+      "迁徙季"
+    ],
+    "keys": [
+      "season_28"
+    ]
+  },
+  "season_29": {
+    "type": "season",
+    "display_cn": "织光季",
+    "keywords_cn": [
+      "织光季"
+    ],
+    "keys": [
+      "season_29"
+    ]
+  },
+  "season_30": {
+    "type": "season",
+    "display_cn": "狂欢季",
+    "keywords_cn": [
+      "狂欢季"
+    ],
+    "keys": [
+      "season_30"
+    ]
+  },
+  "season_31": {
+    "type": "season",
+    "display_cn": "梵高季",
+    "keywords_cn": [
+      "梵高季"
+    ],
+    "keys": [
+      "season_31"
+    ]
+  },
+  "season_32": {
+    "type": "season",
+    "display_cn": "珍珠季",
+    "keywords_cn": [
+      "珍珠季"
+    ],
+    "keys": [
+      "season_32"
+    ]
+  },
+  "sunlight": {
+    "type": "event",
+    "display_cn": "夏之日",
+    "keywords_cn": [
+      "夏之日",
+      "夏日"
+    ],
+    "keys": [
+      "summer_20",
+      "summer_21",
+      "sunlight_22",
+      "sunlight_23",
+      "sunlight_24",
+      "sunlight_25",
+      "sunlight_26"
+    ]
+  },
+  "tot": {
+    "type": "event",
+    "display_cn": "运动会",
+    "keywords_cn": [
+      "运动会"
+    ],
+    "keys": [
+      "tot_24",
+      "tot_25"
+    ]
+  },
+  "treasure": {
+    "type": "event",
+    "display_cn": "寻宝节",
+    "keywords_cn": [
+      "寻宝节",
+      "寻宝日"
+    ],
+    "keys": [
+      "treasure_25",
+      "treasure_26"
+    ]
+  }
+}

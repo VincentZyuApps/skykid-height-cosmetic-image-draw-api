@@ -79,7 +79,7 @@ def workflow_sections() -> list[tuple[str, list[str]]]:
         (
             "🌌 工具定位",
             [
-                "🪽 扫描 Steam 版《光·遇》客户端资源，对比正式 cosmetic_data.json，辅助整理装扮名称、Icon 和 3D mesh。",
+                "🪽 扫描 Steam 版《光·遇》客户端资源，对比正式 cosmetic.json，辅助整理装扮名称、Icon 和 3D mesh。",
                 "🧾 当前 GUI 是整理工作台，不是最终展示服务；正式 JSON 和正式 Icon 仍然是对外输出的核心资产。",
                 "🧪 预览 JSON 和 ui/cache 目录用于试错，适合在写入正式文件前反复检查。",
             ],

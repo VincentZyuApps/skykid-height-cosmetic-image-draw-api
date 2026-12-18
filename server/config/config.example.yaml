@@ -75,3 +75,7 @@ style:
   # 🧢 装扮图标和装扮文字标签
   item_size: 150
   item_label_size: 24
+
+# 自建网页可添加额外来源，例如 ["https://sky.example.com"]，只填协议、域名和端口。
+cors:
+  extra_origins: []

@@ -5,17 +5,19 @@ from copy import deepcopy
 from pathlib import Path
 from typing import Any
 
+from core.paths import CATALOG, COSMETIC_DIR, REPO_ROOT
+from core.schema import SLOTS
+
 try:
     import yaml
 except ImportError:  # pragma: no cover
     yaml = None
 
 
-ROOT_DIR = Path(__file__).resolve().parents[2]
+ROOT_DIR = REPO_ROOT
 SERVER_DIR = ROOT_DIR / "server"
 ASSETS_DIR = ROOT_DIR / "assets"
 BACKGROUND_DIR = ASSETS_DIR / "background"
-COSMETIC_DIR = ASSETS_DIR / "cosmetic"
 COSMETIC_IMAGE_DIR = COSMETIC_DIR / "image"
 LOGO_DIR = ASSETS_DIR / "logo"
 SELECTED_DIR = LOGO_DIR / "selected"
@@ -23,13 +25,13 @@ COSMETIC_JSON_DIR = ASSETS_DIR / "cosmetic" / "json"
 TEMPLATES_DIR = SERVER_DIR / "templates"
 STATIC_DIR = SERVER_DIR / "static"
 FONT_DIR = ASSETS_DIR / "fonts"
-COSMETIC_DATA_FILE = COSMETIC_JSON_DIR / "cosmetic_data.json"
+COSMETIC_DATA_FILE = CATALOG
 NO_IMAGE_FILE = COSMETIC_DIR / "no.png"
 CONFIG_FILE = SERVER_DIR / "config" / "config.yaml"
 
 IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png", ".gif", ".bmp", ".webp"}
 
-ITEM_NAMES = ["body", "face", "feet", "hair", "hat", "horn", "mask", "neck", "prop", "wing"]
+ITEM_NAMES = list(SLOTS)
 ITEM_LABELS = {
     "body": "身体",
     "face": "面部",

@@ -39,7 +39,7 @@
 - `/static/...`（仅 `server/static` 下的 JS/CSS 等前端静态文件）；
 - `/assets/cosmetic/json/cosmetic_data.json`（仅此单个 JSON 文件，通过 FastAPI 文档中注册的只读接口返回，并设置缓存头）。
 
-`cosmetic_data.json` 只允许通过单文件接口读取，不能因此放开整个 `assets/cosmetic/json/` 目录挂载。
+公开地址沿用 `cosmetic_data.json`，磁盘文件为 `assets/cosmetic/json/cosmetic.json`。只允许通过单文件接口读取，不能因此放开整个 `assets/cosmetic/json/` 目录挂载。
 
 ## 文档和前端规则
 
@@ -90,13 +90,13 @@
 
 ## 装扮映射更新规则 (CLI 与 Agent 协作安全规范)
 
-当使用 `cli/` 工具（如 `uv run python -m cli sync`）扫描客户端并尝试更新生产装扮映射 `assets/cosmetic/json/cosmetic_data.json` 时，必须遵守以下保险设计：
+当使用 `cli/` 工具（如 `uv run python -m cli sync-outfits`）扫描客户端并尝试更新生产装扮映射 `assets/cosmetic/json/cosmetic.json` 时，必须遵守以下保险设计：
 
 1. **默认只读与预览 Diff**：
    - 默认模式或使用 `--preview-only` 时，工具仅输出变更统计和 Diff 抽样（或生成到 `ui/output/cosmetic_data.preview.json`），绝不能擅自修改生产文件。
 2. **严禁 Agent 自行静默写入生产**：
    - 生产文件涉及服务端绘图与游戏 ID 映射，写入属于高危操作。
    - **Agent 在执行带 `--confirm` 的真实写入前，必须向用户汇报 diff 预览结果，明确询问并等待获得用户明确同意后方可执行！**
-   - 严禁在未经用户许可的情况下，直接使用 `--confirm` 静默篡改 `assets/cosmetic/json/cosmetic_data.json`。
+   - 严禁在未经用户许可的情况下，直接使用 `--confirm` 静默篡改 `assets/cosmetic/json/cosmetic.json`。
 3. **强制自动备份机制**：
    - 获得授权后执行写入时，工具必须自动将原生产文件完整备份到 `assets/cosmetic/json/archive/cosmetic_data.bak.<时间戳>.json`，保证任何误操作可无损回滚。

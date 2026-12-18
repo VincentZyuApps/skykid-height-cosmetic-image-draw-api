@@ -15,7 +15,7 @@ DEFAULT_BASE_URL = "http://127.0.0.1:60704"
 OUTPUT_DIR = Path(__file__).resolve().parent / "output"
 BACKGROUND_DIR = Path(__file__).resolve().parents[2] / "assets" / "background"
 
-# 预设对应 README 的四张效果预览图，保留部分旧中文名作为兼容性用例。
+# 预设对应 README 的四张效果预览图，三个国服预设按真实离线二维码提取 ID。
 # 每个预设都在 query 里钉死 bg，四张分属蓝绿/深蓝/暗红/暖金四种色调，保证 --test all 可复现。
 PRESETS: dict[str, dict] = {
     "0": {
@@ -33,16 +33,16 @@ PRESETS: dict[str, dict] = {
             "maxHeight_txt": "0.1111111100",
         },
         "cosmetics": {
-            "body": "测试裤子",
-            "face": "测试脸饰",
-            "feet": "测试鞋子",
-            "hair": "测试发型",
-            "hat": "测试头饰",
-            "horn": "测试角饰",
-            "mask": "测试面具",
-            "neck": "测试项链",
-            "prop": "测试背饰",
-            "wing": "测试斗篷",
+            "body": "3114889986",
+            "hair": "2737207737",
+            "mask": "2954671753",
+            "wing": "803430286",
+            "neck": "3800884691",
+            "feet": "1532093990",
+            "hat": "1536064283",
+            "face": "3599986885",
+            "prop": "992885953",
+            "horn": "3307772112",
         },
     },
     "1": {
@@ -60,16 +60,16 @@ PRESETS: dict[str, dict] = {
             "maxHeight_txt": "1.5253000000",
         },
         "cosmetics": {
-            "body": "紧身棉裤",
-            "face": "未穿戴",
-            "feet": "未穿戴",
-            "hair": "樱花发型",
+            "body": "3114889986",
+            "face": "3599986885",
+            "feet": "1532093990",
+            "hair": "2737207737",
             "hat": "1536064283",
-            "horn": "魔法季耳坠",
-            "mask": "矮人面具",
-            "neck": "音韵季项链",
-            "prop": "钢琴",
-            "wing": "羽翼斗篷",
+            "horn": "3307772112",
+            "mask": "2954671753",
+            "neck": "3800884691",
+            "prop": "992885953",
+            "wing": "803430286",
         },
     },
     "2": {
@@ -88,16 +88,16 @@ PRESETS: dict[str, dict] = {
             "maxHeight_txt": "1.6000200000",
         },
         "cosmetics": {
-            "body": "过膝长袍",
-            "face": "未穿戴",
-            "feet": "未穿戴",
-            "hair": "猫耳头套",
-            "hat": "周年庆黑帽子",
-            "horn": "月光中秋节玉兔绒毛耳坠",
-            "mask": "矮人面具",
-            "neck": "彩染季项链",
-            "prop": "毛绒玩偶",
-            "wing": "彩虹斗篷",
+            "body": "3359163064",
+            "face": "3599986885",
+            "feet": "1532093990",
+            "hair": "3509269224",
+            "hat": "1499641684",
+            "horn": "852200715",
+            "mask": "2954671753",
+            "neck": "2386007621",
+            "prop": "3127747591",
+            "wing": "3725406473",
         },
     },
     "3": {
@@ -114,16 +114,16 @@ PRESETS: dict[str, dict] = {
             "maxHeight_txt": "1.2352400000",
         },
         "cosmetics": {
-            "body": "连体紧身衣",
-            "face": "未穿戴",
-            "feet": "未穿戴",
-            "hair": "帝企鹅发",
-            "hat": "太阳帽",
-            "horn": "彩虹耳坠",
-            "mask": "村民方块面具",
-            "neck": "圣岛季项链",
-            "prop": "美西螈背饰",
-            "wing": "美西螈斗篷",
+            "body": "1796000040",
+            "face": "3599986885",
+            "feet": "1532093990",
+            "hair": "667804750",
+            "hat": "2656707950",
+            "horn": "4281186011",
+            "mask": "578857470",
+            "neck": "268594609",
+            "prop": "1312009238",
+            "wing": "2789095970",
         },
     },
 }
@@ -255,7 +255,8 @@ def build_query(args: argparse.Namespace, preset: dict | None) -> tuple[dict[str
         name = cosmetics.get(item)
         if not name:
             continue
-        query[f"{item}_name"] = name
+        suffix = "id" if str(name).lstrip("-").isdigit() else "name"
+        query[f"{item}_{suffix}"] = name
         query[f"{item}-txt_name"] = "true" if txt_name else "false"
 
     slug = preset["slug"] if preset else "custom"

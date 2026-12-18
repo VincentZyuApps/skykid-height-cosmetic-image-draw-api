@@ -8,8 +8,10 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
-from cosmetic_core.client import index_outfits
-from cosmetic_core.schema import PENDING, SLOTS, compact_name, suggest_parts, validate_parts
+from core.client import index_outfits
+from core.providers import create_asset_provider
+from core.localization import parse_apple_strings, match_chinese_name
+from core.schema import PENDING, SLOTS, compact_name, suggest_parts, validate_parts
 
 OUTFIT_TYPES = list(SLOTS)
 DEFAULT_CN_NAME = PENDING
@@ -46,10 +48,15 @@ class OutfitRow:
 
 
 def extract_client_rows(sky_dir: Path) -> list[OutfitRow]:
-    resources_dir = sky_dir / "data" / "assets" / "initial" / "Data" / "Resources"
-    npc_defs = read_json_list(resources_dir / "NpcDefs.json")
-    outfit_defs = read_json_list(resources_dir / "OutfitDefs.json")
-    localized = parse_strings(sky_dir / "data" / "Strings" / "zh-Hans.lproj" / "Localizable.strings")
+    provider = create_asset_provider(sky_dir)
+    try:
+        npc_defs = provider.read_json("Data/Resources/NpcDefs.json") or []
+        outfit_defs = provider.read_json("Data/Resources/OutfitDefs.json")
+        if not isinstance(outfit_defs, list):
+            raise ValueError("未找到客户端 OutfitDefs.json")
+        localized = provider.read_strings("Strings/zh-Hans.lproj/Localizable.strings")
+    finally:
+        provider.close()
     # 装扮不一定由 NPC 穿戴。NPC 只补充显示线索，不能决定装扮 ID 和部位。
     npc_names = defaultdict(set)
     for npc in npc_defs:
@@ -57,6 +64,7 @@ def extract_client_rows(sky_dir: Path) -> list[OutfitRow]:
             for name in names or []:
                 if isinstance(name, str) and npc.get("name"):
                     npc_names[name].add(npc["name"])
+    names = localized
     localized = {k: v for k, v in localized.items()
                  if k.startswith(("commerce_item_name_", "outfit_name_", "star_pin_", "consumable_name_"))}
     result = []
@@ -65,9 +73,11 @@ def extract_client_rows(sky_dir: Path) -> list[OutfitRow]:
         icon = item.get("icon") or ""
         mesh = item.get("mesh") or ""
         season = item.get("season") or ""
+        cn = match_chinese_name(name, names) or PENDING
+        kind, prefix, body = suggest_parts(cn, season, name)
         result.append(OutfitRow(
             type=slot, id=str(item_id), name_cn=PENDING, name_en_camel=compact_name(name),
-            source_type=suggest_parts(PENDING, season, name)[0],
+            source_type=kind, name_cn_source=prefix, name_cn_self=body,
             internal_name=name, icon=icon, mesh=mesh, season=season,
             localized_candidates=join_values(find_localized_candidates(name, icon, mesh, localized)),
             npc_names=join_values(npc_names[name]),
@@ -87,27 +97,7 @@ def read_json_list(path: Path) -> list[dict[str, Any]]:
 def parse_strings(path: Path) -> dict[str, str]:
     if not path.exists():
         return {}
-    line_re = re.compile(r'^\s*"(?P<key>(?:\\.|[^"\\])*)"\s*=\s*"(?P<value>(?:\\.|[^"\\])*)"\s*;\s*$')
-    result = {}
-    for line in path.read_text(encoding="utf-8", errors="replace").splitlines():
-        match = line_re.match(line)
-        if not match:
-            continue
-        key = unescape_string(match.group("key"))
-        value = strip_markup(unescape_string(match.group("value")))
-        if key and value:
-            result[key] = value
-    return result
-
-
-def unescape_string(value: str) -> str:
-    return value.replace(r"\\", "\\").replace(r"\"", '"').replace(r"\n", "\n").replace(r"\t", "\t")
-
-
-def strip_markup(value: str) -> str:
-    value = re.sub(r"<[^>]+>", "", value)
-    value = re.sub(r"\{\{\d+\}\}", "", value)
-    return " ".join(value.split())
+    return parse_apple_strings(path.read_text(encoding="utf-8", errors="replace"))
 
 
 def find_localized_candidates(internal_name: str, icon: str, mesh: str, localized: dict[str, str]) -> set[str]:
@@ -139,9 +129,9 @@ def join_values(values: set[str]) -> str:
 
 
 def rows_missing_from_existing(client_rows: list[OutfitRow], existing_rows: list[OutfitRow]) -> list[OutfitRow]:
-    # 与 CLI 一致，已有其他部位使用同一数字 ID 时不自动新增。
-    existing_ids = {row.id for row in existing_rows}
-    return [row for row in client_rows if row.id not in existing_ids]
+    # 先展示每个部位的差异，禁止用另一部位的同号记录掩盖冲突。
+    existing_ids = {(row.type, row.id) for row in existing_rows}
+    return [row for row in client_rows if (row.type, row.id) not in existing_ids]
 
 
 def count_by_type(rows: list[OutfitRow]) -> dict[str, int]:

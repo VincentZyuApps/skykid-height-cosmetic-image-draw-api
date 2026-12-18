@@ -1,6 +1,25 @@
-# 0.3.0-beta.1 装扮映射迁移
+# 装扮映射迁移
 
-> 此文记录历史迁移。0.3.0-beta.3 在 `359925b` 基础上用 [sync-outfits](../../cli/README.md) 的 `--existing-only --apply-sources` 校对了 304 条现有记录。251 条补全元数据，137 条更新显示前缀，20 条跨部位重复项仅继承归属，统计存在重叠。34 条指定名称保持不变。目前有 290 条 `other`。七字段重放仍对应历史版本，不能用其结果覆盖当前正式库。
+## 0.3.0-beta.9
+
+普通部署直接更新代码与资源，并重启服务。正式文件改为 `assets/cosmetic/json/cosmetic.json`，公开 URL 不变。来源分组位于 [sources.json](../../assets/cosmetic/json/sources.json)。这版不再加载旧名和选图例外文件。
+
+本批在 beta.3 的基础上按部位、ID 和内部名交叉核对两个客户端。只纳入双方关键字段一致、可穿戴且已从图集提取出 PNG 的 50 件，中文名暂用「【待标】」。删除 369 组同部位同 ID 中字节相同的 673 份副本，保留 39 组不同图。
+
+在包含 `6418395` 历史的 beta.9 副本中，运行以下命令可复核原有记录、34 个指定名称、50 个新增项及去重后的图标。脚本从已审核的版本提取差异，在内存重放并验证结果。不传 `--output` 时完全只读，传入时仅允许新建输出目录。
+
+```bash
+uv run python scripts/20261218/migrate_beta9.py --output tmp/replay-beta9
+```
+
+输出包含 `cosmetic.json` 和 `diff.json`。自建库有修改时先比较差异，不要直接覆盖。回退需一起恢复代码、JSON 和图片，保留自有配置与草稿后重启。原迁移的字节备份和去重压缩包只保留在执行机器的忽略目录。
+
+## 0.3.0-beta.1 至 beta.3（历史记录）
+
+以下命令和规则均以 [6418395 版本](https://github.com/VincentZyuApps/skykid-height-cosmetic-image-draw-api/tree/6418395/scripts/20261218) 的独立副本为准，[旧脚本](https://github.com/VincentZyuApps/skykid-height-cosmetic-image-draw-api/blob/6418395/scripts/20261218/migrate_cosmetic_030.py) 依赖当时的运行时和图片，仅保留在对应的 Git 历史中。
+
+
+> 此文记录历史迁移。0.3.0-beta.3 在 `359925b` 基础上用 [sync-outfits](../../cli/README.md) 的 `--existing-only --apply-sources` 校对了 304 条现有记录。251 条补全元数据，137 条更新显示前缀，20 条跨部位重复项仅继承归属，统计存在重叠。34 条指定名称按当时的正式库保留，其中柔软爱心抱枕已在 e13398b 增加「爱之日」来源。目前有 290 条 `other`。七字段重放仍对应历史版本，不能用其结果覆盖当前正式库。
 
 仓库已经包含本批迁移结果。正常部署只需更新完整仓库并重启服务，沿用现有配置和启动命令。服务进程缓存名称、选图和缩略图，重启前可能同时看到新 JSON 和旧查询结果。单文件 JSON 的 HTTP 缓存时间为 300 秒。
 
@@ -22,9 +41,9 @@
 
 例如 `body/3114889986` 的原名为「紧身棉裤」，本批前缀为「音韵季」，本体为「紧身棉裤」，整名为「音韵季紧身棉裤」。旧库的 1,325 个非空英文标识全部可重建，另补全 46 个，剩余 253 个为空。新库不写 `name_en`。兼容旧数据的 Python 读取方式为 `row.get("name_en_camel", row.get("name_en", ""))`。
 
-- [来源键表](../../cosmetic_core/sources.json) 按精确键提议来源。[单条决定](./reviewed_changes.json) 用 `部位:ID` 定位，依次保存原名、类别、前缀和本体。单条决定优先于通用规则。
+- [来源键表](https://github.com/VincentZyuApps/skykid-height-cosmetic-image-draw-api/blob/6418395/cosmetic_core/sources.json) 按精确键提议来源。[单条决定](./reviewed_changes.json) 用 `部位:ID` 定位，依次保存原名、类别、前缀和本体。单条决定优先于通用规则。
 - [指定名称](./pinned_names.json) 核验原表指纹对应的 34 条原文、原名与内部名，含 23 件奖杯。相同后缀原样保留。[复核理由](./review_notes.json) 会写入审计报告。
-- [旧查询例外](../../cosmetic_core/legacy_lookup.json) 和[选图偏好](../../cosmetic_core/icon_preferences.json) 保留历史命中。旧钢琴标识 `CharSkyKidPropAP23PlaceablePianoUpright` 仍指向 `2374525542`。奥利奥背包旧名仍指向 `2013620199`，另一件请传 `1196366474`。
+- [旧查询例外](https://github.com/VincentZyuApps/skykid-height-cosmetic-image-draw-api/blob/6418395/cosmetic_core/legacy_lookup.json) 和[选图偏好](https://github.com/VincentZyuApps/skykid-height-cosmetic-image-draw-api/blob/6418395/cosmetic_core/icon_preferences.json) 保留历史命中。旧钢琴标识 `CharSkyKidPropAP23PlaceablePianoUpright` 仍指向 `2374525542`。奥利奥背包旧名仍指向 `2013620199`，另一件请传 `1196366474`。
 - 新本体名仅在部位内唯一且无冲突时参与查找。11 组同名奖杯有相同的图片字节和文字分段，允许按整名绘制，不据此选择某个 ID。对同名不同图的款式请传 ID。
 
 ## 在独立副本上重放

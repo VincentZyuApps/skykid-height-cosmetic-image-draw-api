@@ -5,7 +5,7 @@ cli/commands/scan.py
 from __future__ import annotations
 import argparse
 from pathlib import Path
-from cli.providers import create_asset_provider
+from core.providers import create_asset_provider
 
 
 def register_subcommand(subparsers: argparse._SubParsersAction) -> None:

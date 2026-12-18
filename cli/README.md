@@ -13,9 +13,18 @@ cd cli
 uv run python . --help
 ```
 
-五个命令为 `start-webui`、`scan-assets`、`diff-outfits`、`sync-outfits` 和 `clean-icons`。旧脚本仍可用 `webui`、`scan`、`diff`、`sync` 四个兼容别名。
+六个命令为 `start-webui`、`scan-assets`、`diff-outfits`、`sync-outfits`、`audit-outfits` 和 `clean-icons`。旧脚本仍可用 `webui`、`scan`、`diff`、`sync` 四个兼容别名。
 
 以下示例均在 `cli/` 目录内执行。在仓库根目录可改用等价写法 `uv run python -m cli <subcommand>`。`--json`、图标目录和独立候选文件等默认路径锚定仓库根，不受当前目录影响。
+
+## 只读检查
+
+```bash
+uv run python . audit-outfits
+uv run python . audit-outfits -g "游戏目录" -o ../tmp/audit.json
+```
+
+默认检查正式映射、跨部位重复、缺图、多图和无对应记录的图片。指定客户端后还会列出候选、同部位未匹配与元数据差异。报告只写入新文件，校对台「差量与来源」可直接查看相同的检查结果和来源分组。来源组放在 `assets/cosmetic/json/sources.json`，`type` 表示归属类别，`display_cn` 是统一显示名，`keywords_cn` 收录中文关键词，`keys` 列出精确的客户端原始键。
 
 <a id="webui"></a>
 ### 本机装扮校对台 (`start-webui`)
@@ -60,12 +69,12 @@ uv run python . diff-outfits -g "G:\GGames\FeverApps\sky" -o diff_report.json
 
 ### 3. 安全同步与合并 (`sync-outfits`)
 
-0.3.0-beta.3 的 `diff-outfits` 和 `sync-outfits` 共用候选生成逻辑。补全内部名时保留手工中文名及非空元数据。新增条目保留原始 `season`，生成十字段记录。来源未定使用 `other`，旧十字段记录中的空类别在候选中转为 `other`，报告的 `normalized_sources` 列出对应部位和 ID。使用旧版正式库时请先阅读[一次性迁移说明](../scripts/20261218/README.md)。
+`diff-outfits` 和 `sync-outfits` 共用候选生成逻辑。补全内部名时保留手工中文名及非空元数据。新增条目保留原始 `season`，生成十字段记录。来源未定使用 `other`，旧十字段记录中的空类别在候选中转为 `other`，报告的 `normalized_sources` 列出对应部位和 ID。使用旧版正式库时请先阅读[一次性迁移说明](../scripts/20261218/README.md)。
 
-- 两个命令都支持 `--existing-only` 和 `--apply-sources`。前者排除新增装扮。后者采纳本次补回内部名时生成的显示前缀，统一[已核对的万圣节旧名](../cosmetic_core/reviewed_mischief_names.json)，并给同内部名、同季节且存在已核实原部位的历史重复项补归属。默认仅在恢复内部名时补充能确定的归属类别，保留现有整名。
+- 两个命令都支持 `--existing-only` 和 `--apply-sources`。前者排除新增装扮。后者采纳本次补回内部名时生成的显示前缀，并给同内部名、同季节且存在已核实原部位的历史重复项补归属。默认仅在恢复内部名时补充能确定的归属类别，保留现有整名。
 - 默认只打印差异，无交互写入。加 `--preview-only` 会在仓库 `tmp/sync/` 下生成带时间戳的候选，指定 `-o` 时写到指定新文件。不会覆盖 GUI 草稿。
 - `--confirm` 与预览或指定输出互斥。确认时会重新扫描客户端，扫描前后请保持输入不变。Agent 需先展示差异，获得明确许可后方可写入。
-- 写入前按字节备份到 `assets/cosmetic/json/archive/cosmetic_data.bak.<时间戳>.json`，检查文件是否被其他程序改动，再原子替换。
+- 写入前按字节备份到 `assets/cosmetic/json/archive/cosmetic.bak.<时间戳>.json`，检查文件是否被其他程序改动，再原子替换。
 
 ```bash
 # 只读检查
@@ -85,7 +94,7 @@ uv run python . sync-outfits -g "path/to/Sky" --existing-only --apply-sources --
 
 ### 4. 图标库清理 (`clean-icons`)
 
-清理 `assets/cosmetic/image` 中同 ID 的冗余【待标】图片，并与生产 JSON 对齐命名：
+仅清理 `assets/cosmetic/image` 中同部位同 ID、有正式图且字节全部相同的冗余【待标】图片，并与生产 JSON 对齐命名：
 
 ```bash
 # 演练：只统计待清理项，不删除任何文件
@@ -99,7 +108,7 @@ uv run python . clean-icons
 
 ## 项目架构
 
-- `cli/providers/`:
+- `core/providers/`:
   - `base.py`: 抽象资产读取器
   - `steam.py`: Steam 国际服文件夹资产提供者
   - `netease.py`: 网易国服 `pak/*.pak`（zipfile 句柄透明读取）资产提供者
@@ -107,5 +116,5 @@ uv run python . clean-icons
   - `scan.py`: 资产探索与统计
   - `diff.py`: 差量对比、FNV-1a 计算、中文名推导
   - `sync.py`: 安全合并与自动备份
-- `cosmetic_core/client.py` 提供通用的 FNV-1a 与客户端装扮索引。
-- `cli/utils.py` 提供富文本清洗、Apple Strings 解析和仓库路径定位。
+- `core/client.py` 提供通用的 FNV-1a 与客户端装扮索引。
+- `core/localization.py` 和 `core/paths.py` 提供富文本清洗、Apple Strings 解析和仓库路径定位。

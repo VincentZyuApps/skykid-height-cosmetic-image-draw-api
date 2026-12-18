@@ -7,6 +7,7 @@ const pageSize = 50;
 const tabs = [...document.querySelectorAll("nav button")];
 const filters = ["slot", "kind", "source", "season"];
 const checks = {
+  cross:"跨部位同号", variants:"同号不同图", identical:"重复图", metadata:"客户端字段变化",
   unnamed:"缺失内部名", recoverable:"可从客户端恢复", unresolved:"来源待确认",
   slot:"部位冲突", source:"季节与归属不一致", unmatched:"客户端未匹配"
 };
@@ -434,11 +435,27 @@ async function start() {
   state = await api("catalog");
   $("#version").textContent = state.version;
   $("#file").title = state.draft_path;
+  const {issues, candidates, records: count, unique_ids: ids} = state.audit;
+  $("#inspect").onclick = () => $("#report").showModal();
+  $("#totals").textContent = count + " 条映射 · " + ids + " 个 ID · " +
+    (state.client_count === null ? "使用 -g 指定游戏目录以检查客户端" : candidates.length + " 条新候选");
+  for (const item of candidates) {
+    $("#candidates").append(node("p", [slots[item.slot], item.id, item.internal_name, item.season,
+      item.icon, item.conflict ? "跨部位冲突" : ""].filter(Boolean).join(" · ")));
+  }
+  for (const group of Object.values(state.groups)) {
+    $("#groups").append(node("p", group.display_cn + " · " + kinds[group.type] + " · " +
+      group.keys.join(" / ") + " · 关键词 " + group.keywords_cn.join("、")));
+  }
+  $("#orphans").textContent = issues.orphans.join(" · ") || "无";
   const icons = new Set(state.icons);
   records = Object.entries(state.rows).map(([key,row]) => {
     const slot = key.split(":")[0];
     const match = state.comparisons[key];
     const flags = inspect(slot, row, match);
+    for (const issue of ["cross", "variants", "identical", "metadata"]) {
+      if (issues[issue]?.includes(key)) flags.push(issue);
+    }
     const canonical = match && state.rows[match.fields.type + ":" + row.id];
     const source = classify(row) || (canonical && canonical.source_type === row.source_type &&
       canonical.internal_name === row.internal_name ? classify(canonical) : "");
@@ -457,7 +474,7 @@ async function start() {
   setOptions("slot", Object.entries(slots));
   for (const [value, label] of Object.entries(checks)) {
     const count = records.filter(item => item.flags.includes(value)).length;
-    const unavailable = state.client_count === null && ["slot","recoverable","unmatched"].includes(value);
+    const unavailable = state.client_count === null && ["slot","recoverable","unmatched","metadata"].includes(value);
     const option = new Option(label + (unavailable ? " · 未连接" : "（" + count + "）"), value);
     option.disabled = unavailable;
     $("#audit").add(option);

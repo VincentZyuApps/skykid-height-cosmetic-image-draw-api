@@ -25,6 +25,7 @@
   </div>
   <div class="actions">
     <span class="local"><i></i>仅本机 · 正式库只读</span>
+    <button id="inspect">差量与来源</button>
     <button id="handoff" title="复制建议文件路径和核对说明"><svg><use href="#copy"/></svg>复制给 Agent</button>
     <select id="theme" aria-label="主题" title="选择主题">
       <option value="auto">跟随系统</option><option value="light">白天</option><option value="dark">黑夜</option>
@@ -109,5 +110,13 @@
   <span>↑ ↓ 选择装扮　/ 搜索　Ctrl + Enter 保存建议</span>
 </footer>
 <div id="toast" role="status" hidden></div>
+<dialog id="report">
+  <form method="dialog"><button>关闭</button></form>
+  <h2>客户端差量与来源</h2>
+  <p id="totals"></p>
+  <details open><summary>客户端新增候选</summary><div id="candidates"></div></details>
+  <details><summary>来源组与原始键</summary><div id="groups"></div></details>
+  <details><summary>有图无记录</summary><div id="orphans"></div></details>
+</dialog>
 <dialog id="message"><h2></h2><p></p><button class="primary">知道了</button></dialog>
 </body></html>

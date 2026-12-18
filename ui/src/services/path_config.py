@@ -57,7 +57,7 @@ class PathMixin:
 
         layout.addLayout(self.path_config_row("🎮 Steam 光遇路径", sky_edit, True, lambda: self.choose_dialog_directory("选择 Steam 光遇目录", sky_edit)))
         layout.addLayout(self.path_config_row("🎛️ Blender 路径", blender_edit, True, lambda: self.choose_dialog_directory("选择 Blender 目录", blender_edit)))
-        layout.addLayout(self.path_config_row("🧾 cosmetic_data.json", json_edit, False))
+        layout.addLayout(self.path_config_row("🧾 cosmetic.json", json_edit, False))
         layout.addLayout(self.path_config_row("👁️ preview 输出路径", preview_edit, False))
         layout.addLayout(self.path_config_row("🖼️ 正式 Icon 目录", image_edit, False))
         layout.addLayout(self.path_config_row("🧪 预览 Icon 目录", preview_image_edit, False))
@@ -159,7 +159,7 @@ class PathMixin:
             self.persist_config()
 
     def browse_json(self) -> None:
-        path, _ = QFileDialog.getOpenFileName(self, "选择 cosmetic_data.json", self.json_edit.text(), "JSON (*.json)")
+        path, _ = QFileDialog.getOpenFileName(self, "选择 cosmetic.json", self.json_edit.text(), "JSON (*.json)")
         if path:
             self.json_edit.setText(path)
             self.persist_config()

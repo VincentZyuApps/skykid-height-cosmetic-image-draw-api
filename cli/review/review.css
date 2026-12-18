@@ -180,3 +180,9 @@ dialog p {overflow-wrap:anywhere; white-space:pre-line; margin:12px auto 16px}
 }
 
 @media(max-width:440px) {header {flex-wrap:wrap; justify-content:center; gap:5px; padding-block:7px} .brand {width:100%; justify-content:center} .brand h1,.brand .sub {display:inline} .brand .sub {margin-left:10px}}
+
+#report { width:min(780px,92vw); max-height:80vh; overflow:auto; overflow-wrap:anywhere }
+#report form { float:right; position:sticky; top:0 }
+#report summary { cursor:pointer; padding:.65em 0; font-weight:700 }
+#report details p { font-size:14px; line-height:1.55; margin:.65em 0 }
+.actions { flex-wrap:wrap }

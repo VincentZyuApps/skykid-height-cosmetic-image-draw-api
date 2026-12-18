@@ -1,6 +1,6 @@
 # 本文件负责 GUI 表格列名、列标签和只读列定义。
 
-from cosmetic_core.schema import FIELDS
+from core.schema import FIELDS
 
 COLUMNS = ["type", *FIELDS]
 READONLY_COLUMNS = set(COLUMNS) - {"name_cn_source", "name_cn_self", "source_type"}

@@ -9,11 +9,12 @@ from pathlib import Path
 from unittest.mock import patch
 
 from cli.__main__ import main
-from cli.commands.diff import compare
-from cosmetic_core.client import fnv1a_32, index_outfits
-from cosmetic_core.lookup import build_index
-from cosmetic_core.schema import build_record, source_rule
-from cosmetic_core.storage import encode
+from core.diff import compare
+from core.client import fnv1a_32, index_outfits
+from core.lookup import build_index
+from core.schema import build_record
+from core.sources import source_rule
+from core.storage import encode
 
 
 class OutfitTests(unittest.TestCase):
@@ -66,7 +67,7 @@ class OutfitTests(unittest.TestCase):
         out, _ = compare(cat, [item], {}, apply_sources=True)
         self.assertEqual(out["hair"][0], dict(repeat, source_type="event"))
         self.assertEqual(out["face"][0], unrelated)
-        self.assertEqual(out["body"][0]["name_cn"], "万圣节恶作剧日女巫长裙")
+        self.assertEqual(out["body"][0], owner)
         index = build_index(out["body"])
         for name in ("女巫长裙", "万圣节女巫长裙", "恶作剧日女巫长裙"):
             self.assertIs(index[name], out["body"][0])

@@ -10,7 +10,8 @@ from pathlib import Path
 from typing import Any, Callable, Iterable
 
 from assets.client_icon import parse_regions
-from cosmetic_core.client import index_outfits
+from core.client import index_outfits
+from core.providers import create_asset_provider
 from models.cosmetic_model import OUTFIT_TYPES
 from services.asset_signatures import (
     MASK_SIZE,
@@ -111,11 +112,18 @@ class ClientAssetIndex:
         self.resources_dir = self.assets_root / "initial" / "Data" / "Resources"
         self.image_bc_dir = self.assets_root / "initial" / "Data" / "Images" / "Bin" / "BC"
 
-        self.outfits = read_json_list(self.resources_dir / "OutfitDefs.json")
+        provider = create_asset_provider(sky_dir)
+        try:
+            self.outfits = provider.read_json("Data/Resources/OutfitDefs.json") or []
+            self.placeables = provider.read_json("Data/Resources/PlaceableDefs.json") or []
+            self.npcs = provider.read_json("Data/Resources/NpcDefs.json") or []
+        finally:
+            provider.close()
         self.outfits_by_id = index_outfits(self.outfits)
-        self.placeables = read_json_list(self.resources_dir / "PlaceableDefs.json")
-        self.npcs = read_json_list(self.resources_dir / "NpcDefs.json")
-        self.regions = parse_regions(self.resources_dir / "UIPackedAtlas.lua")
+
+        # 网易客户端的定义存放于 pak，Steam 专属的松散图集与模型可能不存在。
+        atlas = self.resources_dir / "UIPackedAtlas.lua"
+        self.regions = parse_regions(atlas) if atlas.is_file() else {}
 
         self.outfit_by_name: dict[str, dict[str, Any]] = {}
         self.outfits_by_icon: dict[str, list[dict[str, Any]]] = defaultdict(list)
@@ -190,6 +198,9 @@ class ClientAssetIndex:
 
     def ensure_icon_signatures(self, progress: ProgressCallback | None = None) -> None:
         if self._icon_signatures is not None:
+            return
+        if not self.regions:
+            self._icon_signatures = {}
             return
         icons_by_atlas: dict[str, list[str]] = defaultdict(list)
         for icon in sorted(

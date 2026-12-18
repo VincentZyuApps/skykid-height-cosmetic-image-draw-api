@@ -2,23 +2,23 @@
 
 下面示例都请求本机默认服务地址 `http://127.0.0.1:60704/img/render`。
 
-以下示例保留部分旧中文名以验证兼容性。当前整名和紧凑标识见 `assets/cosmetic/json/cosmetic_data.json`。URL 参数已做编码，可以直接复制请求。
+以下示例保留部分旧中文名以验证兼容性。当前整名和紧凑标识见 `assets/cosmetic/json/cosmetic.json`。URL 参数已做编码，可以直接复制请求。
 
 ## 匹配方式说明
 
-`{item}_name` 现在支持四种写法：
+推荐使用 `{item}_id` 和完整数字 ID。旧版整图参数 `{item}_name` 暂时保留，以下列出过渡用法。
 
 | 写法 | 示例 | 说明 |
 | --- | --- | --- |
-| 数字 ID | `body_name=9501707` | 最稳定，推荐机器调用。 |
-| 中文名 `name_cn` | `body_name=经典短裙` | 可用完整名、该部位唯一的本体名或兼容旧名。重名时请按 ID 区分。 |
+| 数字 ID | `body_id=9501707` | 最稳定，推荐机器调用。 |
+| 中文名 `name_cn` | `body_name=经典短裙` | 可用完整名、该部位唯一的本体名。重名时请按 ID 区分。 |
 | 紧凑标识 `name_en_camel` | `body_name=CharSkyKidBodyClassicDress` | 由 internal_name 去除下划线生成，保留大小写与数字。 |
 | 内部名 `internal_name` | `body_name=CharSkyKid_Body_ClassicDress` | 来自客户端资源字段，适合和客户端分析结果联动。 |
 
 ## 1. 身体用数字 ID：经典短裙
 
 ```text
-http://127.0.0.1:60704/img/render?body_name=9501707&body-txt_name=true
+http://127.0.0.1:60704/img/render?body_id=9501707&body-txt_name=true
 ```
 
 ## 2. 身体用中文名 name_cn：经典短裙
@@ -258,7 +258,7 @@ http://127.0.0.1:60704/img/render?wing_name=CharSkyKid_Wing_AP13Shoulder_01&wing
 ## 41. 十个部位全用数字 ID
 
 ```text
-http://127.0.0.1:60704/img/render?body_name=9501707&face_name=252652358&feet_name=136350340&hair_name=8842536&hat_name=42895742&horn_name=240329801&mask_name=377387846&neck_name=111442902&prop_name=92994870&wing_name=11666630&body-txt_name=true&face-txt_name=true&feet-txt_name=true&hair-txt_name=true&hat-txt_name=true&horn-txt_name=true&mask-txt_name=true&neck-txt_name=true&prop-txt_name=true&wing-txt_name=true
+http://127.0.0.1:60704/img/render?body_id=9501707&face_name=252652358&feet_name=136350340&hair_name=8842536&hat_name=42895742&horn_name=240329801&mask_name=377387846&neck_name=111442902&prop_name=92994870&wing_name=11666630&body-txt_name=true&face-txt_name=true&feet-txt_name=true&hair-txt_name=true&hat-txt_name=true&horn-txt_name=true&mask-txt_name=true&neck-txt_name=true&prop-txt_name=true&wing-txt_name=true
 ```
 
 ## 42. 十个部位全用中文名 name_cn
@@ -282,13 +282,13 @@ http://127.0.0.1:60704/img/render?body_name=CharSkyKid_Body_ClassicDress&face_na
 ## 45. 四种匹配方式混合：ID + 中文名 + name_en_camel + internal_name
 
 ```text
-http://127.0.0.1:60704/img/render?body_name=9501707&hair_name=%E5%87%8C%E4%B9%B1%E5%8D%B7%E5%8F%91&mask_name=CharSkyKidMaskAP09Pigeon01&wing_name=CharSkyKid_Wing_AP13Shoulder_01&body-txt_name=true&hair-txt_name=true&mask-txt_name=true&wing-txt_name=true
+http://127.0.0.1:60704/img/render?body_id=9501707&hair_name=%E5%87%8C%E4%B9%B1%E5%8D%B7%E5%8F%91&mask_name=CharSkyKidMaskAP09Pigeon01&wing_name=CharSkyKid_Wing_AP13Shoulder_01&body-txt_name=true&hair-txt_name=true&mask-txt_name=true&wing-txt_name=true
 ```
 
 ## 46. 小尺寸预览：混合传参并修改画布
 
 ```text
-http://127.0.0.1:60704/img/render?bg_x=640&bg_y=360&title_txt=%E5%85%89%E5%B4%BD%E6%A1%A3%E6%A1%88&body_name=9501707&hair_name=%E5%87%8C%E4%B9%B1%E5%8D%B7%E5%8F%91&mask_name=CharSkyKid_Mask_AP09Pigeon_01&body-txt_name=true&hair-txt_name=true&mask-txt_name=true
+http://127.0.0.1:60704/img/render?bg_x=640&bg_y=360&title_txt=%E5%85%89%E5%B4%BD%E6%A1%A3%E6%A1%88&body_id=9501707&hair_name=%E5%87%8C%E4%B9%B1%E5%8D%B7%E5%8F%91&mask_name=CharSkyKid_Mask_AP09Pigeon_01&body-txt_name=true&hair-txt_name=true&mask-txt_name=true
 ```
 
 ## 47. 自定义标题和作者署名：使用 name_en_camel

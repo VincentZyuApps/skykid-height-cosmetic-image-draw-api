@@ -6,8 +6,8 @@ from dataclasses import dataclass, field, replace
 from pathlib import Path
 from typing import Any
 
-from cosmetic_core.schema import FIELDS, NEW_KEYS, build_record, check_unique, normalize
-from cosmetic_core.storage import atomic_write, backup, encode
+from core.schema import FIELDS, NEW_KEYS, build_record, check_unique, normalize
+from core.storage import atomic_write, backup, encode
 from models.cosmetic_model import DEFAULT_CN_NAME, OUTFIT_TYPES, OutfitRow
 
 

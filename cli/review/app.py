@@ -4,7 +4,6 @@ from __future__ import annotations
 import io
 import json
 import threading
-from collections import defaultdict
 from datetime import datetime, timezone
 from functools import lru_cache
 from pathlib import Path
@@ -16,14 +15,15 @@ from PIL import Image
 from pydantic import BaseModel, Field
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 
-from cosmetic_core import __version__, lookup
-from cosmetic_core.client import cross_slot_matches, index_outfits
-from cosmetic_core.lookup import choose_image
-from cosmetic_core.schema import SLOTS, SOURCES, check_unique, normalize, source_rule
-from cosmetic_core.storage import atomic_write, digest, encode
+from core import __version__
+from core.audit import audit
+from core.client import cross_slot_matches, index_outfits
+from core.icons import choose_image, group_images
+from core.schema import check_unique, normalize
+from core.sources import GROUPS, SOURCES, source_rule
+from core.storage import atomic_write, digest, encode
 
 HERE = Path(__file__).parent
-ICON_TYPES = {".jpg", ".jpeg", ".png", ".gif", ".bmp", ".webp"}
 
 
 class Change(BaseModel):
@@ -36,20 +36,11 @@ class Change(BaseModel):
 
 
 def icon_index(folder: Path, rows: dict) -> dict[str, Path]:
-    prefs = json.loads(Path(lookup.__file__).with_name("icon_preferences.json").read_bytes())
     paths = {}
-    for slot in SLOTS:
-        directory = folder / slot
-        if not directory.is_dir():
-            continue
-        grouped = defaultdict(list)
-        for file in directory.iterdir():
-            prefix, sep, _ = file.name.partition("_")
-            if sep and file.suffix.lower() in ICON_TYPES and file.is_file():
-                grouped[f"{slot}:{prefix}"].append(file)
-        for key, files in grouped.items():
-            if key in rows:
-                paths[key] = choose_image(files, prefs.get(key, rows[key]["name_cn"]))
+    for (slot, number), files in group_images(folder).items():
+        key = f"{slot}:{number}"
+        if key in rows:
+            paths[key] = choose_image(files, rows[key]["name_cn"])
     return paths
 
 
@@ -102,7 +93,7 @@ def compare_catalog(data: dict, client: dict) -> dict:
 
 
 def create_app(assets: Path, draft: Path, stop: Callable[[], None], *, outfits: list | None = None) -> FastAPI:
-    catalog = assets / "json" / "cosmetic_data.json"
+    catalog = assets / "json" / "cosmetic.json"
     if draft.resolve().is_relative_to(assets.resolve()):
         raise ValueError("建议文件不能写入正式资源目录")
     app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None)
@@ -113,9 +104,10 @@ def create_app(assets: Path, draft: Path, stop: Callable[[], None], *, outfits: 
     icons = {}
     client = index_outfits(outfits) if outfits is not None else None
     comparisons = {}
+    report = {}
 
     def refresh():
-        nonlocal catalog_hash, rows, icons, comparisons
+        nonlocal catalog_hash, rows, icons, comparisons, report
         raw = catalog.read_bytes()
         current = digest(raw)
         if current != catalog_hash:
@@ -123,6 +115,7 @@ def create_app(assets: Path, draft: Path, stop: Callable[[], None], *, outfits: 
             check_unique(data)
             records = {f"{slot}:{row['id']}": normalize(row) for slot, items in data.items() for row in items}
             paths = icon_index(assets / "image", records)
+            report = audit(data, assets / "image", client)
             comparisons = compare_catalog(data, client) if client is not None else {}
             catalog_hash, rows, icons = current, records, paths
 
@@ -182,7 +175,7 @@ def create_app(assets: Path, draft: Path, stop: Callable[[], None], *, outfits: 
             return {"version": __version__, "revision": catalog_hash + ":" + digest(raw or b""),
                     "rows": rows, "icons": list(icons), "sources": SOURCES, "suggestions": entries,
                     "client_count": len(client) if client is not None else None, "comparisons": comparisons,
-                    "draft_path": str(draft)}
+                    "draft_path": str(draft), "audit": report, "groups": GROUPS}
 
     @app.get("/api/icon/{slot}/{item_id}")
     def icon(slot: str, item_id: int):

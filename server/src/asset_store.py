@@ -3,7 +3,6 @@ from __future__ import annotations
 
 import json
 import random
-from collections import defaultdict
 from functools import lru_cache
 from pathlib import Path
 from typing import Any
@@ -11,9 +10,8 @@ from urllib.parse import unquote
 
 from PIL import Image
 
-from cosmetic_core import lookup
-from cosmetic_core.lookup import build_index, choose_image, lookup_key
-from cosmetic_core.schema import PENDING
+from core.icons import choose_image, group_images
+from core.lookup import build_index, is_empty, lookup_key, normalize_id
 
 from .app_config import (
     BACKGROUND_DIR,
@@ -130,137 +128,35 @@ def load_no_image() -> Image.Image | None:
     return canvas
 
 
-def _match_image(folder: Path, value: str) -> Path | None:
-    """🔎 在目录里按完整文件名或 stem 匹配图片。"""
-    if not folder.exists():
-        return None
-    wanted = unquote(value)
-    wanted_stem = Path(wanted).stem
-    wanted_lower = wanted.lower()
-    for path in folder.iterdir():
-        if not path.is_file() or path.suffix.lower() not in IMAGE_EXTENSIONS:
-            continue
-        if path.name.lower() == wanted_lower or path.stem == wanted_stem:
-            return path
-    for path in folder.iterdir():
-        if path.is_file() and path.suffix.lower() in IMAGE_EXTENSIONS and path.stem.startswith(wanted_stem):
-            return path
-    return None
-
-
-_CORE = Path(lookup.__file__).parent
-_LEGACY = json.loads((_CORE / "legacy_lookup.json").read_text(encoding="utf-8"))
-_ICON_NAMES = json.loads((_CORE / "icon_preferences.json").read_text(encoding="utf-8"))
-
-
-def _value_aliases(value: str) -> set[str]:
-    """🧾 生成用户传入值的候选别名，兼容文件名 stem 和 signed32 数字。"""
-    text = unquote(value).strip()
-    aliases = {text, Path(text).stem}
-    try:
-        number = int(text)
-    except ValueError:
-        number = None
-    if number is not None:
-        aliases.add(str(number))
-        if number < 0:
-            aliases.add(str(number & 0xFFFFFFFF))
-    return {alias for alias in aliases if alias}
-
-
 @lru_cache(maxsize=1)
 def outfit_index() -> dict[str, dict[str, dict[str, Any]]]:
-    """所有别名仅在当前部位内有效。"""
-    return {slot: build_index(rows, _LEGACY.get(slot))
-            for slot, rows in outfit_data().items() if isinstance(rows, list)}
+    return {slot: build_index(rows) for slot, rows in outfit_data().items()}
 
 
 def resolve_outfit_entry(item: str, value: str | None) -> dict[str, Any] | None:
-    """🔎 把 ID、中文名、紧凑标识或 internal_name 解析成装扮 JSON 条目。"""
+    """数字精确查询。仅旧版整图参数可以使用唯一的当前名称。"""
     if not value:
         return None
-    item_index = outfit_index().get(item, {})
-    for alias in _value_aliases(value):
-        entry = item_index.get(lookup_key(alias))
-        if entry is not None:
-            return entry
-    return None
-
-
-def _match_cosmetic_image_by_id(item: str, outfit_id: str, preferred_name: str | None = None) -> Path | None:
-    """🖼️ 在合并后的图片目录中按 ID 前缀查找图片，优先匹配官方正名与非待标图片。"""
-    if item not in ITEM_NAMES:
-        return None
-    folder = COSMETIC_IMAGE_DIR / item
-    if not folder.exists():
-        return None
-    candidates = [
-        path for path in folder.glob(f"{outfit_id}_*")
-        if path.is_file() and path.suffix.lower() in IMAGE_EXTENSIONS
-    ]
-    return choose_image(candidates, _ICON_NAMES.get(f"{item}:{outfit_id}", preferred_name))
-
-
-@lru_cache(maxsize=1)
-def _shared_renderings() -> dict[tuple[str, str], tuple[Path, dict]]:
-    """Koishi 可能将解析出的中文名回传。仅复用同名、同分段且图片字节相同的展示结果。"""
-    result = {}
-    for slot, rows in outfit_data().items():
-        groups = defaultdict(list)
-        for row in rows:
-            name = row.get("name_cn")
-            if name and name != PENDING and "name_cn_self" in row:
-                groups[name].append(row)
-        for name, matches in groups.items():
-            if len(matches) < 2 or lookup_key(name) in outfit_index()[slot]:
-                continue
-            fields = ("name_cn", "name_cn_source", "name_cn_self", "source_type")
-            label = {k: matches[0][k] for k in fields}
-            if any(row[k] != label[k] for row in matches for k in fields):
-                continue
-            paths = [_match_cosmetic_image_by_id(slot, str(row["id"]), name) for row in matches]
-            if None in paths:
-                continue
-            content = paths[0].read_bytes()
-            if all(p.read_bytes() == content for p in paths[1:]):
-                result[slot, name] = paths[0], label
-    return result
+    key = normalize_id(value)
+    return outfit_index().get(item, {}).get(key if key is not None else lookup_key(value))
 
 
 def render_label(item: str, value: str | None) -> dict:
-    entry = resolve_outfit_entry(item, value)
-    if entry or not value:
-        return entry or {}
-    shared = _shared_renderings().get((item, unquote(value).strip()))
-    return shared[1] if shared else {}
+    return resolve_outfit_entry(item, value) or {}
+
+
+@lru_cache(maxsize=1)
+def image_index() -> dict[tuple[str, int], Path]:
+    groups = group_images(COSMETIC_IMAGE_DIR)
+    return {key: choose_image(paths, render_label(key[0], str(key[1])).get("name_cn"))
+            for key, paths in groups.items() if str(key[1]) in outfit_index().get(key[0], {})}
 
 
 def _match_cosmetic_image(item: str, value: str) -> Path | None:
-    """🧢 在合并后的装扮图片目录里按 ID、中文名、紧凑标识或 internal_name 匹配图片。"""
-    if item not in ITEM_NAMES:
+    entry = resolve_outfit_entry(item, value)
+    if entry is None:
         return None
-    folder = COSMETIC_IMAGE_DIR / item
-    if not folder.exists():
-        return None
-    wanted = unquote(value).strip()
-    if not wanted:
-        return None
-
-    entry = resolve_outfit_entry(item, wanted)
-    if entry is not None:
-        path = _match_cosmetic_image_by_id(
-            item,
-            str(entry.get("id", "")).strip(),
-            str(entry.get("name_cn", "")).strip(),
-        )
-        if path is not None:
-            return path
-    else:
-        shared = _shared_renderings().get((item, wanted))
-        if shared:
-            return shared[0]
-
-    return _match_image(folder, wanted)
+    return image_index().get((item, int(entry["id"])))
 
 
 def load_cosmetic(item: str, name: str | None) -> Image.Image | None:
@@ -290,6 +186,8 @@ def outfit_data() -> dict:
 
 def outfit_name(item: str, value: str | None) -> str | None:
     """🏷️ 用装扮 ID、中文名、紧凑标识或 internal_name 查询对应的中文名称。"""
+    if is_empty(item, value):
+        return "未穿戴"
     entry = resolve_outfit_entry(item, value)
     if entry is None:
         return None
@@ -328,7 +226,7 @@ def load_unknown_image() -> Image.Image:
 def get_cosmetic_image(item: str, outfit_id: str | None) -> Image.Image:
     """🔎 获取装扮图像，严格区分：正常装扮 / 未佩戴 (∅) / 未知装扮 (?)。"""
     raw_val = (outfit_id or "").strip()
-    if is_no_value(raw_val):
+    if is_no_value(raw_val) or is_empty(item, raw_val):
         return load_no_image() or load_unknown_image()
 
     matched = load_cosmetic(item, raw_val)

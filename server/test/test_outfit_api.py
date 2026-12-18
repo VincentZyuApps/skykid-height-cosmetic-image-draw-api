@@ -9,8 +9,8 @@ from unittest.mock import patch
 import httpx
 from PIL import Image
 
-from cosmetic_core import __version__
-from cosmetic_core.schema import FIELDS
+from core import __version__
+from core.schema import FIELDS
 
 ROOT = Path(__file__).resolve().parents[2]
 PUBLIC_JSON = "/assets/cosmetic/json/cosmetic_data.json"
@@ -62,7 +62,7 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
             self.assertEqual(result.json(), {"code": 200, "message": "ok", "data": expected})
             self.assertEqual((await client.post("/api/v1/resolve-outfits", json={})).status_code, 400)
             images = []
-            for value in ("3114889986", "紧身棉裤", "音韵季紧身棉裤", "未穿戴", "不存在"):
+            for value in ("3114889986", str(3114889986 - 2**32), "3114889986", "0", "95606433"):
                 response = await client.get(f"/img/cosmetic/body/{value}?size=medium")
                 self.assertEqual(response.headers["content-type"], "image/png")
                 image = Image.open(io.BytesIO(response.content))
@@ -86,17 +86,37 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
             self.assertIs(get_cosmetic_image("body", value), empty)
         self.assertGreater(get_cosmetic_image("body", "3114889986").getchannel("A").getextrema()[1], 200)
 
-    def test_duplicate_titles_can_share_a_render_without_guessing_an_id(self):
-        from server.src.asset_store import render_cosmetic_thumbnail_bytes, render_label, resolve_outfit_entry
-        title = "光遇周年庆星光奖得主博主奖杯·01"
-        self.assertIsNone(resolve_outfit_entry("prop", title))
-        label = render_label("prop", title)
-        self.assertNotIn("id", label)
-        self.assertEqual(label["name_cn_source"], "光遇周年庆")
-        thumb = render_cosmetic_thumbnail_bytes("prop", title, "large")
-        for key in ("2227003420", "3286360752"):
-            self.assertEqual(render_cosmetic_thumbnail_bytes("prop", key, "large"), thumb)
-        self.assertNotEqual(thumb, render_cosmetic_thumbnail_bytes("prop", "不存在", "large"))
+    async def test_exact_id_and_empty(self):
+        async with self.client() as client:
+            async def icon(slot, value):
+                return await client.get(f"/img/cosmetic/{slot}/{value}?size=small")
+            self.assertNotEqual((await icon("body", "95606433")).content, (await icon("body", "956064331")).content)
+            self.assertEqual((await icon("body", "95606433")).headers["cache-control"], "no-store")
+            for bad in ("4294967296", "-2147483649", "紧身棉裤", "956064331.png"):
+                self.assertEqual((await icon("body", bad)).status_code, 422)
+                self.assertEqual((await client.get("/img/render", params={"body_id":bad})).status_code, 422)
+            for slot, number in (("feet",1532093990), ("neck",3800884691), ("face",3599986885),
+                                 ("hat",1470462579), ("horn",3680499229), ("prop",2035109393)):
+                self.assertEqual((await icon(slot, number)).content, (await icon(slot, 0)).content)
+            for slot, number in (("hair",1740771042), ("mask",4267756678), ("wing",1324678683)):
+                self.assertNotEqual((await icon(slot, number)).content, (await icon(slot, 0)).content)
+            for name in ("cosmetic.json", "sources.json"):
+                self.assertEqual((await client.get("/assets/cosmetic/json/" + name)).status_code, 404)
+
+    async def test_slot_identity_and_missing_icons(self):
+        from server.src.asset_store import outfit_data
+
+        expected = {slot: next(r["name_cn"] for r in outfit_data()[slot] if r["id"] == 3855001923)
+                    for slot in ("body", "feet", "hair")}
+        async with self.client() as client:
+            response = await client.post("/api/v1/resolve-outfits",
+                                         json={"items": {s: 3855001923 for s in expected}})
+            self.assertEqual(response.json()["data"], expected)
+            for value, state in (("956064331", "ok"), ("95606433", "missing"), ("0", "empty")):
+                icon = await client.get(f"/img/cosmetic/body/{value}?size=small")
+                self.assertEqual(icon.headers["x-outfit-status"], state)
+            self.assertEqual((await client.get("/img/cosmetic/body/123?size=invalid")).status_code, 422)
+            self.assertEqual((await client.get("/img/cosmetic/unlisted/123")).status_code, 422)
 
     async def test_render_both_name_styles(self):
         async with self.client() as client:

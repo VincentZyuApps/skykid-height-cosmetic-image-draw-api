@@ -3,23 +3,24 @@ from __future__ import annotations
 
 import argparse
 import io
-import subprocess
+import json
 import tempfile
 import unittest
 from contextlib import redirect_stdout
-from importlib import import_module
 from pathlib import Path
 from unittest.mock import patch
 
-from cli.commands import diff, sync
-from cli.utils import fnv1a_32
-from cosmetic_core import __version__
-from cosmetic_core.lookup import build_index
-from cosmetic_core.schema import FIELDS, PENDING, SOURCES, SOURCE_TYPES, build_record, check_unique, normalize
-from cosmetic_core.storage import atomic_write, digest, encode
+from cli.commands import sync
+from core import diff
+from core.paths import CATALOG
+from core.client import fnv1a_32
+from core import __version__
+from core.lookup import build_index
+from core.schema import FIELDS, PENDING, build_record, check_unique, normalize
+from core.sources import SOURCES, SOURCE_TYPES
+from core.storage import atomic_write, digest, encode
 
-migration = import_module("scripts.20261218.migrate_cosmetic_030")
-ROOT = migration.ROOT
+ROOT = Path(__file__).resolve().parents[2]
 
 
 def outfit(item_id=1, source="追光季", body="雨伞"):
@@ -28,18 +29,17 @@ def outfit(item_id=1, source="追光季", body="雨伞"):
 
 class RecordTests(unittest.TestCase):
     def test_reviewed_event_prefixes_keep_previous_names(self):
-        data = migration.read(migration.TARGET)
-        legacy = migration.read(migration.CORE / "legacy_lookup.json")
+        data = json.loads(CATALOG.read_bytes())
         self.assertEqual(SOURCES["sanrio_24"][:2], ["event", "三丽鸥大耳狗"])
         for slot, names in {"hair": ["发型"], "hat": ["头饰", "耳饰", "茶杯"], "neck": ["领结"],
                             "prop": ["抱枕"], "wing": ["斗篷"]}.items():
-            index = build_index(data[slot], legacy[slot])
+            index = build_index(data[slot])
             for name in names:
                 row = index["大耳狗" + name]
                 self.assertIs(row, index["三丽鸥大耳狗" + name])
                 self.assertEqual((row["source_type"], row["name_cn_source"]), ("event", "三丽鸥大耳狗"))
-        props = build_index(data["prop"], legacy["prop"])
-        for name in ("毛绒玩偶", "柔软爱心抱枕", "爱之日柔软爱心抱枕"):
+        props = build_index(data["prop"])
+        for name in ("柔软爱心抱枕", "爱之日柔软爱心抱枕"):
             self.assertIs(props[name], props["3127747591"])
         self.assertEqual(props["3127747591"]["name_cn_source"], "爱之日")
 
@@ -92,8 +92,6 @@ class RecordTests(unittest.TestCase):
         self.assertNotIn("追光季", index)
         self.assertIs(index["追光季雨伞"], a)
         self.assertNotIn("追光季雨伞", build_index([a, outfit(3)]))
-        self.assertIs(build_index([a, b], {"雨伞": 2, "1": 2})["1"], a)
-        self.assertIs(build_index([a, b], {"雨伞": 2})["雨伞"], b)
 
     def test_client_recovery_does_not_cross_slots_or_overwrite_names(self):
         name = "CharSkyKid_Body_AP05"
@@ -141,82 +139,32 @@ class RecordTests(unittest.TestCase):
 
 
 class MigrationTests(unittest.TestCase):
-    def test_empty_source_upgrade_preserves_manual_edits_and_rolls_back(self):
-        current = migration.read(migration.TARGET)
-        self.assertEqual({r["source_type"] for rows in current.values() for r in rows}, set(SOURCE_TYPES))
-        old = {s: [dict(r, source_type="") if r["source_type"] == "other" else r
-                   for r in rows] for s, rows in current.items()}
-        self.assertTrue(migration.only_source_upgrade(old, current))
-        self.assertFalse(migration.only_source_upgrade(old, dict(current, neck=[])))
-        with tempfile.TemporaryDirectory() as folder, redirect_stdout(io.StringIO()):
-            path = Path(folder) / "map.json"
-            manifest = path.parent / "check" / "manifest.json"
-            path.write_bytes(encode(old))
-            migration.execute("preview", path, manifest)
-            report = migration.read(manifest.with_name("audit.json"))
-            self.assertEqual(report["normalized_sources"], sum(
-                r["source_type"] == "other" for rows in current.values() for r in rows))
-            self.assertEqual(report["renamed"], 0)
-            migration.execute("verify", path, manifest)
-            self.assertEqual(path.read_bytes(), encode(old))
-            migration.execute("apply", path, manifest, True)
-            self.assertEqual(path.read_bytes(), encode(current))
-            receipt = next(path.parent.glob("archive/*.manifest.json"))
-            migration.execute("rollback", path, receipt, True)
-            self.assertEqual(path.read_bytes(), encode(old))
+    def test_beta9_catalog(self):
+        from core.sources import GROUPS, index_sources
+        from core.audit import audit
+        data = json.loads(CATALOG.read_bytes())
+        check_unique(data)
+        self.assertEqual(len(SOURCES), 114)
+        self.assertEqual(SOURCES["color_26"], SOURCES["rainbow_23"])
+        self.assertEqual(SOURCES["sanrio_24"], SOURCES["ivory_26"])
+        self.assertEqual(SOURCES["season_32"][1], "珍珠季")
+        with self.assertRaises(ValueError):
+            index_sources({**GROUPS, "copy": GROUPS["season_32"]})
+        report = audit(data, CATALOG.parents[1] / "image")
+        self.assertEqual(report["records"], 1674)
+        self.assertEqual(report["records"] - report["unique_ids"], 20)
+        self.assertFalse(report["issues"].get("identical"))
 
-    def test_frozen_batch(self):
-        # 浅克隆也能运行其余测试。完整历史用于还原真实旧字节，不维护两份全库。
-        result = subprocess.run(
-            ["git", "show", "8e19d92bf0b93dced4ad56eceb318fd279c30e7a:assets/cosmetic/json/cosmetic_data.json"],
-            cwd=ROOT, capture_output=True, check=False,
-        )
-        if result.returncode:
-            self.skipTest("本地缺少迁移前的 Git 对象")
-        original = result.stdout
-        with tempfile.TemporaryDirectory() as folder, redirect_stdout(io.StringIO()):
-            path = Path(folder) / "cosmetic_data.json"
+    def test_backup_roundtrip(self):
+        from core.storage import backup
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "cosmetic.json"
+            original = CATALOG.read_bytes()
             path.write_bytes(original)
-            manifest = path.parent / "batch" / "manifest.json"
-            migration.execute("preview", path, manifest)
-            migration.execute("verify", path, manifest)
-            self.assertEqual(path.read_bytes(), original)
-            candidate = manifest.with_name("candidate.json")
-            payload = candidate.read_bytes()
-            self.assertEqual(digest(payload), migration.OUTPUT_HASH)
-            report = migration.read(manifest.with_name("audit.json"))
-            self.assertEqual([report[k] for k in ("rows", "renamed", "pending", "missing_images", "legacy_queries")],
-                             [1624, 832, 179, 134, 5588])
-            candidate.write_bytes(payload + b" ")
-            with self.assertRaisesRegex(ValueError, "候选文件"):
-                migration.execute("apply", path, manifest, True)
-            self.assertEqual(path.read_bytes(), original)
-            candidate.write_bytes(payload)
-            with self.assertRaisesRegex(ValueError, "confirm"):
-                migration.execute("apply", path, manifest)
-            migration.execute("apply", path, manifest, True)
-            self.assertEqual(path.read_bytes(), payload)
-            data = migration.read(path)
-            self.assertEqual(encode(migration.migrate(data)), payload)
-            self.assertEqual(sum(r["source_type"] == "other" for rows in data.values() for r in rows), 414)
-            pins = migration.read(migration.HERE / "pinned_names.json")["entries"]
-            self.assertEqual(len(pins), 34)
-            for pin in pins:
-                row = next(r for r in data[pin["slot"]] if r["id"] == pin["id"])
-                self.assertEqual(row["name_cn"], pin["name_cn"])
-            legacy = migration.read(migration.CORE / "legacy_lookup.json")
-            index = build_index(data["prop"], legacy["prop"])
-            self.assertEqual(index["charskykidpropap23placeablepianoupright"]["id"], 2374525542)
-            self.assertEqual(index["奥利奥背包"]["id"], 2013620199)
-            self.assertEqual(index["1196366474"]["name_cn"], "奥利奥背包")
-            receipt = next(path.parent.glob("archive/*.manifest.json"))
-            path.write_bytes(payload + b" ")
-            with self.assertRaisesRegex(ValueError, "新编辑"):
-                migration.execute("rollback", path, receipt, True)
-            self.assertEqual(path.read_bytes(), payload + b" ")
-            path.write_bytes(payload)
-            migration.execute("rollback", path, receipt, True)
-            self.assertEqual(path.read_bytes(), original)
+            saved = backup(path, original)
+            atomic_write(path, b"{}", expected=original)
+            atomic_write(path, saved.read_bytes(), expected=b"{}")
+            self.assertEqual(digest(path.read_bytes()), digest(original))
 
 
 if __name__ == "__main__":

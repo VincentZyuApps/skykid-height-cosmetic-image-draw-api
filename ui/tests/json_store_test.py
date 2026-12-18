@@ -24,7 +24,7 @@ class JsonStoreTest(unittest.TestCase):
             }
         ]
         with tempfile.TemporaryDirectory() as temp_dir:
-            path = Path(temp_dir) / "cosmetic_data.json"
+            path = Path(temp_dir) / "cosmetic.json"
             path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
             row = load_existing_rows(path)[0]
 

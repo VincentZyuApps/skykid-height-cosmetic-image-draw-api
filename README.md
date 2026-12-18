@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./cli/review/logo.png" width="112" height="112" alt="光遇身高与装扮">
+  <img src="./cli/review/logo.png" width="192" height="192" alt="光遇身高与装扮">
 </p>
 <h1 align="center">skykid-height-cosmetic-image-draw-api</h1>
 
@@ -19,13 +19,7 @@
 > 💡 图方便可以直接调用作者的公开 API，建议走 CF 线路（有缓存）；有能力的话更建议自行部署 API 自用。
 > 📖 接口参数与调用示例见 [光遇身高与装扮出图 API 文档](https://vincentzyuapps.github.io/skykid-height-cosmetic-image-query-vitepress-doc-page/docs/api)，更多生态项目见 [生态项目介绍](https://vincentzyuapps.github.io/skykid-height-cosmetic-image-query-vitepress-doc-page/docs/ecosystem)。
 
-## 0.3.0-beta.3 装扮命名与校对
-
-本版按部位和客户端 ID 核对了 10 个部位的 1,624 条映射。补全 251 条内部名、图标和模型标识，更新 137 条显示前缀，保留中文本体和历史查询。已有部署更新代码并重启服务即可。启动命令和服务端配置保持不变，无须在部署机上重复运行迁移。直接读取 JSON 的程序请把 `name_en` 改为 `name_en_camel`，兼容两版时可用 `row.name_en_camel ?? row.name_en ?? ""`。
-
-用 `uv run python -m cli start-webui --open` 启动[本机装扮校对台](./cli/README.md#webui)。加上 `-g "游戏目录"` 可以逐项对照客户端，筛选缺失字段、部位冲突及来源差异。可以按部位、归属类型、具体季节或活动、原始 `season` 组合筛选，查看图标和字段。改名建议保存在已忽略的 `tmp/cosmetic-review/suggestions.json`，供人工或 Agent 后续核对。
-
-[字段对照、完整预览、备份和回滚方法](./scripts/20261218/README.md) · [34 条指定名称](./scripts/20261218/pinned_names.json)
+[更新记录与升级说明](./CHANGELOG.md) · [本机装扮校对台](./cli/README.md#webui) · [装扮数据迁移](./scripts/20261218/README.md)
 
 ## 🖼️ 效果预览
 
@@ -34,7 +28,7 @@
 <p align="center">
   <img src="docs/images/preview/server/render.0.测试假数据.jpg" width="720" alt="render 0 测试假数据">
   <br>
-  <sub>render 0 · 测试假数据 · 1280×720 · 云野花海背景 · 十个部位均为未知装扮（∅ 占位）</sub>
+  <sub>render 0 · 测试假数据 · 1280×720 · 云野花海背景 · 模拟身高与十个真实装扮槽位</sub>
 </p>
 
 <p align="center">
@@ -153,6 +147,8 @@ GET /preview-html
 GET /img/render
 ```
 
+**用部位和完整数字 ID 查装扮。** 例如 `/img/render?body_id=956064331&body-txt_name=true`。旧整图参数 `body_name` 仍能匹配唯一现名，同部位同时提供时以 `body_id` 为准。单品图标和批量查名均不接受中文检索或数字模糊匹配。支持有符号和无符号 32 位数字。合法 ID 缺图时返回问号和 `X-Outfit-Status: missing`，禁止缓存。单品部位、尺寸或 ID 格式错误返回 422。
+
 批量查名使用 `POST /api/v1/resolve-outfits`，请求和响应沿用原结构。
 
 ```json
@@ -171,12 +167,14 @@ GET /img/render
 GET /assets/cosmetic/json/cosmetic_data.json
 ```
 
+公开 URL 保持不变，磁盘读取 `assets/cosmetic/json/cosmetic.json`。同目录 `sources.json` 按来源分组维护原始键和中文关键词，仅在后端与工具内部使用。
+
 `source_type` 固定为 `season`（季节）、`event`（活动）、`permanent`（常驻）、`collab`（独立联动）或 `other`（其他，归属未定）。原来用空串判断未定来源的消费端请改为判断 `other`。客户端原始字段 `season` 仍可为空，和来源类别分开使用。
 
 示例：
 
 ```bash
-http://127.0.0.1:60704/img/render?bg_x=640&bg_y=360&body_name=9501707&body-txt_name=true
+http://127.0.0.1:60704/img/render?bg_x=640&bg_y=360&body_id=956064331&body-txt_name=true
 ```
 
 ## 🛠️ CLI 工具
@@ -200,8 +198,9 @@ uv run python . --help
 | --- | --- |
 | `start-webui` | 仅在本机启动装扮校对台，`--open` 打开默认浏览器 |
 | `scan-assets` | 扫描客户端资产，统计 `OutfitDefs`、`PlaceableDefs`、`NpcDefs`、`Localizable.strings` 等数量 |
-| `diff-outfits` | 对比客户端定义与生产 `cosmetic_data.json` 差量，辅助推导中文名，可导出 JSON 报告 |
-| `sync-outfits` | 将客户端新装扮安全合并到生产 `cosmetic_data.json`，并补全历史 `internal_name` |
+| `diff-outfits` | 对比客户端定义与生产 `cosmetic.json` 差量，辅助推导中文名，可导出 JSON 报告 |
+| `sync-outfits` | 将客户端新装扮安全合并到生产 `cosmetic.json`，并补全历史 `internal_name` |
+| `audit-outfits` | 只读检查缺图、多图、跨部位重复、来源与客户端差异 |
 | `clean-icons` | 清理图标库中同 ID 的冗余【待标】图片，并与生产 JSON 对齐 |
 
 下面的示例在 `cli/` 目录内执行。
@@ -230,7 +229,7 @@ uv run python . clean-icons --dry-run
 ```
 
 > [!IMPORTANT]
-> 写入生产 `assets/cosmetic/json/cosmetic_data.json` 前会自动备份到 `assets/cosmetic/json/archive/cosmetic_data.bak.<时间戳>.json`。Agent 或自动化脚本使用 `--confirm` 前必须展示差异并等待用户明确同意。日常检查优先使用 `diff-outfits` 或 `sync-outfits --preview-only`。
+> 写入生产 `assets/cosmetic/json/cosmetic.json` 前会自动备份到 `assets/cosmetic/json/archive/cosmetic.bak.<时间戳>.json`。Agent 或自动化脚本使用 `--confirm` 前必须展示差异并等待用户明确同意。日常检查优先使用 `diff-outfits` 或 `sync-outfits --preview-only`。
 
 更详细的 CLI 说明见 [cli/README.md](./cli/README.md)。
 
@@ -242,7 +241,7 @@ uv run python . clean-icons --dry-run
 ![Pillow](https://img.shields.io/badge/Pillow-10.4%2B-3776AB?logo=python&logoColor=white)
 ![Rich](https://img.shields.io/badge/Rich-13.7%2B-6B46C1?logo=rich&logoColor=white)
 
-`ui/` 里是一个 PyQt 图形工具，用来扫描 Steam 版《光·遇》国际服客户端资源，对比本项目的 `assets/cosmetic/json/cosmetic_data.json`，编辑缺失装扮名称，预览 `assets/cosmetic/image` 中的装扮图片，导出预览 JSON，并把确认后的差量追加写入正式 JSON。
+`ui/` 里是一个 PyQt 图形工具，用来扫描 Steam 版《光·遇》国际服客户端资源，对比本项目的 `assets/cosmetic/json/cosmetic.json`，编辑缺失装扮名称，预览 `assets/cosmetic/image` 中的装扮图片，导出预览 JSON，并把确认后的差量追加写入正式 JSON。
 
 GUI 与服务端共用根目录的 `.venv`，运行命令在 `ui/` 目录下执行。
 
@@ -348,15 +347,16 @@ uv run python -c "import sys; sys.path.insert(0, 'src'); import main; print('ui 
 │   ├── cosmetic/            # 装扮资源，原 image
 │   │   ├── image/           # 合并后的装扮图片，按 type 分目录
 │   │   └── json/
-│   │       └── cosmetic_data.json
+│   │       ├── cosmetic.json
+│   │       └── sources.json
 │   ├── fonts/
 │   │   └── LXGWWenKaiMono-Regular.ttf
 │   └── logo/
 │       └── selected/        # 原 lastimage，现在叫 selected
-├── cosmetic_core/           # 共享字段规则、检索和安全写入
+├── core/                    # 共享字段规则、检索、审计和安全写入
+│   └── providers/           # Steam 国际服与网易国服客户端读取器
 ├── cli/
-│   ├── commands/            # start-webui / scan-assets / diff-outfits / sync-outfits / clean-icons
-│   ├── providers/           # Steam 国际服与网易国服客户端读取器
+│   ├── commands/            # start-webui / scan-assets / diff-outfits / sync-outfits / audit-outfits / clean-icons
 │   ├── README.md
 │   ├── __main__.py
 │   └── utils.py

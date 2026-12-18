@@ -7,7 +7,7 @@ sky_dir = ""
 # 🎛️ Blender 安装目录或可执行文件所在目录。
 blender_path = ""
 # 🧾 正式装扮 JSON 路径。
-cosmetic_json = "../assets/cosmetic/json/cosmetic_data.json"
+cosmetic_json = "../assets/cosmetic/json/cosmetic.json"
 # 👁️ 预览 JSON 草稿输出路径。
 preview_json = "./output/cosmetic_data.preview.json"
 # 🖼️ 正式装扮 Icon 目录。
