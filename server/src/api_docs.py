@@ -9,6 +9,8 @@ def param_docs() -> dict[str, dict[str, dict[str, str]]]:
     docs: dict[str, dict[str, dict[str, str]]] = {
         "基础参数": {
             "bg": {"default": "随机", "range": "文件名或受信任的 HTTPS URL", "desc": "背景图片，来自 assets/background；远程图片默认关闭，启用后仅允许白名单 HTTPS 域名"},
+            "bg_index": {"default": "未指定", "range": "正整数", "desc": "稳定背景编号（也可写 bg_id）。优先于 bg_color 和 bg，编号无效返回 422"},
+            "bg_color": {"default": "未指定", "range": "中英文颜色名", "desc": "从主色包含该颜色的背景中随机抽一张，例如 蓝色 或 blue。优先于 bg，无匹配返回 422"},
             "bg_x": {"default": "1920", "range": "1-3840", "desc": "输出宽度"},
             "bg_y": {"default": "1080", "range": "1-2160", "desc": "输出高度"},
             "gm": {"default": "30", "range": "0-100", "desc": "背景模糊半径"},
@@ -29,14 +31,14 @@ def param_docs() -> dict[str, dict[str, dict[str, str]]]:
         "标题和作者参数": {
             "show_project_logo": {"default": "true（可配置）", "range": "true / false", "desc": "在标题左侧显示透明项目徽标。省略时沿用 brand.show_project_logo，标题为空时隐藏。"},
             "title_txt": {"default": "光崽档案", "range": "文字", "desc": "标题文字，最多显示 10 个字符"},
-            "title_font": {"default": "默认字体", "range": "字体文件名", "desc": "标题字体，来自 assets/fonts"},
+            "title_font": {"default": "默认字体", "range": "字体文件名", "desc": "标题字体，来自 assets/font"},
             "title_size": {"default": "80", "range": "8-200", "desc": "标题字号"},
             "title_color": {"default": "(255,255,255)", "range": "RGB / HEX / 颜色名", "desc": "标题颜色"},
             "title_x": {"default": "自动", "range": "数字", "desc": "标题 X 坐标"},
             "title_y": {"default": "自动", "range": "数字", "desc": "标题 Y 坐标"},
             "author_name_1": {"default": "VincentZyu", "range": "文字", "desc": "作者 1，最多显示 20 个字符，渲染时会自动加 @ 前缀"},
             "author_name_2": {"default": "青柠", "range": "文字", "desc": "作者 2，最多显示 20 个字符，渲染时会自动加 @ 前缀"},
-            "user_font": {"default": "标题字体", "range": "字体文件名", "desc": "作者 2 字体，来自 assets/fonts"},
+            "user_font": {"default": "标题字体", "range": "字体文件名", "desc": "作者 2 字体，来自 assets/font"},
             "user_size": {"default": "24", "range": "8-200", "desc": "作者署名 2 字号"},
             "user_color": {"default": "灰色", "range": "RGB / HEX / 颜色名", "desc": "作者 2 颜色"},
             "user_x": {"default": "自动", "range": "数字", "desc": "作者 2 X 坐标"},
@@ -44,7 +46,7 @@ def param_docs() -> dict[str, dict[str, dict[str, str]]]:
         },
         "时间戳参数": {
             "ts_format": {"default": "2026/07/01 00:00:00", "range": "日期格式模板", "desc": "底部时间戳格式；支持 2026/2000、07、01、00:00:00 等占位写法"},
-            "ts_font": {"default": "默认字体", "range": "字体文件名", "desc": "时间戳字体，来自 assets/fonts"},
+            "ts_font": {"default": "默认字体", "range": "字体文件名", "desc": "时间戳字体，来自 assets/font"},
             "ts_size": {"default": "24", "range": "8-200", "desc": "时间戳字号"},
             "ts_color": {"default": "灰色", "range": "RGB / HEX / 颜色名", "desc": "时间戳颜色"},
             "ts_x": {"default": "自动", "range": "数字", "desc": "时间戳 X 坐标"},
@@ -81,7 +83,7 @@ def param_docs() -> dict[str, dict[str, dict[str, str]]]:
     for value_key, label_key, label, default, size, max_width, decimals in metric_defaults:
         docs["身高数值参数"].update({
             f"{value_key}_txt": {"default": default, "range": "数字或文字", "desc": label},
-            f"{value_key}_font": {"default": "默认字体", "range": "字体文件名", "desc": f"{label}数值字体，来自 assets/fonts"},
+            f"{value_key}_font": {"default": "默认字体", "range": "字体文件名", "desc": f"{label}数值字体，来自 assets/font"},
             f"{value_key}_size": {"default": size, "range": "8-200", "desc": f"{label}数值字号"},
             f"{value_key}_color": {"default": "白色", "range": "RGB / HEX / 颜色名", "desc": f"{label}数值颜色"},
             f"{value_key}_x": {"default": "自动", "range": "数字", "desc": f"{label}数值 X 坐标"},
@@ -91,7 +93,7 @@ def param_docs() -> dict[str, dict[str, dict[str, str]]]:
         })
         docs["身高标签参数"].update({
             f"{label_key}_txt": {"default": label, "range": "文字", "desc": f"{label}标签文字"},
-            f"{label_key}_font": {"default": "默认字体", "range": "字体文件名", "desc": f"{label}标签字体，来自 assets/fonts"},
+            f"{label_key}_font": {"default": "默认字体", "range": "字体文件名", "desc": f"{label}标签字体，来自 assets/font"},
             f"{label_key}_size": {"default": "30", "range": "8-200", "desc": f"{label}标签字号"},
             f"{label_key}_color": {"default": "白色", "range": "RGB / HEX / 颜色名", "desc": f"{label}标签颜色"},
             f"{label_key}_x": {"default": "自动", "range": "数字", "desc": f"{label}标签 X 坐标"},
@@ -119,6 +121,6 @@ def param_docs() -> dict[str, dict[str, dict[str, str]]]:
         item_docs[f"{item}-txt_txt"] = {"default": label, "range": "文字", "desc": f"{label}标签文字"}
         item_docs[f"{item}-txt_color"] = {"default": "自动", "range": "RGB / HEX / 颜色名", "desc": f"{label}标签颜色"}
         item_docs[f"{item}-txt_size"] = {"default": "24", "range": "8-200", "desc": f"{label}标签字号"}
-        item_docs[f"{item}-txt_font"] = {"default": "标题字体", "range": "字体文件名", "desc": f"{label}标签字体，来自 assets/fonts"}
+        item_docs[f"{item}-txt_font"] = {"default": "标题字体", "range": "字体文件名", "desc": f"{label}标签字体，来自 assets/font"}
     docs["装备参数"] = item_docs
     return docs

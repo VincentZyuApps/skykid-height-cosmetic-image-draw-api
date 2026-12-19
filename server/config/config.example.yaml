@@ -66,8 +66,8 @@ selected:
   image2: "SLOGEN.光是遇见，就很美好.png"
 
 # 🎨 默认字体和字号：没有通过 URL 参数覆盖时使用
-# 📁 font 路径相对 assets/fonts
-#    例：LXGWWenKaiMono-Regular.ttf => assets/fonts/LXGWWenKaiMono-Regular.ttf
+# 📁 font 路径相对 assets/font
+#    例：LXGWWenKaiMono-Regular.ttf => assets/font/LXGWWenKaiMono-Regular.ttf
 style:
   # 🔤 默认字体，用来替代上游 sg-img/ttf 里的字体
   font: "LXGWWenKaiMono-Regular.ttf"

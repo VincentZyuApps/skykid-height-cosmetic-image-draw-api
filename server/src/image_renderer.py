@@ -25,7 +25,8 @@ def _ratio(params: RenderParams) -> float:
 
 def render_image(params: RenderParams) -> Image.Image | None:
     """🎨 根据完整参数渲染最终图片对象。"""
-    background = load_background(params.background, params.width, params.height)
+    background = load_background(params.background, params.width, params.height,
+                                 allow_random=not params.explicit_background)
     if background is None:
         return None
 

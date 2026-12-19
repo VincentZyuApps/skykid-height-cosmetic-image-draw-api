@@ -1,5 +1,5 @@
 """
-提取背景图片主题色，生成 background_medatada.json
+提取背景图片主题色，生成 background.json
 
 用法:
   cd skykid-height-cosmetic-image-draw-api
@@ -8,8 +8,8 @@
   python scripts/generate_bg_metadata.py --force       # 全量重建 + 自动备份
   python scripts/generate_bg_metadata.py --force --skip-bak  # 全量重建，跳过备份
 
-输出: assets/background/json/background_medatada.json
-备份: assets/background/json/background_medatada.bak.YYYYMMDD-HHmmss.json
+输出: assets/background/json/background.json
+备份: assets/background/json/background.bak.YYYYMMDD-HHmmss.json
 """
 
 from PIL import Image
@@ -21,9 +21,9 @@ from datetime import datetime
 
 BG_DIR = os.path.join(os.path.dirname(__file__), '..', 'assets', 'background')
 OUT_DIR = os.path.join(os.path.dirname(__file__), '..', 'assets', 'background', 'json')
-OUT_FILE = os.path.join(OUT_DIR, 'background_medatada.json')
+OUT_FILE = os.path.join(OUT_DIR, 'background.json')
 
-# 颜色名称 → RGB 调色板 (固定 22 个单词)
+# 颜色名称 → RGB 调色板 (固定 23 个单词)
 COLOR_PALETTE = [
     # 黑灰白
     ("black",    (15,  15,  15)),
@@ -121,7 +121,7 @@ def extract_colors(image_path, n=3):
 
 
 def backup_json():
-    """备份现有 JSON，格式: background_medatada.bak.YYYYMMDD-HHmmss.json"""
+    """备份现有 JSON，格式: background.bak.YYYYMMDD-HHmmss.json"""
     if not os.path.isfile(OUT_FILE):
         return None
     ts = datetime.now().strftime('%Y%m%d-%H%M%S')
@@ -175,13 +175,14 @@ def main():
 
     # 扫描图片
     files = sorted(f for f in os.listdir(BG_DIR)
-                   if os.path.isfile(os.path.join(BG_DIR, f)))
+                   if f.lower().endswith((".jpg", ".jpeg", ".png", ".webp", ".bmp", ".gif"))
+                   and os.path.isfile(os.path.join(BG_DIR, f)))
     file_set = set(files)
     total = len(files)
 
     # 加载旧数据
     old_data = load_existing()
-    old_keys = set(old_data.keys())
+    old_keys = {name for name, row in old_data.items() if not row.get("retired")}
 
     # 分类：新图 / 已有图 / 已删除图
     new_files = [f for f in files if f not in old_keys]
@@ -240,9 +241,7 @@ def main():
         tag_note = f" (保留 {len(old_tags)} 个 tag)" if old_tags else ""
         print(f"  [{i:3d}/{len(to_process)}] {filename[:16]}.. → {color_info}{tag_note}")
 
-    # 重新编号 index（按文件名排序）
-    for i, filename in enumerate(sorted(data.keys()), 1):
-        data[filename]["index"] = i
+    assign_indexes(data, old_data)
 
     # 写入（压缩短数组到单行）
     raw = json.dumps(data, ensure_ascii=False, indent=2)
@@ -253,9 +252,23 @@ def main():
 
     # 汇总
     print(f"\n✅ 完成！输出: {OUT_FILE}")
-    print(f"   总计: {len(data)} 张 | 处理: {process_count} | 删除: {len(removed_files)}")
+    print(f"   总计: {total} 张 | 处理: {process_count} | 删除: {len(removed_files)}")
     if removed_files:
         print(f"   已移除的图片: {', '.join(sorted(removed_files)[:5])}{'...' if len(removed_files) > 5 else ''}")
+
+
+def assign_indexes(data, old_data):
+    """重提颜色也保留原编号。已删图片保留编号，恢复同名文件时可以继续使用。"""
+    next_index = max((row["index"] for row in old_data.values()), default=0) + 1
+    for filename in sorted(data):
+        if filename in old_data:
+            data[filename]["index"] = old_data[filename]["index"]
+        else:
+            data[filename]["index"] = next_index
+            next_index += 1
+    for filename, row in old_data.items():
+        if filename not in data:
+            data[filename] = {**row, "retired": True}
 
 
 if __name__ == '__main__':

@@ -1,0 +1,67 @@
+{
+  "LOGO.Sky.白色.webp": {
+    "kind": "wordmark",
+    "format": "WEBP",
+    "width": 160,
+    "height": 160,
+    "transparent": true,
+    "bytes": 8258
+  },
+  "LOGO.光遇.白色.竖直.webp": {
+    "kind": "wordmark",
+    "format": "WEBP",
+    "width": 698,
+    "height": 1302,
+    "transparent": true,
+    "bytes": 44606
+  },
+  "LOGO.光遇.白色水平.webp": {
+    "kind": "wordmark",
+    "format": "WEBP",
+    "width": 576,
+    "height": 239,
+    "transparent": true,
+    "bytes": 15186
+  },
+  "LOGO.光遇.蓝色.水平.webp": {
+    "kind": "wordmark",
+    "format": "WEBP",
+    "width": 800,
+    "height": 333,
+    "transparent": true,
+    "bytes": 38532
+  },
+  "LOGO.光遇.蓝色.竖直.webp": {
+    "kind": "wordmark",
+    "format": "WEBP",
+    "width": 698,
+    "height": 1302,
+    "transparent": true,
+    "bytes": 69910
+  },
+  "project/logo.png": {
+    "kind": "project",
+    "format": "PNG",
+    "width": 512,
+    "height": 512,
+    "transparent": true,
+    "bytes": 156653
+  },
+  "selected/LOGO.光遇.png": {
+    "kind": "wordmark",
+    "format": "WEBP",
+    "width": 576,
+    "height": 239,
+    "transparent": true,
+    "bytes": 15186,
+    "duplicate_of": "LOGO.光遇.白色水平.webp"
+  },
+  "selected/SLOGEN.光是遇见，就很美好.png": {
+    "kind": "slogan",
+    "format": "PNG",
+    "width": 2921,
+    "height": 617,
+    "transparent": true,
+    "bytes": 1307377
+  }
+}

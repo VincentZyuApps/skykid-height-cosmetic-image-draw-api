@@ -80,10 +80,10 @@ def random_background() -> str | None:
     return random.choice(files) if files else None
 
 
-def load_background(name_or_url: str | None, width: int, height: int) -> Image.Image | None:
+def load_background(name_or_url: str | None, width: int, height: int, *, allow_random=True) -> Image.Image | None:
     """🖼️ 加载背景图，并裁剪到目标画布比例。"""
     image = _load_asset(BACKGROUND_DIR, name_or_url, timeout=5)
-    if image is None:
+    if image is None and allow_random:
         picked = random_background()
         image = load_local_image(BACKGROUND_DIR / picked) if picked else None
     if image is None:

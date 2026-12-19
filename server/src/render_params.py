@@ -7,6 +7,7 @@ from fastapi import HTTPException
 from core.lookup import normalize_id
 
 from .app_config import ITEM_LABELS, ITEM_NAMES, cfg
+from .backgrounds import select_background
 from .render_schema import CosmeticSpec, LineSpec, LogoSpec, Rect, RenderParams, SelectedSpec, TextSpec
 
 
@@ -153,10 +154,12 @@ def parse_params(query: QueryParams) -> RenderParams:
         if metric.decimals is None:
             metric.decimals = 10
 
+    selected_background = select_background(query)
     return RenderParams(
         width=width,
         height=height,
-        background=_raw(query, "bg", None),
+        background=selected_background[1] if selected_background else _raw(query, "bg"),
+        explicit_background=selected_background is not None,
         blur_radius=_int(query, "gm", cfg("render", "blur_radius", 30), 0, 100) or 0,
         panel=Rect(
             x=panel_x,

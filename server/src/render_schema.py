@@ -108,3 +108,4 @@ class RenderParams:
     line: LineSpec
     cosmetics: dict[str, CosmeticSpec] = field(default_factory=dict)
     show_project_logo: bool = True
+    explicit_background: bool = False

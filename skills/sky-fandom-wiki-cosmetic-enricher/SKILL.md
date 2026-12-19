@@ -1,9 +1,13 @@
 ---
 name: sky-fandom-wiki-cosmetic-enricher
-description: 爬取光遇 Fandom Wiki 资讯与攻略，提取先祖背景、物品英文名、兑换树及国服官方定名，辅助确定待标装扮的中文名称
+description: 主要用 Sky 国际服 Fandom Wiki 查证装扮英文名、先祖、兑换树和季节。也适合检索地图、建筑、生物、场景截图与美术参考。
 ---
 
 # Sky Fandom Wiki Cosmetic Enricher
+
+通用调研可用英文地图名查分节，例如 `Daylight Prairie` 的钟塔和 `Valley of Triumph` 的霞光城。需要图片时用 `fetch_api` 查询 `action=query`、`prop=images`、`titles=页面名`，按 `continue` 翻页，再查对应文件页的图注和出处。列表可能混入导航图标，需打开原页面核对。省略 `cache_key` 可跳过响应缓存。
+
+查询通用资料时列出来源、场景和待核实之处。下文的装扮命名和输出要求仅适用于装扮查证。
 
 本 Skill 旨在协助 Agent 和开发者处理光遇游戏新客户端解包中尚未确定中文译名（显示为 `【待标】` 或只有 `internal_name`）的装扮。
 通过抓取全球权威资料库 **Sky: Children of the Light Fandom Wiki**，提取物品背景、所属先祖（Spirit）、活动归属与实机描述，推导符合光遇国服官方命名规约的中文名称。

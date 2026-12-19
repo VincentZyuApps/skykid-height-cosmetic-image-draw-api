@@ -1,9 +1,13 @@
 ---
 name: sky-netease-cbg-cosmetic-enricher
-description: 解析网易藏宝阁光遇配置 game_auto_config.js，按 internal_name 查询官方中文名、别名、季节、分类与图标文件名，辅助补全待标装扮名称
+description: 主要用网易藏宝阁公开配置按 internal_name 核对光遇装扮中文名、别名、季节、分类和图标。也可检索配置已收录的游戏资料和图片线索。
 ---
 
 # Sky NetEase CBG Cosmetic Enricher
+
+通用调研可先用 `--search` 按中文词检索本地配置，核对季节、分类和图标线索。配置没有地图风景图库，需要实景图时转查 BWIKI 或 Fandom。内部图标文件名仍只供本地核对。
+
+查询通用资料时列出来源、场景和待核实之处。下文的装扮命名和输出要求仅适用于装扮查证。
 
 本 Skill 旨在协助 Agent 和开发者利用网易藏宝阁《光·遇》交易站的前端配置，为客户端解包中尚未确定中文译名（显示为 `【待标】` 或只有 `internal_name`）的装扮补充高置信度中文名、别名、季节、部位分类和图标文件名。
 

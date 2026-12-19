@@ -27,6 +27,7 @@ from .app_config import (
     TEMPLATES_DIR,
 )
 from .api_docs import param_docs
+from .backgrounds import select_background
 from .render_params import parse_params
 from .image_renderer import render_data_uri, render_jpeg
 
@@ -78,6 +79,15 @@ def params_doc(request: Request):
 def koishi_query_doc(request: Request):
     """🧩 渲染 Koishi 参数填写手册页面。"""
     return templates.TemplateResponse(request, "koishi_query_doc.html", _doc_context(request))
+
+
+@app.get("/api/v1/resolve-background", summary="为本次出图选定一个背景编号")
+def resolve_background(request: Request):
+    """传 bg_index 或 bg_color，编号优先。只返回一个编号，供直连消息固定本次选图。"""
+    selected = select_background(request.query_params)
+    if selected is None:
+        raise HTTPException(422, "请指定 bg_index 或 bg_color")
+    return JSONResponse({"bg_index": selected[0]}, headers={"Cache-Control": "no-store"})
 
 
 @app.get(

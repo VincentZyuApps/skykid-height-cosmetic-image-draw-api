@@ -44,7 +44,7 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
             self.assertNotIn("/img/background", spec["paths"])
             self.assertEqual((await client.get("/static/js/font-toggle.js")).status_code, 200)
             self.assertEqual((await client.get("/img/background")).status_code, 200)
-            for folder in ("fonts", "background", "logo", "cosmetic/image"):
+            for folder in ("font", "background", "logo", "cosmetic/image"):
                 sample = next(p for p in (ROOT / "assets" / folder).rglob("*") if p.is_file())
                 self.assertEqual((await client.get("/" + sample.relative_to(ROOT).as_posix())).status_code, 404)
             for resource in ("/assets/cosmetic/json/", "/assets/cosmetic/json/archive/", "/templates/preview.html",
@@ -67,6 +67,49 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
             self.assertEqual((params.author.text, params.user.text), ("甲", "乙"))
             override = parse_params(QueryParams({"author_name": "A", "user_name": "B"}))
             self.assertEqual((override.author.text, override.user.text), ("A", "B"))
+
+    async def test_background_selection(self):
+        from server.src.backgrounds import catalog
+        from server.src.render_params import parse_params
+        from starlette.datastructures import QueryParams
+
+        names, colors = catalog()
+        self.assertIn(37, colors["blue"])
+        self.assertNotIn(37, colors["pink"])
+        for key in ("bg_index", "bg_id"):
+            selected = parse_params(QueryParams({key: "37", "bg_color": "pink", "bg": "other.webp"}))
+            self.assertEqual(selected.background, names[37])
+        async with self.client() as client:
+            route = "/api/v1/resolve-background"
+            for color in ("蓝色", "蓝", "BLUE"):
+                result = await client.get(route, params={"bg_color": color})
+                self.assertIn(result.json()["bg_index"], colors["blue"])
+                self.assertEqual(result.headers["cache-control"], "no-store")
+            result = await client.get(route, params={"bg_index": 37, "bg_color": "bad"})
+            self.assertEqual(result.json(), {"bg_index": 37})
+            self.assertEqual((await client.get(route)).status_code, 422)
+            for path in ("/img/render", "/preview-html", route):
+                for query in ("bg_index=0&bg_color=blue", "bg_index=999999", "bg_index=-1", "bg_color=unknown"):
+                    self.assertEqual((await client.get(f"{path}?{query}")).status_code, 422)
+            with patch("server.src.asset_store.random_background", side_effect=AssertionError):
+                for path in ("/img/render?bg_index=37&bg_color=pink", "/preview-html?bg_color=蓝色"):
+                    self.assertEqual((await client.get(path + "&bg_x=960&bg_y=540")).status_code, 200)
+            for path in ("/assets/font/font.json", "/assets/fonts/LXGWWenKaiMono-Regular.ttf",
+                         "/assets/font/LXGWWenKaiMono-Regular.ttf", "/assets/background/json/background.json",
+                         "/assets/logo/json/logo.json"):
+                self.assertEqual((await client.get(path)).status_code, 404)
+
+    def test_background_index_survives_rescan(self):
+        from scripts.generate_bg_metadata import assign_indexes
+        old = {"b": {"index": 1}, "c": {"index": 2}}
+        rows = {"a": {}, "b": {}}
+        assign_indexes(rows, old)
+        self.assertEqual([rows[x]["index"] for x in "abc"], [3, 1, 2])
+        self.assertTrue(rows["c"]["retired"])
+        restored = {"c": {}, "d": {}}
+        assign_indexes(restored, rows)
+        self.assertEqual(restored["c"], {"index": 2})
+        self.assertEqual(restored["d"]["index"], 4)
 
     async def test_project_logo_only_exposes_a_fixed_thumbnail(self):
         from core.paths import PROJECT_LOGO

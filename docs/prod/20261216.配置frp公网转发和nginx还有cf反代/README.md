@@ -162,7 +162,7 @@ server {
     location ^~ /assets/logo {
         return 403;
     }
-    location ^~ /assets/fonts {
+    location ^~ /assets/font {
         return 403;
     }
 
@@ -200,7 +200,7 @@ server {
 关键点：
 
 - 两个域名共用同一个 `server` 块和同一份证书。
-- Nginx 层显式屏蔽 `/img/background` 与素材目录 `/assets/background`、`/assets/cosmetic`、`/assets/logo`、`/assets/fonts`，即使 FRP 转发到内网，也不允许公网绕过限制读取原始素材。
+- Nginx 层显式屏蔽 `/img/background` 与素材目录 `/assets/background`、`/assets/cosmetic`、`/assets/logo`、`/assets/font`，即使 FRP 转发到内网，也不允许公网绕过限制读取原始素材。
 - `location = /assets/cosmetic/json/cosmetic_data.json` 是精确匹配，优先级高于 `location ^~ /assets/cosmetic`，仅放行这一个公开 JSON 文件；其余 `/assets/cosmetic/...` 仍返回 `403`。
 - `proxy_pass` 指向本机 `127.0.0.1:60705`（即 `frps` 为当前规则开放的回源端口）。
 - 修改配置前先备份，例如：
@@ -245,7 +245,7 @@ openssl x509 -in /etc/letsencrypt/live/skykid-height-cosmetic-image.example.com/
 | `/assets/background/*` | 禁止 | `location ^~ /assets/background` 返回 403 | 未挂载静态目录，返回 404 | 原始素材仅由后端内部读取 |
 | `/assets/cosmetic/*`（除上面的 JSON 精确路径外） | 禁止 | `location ^~ /assets/cosmetic` 返回 403 | 未挂载静态目录，仅精确 JSON 路由，其余返回 404 | 包括 `/assets/cosmetic/image/...`、`/assets/cosmetic/json/other.json` 等 |
 | `/assets/logo/*` | 禁止 | `location ^~ /assets/logo` 返回 403 | 未挂载静态目录，返回 404 | 原始 Logo / selected 资源仅内部使用 |
-| `/assets/fonts/*` | 禁止 | `location ^~ /assets/fonts` 返回 403 | 未挂载静态目录，字体只由服务端内部加载，返回 404 | 双层保险，避免字体资源被直接下载 |
+| `/assets/font/*` | 禁止 | `location ^~ /assets/font` 返回 403 | 未挂载静态目录，字体只由服务端内部加载，返回 404 | 双层保险，避免字体资源被直接下载 |
 | `/server/*`、`server/templates/*` 等源码/模板路径 | 禁止 | 反向代理到后端 | 未注册路由/未挂载目录，返回 404 | 模板只通过页面路由渲染输出 |
 | FastAPI 自动文档 `/docs`、`/redoc`、`/openapi.json` | 当前公开 | 反向代理到后端 | FastAPI 默认开启 | 若不想公开，可在 FastAPI 初始化时关闭 docs/redoc/openapi |
 | 其他未注册路径 | 禁止 | 反向代理到后端 | 返回 404 | 没有兜底静态目录 |
@@ -368,7 +368,7 @@ curl -sS -o /dev/null -w '%{http_code}\n' https://skykid-height-cosmetic-image.e
 curl -sS -o /dev/null -w '%{http_code}\n' https://cf-skykid-height-cosmetic-image.example.com/
 
 # 敏感路径应被 Nginx 拦截返回 403（两条线路都启用时两个域名都检查）
-for p in /img/background /assets/background/ /assets/cosmetic/image/ /assets/cosmetic/json/other.json /assets/logo/ /assets/fonts/LXGWWenKaiMono-Regular.ttf; do
+for p in /img/background /assets/background/ /assets/cosmetic/image/ /assets/cosmetic/json/other.json /assets/logo/ /assets/font/LXGWWenKaiMono-Regular.ttf; do
   echo "$p -> $(curl -sS -o /dev/null -w '%{http_code}' https://skykid-height-cosmetic-image.example.com$p)"
 done
 
@@ -385,7 +385,7 @@ curl -sS -I https://cf-skykid-height-cosmetic-image.example.com/ | tr -d '\r' | 
 - 已启用线路的域名 HTTPS 均正常返回 `200`（直连与 CF 反代二选一时，只检查对应域名即可）。
 - 公开 JSON 路径返回 `200` 且为 `application/json`；其余 `/assets/cosmetic/...` 返回 `403`。
 - `cf-` 域名响应包含 `Server: cloudflare` 与 `cf-ray`；直连域名响应来自 Nginx（当前会显示 `nginx/1.22.1`）。
-- `/img/background`、`/assets/background`、`/assets/cosmetic`（除精确 JSON）、`/assets/logo`、`/assets/fonts` 均返回 `403`。
+- `/img/background`、`/assets/background`、`/assets/cosmetic`（除精确 JSON）、`/assets/logo`、`/assets/font` 均返回 `403`。
 - 允许的 Origin（如 `https://vincentzyuapps.github.io`）才会返回 `access-control-allow-origin`，且 Nginx 不重复添加 CORS 头。
 - Nginx 证书 SAN 包含已启用的域名（两条线路都启用时同时覆盖两个域名）；`certbot.timer` 正常启用，建议以 `certbot renew --dry-run` 验证续期。
 - 作者线上默认 API 地址即开头列出的 Cloudflare 主线域名，VitePress 文档站与 Koishi 插件默认使用该地址；自行部署时按自己的域名调整客户端配置。

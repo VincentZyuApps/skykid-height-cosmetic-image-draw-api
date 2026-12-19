@@ -24,7 +24,7 @@ class ReviewTests(unittest.IsolatedAsyncioTestCase):
         self.addCleanup(directory.cleanup)
         root = Path(directory.name)
         assets = root / "cosmetic"
-        self.fonts = root / "fonts"
+        self.fonts = root / "font"
         self.catalog = assets / "json" / "cosmetic.json"
         self.catalog.parent.mkdir(parents=True)
         self.draft = root / "tmp" / "suggestions.json"
@@ -103,7 +103,7 @@ class ReviewTests(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(response.headers["content-type"], "font/ttf")
         self.assertIn("private", response.headers["cache-control"])
         self.assertEqual(response.headers["cross-origin-resource-policy"], "same-origin")
-        for path in ("/assets/fonts/", "/assets/fonts/" + font.name, "/review-font.ttf/other.ttf"):
+        for path in ("/assets/font/", "/assets/font/" + font.name, "/review-font.ttf/other.ttf"):
             self.assertEqual((await self.client.get(path)).status_code, 404)
         remote = httpx.ASGITransport(app=self.app, client=("192.0.2.1", 12345))
         async with httpx.AsyncClient(transport=remote, base_url=self.origin) as client:

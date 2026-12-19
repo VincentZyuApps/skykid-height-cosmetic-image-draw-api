@@ -25,13 +25,13 @@
 
 - `assets/background`
 - `assets/cosmetic/image`
-- `assets/fonts`
+- `assets/font`
 - `assets/logo`
 
 禁止：
 
 - 把整个 `assets/`、`assets/cosmetic/` 或任一上述目录挂载为静态目录；
-- 新增 `/assets/background/...`、`/assets/cosmetic/image/...`、`/assets/fonts/...`、`/assets/logo/...` 静态访问路由；
+- 新增 `/assets/background/...`、`/assets/cosmetic/image/...`、`/assets/font/...`、`/assets/logo/...` 静态访问路由；
 - 把 `server/templates/` 直接作为静态目录公开。
 
 允许公开访问：
@@ -66,7 +66,7 @@
 - `/api/v1/resolve-outfits`
 - `/assets/cosmetic/json/cosmetic_data.json`
 
-服务端在内部读取 `assets/background`、`assets/cosmetic`、`assets/logo`、`assets/fonts` 来生成结果或响应查询；调用方不应依赖其他 `/assets/...` 路径。
+服务端在内部读取 `assets/background`、`assets/cosmetic`、`assets/logo`、`assets/font` 来生成结果或响应查询；调用方不应依赖其他 `/assets/...` 路径。
 
 ## 调试接口规则
 
@@ -80,7 +80,7 @@
 
 - `/static/...` 可以访问
 - `/assets/cosmetic/json/cosmetic_data.json` 可以访问，并出现在 FastAPI 文档/OpenAPI 中
-- `/assets/fonts/...` 不能访问
+- `/assets/font/...` 不能访问
 - `/assets/background/...` 不能访问
 - `/assets/cosmetic/image/...` 不能访问
 - `/assets/logo/...` 不能访问

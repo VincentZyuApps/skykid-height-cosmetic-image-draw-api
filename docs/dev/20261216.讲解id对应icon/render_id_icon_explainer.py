@@ -5,7 +5,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[3]
-FONT_PATH = ROOT / "assets" / "fonts" / "LXGWWenKaiMono-Regular.ttf"
+FONT_PATH = ROOT / "assets" / "font" / "LXGWWenKaiMono-Regular.ttf"
 OUTPUT_PATH = Path(__file__).resolve().with_name("id_icon_mapping.png")
 
 W, H = 1200, 1420

@@ -11,7 +11,7 @@ from .app_config import FONT_DIR, asset_path, cfg
 
 
 def get_font(font_name: str | None, size: int, fallback: str | None = None) -> ImageFont.ImageFont:
-    """🔤 只从项目 assets/fonts 加载字体，缺失时直接报错。"""
+    """🔤 只从项目 assets/font 加载字体，缺失时直接报错。"""
     candidates: list[Path] = []
     for name in (font_name, fallback, cfg("style", "font", "LXGWWenKaiMono-Regular.ttf")):
         if name and (path := asset_path(FONT_DIR, name)) and path.suffix.lower() in {".ttf", ".otf", ".ttc"}:
@@ -27,7 +27,7 @@ def get_font(font_name: str | None, size: int, fallback: str | None = None) -> I
         except Exception as exc:
             errors.append(f"{path} 加载失败：{exc}")
 
-    raise RuntimeError("字体加载失败；请检查 server/config/config.yaml 和 assets/fonts。 " + "；".join(errors))
+    raise RuntimeError("字体加载失败；请检查 server/config/config.yaml 和 assets/font。 " + "；".join(errors))
 
 
 def parse_color(value: str | None, default: tuple[int, int, int] = (255, 255, 255)) -> tuple[int, int, int]:

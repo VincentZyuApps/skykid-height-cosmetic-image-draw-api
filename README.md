@@ -151,6 +151,21 @@ GET /img/render
 
 **图片来源**　`bg`、`logo`、`lastimage1`、`lastimage2` 默认只读取各自素材目录中的图片。需要远程图时，在 `server/config/config.yaml` 将 `remote_images.enabled` 设为 `true`，并在 `remote_images.allowed_hosts` 填写可信域名列表，示例见 [config.example.yaml](server/config/config.example.yaml)。仅允许公网 HTTPS 443 和精确匹配的域名，不跟随重定向，不读取系统代理。单张图片限 8 MiB、1600 万像素，支持静态 JPEG、PNG 和 WebP。拒绝或下载失败时使用随机本地背景，无法读取的 Logo 或装饰图会省略。项目徽标接口和装扮 ID 查图不受此开关影响。
 
+**选择出图背景**　`/img/render` 和 `/preview-html` 共用下列参数，按表格从上到下选择第一种已指定的方式。
+
+| 参数 | 用法 |
+| --- | --- |
+| `bg_index=37` | 固定背景编号，从 1 开始，也可用 `bg_id`。同时指定颜色时只看编号。 |
+| `bg_color=蓝色` 或 `bg_color=blue` | 从任一主色匹配的图片中随机选一张，每张只参与一次。 |
+| `bg` | 使用指定文件名或受信任的 HTTPS 地址。 |
+| 均省略 | 随机选择本地背景。 |
+
+无效编号、颜色无匹配时返回 HTTP 422。需要在直连和重发时使用同一张图，可先请求 `GET /api/v1/resolve-background?bg_color=blue`，将返回的 `bg_index` 用于本次渲染。该接口只返回单个编号。
+
+维护背景时运行 `uv run python scripts/generate_bg_metadata.py`。新图追加编号，移除的图片保留编号并标为 `retired`，同名文件恢复后沿用原编号。`--force` 重提主色并保留标签和编号。更新清单后重启服务。测试脚本的 `--bg-index` 也使用从 1 开始的服务端编号，`--bg-color` 可按主色选择。
+
+运行 `uv run python scripts/generate_asset_metadata.py` 更新 Logo 和字体清单，加 `--check` 只检查。清单记录图片真实格式、尺寸、透明度、重复文件和字体族等信息。三个清单均仅供仓库内部维护。
+
 **标题徽标默认开启。** `/img/render` 和 `/preview-html` 在「光崽档案」左侧显示透明底的金色光崽。单次隐藏可传 `show_project_logo=false`，Koishi 的附加查询参数也可直接填写这一项。要修改全局默认值，在 `server/config/config.yaml` 的 `brand` 下设置 `show_project_logo: false` 并重启服务。单次请求传 `true` 可重新显示。
 
 **左上角默认留空。** 从 beta.16 起，服务端不再读取 `brand.logo`。需要角标时可在请求中通过 `logo` 指定图片。标题徽标和底部题字独立显示。
@@ -357,15 +372,19 @@ uv run python -c "import sys; sys.path.insert(0, 'src'); import main; print('ui 
 ├── pyproject.toml           # 根 uv 项目：统一依赖、版本源与 ui 分组
 ├── uv.lock                  # 依赖锁文件
 ├── assets/
-│   ├── background/          # 背景图，原 bg
+│   ├── background/          # 背景图
+│   │   └── json/background.json
 │   ├── cosmetic/            # 装扮资源，原 image
 │   │   ├── image/           # 合并后的装扮图片，按 type 分目录
 │   │   └── json/
 │   │       ├── cosmetic.json
 │   │       └── sources.json
-│   ├── fonts/
+│   ├── font/
+│   │   ├── font.json
 │   │   └── LXGWWenKaiMono-Regular.ttf
 │   └── logo/
+│       ├── json/logo.json
+│       ├── project/
 │       └── selected/        # 原 lastimage，现在叫 selected
 ├── core/                    # 共享字段规则、检索、审计和安全写入
 │   └── providers/           # Steam 国际服与网易国服客户端读取器

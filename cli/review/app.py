@@ -159,7 +159,7 @@ def create_app(assets: Path, draft: Path, stop: Callable[[], None], *, outfits: 
     @app.get("/review-font.ttf")
     def review_font(request: Request):
         # 只给回环校对台读取这一份字体，不挂载素材目录。
-        font = assets.parent / "fonts" / "LXGWWenKaiMono-Regular.ttf"
+        font = assets.parent / "font" / "LXGWWenKaiMono-Regular.ttf"
         if not request.client or request.client.host not in ("127.0.0.1", "::1") or not font.is_file():
             raise HTTPException(404, "字体不可用")
         return FileResponse(font, media_type="font/ttf", headers={"Cache-Control": "private, max-age=86400"})

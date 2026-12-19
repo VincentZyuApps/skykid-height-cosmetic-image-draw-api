@@ -13,7 +13,6 @@ from urllib.parse import urlencode, urlparse, urlunparse
 ITEM_NAMES = ["body", "face", "feet", "hair", "hat", "horn", "mask", "neck", "prop", "wing"]
 DEFAULT_BASE_URL = "http://127.0.0.1:60704"
 OUTPUT_DIR = Path(__file__).resolve().parent / "output"
-BACKGROUND_DIR = Path(__file__).resolve().parents[2] / "assets" / "background"
 
 # 预设对应 README 的四张效果预览图，三个国服预设按真实离线二维码提取 ID。
 # 每个预设都在 query 里钉死 bg，四张分属蓝绿/深蓝/暗红/暖金四种色调，保证 --test all 可复现。
@@ -153,7 +152,8 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--width", type=int, help="画布宽度 bg_x")
     parser.add_argument("--height", type=int, help="画布高度 bg_y")
     parser.add_argument("--bg", help="背景图片文件名或服务端白名单内的 HTTPS URL")
-    parser.add_argument("--bg-index", type=int, metavar="N", help="从本机 assets/background 排序后取第 N 张（负数从末尾数），避免随机背景")
+    parser.add_argument("--bg-index", type=int, metavar="N", help="服务端背景编号，从 1 开始，优先于颜色")
+    parser.add_argument("--bg-color", help="从包含指定主色的背景中随机选取")
     parser.add_argument("--gm", type=int, help="背景模糊半径")
     parser.add_argument("--panel", metavar="X,Y,W,H", help="面板位置与尺寸，如 125,85,1670,900")
     parser.add_argument("--cr", type=int, help="面板圆角")
@@ -228,8 +228,10 @@ def build_query(args: argparse.Namespace, preset: dict | None) -> tuple[dict[str
         value = getattr(args, arg_name)
         if value is not None:
             query[key] = str(value)
-    if args.bg_index is not None and "bg" not in query:
-        query["bg"] = pick_local_background(args.bg_index)
+    if args.bg_index is not None:
+        query["bg_index"] = str(args.bg_index)
+    if args.bg_color:
+        query["bg_color"] = args.bg_color
     if args.panel:
         parts = [part.strip() for part in args.panel.split(",")]
         if len(parts) != 4:
@@ -261,23 +263,6 @@ def build_query(args: argparse.Namespace, preset: dict | None) -> tuple[dict[str
 
     slug = preset["slug"] if preset else "custom"
     return query, slug
-
-
-def pick_local_background(index: int) -> str:
-    """🖼️ 从本机素材目录按序号挑一张背景，只把文件名发给服务端。"""
-    if not BACKGROUND_DIR.is_dir():
-        fail(f"本机没有背景目录：{BACKGROUND_DIR}，请改用 --bg")
-    files = sorted(
-        path.name
-        for path in BACKGROUND_DIR.iterdir()
-        if path.suffix.lower() in {".jpg", ".jpeg", ".png", ".webp", ".bmp", ".gif"}
-    )
-    if not files:
-        fail(f"{BACKGROUND_DIR} 下没有可用背景")
-    try:
-        return files[index]
-    except IndexError:
-        fail(f"--bg-index {index} 超出范围，本机共 {len(files)} 张背景")
 
 
 def real_cosmetics(base_url: str, slots: list[str], timeout: float, proxy: str | None) -> dict[str, str]:

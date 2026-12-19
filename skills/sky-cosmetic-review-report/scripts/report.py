@@ -39,7 +39,8 @@ PREFERENCES = "cosmetic_core/icon_preferences.json"
 LOGO = PROJECT_LOGO.relative_to(ROOT).as_posix()
 OLD_LOGO = "cli/review/logo.png"
 IMAGES = "assets/cosmetic/image"
-FONT = "assets/fonts/LXGWWenKaiMono-Regular.ttf"
+FONT = "assets/font/LXGWWenKaiMono-Regular.ttf"
+OLD_FONT = "assets/fonts/LXGWWenKaiMono-Regular.ttf"  # beta.16 及更早的 Git 快照
 SLOT_NAMES = dict(zip(SLOTS, "身体 面部 脚部 头发 帽子 角饰 面具 颈部 背饰 斗篷".split(), strict=True))
 SOURCE_NAMES = dict(season="季节", event="活动", permanent="常驻", collab="联动", other="其他")
 BEIJING = timezone(timedelta(hours=8))
@@ -64,7 +65,7 @@ def github_repo(repo: str | None) -> str:
 
 def snapshot_files(sha: str) -> set[str]:
     return set(git("ls-tree", "-r", "--name-only", sha, "--",
-                   CATALOG, OLD_CATALOG, PREFERENCES, LOGO, OLD_LOGO).decode().splitlines())
+                   CATALOG, OLD_CATALOG, PREFERENCES, LOGO, OLD_LOGO, FONT).decode().splitlines())
 
 
 def snapshot_logo(sha: str, files: set[str]) -> bytes:
@@ -132,10 +133,11 @@ def thumb(data: bytes) -> str:
     return uri("image/png", out.getvalue())
 
 
-def embedded_font(sha: str, page: str) -> str:
+def embedded_font(sha: str, page: str, files: set[str]) -> str:
     # 只选页面实际需要的字，保留版权和授权信息。所有输入字体均来自同一快照。
     visible = html.unescape(re.sub(r"<[^>]+>", "", page) + "".join(re.findall(r'placeholder="([^"]+)"', page)))
-    font = TTFont(io.BytesIO(git("show", f"{sha}:{FONT}")), recalcTimestamp=False)
+    path = FONT if FONT in files else OLD_FONT
+    font = TTFont(io.BytesIO(git("show", f"{sha}:{path}")), recalcTimestamp=False)
     opts = subset.Options()
     opts.name_IDs = [0, 1, 2, 3, 4, 5, 6, 13, 14]
     sub = subset.Subsetter(options=opts)
@@ -341,7 +343,7 @@ def build(args):
                    total=sum(len(g["items"]) for g in spec["groups"]), slots=SLOT_NAMES,
                    generated=generated, logo=thumb(snapshot_logo(sha, files)),
                    license=(assets / "LXGW-OFL.txt").read_text(encoding="utf8"))
-    page = render(font=embedded_font(sha, render(font="", **context)), **context)
+    page = render(font=embedded_font(sha, render(font="", **context), files), **context)
     folder = args.out.resolve() / tag
     folder.mkdir(parents=True, exist_ok=False)
     for ext, content in [("html", page), ("md", notes)]:
