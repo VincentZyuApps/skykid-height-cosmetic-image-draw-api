@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/logo/project/logo.png" width="192" height="192" alt="光遇身高与装扮">
+  <img src="./assets/logo/project/logo.png" width="224" height="224" alt="光遇身高与装扮">
 </p>
 <h1 align="center">skykid-height-cosmetic-image-draw-api</h1>
 
