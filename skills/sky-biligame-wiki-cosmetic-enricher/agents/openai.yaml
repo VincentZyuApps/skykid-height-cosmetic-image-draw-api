@@ -1,0 +1,4 @@
+interface:
+  display_name: "光遇 BWIKI 装扮查证"
+  short_description: "按装扮部位与 ID 核对光遇中文 Wiki、兑换树、礼包及公告原文"
+  default_prompt: "请用 $sky-biligame-wiki-cosmetic-enricher 核对这些光遇待标装扮，区分可证实的中文名和外观拟名，并附出处。"
