@@ -19,7 +19,7 @@
 > 💡 图方便可以直接调用作者的公开 API，建议走 CF 线路（有缓存）；有能力的话更建议自行部署 API 自用。
 > 📖 接口参数与调用示例见 [光遇身高与装扮出图 API 文档](https://vincentzyuapps.github.io/skykid-height-cosmetic-image-query-vitepress-doc-page/docs/api)，更多生态项目见 [生态项目介绍](https://vincentzyuapps.github.io/skykid-height-cosmetic-image-query-vitepress-doc-page/docs/ecosystem)。
 
-[更新记录与升级说明](./CHANGELOG.md) · [本机装扮校对台](./cli/README.md#webui) · [装扮数据迁移](./scripts/20261218/README.md) · [生成校对报告](./skills/sky-cosmetic-review-report/SKILL.md) · [已发布的报告](https://github.com/VincentZyuApps/skykid-height-cosmetic-image-draw-api/releases)
+[更新记录与升级说明](./CHANGELOG.md) · [本机装扮校对台](./cli/README.md#webui) · [装扮数据迁移](./scripts/20261218/README.md) · [生成校对报告](./skills/sky-cosmetic-review-report/SKILL.md) · [装扮校对档案与下载](./docs/reports/README.md) · [全部发布](https://github.com/VincentZyuApps/skykid-height-cosmetic-image-draw-api/releases)
 
 ## 🖼️ 效果预览
 

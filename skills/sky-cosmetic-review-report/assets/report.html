@@ -35,6 +35,8 @@ nav{padding:21px 0;justify-content:space-between}
 .hero h1{font-size:clamp(27px,3.45vw,43px);line-height:1.32;margin:10px 0 15px}
 .hero p{max-width:min(61%,720px);font-size:17px;line-height:1.8;text-shadow:0 1px 3px #10263b55}
 .hero .time{margin-top:18px;font-size:14px;color:#ddebf9}
+.hero h1,.hero .time{text-wrap:balance}
+.hero .time span{display:inline-block}
 .tools{margin:24px 0 12px}
 input{flex:1 1 280px}
 input::placeholder{color:var(--muted)}
@@ -60,6 +62,11 @@ h3{line-height:1.4;font-size:20px;margin:5px 0 2px}
 .head code{font-size:14px;color:var(--muted);user-select:all}
 .info{font-size:15px;padding:8px 12px;background:var(--soft);border-radius:10px}
 .info span{color:var(--muted)}
+.delta{color:var(--ink);padding:8px 0;border-bottom:1px solid var(--line);margin-bottom:8px}
+.delta strong{color:var(--accent)}
+.delta del{color:var(--muted);text-decoration:none}
+.delta ins{text-decoration:none}
+@media screen{article{content-visibility:auto;contain-intrinsic-size:auto 310px}}
 .reason{line-height:1.75}
 .refs{gap:5px 13px;font-size:14px}
 .refs a{text-decoration:none}
@@ -105,7 +112,7 @@ pre{white-space:pre-wrap;font:13px/1.5 monospace}
 <div class="meta">SKY　/　REVIEW　 ·　{{ version }}</div>
 <h1>{{ report.title }}</h1>
 <p>{{ report.summary }}</p>
-<div class="time">北京时间 {{ stamp }}　·　{{ total }} 条记录</div>
+<div class="time">{% if generated %}<span>快照 {{ stamp }}</span>　<span>补发报告生成 {{ generated }}</span>　<span>北京时间</span>{% else %}北京时间 {{ stamp }}{% endif %}　<span>{{ total }} 条记录</span></div>
 </header>
 <div class="actions" hidden>
 <div class="tools">
@@ -128,7 +135,7 @@ pre{white-space:pre-wrap;font:13px/1.5 monospace}
 {% for item in group['items'] %}
 <article data-slot="{{ item.slot }}" id="item-{{ item.key|replace(':','-') }}">
 <div class="head">
-<div class="icon">{% if item.pic %}<img alt="{{ item.name }}" src="{{ item.pic }}">{% else %}暂无图标{% endif %}</div>
+<div class="icon">{% if item.pic %}<img loading="lazy" decoding="async" alt="{{ item.name }}" src="{{ item.pic }}">{% else %}暂无图标{% endif %}</div>
 <div><div class="row"><span class="pill">{{ item.part }}</span>{{ item.source }}</div>
 <h3>{{ item.name }}</h3><code>{{ item.key }}</code></div>
 </div>
@@ -139,7 +146,9 @@ pre{white-space:pre-wrap;font:13px/1.5 monospace}
 </div>{% endif %}
 {% if item.reason %}<p class="reason">{{ item.reason }}</p>{% endif %}
 {% if item.links %}<div class="refs">{% for label,href in item.links %}<a target="_blank" rel="noopener noreferrer" href="{{ href }}">{{ label }} ↗</a>{% endfor %}</div>{% endif %}
-<details><summary>核对字段</summary><dl>{% for k,v in item.row.items() %}<dt>{{ k }}</dt><dd>{{ v if v != '' else '—' }}</dd>{% endfor %}</dl></details>
+<details><summary>核对字段{% if item.changes %} · {{ item.changes|length }} 项字段变化{% endif %}</summary>
+{% if item.changes %}<div class="delta">{% for key,a,b in item.changes %}<div><strong>{{ key }}</strong><br><del>{{ a }}</del> → <ins>{{ b }}</ins></div>{% endfor %}</div>{% endif %}
+<dl>{% for k,v in item.row.items() %}<dt>{{ k }}</dt><dd>{{ v if v != '' else '""' }}</dd>{% endfor %}</dl></details>
 </article>
 {% endfor %}
 </div>
@@ -147,7 +156,7 @@ pre{white-space:pre-wrap;font:13px/1.5 monospace}
 {% endfor %}
 </main>
 <footer>
-<a href="https://github.com/{{ repo }}/commit/{{ sha }}" rel="noreferrer" target="_blank">数据快照 {{ sha[:8] }}</a>　·　{{ tag }}
+{% if report.get('base') %}<a href="https://github.com/{{ repo }}/commit/{{ report.base }}" rel="noreferrer" target="_blank">基线 {{ report.base[:8] }}</a>　→　{% endif %}<a href="https://github.com/{{ repo }}/commit/{{ sha }}" rel="noreferrer" target="_blank">数据快照 {{ sha[:8] }}</a>　·　{{ tag }}
 <details><summary>霞鹜文楷等宽 · 本页嵌入字体子集 · SIL OFL 1.1</summary><pre lang="en">{{ license }}</pre></details>
 </footer>
 </div>
@@ -164,8 +173,9 @@ function show() {
   const term = $('#query').value.trim().toLowerCase(), slot = $('#slot').value;
   let n = 0;
   for (const {el, group, text} of cards) {
-    el.hidden = !((active === 'all' || group === active) && (!slot || slot === el.dataset.slot) && text.includes(term));
-    if (!el.hidden) n++;
+    const visible = (active === 'all' || group === active) && (!slot || slot === el.dataset.slot) && text.includes(term);
+    if (visible === el.hidden) el.hidden = !visible;
+    if (visible) n++;
   }
   for (const s of sections) s.hidden = !s.querySelector('article:not([hidden])');
   for (const b of tabs) b.setAttribute('aria-pressed', String(active === b.dataset.group));
@@ -185,7 +195,10 @@ $('#expand').onclick = () => {
   for (const {el} of cards) if (!el.hidden) el.querySelector('details').open = open;
   show();
 };
-document.querySelector('main').addEventListener('toggle',show,true);
+let frame;
+document.querySelector('main').addEventListener('toggle', () => {
+  if (!frame) frame = requestAnimationFrame(() => { frame = 0; show(); });
+},true);
 let mode = 0;
 $('#theme').onclick = () => {
   mode = (mode + 1) % 3;
