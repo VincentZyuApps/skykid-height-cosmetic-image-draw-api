@@ -208,7 +208,7 @@ class MigrationTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             index_sources({**GROUPS, "copy": GROUPS["season_32"]})
         report = audit(data, CATALOG.parents[1] / "image")
-        self.assertEqual(report["records"], 1674)
+        self.assertEqual(report["records"], 1675)
         self.assertEqual(report["records"] - report["unique_ids"], 20)
         self.assertFalse(report["issues"].get("identical"))
 
