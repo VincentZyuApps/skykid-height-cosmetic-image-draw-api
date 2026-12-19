@@ -11,6 +11,7 @@ from PIL import Image, ImageDraw, ImageFilter
 from .text_utils import get_font
 
 WHITE = "#FFFFFF"
+EMPTY_NAME_COLOR = (226, 229, 233, 184)
 COLORS = {"season": "#A9D7FF", "event": "#FFABCA", "permanent": "#FFD687", "collab": "#D6B5FF", "other": WHITE}
 SOURCE_LABELS = {"season": "季节", "event": "活动", "permanent": "常驻", "collab": "联动", "other": "其他"}
 # 在高分辨率下测量和绘制文字，以兼容只接受整数描边宽度的 Pillow。
@@ -116,8 +117,12 @@ def paste_card_text(canvas, layer, left, top):
     canvas.alpha_composite(layer, (left, top))
 
 
-def draw_name(canvas, *, center_x, area_top, area_height, max_width, font_name, emphasize,
+def draw_name(canvas, *, center_x, area_top, area_height, max_width, font_name, empty, emphasize,
               source, body, kind, base_size, anchor_x, anchor_y, min_size, row_gap, value_delta):
+    if empty:
+        # 空槽是状态提示，开启装扮名强调时也维持轻量样式。
+        base_size = max(min_size, round(base_size * 0.82))
+        emphasize = False
     lines = layout(emphasize, source, body, kind, font_name, base_size, min_size,
                    max_width, area_height, row_gap, value_delta)
     height = sum(line.height for line in lines) + row_gap * (len(lines) - 1)
@@ -128,8 +133,9 @@ def draw_name(canvas, *, center_x, area_top, area_height, max_width, font_name, 
         layer = Image.new("RGBA", (line.width * SAMPLE, line.height * SAMPLE))
         draw = ImageDraw.Draw(layer)
         for run in line.runs:
+            color = EMPTY_NAME_COLOR if empty else run.color
             draw.text((run.x * SAMPLE, line.baseline * SAMPLE), run.text, font=_font(font_name, run.size * SAMPLE),
-                      anchor="ls", fill=run.color, stroke_width=run.stroke, stroke_fill=run.color)
+                      anchor="ls", fill=color, stroke_width=run.stroke, stroke_fill=color)
         layer.thumbnail((min(line.width, max_width), min(line.height, area_height)), Image.Resampling.LANCZOS)
         left = anchor_x if anchor_x is not None else center_x - layer.width // 2
         if height > area_height and anchor_y is None:

@@ -233,6 +233,31 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
                 self.assertIsNotNone(canvas.crop((0, 0, 208, 44)).getbbox())
                 self.assertIsNotNone(canvas.crop((0, 216, 208, 286)).getbbox())
 
+    def test_only_empty_outfit_names_are_small_and_translucent(self):
+        from PIL import ImageDraw
+        from server.src.draw_utils import draw_cosmetic
+        from server.src.render_schema import CosmeticSpec
+
+        def name_style(slot, value, emphasize=True):
+            canvas = Image.new("RGBA", (208, 286))
+            spec = CosmeticSpec(item=slot, name=value, emphasize_name=emphasize)
+            with patch.object(ImageDraw.ImageDraw, "text", autospec=True,
+                              side_effect=ImageDraw.ImageDraw.text) as draw:
+                draw_cosmetic(canvas, spec, 104, 143, 90, None)
+            style = draw.call_args.kwargs
+            return style["font"].size, style["fill"]
+
+        size, color = name_style("face", "3599986885")
+        self.assertEqual((size, color), name_style("neck", "3800884691", False))
+        self.assertEqual((size, color), name_style("feet", "0"))
+        self.assertEqual((size, color), name_style("body", "未穿戴"))
+        self.assertTrue(0 < color[3] < 255)
+        self.assertLess(max(color[:3]) - min(color[:3]), 12)
+        for slot, value in (("mask", "4267756678"), ("hair", "1740771042"), ("body", "3599986885")):
+            normal_size, normal_color = name_style(slot, value)
+            self.assertLess(size, normal_size)
+            self.assertEqual(normal_color, "#FFFFFF")
+
     def test_card_backgrounds_blend_and_allow_zero_opacity(self):
         from starlette.datastructures import QueryParams
         from server.src.draw_utils import draw_cosmetic

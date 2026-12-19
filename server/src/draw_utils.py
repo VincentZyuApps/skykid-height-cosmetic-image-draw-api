@@ -6,7 +6,7 @@ import re
 
 from PIL import Image, ImageDraw
 
-from .asset_store import get_cosmetic_image, outfit_name, render_label
+from .asset_store import get_cosmetic_image, is_empty_cosmetic, outfit_name, render_label
 from .name_layout import draw_name, paste_card_text
 from .app_config import ITEM_LABELS, cfg
 from .render_schema import CosmeticSpec, TextSpec
@@ -130,6 +130,7 @@ def draw_cosmetic(base: Image.Image, spec: CosmeticSpec, auto_x: int, auto_y: in
         area_height=bottom_area_h,
         max_width=max_name_w,
         font_name=spec.label_font or title_font,
+        empty=is_empty_cosmetic(spec.item, spec.name),
         emphasize=spec.emphasize_name,
         source=source,
         body=name_text[len(source):],
