@@ -19,6 +19,7 @@ from core import __version__
 from core.audit import audit
 from core.client import cross_slot_matches, index_outfits
 from core.icons import choose_image, group_images
+from core.paths import PROJECT_LOGO
 from core.schema import check_unique, normalize
 from core.sources import GROUPS, SOURCES, source_rule
 from core.storage import atomic_write, digest, encode
@@ -149,7 +150,7 @@ def create_app(assets: Path, draft: Path, stop: Callable[[], None], *, outfits: 
 
     @app.get("/logo.png")
     def logo():
-        return FileResponse(HERE / "logo.png", media_type="image/png")
+        return FileResponse(PROJECT_LOGO, media_type="image/png")
 
     @app.get("/review.css")
     def stylesheet():

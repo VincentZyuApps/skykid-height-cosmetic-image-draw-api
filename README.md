@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./cli/review/logo.png" width="192" height="192" alt="光遇身高与装扮">
+  <img src="./assets/logo/project/logo.png" width="192" height="192" alt="光遇身高与装扮">
 </p>
 <h1 align="center">skykid-height-cosmetic-image-draw-api</h1>
 
@@ -160,6 +160,8 @@ GET /img/render
 ```
 
 `GET /img/cosmetic/body/3114889986?size=medium` 返回透明 PNG 缩略图。精确区分同名款时请传部位和 ID。
+
+`GET /img/logo.png` 返回 192×192 透明 PNG 项目徽标，缓存 5 分钟。该接口不接受文件路径，和整图的 `logo` 参数相互独立。自建反向代理若按路径放行，请一并放行此接口。Logo 可见只说明近期能取到图片，验证实际绘图请请求 `/img/render`。
 
 整图在图标上方显示【身体】等分类，底部显示装扮名。`{item}-txt_name=true` 可强调底部名称。来源前缀按季节蓝、活动粉、常驻金、联动紫分色，其他来源和名称本体为白色。右下角的图例与时间戳对齐，未穿戴用淡色 ∅ 表示。
 

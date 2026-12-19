@@ -1,6 +1,7 @@
 # 本文件负责加载背景、Logo、装扮图片和装扮 JSON 数据。
 from __future__ import annotations
 
+import io
 import json
 import random
 from functools import lru_cache
@@ -12,6 +13,7 @@ from PIL import Image
 
 from core.icons import choose_image, group_images
 from core.lookup import build_index, is_empty, lookup_key, normalize_id
+from core.paths import PROJECT_LOGO
 
 from .app_config import (
     BACKGROUND_DIR,
@@ -84,6 +86,16 @@ def load_background(name_or_url: str | None, width: int, height: int) -> Image.I
     if image is None:
         return None
     return resize_and_crop(image, width, height)
+
+
+@lru_cache(maxsize=1)
+def project_logo_png() -> bytes:
+    """仅导出固定的项目徽标。整图的可配置 Logo 继续独立加载。"""
+    with Image.open(PROJECT_LOGO) as original:
+        image = original.convert("RGBA").resize((192, 192), Image.Resampling.LANCZOS)
+    output = io.BytesIO()
+    image.save(output, format="PNG", optimize=True)
+    return output.getvalue()
 
 
 def load_logo(name_or_url: str | None) -> Image.Image | None:
@@ -263,7 +275,6 @@ def render_cosmetic_thumbnail_bytes(item: str, outfit_id: str | None, size_name:
     else:
         out_img = img
 
-    import io
     bio = io.BytesIO()
     out_img.save(bio, format="PNG", optimize=True)
     return bio.getvalue()

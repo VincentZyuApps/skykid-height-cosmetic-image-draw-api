@@ -52,6 +52,14 @@ class ReportTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.prepare(dict(key="neck:12", primary="body"))
 
+    def test_snapshot_logo_precedence_and_fallback(self):
+        with patch.object(report, "git", return_value=b"logo") as read:
+            self.assertEqual(report.snapshot_logo("sha", {report.OLD_LOGO}), b"logo")
+            read.assert_called_with("show", "sha:cli/review/logo.png")
+            report.snapshot_logo("sha", {report.LOGO, report.OLD_LOGO})
+            read.assert_called_with("show", "sha:assets/logo/project/logo.png")
+            self.assertEqual(report.snapshot_logo("sha", set()), report.PROJECT_LOGO.read_bytes())
+
     def test_old_catalog_and_legacy_icon_preference(self):
         self.assertEqual(report.catalog_path({report.OLD_CATALOG}), report.OLD_CATALOG)
         self.assertEqual(report.catalog_path({report.CATALOG, report.OLD_CATALOG}), report.CATALOG)

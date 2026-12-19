@@ -54,6 +54,33 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
             async with self.client(host, remote) as client:
                 self.assertEqual((await client.get("/img/background")).status_code, 404)
 
+    async def test_project_logo_only_exposes_a_fixed_thumbnail(self):
+        from core.paths import PROJECT_LOGO
+        from server.src.asset_store import project_logo_png
+
+        project_logo_png.cache_clear()
+        self.addCleanup(project_logo_png.cache_clear)
+        async with self.client("api.example.org", "192.0.2.1") as client:
+            spec = (await client.get("/openapi.json")).json()
+            endpoint = spec["paths"]["/img/logo.png"]["get"]
+            self.assertIn("image/png", endpoint["responses"]["200"]["content"])
+            response = await client.get("/img/logo.png")
+            self.assertEqual(response.status_code, 200)
+            self.assertEqual(response.headers["cache-control"], "public, max-age=300")
+            self.assertEqual(response.headers["content-type"], "image/png")
+            with Image.open(io.BytesIO(response.content)) as png, Image.open(PROJECT_LOGO) as source:
+                self.assertEqual((png.size, png.mode), ((192, 192), "RGBA"))
+                self.assertEqual(png.getchannel("A").getextrema(), (0, 255))
+                self.assertEqual(png.tobytes(), source.convert("RGBA").resize(png.size, Image.Resampling.LANCZOS).tobytes())
+            self.assertEqual((await client.get("/img/logo.png?file=other.png")).content, response.content)
+            self.assertEqual(project_logo_png.cache_info().hits, 1)
+            for path in ("/assets/logo/project/logo.png", "/img/logo/other.png", "/logo.png"):
+                self.assertEqual((await client.get(path)).status_code, 404)
+            with patch("server.src.main.project_logo_png", side_effect=FileNotFoundError):
+                missing = await client.get("/img/logo.png")
+                self.assertEqual(missing.status_code, 404)
+                self.assertEqual(missing.headers["cache-control"], "no-store")
+
     async def test_resolver_and_thumbnails(self):
         async with self.client() as client:
             items = {"body": 3114889986 - 2**32, "mask": 2954671753, "wing": None, "hat": "不存在"}

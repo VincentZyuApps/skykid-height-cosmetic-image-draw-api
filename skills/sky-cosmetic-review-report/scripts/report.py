@@ -30,12 +30,14 @@ SKILL = Path(__file__).resolve().parents[1]
 ROOT = SKILL.parents[1]
 sys.path.insert(0, str(ROOT))
 from core.icons import ICON_TYPES, choose_image
+from core.paths import PROJECT_LOGO
 from core.schema import PENDING, SLOTS, check_unique
 
 CATALOG = "assets/cosmetic/json/cosmetic.json"
 OLD_CATALOG = "assets/cosmetic/json/cosmetic_data.json"
 PREFERENCES = "cosmetic_core/icon_preferences.json"
-LOGO = "cli/review/logo.png"
+LOGO = PROJECT_LOGO.relative_to(ROOT).as_posix()
+OLD_LOGO = "cli/review/logo.png"
 IMAGES = "assets/cosmetic/image"
 FONT = "assets/fonts/LXGWWenKaiMono-Regular.ttf"
 SLOT_NAMES = dict(zip(SLOTS, "身体 面部 脚部 头发 帽子 角饰 面具 颈部 背饰 斗篷".split(), strict=True))
@@ -62,7 +64,14 @@ def github_repo(repo: str | None) -> str:
 
 def snapshot_files(sha: str) -> set[str]:
     return set(git("ls-tree", "-r", "--name-only", sha, "--",
-                   CATALOG, OLD_CATALOG, PREFERENCES, LOGO).decode().splitlines())
+                   CATALOG, OLD_CATALOG, PREFERENCES, LOGO, OLD_LOGO).decode().splitlines())
+
+
+def snapshot_logo(sha: str, files: set[str]) -> bytes:
+    for path in (LOGO, OLD_LOGO):
+        if path in files:
+            return git("show", f"{sha}:{path}")
+    return PROJECT_LOGO.read_bytes()
 
 
 def catalog_path(files: set[str]) -> str:
@@ -330,8 +339,7 @@ def build(args):
     render = env.get_template("report.html").render
     context = dict(report=spec, sha=sha, version=version, stamp=stamp, repo=repo, tag=tag,
                    total=sum(len(g["items"]) for g in spec["groups"]), slots=SLOT_NAMES,
-                   generated=generated, logo=thumb(git("show", sha + ":" + LOGO) if LOGO in files
-                                                   else (ROOT / LOGO).read_bytes()),
+                   generated=generated, logo=thumb(snapshot_logo(sha, files)),
                    license=(assets / "LXGW-OFL.txt").read_text(encoding="utf8"))
     page = render(font=embedded_font(sha, render(font="", **context)), **context)
     folder = args.out.resolve() / tag

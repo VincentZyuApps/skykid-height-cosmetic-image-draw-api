@@ -13,6 +13,7 @@ from PIL import Image
 
 from cli.review.app import create_app
 from core.client import fnv1a_32
+from core.paths import PROJECT_LOGO
 from core.schema import build_record
 from core.storage import encode
 
@@ -62,6 +63,9 @@ class ReviewTests(unittest.IsolatedAsyncioTestCase):
         self.assertFalse(self.draft.exists())
 
     async def test_brand_images_and_client_comparison(self):
+        self.assertIn('/favicon.png?v=13', (await self.client.get("/")).text)
+        self.assertEqual((await self.client.get("/logo.png")).content, PROJECT_LOGO.read_bytes())
+        self.assertEqual((await self.client.get("/favicon.ico")).content, (await self.client.get("/favicon.png")).content)
         for path, size in (("/favicon.ico", 128), ("/favicon.png", 128), ("/logo.png", 512)):
             result = await self.client.get(path)
             self.assertEqual(result.headers["content-type"], "image/png")

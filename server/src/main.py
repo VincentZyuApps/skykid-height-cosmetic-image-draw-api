@@ -12,7 +12,10 @@ from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, PlainTex
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from .asset_store import COSMETIC_THUMBNAIL_SIZES, image_index, list_fonts, outfit_name, random_background, render_cosmetic_thumbnail_bytes
+from .asset_store import (
+    COSMETIC_THUMBNAIL_SIZES, image_index, list_fonts, outfit_name,
+    project_logo_png, random_background, render_cosmetic_thumbnail_bytes,
+)
 from .app_logging import configure_logging, logger, serialize_for_log
 from .app_config import (
     BACKGROUND_DIR,
@@ -180,6 +183,21 @@ async def resolve_outfits_endpoint(request: Request):
         resolved[str(item_key)] = cn_name
 
     return JSONResponse({"code": 200, "message": "ok", "data": resolved})
+
+
+@app.get(
+    "/img/logo.png",
+    summary="获取项目 Logo",
+    response_class=Response,
+    responses={200: {"content": {"image/png": {"schema": {"type": "string", "format": "binary"}}}}},
+)
+def image_project_logo():
+    """返回 192×192 的透明 PNG，供客户端在查询标题旁显示。"""
+    try:
+        data = project_logo_png()
+    except OSError:
+        return PlainTextResponse("项目 Logo 不可用", status_code=404, headers={"Cache-Control": "no-store"})
+    return Response(data, media_type="image/png", headers={"Cache-Control": "public, max-age=300"})
 
 
 @app.get(
