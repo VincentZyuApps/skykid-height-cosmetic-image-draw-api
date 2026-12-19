@@ -20,13 +20,14 @@ def param_docs() -> dict[str, dict[str, dict[str, str]]]:
             "h": {"default": "900", "range": "1+", "desc": "面板高度"},
         },
         "Logo 参数": {
-            "logo": {"default": "配置默认 Logo", "range": "文件名或受信任的 HTTPS URL", "desc": "Logo 图片，来自服务端本地资源；远程图片默认关闭，启用后仅允许白名单 HTTPS 域名"},
+            "logo": {"default": "配置默认 Logo", "range": "文件名或受信任的 HTTPS URL", "desc": "左上角角标。传 logo= 只隐藏角标，标题旁的项目徽标由 show_project_logo 单独控制。远程图片默认关闭，启用后仅允许白名单 HTTPS 域名"},
             "logo_x": {"default": "自动", "range": "数字", "desc": "Logo X 坐标"},
             "logo_y": {"default": "自动", "range": "数字", "desc": "Logo Y 坐标"},
             "logo_w": {"default": "120", "range": "1-500", "desc": "Logo 最大宽度，实际等比缩放"},
             "logo_h": {"default": "120", "range": "1-500", "desc": "Logo 最大高度，实际等比缩放"},
         },
         "标题和作者参数": {
+            "show_project_logo": {"default": "true（可配置）", "range": "true / false", "desc": "在标题左侧显示透明项目徽标。省略时沿用 brand.show_project_logo，标题为空时隐藏。"},
             "title_txt": {"default": "光崽档案", "range": "文字", "desc": "标题文字，最多显示 10 个字符"},
             "title_font": {"default": "默认字体", "range": "字体文件名", "desc": "标题字体，来自 assets/fonts"},
             "title_size": {"default": "80", "range": "8-200", "desc": "标题字号"},

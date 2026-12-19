@@ -54,6 +54,20 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
             async with self.client(host, remote) as client:
                 self.assertEqual((await client.get("/img/background")).status_code, 404)
 
+    def test_brand_settings_use_numbered_author_names(self):
+        from starlette.datastructures import QueryParams
+        from server.src.app_config import CONFIG
+        from server.src.render_params import parse_params
+
+        with patch.dict(CONFIG, {"brand": {"author_name": "old", "user_name": "old"}}):
+            params = parse_params(QueryParams())
+            self.assertEqual((params.author.text, params.user.text), ("VincentZyu", "青柠"))
+        with patch.dict(CONFIG, {"brand": {"author_name_1": "甲", "author_name_2": "乙"}}):
+            params = parse_params(QueryParams())
+            self.assertEqual((params.author.text, params.user.text), ("甲", "乙"))
+            override = parse_params(QueryParams({"author_name": "A", "user_name": "B"}))
+            self.assertEqual((override.author.text, override.user.text), ("A", "B"))
+
     async def test_project_logo_only_exposes_a_fixed_thumbnail(self):
         from core.paths import PROJECT_LOGO
         from server.src.asset_store import project_logo_png
@@ -80,6 +94,53 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
                 missing = await client.get("/img/logo.png")
                 self.assertEqual(missing.status_code, 404)
                 self.assertEqual(missing.headers["cache-control"], "no-store")
+
+    async def test_render_project_logo_switches(self):
+        from server.src.app_config import CONFIG
+        from server.src.asset_store import project_logo_image
+
+        async with self.client() as client:
+            for path in ("/params-doc", "/koishi-query-doc"):
+                self.assertIn("show_project_logo", (await client.get(path)).text)
+            with patch("server.src.image_renderer.project_logo_image", wraps=project_logo_image) as logo:
+                async def check(expected, **params):
+                    logo.reset_mock()
+                    response = await client.get("/img/render", params={"bg_x": 960, "bg_y": 540, **params})
+                    self.assertEqual(response.headers["content-type"], "image/jpeg")
+                    self.assertEqual(logo.call_count, int(expected))
+
+                await check(True, logo="")
+                await check(False, show_project_logo="false")
+                await check(False, title_txt="")
+                with patch.dict(CONFIG["brand"], show_project_logo=False):
+                    await check(False)
+                    await check(True, show_project_logo="true")
+
+    def test_header_logo_transparency_and_fallback(self):
+        from PIL import ImageDraw
+        from starlette.datastructures import QueryParams
+        from server.src.image_renderer import _draw_header
+        from server.src.render_params import parse_params
+
+        def header(**query):
+            params = parse_params(QueryParams({"author_name_1": "", "author_name_2": "", **query}))
+            canvas = Image.new("RGBA", (params.width, params.height))
+            _draw_header(canvas, ImageDraw.Draw(canvas), params)
+            return canvas
+
+        # 手动指定文字位置时，开关只改变文字左侧的像素。
+        x = 270
+        shown = header(title_x=x)
+        hidden = header(title_x=x, show_project_logo="false")
+        self.assertIsNone(hidden.crop((0, 0, x, 300)).getbbox())
+        self.assertEqual(shown.crop((x, 0, 900, 300)), hidden.crop((x, 0, 900, 300)))
+        alpha = shown.crop((0, 0, x, 300)).getchannel("A")
+        self.assertIsNotNone(alpha.getbbox())
+        self.assertEqual(alpha.crop(alpha.getbbox()).getextrema(), (0, 255))
+        self.assertIsNone(header(title_txt="").getbbox())
+        original = header(show_project_logo="false")
+        with patch("server.src.image_renderer.project_logo_image", side_effect=FileNotFoundError):
+            self.assertEqual(header(), original)
 
     async def test_resolver_and_thumbnails(self):
         async with self.client() as client:

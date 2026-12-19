@@ -101,8 +101,11 @@
     };
 
     const setControlValue = (control, value) => {
-        if (control.type === "checkbox") {
-            control.checked = {"1": true, "true": true, "yes": true, "on": true}[String(value).toLowerCase()] === true;
+        const enabled = ["1", "true", "yes", "on"].includes(value.toLowerCase());
+        if (control.dataset.param === "show_project_logo") {
+            control.value = String(enabled);
+        } else if (control.type === "checkbox") {
+            control.checked = control.dataset.value === "" ? value === "" : enabled;
         } else {
             control.value = value;
         }
@@ -119,7 +122,7 @@
         const unknown = [];
         for (const [key, value] of new URLSearchParams(query)) {
             const control = knownControls.get(key);
-            if (control) setControlValue(control, value);
+            if (control && !(key === "logo" && value !== "")) setControlValue(control, value);
             else unknown.push([key, value]);
         }
         if (unknown.length) unknown.forEach(([key, value]) => addCustomRow(key, value));

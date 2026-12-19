@@ -54,6 +54,8 @@ brand:
   logo_width: 120
   logo_height: 120
   logo_offset: 50
+  # 标题左侧的透明项目徽标，独立于上方角标。单次请求可传 show_project_logo=false 隐藏。
+  show_project_logo: true
   # 📝 标题和双作者署名
   title: "光崽档案"
   author_name_1: "VincentZyu"

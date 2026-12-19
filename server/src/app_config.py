@@ -70,6 +70,7 @@ DEFAULT_CONFIG: dict[str, Any] = {
         "logo_width": 120,
         "logo_height": 120,
         "logo_offset": 50,
+        "show_project_logo": True,
         "title": "光崽档案",
         "author_name_1": "VincentZyu",
         "author_name_2": "青柠",

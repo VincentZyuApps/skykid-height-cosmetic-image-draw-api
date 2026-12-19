@@ -84,7 +84,7 @@ def koishi_query_doc(request: Request):
     "/preview-html",
     response_class=HTMLResponse,
     summary="HTML 出图预览页",
-    description="返回带渲染图片 data URI 的 HTML 预览页，适合在浏览器中检查出图效果。",
+    description="返回带渲染图片 data URI 的 HTML 预览页。与 /img/render 共用参数，可用 show_project_logo=false 隐藏标题旁的项目徽标。",
     response_description="HTML 出图预览页",
 )
 def preview_html(request: Request):
@@ -100,7 +100,7 @@ def preview_html(request: Request):
 @app.get(
     "/img/render",
     summary="渲染 JPEG 图片",
-    description="根据 URL 参数渲染身高和装扮信息，并直接返回 JPEG 图片，推荐给机器人调用。",
+    description="根据 URL 参数渲染身高和装扮信息，返回 JPEG 图片。show_project_logo=false 隐藏标题旁的项目徽标，logo= 单独隐藏左上角角标。",
     response_description="JPEG 图片",
 )
 def image_render(request: Request):

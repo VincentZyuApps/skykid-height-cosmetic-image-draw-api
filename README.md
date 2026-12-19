@@ -151,6 +151,8 @@ GET /img/render
 
 **图片来源**　`bg`、`logo`、`lastimage1`、`lastimage2` 默认只读取各自素材目录中的图片。需要远程图时，在 `server/config/config.yaml` 将 `remote_images.enabled` 设为 `true`，并在 `remote_images.allowed_hosts` 填写可信域名列表，示例见 [config.example.yaml](server/config/config.example.yaml)。仅允许公网 HTTPS 443 和精确匹配的域名，不跟随重定向，不读取系统代理。单张图片限 8 MiB、1600 万像素，支持静态 JPEG、PNG 和 WebP。拒绝或下载失败时使用随机本地背景，无法读取的 Logo 或装饰图会省略。项目徽标接口和装扮 ID 查图不受此开关影响。
 
+**标题徽标默认开启。** `/img/render` 和 `/preview-html` 在「光崽档案」左侧显示透明底的金色光崽。单次隐藏可传 `show_project_logo=false`，Koishi 的附加查询参数也可直接填写这一项。要修改全局默认值，在 `server/config/config.yaml` 的 `brand` 下设置 `show_project_logo: false` 并重启服务。单次请求传 `true` 可重新显示。原有的 `logo=` 只隐藏左上角「光·遇」角标。
+
 **用部位和完整数字 ID 查装扮。** 例如 `/img/render?body_id=956064331&body-txt_name=true`。旧整图参数 `body_name` 仍能匹配唯一现名，同部位同时提供时以 `body_id` 为准。单品图标和批量查名均不接受中文检索或数字模糊匹配。支持有符号和无符号 32 位数字。合法 ID 缺图时返回问号和 `X-Outfit-Status: missing`，禁止缓存。单品部位、尺寸或 ID 格式错误返回 422。
 
 批量查名使用 `POST /api/v1/resolve-outfits`，请求和响应沿用原结构。

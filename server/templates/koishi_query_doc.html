@@ -151,6 +151,7 @@
             font-weight: 800;
         }
         .field input,
+        .field select,
         .import-box,
         .output-box {
             width: 100%;
@@ -162,12 +163,14 @@
             font-size: 13px;
             outline: none;
         }
-        .field input {
+        .field input,
+        .field select {
             min-height: 38px;
             margin-top: 5px;
             padding: 8px 9px;
         }
         .field input:focus,
+        .field select:focus,
         .import-box:focus,
         .output-box:focus {
             border-color: rgba(20,143,189,0.72);
@@ -410,10 +413,18 @@
                                 <input data-param="height_dp" type="number" min="0" max="20" placeholder="10">
                             </div>
                             <div class="field">
-                                <label>隐藏 Logo <code>logo=</code></label>
+                                <label for="projectLogo">标题左侧项目徽标 <code>show_project_logo</code></label>
+                                <select id="projectLogo" data-param="show_project_logo">
+                                    <option value="">跟随服务端（默认显示）</option>
+                                    <option value="true">显示</option>
+                                    <option value="false">隐藏</option>
+                                </select>
+                            </div>
+                            <div class="field">
+                                <label for="hideCornerLogo">左上角「光·遇」角标 <code>logo=</code></label>
                                 <label class="check-item">
-                                    <input data-param="logo" data-value="" type="checkbox">
-                                    输出空 logo 参数
+                                    <input id="hideCornerLogo" data-param="logo" data-value="" type="checkbox">
+                                    仅隐藏此角标
                                 </label>
                             </div>
                         </div>
@@ -532,8 +543,8 @@
                     <pre>body_bg_square=true&body_bg_op=35&body_bg_w=180&body_bg_h=180</pre>
                 </div>
                 <div class="card">
-                    <div class="card-title">隐藏 Logo 或外部图片</div>
-                    <pre>logo=&lastimage2=https://example.com/banner.png</pre>
+                    <div class="card-title">同时隐藏标题徽标和左上角角标</div>
+                    <pre>show_project_logo=false&logo=</pre>
                 </div>
             </div>
         </section>

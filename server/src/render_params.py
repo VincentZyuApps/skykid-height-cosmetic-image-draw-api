@@ -173,6 +173,7 @@ def parse_params(query: QueryParams) -> RenderParams:
             width=_int(query, "logo_w", _scaled(cfg("brand", "logo_width", 120), ratio, 1), 1, 500) or 120,
             height=_int(query, "logo_h", _scaled(cfg("brand", "logo_height", 120), ratio, 1), 1, 500) or 120,
         ),
+        show_project_logo=_bool(query, "show_project_logo", cfg("brand", "show_project_logo", True)),
         title=TextSpec(
             text=_raw(query, "title_txt", cfg("brand", "title", "光崽档案")),
             font=_raw(query, "title_font", None),
@@ -182,7 +183,7 @@ def parse_params(query: QueryParams) -> RenderParams:
             y=_int(query, "title_y", None),
         ),
         author=TextSpec(
-            text=_raw(query, "author_name_1", _raw(query, "author_name", cfg("brand", "author_name_1", cfg("brand", "author_name", "VincentZyu")))),
+            text=_raw(query, "author_name_1", _raw(query, "author_name", cfg("brand", "author_name_1", "VincentZyu"))),
             font=_raw(query, "author_font", None),
             size=_int(query, "author_size", _scaled(cfg("style", "user_size", 24), ratio), 8, 200) or 24,
             color=_raw(query, "author_color", None),
@@ -190,7 +191,7 @@ def parse_params(query: QueryParams) -> RenderParams:
             y=_int(query, "author_y", None),
         ),
         user=TextSpec(
-            text=_raw(query, "author_name_2", _raw(query, "user_name", cfg("brand", "author_name_2", cfg("brand", "user_name", "青柠")))),
+            text=_raw(query, "author_name_2", _raw(query, "user_name", cfg("brand", "author_name_2", "青柠"))),
             font=_raw(query, "user_font", None),
             size=_int(query, "user_size", _scaled(cfg("style", "user_size", 24), ratio), 8, 200) or 24,
             color=_raw(query, "user_color", None),

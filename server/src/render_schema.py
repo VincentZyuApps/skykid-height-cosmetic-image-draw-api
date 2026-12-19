@@ -107,3 +107,4 @@ class RenderParams:
     selected: SelectedSpec
     line: LineSpec
     cosmetics: dict[str, CosmeticSpec] = field(default_factory=dict)
+    show_project_logo: bool = True

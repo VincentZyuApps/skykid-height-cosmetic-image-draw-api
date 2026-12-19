@@ -2,6 +2,12 @@
 
 版本按时间倒序排列。早期连续迭代按版本段归并，括号内为可在 Git 历史中查阅的代表提交。
 
+## 0.3.0-beta.15 — 2026-12-19
+
+- 整图和 HTML 预览默认在标题左侧显示透明项目徽标。可用 `brand.show_project_logo` 修改默认值，或通过 `show_project_logo=false` 单独关闭。原有 `logo` 角标独立控制。
+- 参数生成器支持跟随服务端、显示和隐藏三种选项。未配置标题徽标时默认显示。
+- 配置文件里的两行署名只读取 `brand.author_name_1` 和 `brand.author_name_2`。原有 HTTP 查询参数保持可用。
+
 ## 0.3.0-beta.14 — 2026-12-19
 
 - 安全更新将 Pillow 升至 13.0.0、certifi 升至 2026.11.20、opentelemetry-api 升至 1.46.2。最低 Python 版本调整为 3.11。

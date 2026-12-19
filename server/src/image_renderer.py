@@ -6,13 +6,16 @@ from functools import lru_cache
 
 from PIL import Image, ImageDraw, ImageFilter
 
-from .asset_store import load_background, load_logo, load_selected
+from .asset_store import load_background, load_logo, load_selected, project_logo_image
 from .app_config import cfg
 from .draw_utils import draw_cosmetic, draw_gradient_line, draw_text_pair, paste_rgba, paste_rgba_contain
 from .image_utils import image_to_jpeg_bytes
 from .name_layout import COLORS, SOURCE_LABELS
 from .render_schema import RenderParams, TextSpec
-from .text_utils import current_timestamp, get_font, gray, parse_color, truncate_text
+from .text_utils import current_timestamp, fit_font, get_font, gray, parse_color, truncate_text
+
+
+GRID_COLUMNS = 5
 
 
 def _ratio(params: RenderParams) -> float:
@@ -36,7 +39,7 @@ def render_image(params: RenderParams) -> Image.Image | None:
     draw = ImageDraw.Draw(canvas)
 
     _draw_logo(canvas, params)
-    _draw_header(draw, params)
+    _draw_header(canvas, draw, params)
     _draw_metrics(draw, params)
     _draw_selected(canvas, draw, params)
     _draw_cosmetics(canvas, params)
@@ -75,7 +78,13 @@ def _draw_logo(canvas: Image.Image, params: RenderParams) -> None:
     paste_rgba_contain(canvas, logo, (x, y, params.logo.width, params.logo.height))
 
 
-def _draw_header(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
+def _grid_left(params: RenderParams, scale: float) -> int:
+    """装扮区左边界，供标题和卡片共用。"""
+    right = params.panel.x + params.panel.width - round(26 * scale)
+    return right - 2 * round(104 * scale) - (GRID_COLUMNS - 1) * round(220 * scale)
+
+
+def _draw_header(canvas: Image.Image, draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
     """📝 绘制标题和双作者署名（放在标题下方左对齐，上方 @VincentZyu，下方 @青柠）。"""
     p = params.panel
     ratio = _ratio(params)
@@ -83,6 +92,31 @@ def _draw_header(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
     title_x = params.title.x if params.title.x is not None else p.x + round(40 * ratio)
     title_y = params.title.y if params.title.y is not None else p.y + int(p.height * 0.05)
     title_font = get_font(params.title.font, params.title.size)
+    name_x = title_x
+    if params.show_project_logo and title:
+        # 自动布局为徽标留位。显式指定 title_x 时仍以文字起点为准。
+        size = min(round(96 * ratio), round(params.title.size * 1.2))
+        gap = round(10 * ratio)
+        right = _grid_left(params, ratio) if params.cosmetics else p.x + p.width
+        available = right - round(20 * ratio) - title_x
+        if params.title.x is None:
+            available -= size + gap
+        else:
+            size = min(size, title_x - gap)
+        if size >= 8 and available >= 8 * len(title):
+            try:
+                icon = project_logo_image()
+            except OSError:
+                pass  # 缺图时保持原来的标题位置，整张图仍可正常生成。
+            else:
+                title_font = fit_font(draw, title, title_font, available)
+                size = min(size, round(title_font.size * 1.2))
+                if params.title.x is None:
+                    title_x += size + gap
+                icon_x = title_x - size - gap
+                _, top, _, bottom = draw.textbbox((title_x, title_y), title, font=title_font)
+                icon_y = (top + bottom - size) // 2
+                canvas.alpha_composite(icon.resize((size, size), Image.Resampling.LANCZOS), (icon_x, icon_y))
     draw.text((title_x, title_y), title, font=title_font, fill=parse_color(params.title.color))
     bbox = draw.textbbox((title_x, title_y), title, font=title_font)
 
@@ -90,7 +124,6 @@ def _draw_header(draw: ImageDraw.ImageDraw, params: RenderParams) -> None:
     user_text = "@" + truncate_text(params.user.text, 20) if params.user.text else ""
     user_font = get_font(params.user.font or params.title.font, params.user.size)
     author_font = get_font(params.author.font or params.title.font, params.author.size)
-    name_x = title_x
     name_y = bbox[3] + round(20 * ratio)
 
     line_gap = round(8 * ratio)
@@ -201,17 +234,14 @@ def _draw_cosmetics(canvas: Image.Image, params: RenderParams) -> None:
     p = params.panel
     ordered = sorted(params.cosmetics.values(), key=lambda item: item.order if item.order is not None else 999)
     scale = _ratio(params)
-    cols = 5
     spacing_x = round(220 * scale)
     spacing_y = round(304 * scale)
     card_half_w = round(104 * scale)
     card_half_h = round(143 * scale)
-    margin_right = round(26 * scale)
-    start_x = p.x + p.width - margin_right - card_half_w - (cols - 1) * spacing_x
+    start_x = _grid_left(params, scale) + card_half_w
     start_y = p.y + round(30 * scale) + card_half_h
     for index, spec in enumerate(ordered):
-        row = index // cols
-        col = index % cols
+        row, col = divmod(index, GRID_COLUMNS)
         auto_x = start_x + col * spacing_x
         auto_y = start_y + row * spacing_y
         draw_cosmetic(canvas, spec, auto_x, auto_y, 90, params.title.font, scale)

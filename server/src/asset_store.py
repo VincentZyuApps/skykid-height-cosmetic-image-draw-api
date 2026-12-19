@@ -92,12 +92,17 @@ def load_background(name_or_url: str | None, width: int, height: int) -> Image.I
 
 
 @lru_cache(maxsize=1)
-def project_logo_png() -> bytes:
-    """仅导出固定的项目徽标。整图的可配置 Logo 继续独立加载。"""
+def project_logo_image() -> Image.Image:
+    """标题和公开缩略图共用透明徽标，调用方只读。"""
     with Image.open(PROJECT_LOGO) as original:
-        image = original.convert("RGBA").resize((192, 192), Image.Resampling.LANCZOS)
+        return original.convert("RGBA").resize((192, 192), Image.Resampling.LANCZOS)
+
+
+@lru_cache(maxsize=1)
+def project_logo_png() -> bytes:
+    """仅导出固定的项目徽标。整图的可配置角标继续独立加载。"""
     output = io.BytesIO()
-    image.save(output, format="PNG", optimize=True)
+    project_logo_image().save(output, format="PNG", optimize=True)
     return output.getvalue()
 
 
