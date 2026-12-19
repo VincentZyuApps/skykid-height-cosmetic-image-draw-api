@@ -25,13 +25,19 @@ from .app_config import (
     LOGO_DIR,
     NO_IMAGE_FILE,
     SELECTED_DIR,
+    asset_path,
 )
 from .image_utils import ensure_rgba, load_local_image, load_url_image, resize_and_crop
 
 
-def _is_url(value: str | None) -> bool:
-    """🌐 判断传入的资源名是不是远程图片地址。"""
-    return bool(value and value.startswith(("http://", "https://")))
+def _load_asset(folder: Path, name: str | None, timeout: float = 3) -> Image.Image | None:
+    value = unquote(name or "")
+    if value.lower().startswith(("http://", "https://")):
+        return load_url_image(value, timeout=timeout)
+    path = asset_path(folder, value)
+    if path and path.suffix.lower() in IMAGE_EXTENSIONS:
+        return load_local_image(path)
+    return None
 
 
 def list_images(folder: Path, recursive: bool = False) -> list[str]:
@@ -76,10 +82,7 @@ def random_background() -> str | None:
 
 def load_background(name_or_url: str | None, width: int, height: int) -> Image.Image | None:
     """🖼️ 加载背景图，并裁剪到目标画布比例。"""
-    value = unquote(name_or_url) if name_or_url else None
-    image = load_url_image(value) if _is_url(value) else None
-    if image is None and value:
-        image = load_local_image(BACKGROUND_DIR / value)
+    image = _load_asset(BACKGROUND_DIR, name_or_url, timeout=5)
     if image is None:
         picked = random_background()
         image = load_local_image(BACKGROUND_DIR / picked) if picked else None
@@ -100,19 +103,13 @@ def project_logo_png() -> bytes:
 
 def load_logo(name_or_url: str | None) -> Image.Image | None:
     """🧾 加载顶部 Logo 图片。"""
-    value = unquote(name_or_url) if name_or_url else None
-    image = load_url_image(value, timeout=3) if _is_url(value) else None
-    if image is None and value:
-        image = load_local_image(LOGO_DIR / value)
+    image = _load_asset(LOGO_DIR, name_or_url)
     return ensure_rgba(image) if image else None
 
 
 def load_selected(name_or_url: str | None) -> Image.Image | None:
     """🌟 加载底部 selected 装饰图。"""
-    value = unquote(name_or_url) if name_or_url else None
-    image = load_url_image(value, timeout=3) if _is_url(value) else None
-    if image is None and value:
-        image = load_local_image(SELECTED_DIR / value)
+    image = _load_asset(SELECTED_DIR, name_or_url)
     return ensure_rgba(image) if image else None
 
 

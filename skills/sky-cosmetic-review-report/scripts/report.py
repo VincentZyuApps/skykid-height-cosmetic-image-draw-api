@@ -1,6 +1,6 @@
 # /// script
-# requires-python = ">=3.10"
-# dependencies = ["fonttools>=4.50", "brotli", "pillow>=10.4", "jinja2>=3.1"]
+# requires-python = ">=3.11"
+# dependencies = ["fonttools>=4.50", "brotli", "pillow>=13.0.0", "jinja2>=3.1"]
 # ///
 """以已提交的装扮快照生成离线 HTML 和 GitHub Release 正文。不会修改映射或发布。"""
 from __future__ import annotations

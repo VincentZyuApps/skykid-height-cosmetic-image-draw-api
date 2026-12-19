@@ -152,7 +152,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--random-real", type=int, metavar="N", help="随机取 N 个真实装扮 ID 填入前 N 个部位")
     parser.add_argument("--width", type=int, help="画布宽度 bg_x")
     parser.add_argument("--height", type=int, help="画布高度 bg_y")
-    parser.add_argument("--bg", help="背景图片文件名或 URL")
+    parser.add_argument("--bg", help="背景图片文件名或服务端白名单内的 HTTPS URL")
     parser.add_argument("--bg-index", type=int, metavar="N", help="从本机 assets/background 排序后取第 N 张（负数从末尾数），避免随机背景")
     parser.add_argument("--gm", type=int, help="背景模糊半径")
     parser.add_argument("--panel", metavar="X,Y,W,H", help="面板位置与尺寸，如 125,85,1670,900")

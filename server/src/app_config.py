@@ -47,6 +47,7 @@ ITEM_LABELS = {
 
 DEFAULT_CONFIG: dict[str, Any] = {
     "server": {"host": "0.0.0.0", "port": 60704},
+    "remote_images": {"enabled": False, "allowed_hosts": []},
     "logging": {
         "level": "info",
         "max_files": 100,
@@ -126,3 +127,14 @@ def cfg(section: str, key: str, default: Any = None) -> Any:
     if not isinstance(value, dict):
         return default
     return value.get(key, default)
+
+
+def asset_path(folder: Path, name: str) -> Path | None:
+    """外部参数只能指定素材根目录下的相对路径，包括解析符号链接之后。"""
+    if not name or ":" in name or name.startswith(("/", "\\")) or "\x00" in name:
+        return None
+    try:
+        path = (folder / name).resolve()
+        return path if path.is_relative_to(folder.resolve()) else None
+    except (OSError, RuntimeError, ValueError):
+        return None

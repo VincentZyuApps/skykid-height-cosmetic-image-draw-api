@@ -2,19 +2,69 @@
 from __future__ import annotations
 
 import io
+import ipaddress
+import socket
+import time
 from pathlib import Path
 
-import requests
-from PIL import Image
+import httpx
+from PIL import Image, ImageOps
+
+from .app_config import cfg
+
+MAX_REMOTE_BYTES = 8 * 1024 * 1024
+MAX_REMOTE_PIXELS = 16_000_000
+
+
+def _public_ip(host: str) -> str | None:
+    for family, _, _, _, address in socket.getaddrinfo(host, 443, type=socket.SOCK_STREAM):
+        if family not in (socket.AF_INET, socket.AF_INET6):
+            continue
+        ip = ipaddress.ip_address(address[0])
+        if ip.is_global and not ip.is_multicast and not ip.is_reserved:
+            return str(ip)
+    return None
+
+
+def _read_remote(response: httpx.Response, deadline: float) -> Image.Image | None:
+    if response.status_code != 200 or response.headers.get("content-encoding", "identity").lower() != "identity":
+        return None
+    if int(response.headers.get("content-length", "0")) > MAX_REMOTE_BYTES:
+        return None
+    data = io.BytesIO()
+    for chunk in response.iter_raw():
+        if time.monotonic() > deadline or data.tell() + len(chunk) > MAX_REMOTE_BYTES:
+            return None
+        data.write(chunk)
+    data.seek(0)
+    with Image.open(data, formats=("JPEG", "PNG", "WEBP")) as image:
+        if image.width * image.height > MAX_REMOTE_PIXELS or getattr(image, "is_animated", False):
+            return None
+        return image.convert("RGBA")
 
 
 def load_url_image(url: str, timeout: float = 5.0) -> Image.Image | None:
-    """🌐 从远程 URL 下载并打开图片。"""
+    """只连接白名单域名解析出的公网 IP，TLS 仍核对原域名。"""
+    allowed = cfg("remote_images", "allowed_hosts", [])
+    if cfg("remote_images", "enabled") is not True or not isinstance(allowed, list):
+        return None
     try:
-        response = requests.get(url, timeout=timeout)
-        response.raise_for_status()
-        return Image.open(io.BytesIO(response.content))
-    except Exception:
+        target = httpx.URL(url)
+        host = target.raw_host.decode("ascii")
+        if (not host or target.scheme != "https" or target.port not in (None, 443) or target.userinfo
+                or host not in {entry.strip().lower() for entry in allowed if isinstance(entry, str)}):
+            return None
+        deadline = time.monotonic() + timeout
+        ip = _public_ip(host)
+        if not ip or time.monotonic() >= deadline:
+            return None
+        # 避免请求阶段再次解析域名，也不使用环境代理或自动跳转。
+        with httpx.Client(trust_env=False, follow_redirects=False, timeout=timeout) as client:
+            with client.stream("GET", target.copy_with(host=ip),
+                               headers={"Host": host, "Accept-Encoding": "identity"},
+                               extensions={"sni_hostname": host}) as response:
+                return _read_remote(response, deadline)
+    except (httpx.HTTPError, httpx.InvalidURL, OSError, ValueError, SyntaxError, Image.DecompressionBombError):
         return None
 
 
@@ -42,21 +92,8 @@ def ensure_rgb(image: Image.Image) -> Image.Image:
 
 def resize_and_crop(image: Image.Image, width: int, height: int) -> Image.Image:
     """✂️ 按目标比例居中裁剪图片。"""
-    image = ensure_rgb(image)
-    source_ratio = image.width / image.height
-    target_ratio = width / height
-    if source_ratio > target_ratio:
-        new_height = height
-        new_width = int(height * source_ratio)
-        resized = image.resize((new_width, new_height), Image.Resampling.LANCZOS)
-        left = (new_width - width) // 2
-        return resized.crop((left, 0, left + width, height))
-
-    new_width = width
-    new_height = int(width / source_ratio)
-    resized = image.resize((new_width, new_height), Image.Resampling.LANCZOS)
-    top = (new_height - height) // 2
-    return resized.crop((0, top, width, top + height))
+    # 只对目标比例的区域采样，避免极窄或极宽的图片产生巨大中间画布。
+    return ImageOps.fit(ensure_rgb(image), (width, height), method=Image.Resampling.LANCZOS)
 
 
 def image_to_jpeg_bytes(image: Image.Image, quality: int = 85) -> bytes:

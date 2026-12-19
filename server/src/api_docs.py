@@ -8,7 +8,7 @@ def param_docs() -> dict[str, dict[str, dict[str, str]]]:
     """📚 生成参数文档页面使用的分组字段说明。"""
     docs: dict[str, dict[str, dict[str, str]]] = {
         "基础参数": {
-            "bg": {"default": "随机", "range": "文件名或 URL", "desc": "背景图片，来自 assets/background；也可以填 http(s) 图片 URL"},
+            "bg": {"default": "随机", "range": "文件名或受信任的 HTTPS URL", "desc": "背景图片，来自 assets/background；远程图片默认关闭，启用后仅允许白名单 HTTPS 域名"},
             "bg_x": {"default": "1920", "range": "1-3840", "desc": "输出宽度"},
             "bg_y": {"default": "1080", "range": "1-2160", "desc": "输出高度"},
             "gm": {"default": "30", "range": "0-100", "desc": "背景模糊半径"},
@@ -20,7 +20,7 @@ def param_docs() -> dict[str, dict[str, dict[str, str]]]:
             "h": {"default": "900", "range": "1+", "desc": "面板高度"},
         },
         "Logo 参数": {
-            "logo": {"default": "配置默认 Logo", "range": "文件名或 URL", "desc": "Logo 图片，来自服务端本地资源；也可以填 http(s) 图片 URL"},
+            "logo": {"default": "配置默认 Logo", "range": "文件名或受信任的 HTTPS URL", "desc": "Logo 图片，来自服务端本地资源；远程图片默认关闭，启用后仅允许白名单 HTTPS 域名"},
             "logo_x": {"default": "自动", "range": "数字", "desc": "Logo X 坐标"},
             "logo_y": {"default": "自动", "range": "数字", "desc": "Logo Y 坐标"},
             "logo_w": {"default": "120", "range": "1-500", "desc": "Logo 最大宽度，实际等比缩放"},
@@ -52,10 +52,10 @@ def param_docs() -> dict[str, dict[str, dict[str, str]]]:
         "身高数值参数": {},
         "身高标签参数": {},
         "Selected 参数": {
-            "lastimage1": {"default": "配置默认左图", "range": "文件名或 URL", "desc": "selected 左图，来自服务端本地资源；也可以填 http(s) 图片 URL"},
+            "lastimage1": {"default": "配置默认左图", "range": "文件名或受信任的 HTTPS URL", "desc": "selected 左图，来自服务端本地资源；远程图片默认关闭，启用后仅允许白名单 HTTPS 域名"},
             "lastimage1_x": {"default": "自动", "range": "数字", "desc": "左图 X 坐标"},
             "lastimage1_y": {"default": "自动", "range": "数字", "desc": "左图 Y 坐标"},
-            "lastimage2": {"default": "配置默认右图", "range": "文件名或 URL", "desc": "selected 右图，来自服务端本地资源；也可以填 http(s) 图片 URL"},
+            "lastimage2": {"default": "配置默认右图", "range": "文件名或受信任的 HTTPS URL", "desc": "selected 右图，来自服务端本地资源；远程图片默认关闭，启用后仅允许白名单 HTTPS 域名"},
             "lastimage2_x": {"default": "自动", "range": "数字", "desc": "右图 X 坐标"},
             "lastimage2_y": {"default": "自动", "range": "数字", "desc": "右图 Y 坐标"},
             "lastimage2_w": {"default": "自动", "range": "1-2000", "desc": "右图宽度"},

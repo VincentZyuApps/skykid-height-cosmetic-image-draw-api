@@ -7,15 +7,15 @@ from urllib.parse import unquote
 
 from PIL import ImageDraw, ImageFont
 
-from .app_config import FONT_DIR, cfg
+from .app_config import FONT_DIR, asset_path, cfg
 
 
 def get_font(font_name: str | None, size: int, fallback: str | None = None) -> ImageFont.ImageFont:
     """🔤 只从项目 assets/fonts 加载字体，缺失时直接报错。"""
     candidates: list[Path] = []
     for name in (font_name, fallback, cfg("style", "font", "LXGWWenKaiMono-Regular.ttf")):
-        if name:
-            candidates.append(FONT_DIR / name)
+        if name and (path := asset_path(FONT_DIR, name)) and path.suffix.lower() in {".ttf", ".otf", ".ttc"}:
+            candidates.append(path)
 
     errors: list[str] = []
     for path in candidates:

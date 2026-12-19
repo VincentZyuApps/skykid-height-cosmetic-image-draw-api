@@ -8,7 +8,7 @@
 [![GitHub - Koishi插件](https://img.shields.io/badge/GitHub-Koishi%E6%8F%92%E4%BB%B6-5546A3?logo=github&style=for-the-badge&labelColor=181717)](https://github.com/VincentZyuApps/koishi-plugin-skykid-height-cosmetic-query) [![Gitee - Koishi插件](https://img.shields.io/badge/Gitee-Koishi%E6%8F%92%E4%BB%B6-5546A3?logo=gitee&style=for-the-badge&labelColor=C71D23)](https://gitee.com/vincent-zyu/koishi-plugin-skykid-height-cosmetic-query)<br>
 [![GitHub - VitePress文档页](https://img.shields.io/badge/GitHub-VitePress%E6%96%87%E6%A1%A3%E9%A1%B5-646CFF?logo=github&style=for-the-badge&labelColor=181717)](https://github.com/VincentZyuApps/skykid-height-cosmetic-image-query-vitepress-doc-page) [![Gitee - VitePress文档页](https://img.shields.io/badge/Gitee-VitePress%E6%96%87%E6%A1%A3%E9%A1%B5-646CFF?logo=gitee&style=for-the-badge&labelColor=C71D23)](https://gitee.com/vincent-zyu/skykid-height-cosmetic-image-query-vitepress-doc-page)
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![uv](https://img.shields.io/badge/uv-managed-DE5FE9?logo=uv&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115%2B-009688?logo=fastapi&logoColor=white)
 ![PyQt6](https://img.shields.io/badge/PyQt6-6.7%2B-41CD52?logo=qt&logoColor=white)
@@ -51,7 +51,9 @@
 
 ## 🐍 Python 版本
 
-`Python >= 3.10`，推荐 `3.13.x`。
+`Python >= 3.11`，推荐 `3.13.x`。
+
+从 beta.14 开始，Pillow 13 需要 Python 3.11 或更高版本。更新代码后执行 `uv sync --locked` 并重启服务。使用 `uv run` 启动时会自动同步依赖。
 
 ```bash
 git clone https://github.com/VincentZyuApps/skykid-height-cosmetic-image-draw-api.git
@@ -60,7 +62,7 @@ git clone https://github.com/VincentZyuApps/skykid-height-cosmetic-image-draw-ap
 
 ## 🚀 Server 服务端使用步骤
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![uv](https://img.shields.io/badge/uv-managed-DE5FE9?logo=uv&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115%2B-009688?logo=fastapi&logoColor=white)
 ![Uvicorn](https://img.shields.io/badge/Uvicorn-0.30%2B-4B5563?logo=python&logoColor=white)
@@ -147,6 +149,8 @@ GET /preview-html
 GET /img/render
 ```
 
+**图片来源**　`bg`、`logo`、`lastimage1`、`lastimage2` 默认只读取各自素材目录中的图片。需要远程图时，在 `server/config/config.yaml` 将 `remote_images.enabled` 设为 `true`，并在 `remote_images.allowed_hosts` 填写可信域名列表，示例见 [config.example.yaml](server/config/config.example.yaml)。仅允许公网 HTTPS 443 和精确匹配的域名，不跟随重定向，不读取系统代理。单张图片限 8 MiB、1600 万像素，支持静态 JPEG、PNG 和 WebP。拒绝或下载失败时使用随机本地背景，无法读取的 Logo 或装饰图会省略。项目徽标接口和装扮 ID 查图不受此开关影响。
+
 **用部位和完整数字 ID 查装扮。** 例如 `/img/render?body_id=956064331&body-txt_name=true`。旧整图参数 `body_name` 仍能匹配唯一现名，同部位同时提供时以 `body_id` 为准。单品图标和批量查名均不接受中文检索或数字模糊匹配。支持有符号和无符号 32 位数字。合法 ID 缺图时返回问号和 `X-Outfit-Status: missing`，禁止缓存。单品部位、尺寸或 ID 格式错误返回 422。
 
 批量查名使用 `POST /api/v1/resolve-outfits`，请求和响应沿用原结构。
@@ -185,7 +189,7 @@ http://127.0.0.1:60704/img/render?bg_x=640&bg_y=360&body_id=956064331&body-txt_n
 
 ## 🛠️ CLI 工具
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![uv](https://img.shields.io/badge/uv-managed-DE5FE9?logo=uv&logoColor=white)
 ![CLI](https://img.shields.io/badge/CLI-sky--cli-4B5563?logo=gnubash&logoColor=white)
 
@@ -241,7 +245,7 @@ uv run python . clean-icons --dry-run
 
 ## 🧰 PyQt 图形工具
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![uv](https://img.shields.io/badge/uv-managed-DE5FE9?logo=uv&logoColor=white)
 ![PyQt6](https://img.shields.io/badge/PyQt6-6.7%2B-41CD52?logo=qt&logoColor=white)
 ![Pillow](https://img.shields.io/badge/Pillow-10.4%2B-3776AB?logo=python&logoColor=white)

@@ -5,6 +5,13 @@ server:
   # 🔌 默认 API 端口
   port: 60704
 
+# bg、logo、lastimage1、lastimage2 默认只接受本地素材。
+# 按需开启远程图片，并填写受信任的完整域名，例如 ["images.example.org"]。
+# 仅允许公网 HTTPS 443，不跟随重定向。单图限制 8 MiB、1600 万像素。
+remote_images:
+  enabled: false
+  allowed_hosts: []
+
 # 🧾 日志设置：服务启动时会在 logs/ 下创建一个带秒级时间戳的新日志文件
 # 📁 logs 目录和 src 同级，文件名示例：app-20260708-153012.log
 logging:
