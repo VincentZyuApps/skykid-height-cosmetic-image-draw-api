@@ -66,7 +66,6 @@ DEFAULT_CONFIG: dict[str, Any] = {
         "show_full_unknown_outfit_id": False,
     },
     "brand": {
-        "logo": "selected/LOGO.光遇.png",
         "logo_width": 120,
         "logo_height": 120,
         "logo_offset": 50,

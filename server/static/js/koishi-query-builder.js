@@ -122,7 +122,7 @@
         const unknown = [];
         for (const [key, value] of new URLSearchParams(query)) {
             const control = knownControls.get(key);
-            if (control && !(key === "logo" && value !== "")) setControlValue(control, value);
+            if (control) setControlValue(control, value);
             else unknown.push([key, value]);
         }
         if (unknown.length) unknown.forEach(([key, value]) => addCustomRow(key, value));

@@ -20,7 +20,7 @@ def param_docs() -> dict[str, dict[str, dict[str, str]]]:
             "h": {"default": "900", "range": "1+", "desc": "面板高度"},
         },
         "Logo 参数": {
-            "logo": {"default": "配置默认 Logo", "range": "文件名或受信任的 HTTPS URL", "desc": "左上角角标。传 logo= 只隐藏角标，标题旁的项目徽标由 show_project_logo 单独控制。远程图片默认关闭，启用后仅允许白名单 HTTPS 域名"},
+            "logo": {"default": "不显示", "range": "文件名或受信任的 HTTPS URL", "desc": "仅传入非空 logo 时绘制左上角角标。标题旁的项目徽标由 show_project_logo 单独控制。远程图片默认关闭，启用后仅允许白名单 HTTPS 域名"},
             "logo_x": {"default": "自动", "range": "数字", "desc": "Logo X 坐标"},
             "logo_y": {"default": "自动", "range": "数字", "desc": "Logo Y 坐标"},
             "logo_w": {"default": "120", "range": "1-500", "desc": "Logo 最大宽度，实际等比缩放"},

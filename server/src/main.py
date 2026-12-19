@@ -100,7 +100,7 @@ def preview_html(request: Request):
 @app.get(
     "/img/render",
     summary="渲染 JPEG 图片",
-    description="根据 URL 参数渲染身高和装扮信息，返回 JPEG 图片。show_project_logo=false 隐藏标题旁的项目徽标，logo= 单独隐藏左上角角标。",
+    description="根据 URL 参数渲染身高和装扮信息，返回 JPEG 图片。show_project_logo=false 隐藏标题旁的项目徽标。仅传入非空 logo 时绘制左上角角标。",
     response_description="JPEG 图片",
 )
 def image_render(request: Request):

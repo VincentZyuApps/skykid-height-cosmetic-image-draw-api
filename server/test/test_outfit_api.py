@@ -116,6 +116,22 @@ class ApiTests(unittest.IsolatedAsyncioTestCase):
                     await check(False)
                     await check(True, show_project_logo="true")
 
+    async def test_corner_logo_requires_an_explicit_request(self):
+        from server.src.app_config import CONFIG
+        from server.src.asset_store import load_logo
+
+        asset = "selected/LOGO.光遇.png"
+        async with self.client() as client:
+            with patch.dict(CONFIG["brand"], logo=asset), patch("server.src.image_renderer.load_logo", wraps=load_logo) as corner:
+                for query in ({}, {"logo": ""}, {"logo": asset}):
+                    corner.reset_mock()
+                    response = await client.get("/img/render", params={"bg_x": 960, "bg_y": 540, **query})
+                    self.assertEqual(response.headers["content-type"], "image/jpeg")
+                    if query.get("logo"):
+                        corner.assert_called_once_with(asset)
+                    else:
+                        corner.assert_not_called()
+
     def test_header_logo_transparency_and_fallback(self):
         from PIL import ImageDraw
         from starlette.datastructures import QueryParams

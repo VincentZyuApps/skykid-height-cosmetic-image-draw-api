@@ -45,12 +45,9 @@ render:
   # 🏷️ 未知装扮是否显示完整 ID；false 时 未知装扮(123456) 显示为 未知装扮(123...)
   show_full_unknown_outfit_id: false
 
-# 🏷️ 品牌信息：顶部 logo、标题和双作者署名
-# 📁 logo 路径相对 assets/logo
-#    例：selected/LOGO.光遇.png => assets/logo/selected/LOGO.光遇.png
+# 🏷️ 品牌信息：标题、项目徽标和双作者署名
 brand:
-  logo: "selected/LOGO.光遇.png"
-  # 📏 logo 最大显示盒子，实际会等比缩放并居中，避免横向/竖向 logo 被压扁
+  # 仅当请求通过 logo 指定角标时使用以下尺寸和偏移。素材路径相对 assets/logo。
   logo_width: 120
   logo_height: 120
   logo_offset: 50

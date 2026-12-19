@@ -167,7 +167,7 @@ def parse_params(query: QueryParams) -> RenderParams:
             opacity=_int(query, "op", cfg("render", "panel_opacity", 40), 0, 100) or 0,
         ),
         logo=LogoSpec(
-            name=_raw(query, "logo", cfg("brand", "logo", "selected/LOGO.光遇.png")),
+            name=_raw(query, "logo"),
             x=_int(query, "logo_x", None),
             y=_int(query, "logo_y", None),
             width=_int(query, "logo_w", _scaled(cfg("brand", "logo_width", 120), ratio, 1), 1, 500) or 120,
